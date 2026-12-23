@@ -38,8 +38,8 @@ Disconnected voxels are removed and returned to rubble masses. When initial grou
 
 1. Shadow pass: directional light, 2048² depth map with comparison filtering, texel-snapped light frustum, polygon offset.
 2. Scene pass: orthographic camera at 42° pitch, low-resolution colour and depth targets. Terrain, buildings, model matrices, and instanced props share one vertex format and three small model programs.
-   A visibility bubble is evaluated only for occluding buildings and props; it never discards ground or the tank meshes themselves.
-3. Post pass: sRGB conversion, depth/object outlines, procedural cloud shade, screen/world-locked style weather, Bayer dithering, and a 64-colour weighted palette search.
+   Camera-aligned visibility cylinders cut soft ordered-dither openings through occluding buildings and tree crowns; they never discard ground or tank meshes. The cylinder test removes foreground geometry at any building height rather than only fragments close to the tank in 3D space.
+3. Post pass: sRGB conversion, depth/object outlines, cloud shade reconstructed at world positions, screen/world-locked style weather, camera-offset Bayer dithering, and a 64-colour weighted palette search. Clouds and dithering therefore remain attached to the city during camera travel instead of crawling across the ground.
 4. Upscale pass: nearest-neighbour sampling to the device-resolution canvas.
 
 All GPU objects belong to `AtlasRenderer` or are replaced atomically in mesh maps. `dispose()` deletes VAOs, VBOs, EBOs, instance buffers, textures, framebuffers, and programs. A context-loss handler stops rendering and shows a readable error instead of leaving a frozen screen.

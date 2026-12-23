@@ -11,8 +11,20 @@ uniform float uTime;
 uniform float uRain;
 uniform float uSnow;
 uniform float uNight;
+uniform vec3 uCameraTarget;
+uniform vec3 uCameraRight;
+uniform vec3 uCameraUp;
+uniform vec3 uCameraForward;
+uniform vec3 uSunDirection;
+uniform vec2 uViewSize;
+uniform ivec2 uDitherOffset;
 
 float hash21(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+float noise2(vec2 p) {
+  vec2 i = floor(p), f = fract(p);
+  f = f * f * (3.0 - 2.0 * f);
+  return mix(mix(hash21(i), hash21(i + vec2(1, 0)), f.x), mix(hash21(i + vec2(0, 1)), hash21(i + vec2(1, 1)), f.x), f.y);
+}
 
 vec3 srgb(vec3 value) {
   return mix(value * 12.92, 1.055 * pow(max(value, vec3(0.0)), vec3(1.0 / 2.4)) - 0.055, step(vec3(0.0031308), value));
@@ -33,9 +45,13 @@ void main() {
     color *= 1.0 - edge * 0.55;
   }
 
-  vec2 cloudUv = vUv * vec2(1.4, 1.0) + vec2(uTime * 0.004, uTime * 0.002);
-  float clouds = sin(cloudUv.x * 13.0) * sin(cloudUv.y * 17.0) * 0.5 + 0.5;
-  color *= 1.0 - smoothstep(0.72, 0.88, clouds) * 0.12 * (1.0 - uNight);
+  // Reconstruct the orthographic world position so cloud shade stays on the city, not the screen.
+  vec2 ndc = vUv * 2.0 - 1.0;
+  vec3 world = uCameraTarget + uCameraRight * ndc.x * uViewSize.x + uCameraUp * ndc.y * uViewSize.y
+    + uCameraForward * (depth * 899.0 - 399.0);
+  vec2 cloudWorld = world.xz - uSunDirection.xz / uSunDirection.y * world.y - uTime * vec2(3.4, 1.9);
+  float clouds = noise2(cloudWorld * 0.003) * 0.75 + noise2(cloudWorld * 0.011 + 0.4) * 0.25;
+  color *= 1.0 - smoothstep(0.61, 0.72, clouds) * 0.12 * (1.0 - uNight);
 
   ivec2 pixel = ivec2(gl_FragCoord.xy);
   if (uRain > 0.01) {
@@ -59,8 +75,8 @@ void main() {
   }
 
   const int bayer[16] = int[16](0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5);
-  int bx = pixel.x % 4, by = pixel.y % 4;
-  color += (float(bayer[by * 4 + bx]) / 15.0 - 0.5) * (raw.a > 0.5 ? 0.012 : 0.03);
+  ivec2 ditherPixel = (pixel + uDitherOffset) & ivec2(3);
+  color += (float(bayer[ditherPixel.y * 4 + ditherPixel.x]) / 15.0 - 0.5) * (raw.a > 0.5 ? 0.012 : 0.03);
   float best = 1e9;
   vec3 bestColor = color;
   for (int i = 0; i < 64; i++) {

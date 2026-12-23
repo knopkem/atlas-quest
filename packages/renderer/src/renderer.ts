@@ -2,6 +2,7 @@ import {
   basis4,
   clamp,
   cross3,
+  dot3,
   identity4,
   lookAt4,
   multiply4,
@@ -705,6 +706,7 @@ export class AtlasRenderer {
         if (bubble) bubbles.set([...bubble.position, bubble.radius], index * 4);
       }
       gl.uniform4fv(this.uniform(info, 'uBubbles'), bubbles);
+      gl.uniform3fv(this.uniform(info, 'uCameraForward'), new Float32Array(this.cameraForward));
     }
 
     // Terrain chunks.
@@ -756,11 +758,14 @@ export class AtlasRenderer {
     gl.uniform1f(this.uniform(info, 'uTintStrength'), 0);
     gl.uniform1f(this.uniform(info, 'uHighlight'), 0);
     gl.uniform1f(this.uniform(info, 'uCharred'), 0);
-    gl.uniform1i(this.uniform(info, 'uBubbleOccluder'), 1);
+    gl.uniform1i(this.uniform(info, 'uBubbleOccluder'), 0);
     for (const [modelName, values] of propGroups) {
       const mesh = this.models.get(modelName);
-      if (mesh) this.drawInstanced(mesh, values);
+      if (!mesh) continue;
+      gl.uniform1i(this.uniform(info, 'uBubbleOccluder'), modelName.startsWith('tree') ? 2 : 0);
+      this.drawInstanced(mesh, values);
     }
+    gl.uniform1i(this.uniform(info, 'uBubbleOccluder'), 0);
   }
 
   render(frame: RenderFrame): void {
@@ -851,6 +856,22 @@ export class AtlasRenderer {
     gl.uniform1f(this.uniform(post, 'uRain'), frame.weather.rain);
     gl.uniform1f(this.uniform(post, 'uSnow'), frame.weather.snow);
     gl.uniform1f(this.uniform(post, 'uNight'), frame.weather.night);
+    gl.uniform3fv(this.uniform(post, 'uCameraTarget'), new Float32Array(this.focus));
+    gl.uniform3fv(this.uniform(post, 'uCameraRight'), new Float32Array(this.cameraRight));
+    gl.uniform3fv(this.uniform(post, 'uCameraUp'), new Float32Array(this.cameraUp));
+    gl.uniform3fv(this.uniform(post, 'uCameraForward'), new Float32Array(this.cameraForward));
+    gl.uniform3fv(this.uniform(post, 'uSunDirection'), new Float32Array(SUN_DIRECTION));
+    gl.uniform2f(this.uniform(post, 'uViewSize'), halfWidth, halfHeight);
+    // Counter-translate the screen-space Bayer grid in whole low-resolution pixel steps.
+    const worldPixel = this.viewHeight / scene.height;
+    const cameraPixelX = dot3(this.focus, this.cameraRight) / worldPixel;
+    const cameraPixelY = dot3(this.focus, this.cameraUp) / worldPixel;
+    const wrapPixel = (value: number): number => ((value % 4) + 4) % 4;
+    gl.uniform2i(
+      this.uniform(post, 'uDitherOffset'),
+      wrapPixel(Math.round(cameraPixelX) - (scene.width >> 1)),
+      wrapPixel(Math.round(cameraPixelY) - (scene.height >> 1)),
+    );
     gl.drawArrays(gl.TRIANGLES, 0, 3);
     this.stats.drawCalls++;
 

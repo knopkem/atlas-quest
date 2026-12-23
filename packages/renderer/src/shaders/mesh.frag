@@ -28,6 +28,7 @@ uniform float uHighlight;
 uniform vec4 uHeadPosition[2];
 uniform vec4 uHeadDirection[2];
 uniform vec4 uBubbles[2];
+uniform vec3 uCameraForward;
 uniform int uBubbleOccluder;
 
 float hash21(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
@@ -72,19 +73,26 @@ vec3 applyLight(vec3 base, vec3 position, vec3 normal, float highlight) {
 
 void main() {
   float kind = floor(vColorKind.w + 0.5);
-  if (uBubbleOccluder == 1) {
+  float outlineMark = 1.0;
+  if (uBubbleOccluder != 0) {
     float dither = bayer4();
+    bool tree = uBubbleOccluder == 2;
     for (int i = 0; i < 2; i++) {
       if (uBubbles[i].w <= 0.0) continue;
-      vec3 d = vWorld - uBubbles[i].xyz;
-      if (length(d) < uBubbles[i].w && dither < 0.78) discard;
+      vec3 offset = vWorld - uBubbles[i].xyz;
+      float inFront = -dot(offset, uCameraForward);
+      if (inFront < (tree ? 0.5 : 1.0) || offset.y < (tree ? 0.8 : 0.4)) continue;
+      float edge = length(offset + uCameraForward * inFront) / (uBubbles[i].w * (tree ? 0.7 : 1.0));
+      if (edge < 1.0) {
+        if (dither > smoothstep(tree ? 0.35 : 0.55, 1.0, edge)) discard;
+        outlineMark = 0.0;
+      }
     }
   }
 
   vec3 color = vColorKind.rgb;
   vec3 normal = normalize(vNormal);
   vec3 emission = vec3(0.0);
-  float outlineMark = 1.0;
   bool snowHold = true;
 
   if (kind < 16.0 || kind == 30.0) {
@@ -254,7 +262,6 @@ void main() {
       color = mix(color, vec3(0.02), 0.35 * step(0.6, surfaceNoise));
     }
   } else {
-    outlineMark = kind == 104.0 ? 1.0 : 1.0;
     if (kind == 101.0) {
       color *= uTint;
       float camouflage = noise2(vLocal.xz * 2.5 + vLocal.yy * 0.5);
