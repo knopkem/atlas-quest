@@ -1,0 +1,7 @@
+{
+  "singleQuote": true,
+  "semi": true,
+  "trailingComma": "all",
+  "printWidth": 110,
+  "overrides": [{ "files": "*.glsl", "options": { "printWidth": 100 } }]
+}

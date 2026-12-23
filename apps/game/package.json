@@ -1,0 +1,13 @@
+{
+  "name": "@atlas/game",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@atlas/core": "workspace:*",
+    "@atlas/gameplay": "workspace:*",
+    "@atlas/map-format": "workspace:*",
+    "@atlas/renderer": "workspace:*",
+    "@atlas/world": "workspace:*"
+  }
+}

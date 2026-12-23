@@ -1,0 +1,11 @@
+{
+  "sources": [
+    "OpenStreetMap contributors"
+  ],
+  "attribution": "Map data © OpenStreetMap contributors, licensed under ODbL 1.0",
+  "license_urls": [
+    "https://www.openstreetmap.org/copyright",
+    "https://opendatacommons.org/licenses/odbl/"
+  ],
+  "notes": "Building heights, roof shapes, colours, terrain elevation, and some props may be inferred where source tags are absent. Terrain is flat unless supplied by an elevation provider."
+}

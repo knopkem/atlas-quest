@@ -1,0 +1,370 @@
+import type { BuildingRecord } from '@atlas/map-format';
+import type { Vec3 } from '@atlas/core';
+import { MeshBuilder, type VertexColor } from './mesh';
+
+export const Material = {
+  Air: 0,
+  Wall: 1,
+  Ceiling: 2,
+  Interior: 3,
+  Pillar: 4,
+  Glass: 5,
+  Room: 9,
+} as const;
+
+export type MaterialValue = (typeof Material)[keyof typeof Material];
+
+export const EFFECT = [0, 1.3, 1.05, 1.35, 0.72, 2.9, 1, 1, 1, 1] as const;
+export const STORY = { masonry: 3, skeleton: 4 } as const;
+
+const isSolidMaterial = (material: number): boolean =>
+  material !== Material.Air && material !== Material.Room;
+
+function linearByte(byte: number): number {
+  return (byte / 255) ** 2.2;
+}
+
+function wallColor(record: BuildingRecord): VertexColor {
+  return {
+    r: linearByte(record.color[0]),
+    g: linearByte(record.color[1]),
+    b: linearByte(record.color[2]),
+  };
+}
+
+function roofColor(record: BuildingRecord): VertexColor {
+  return {
+    r: linearByte(record.roofColor[0]),
+    g: linearByte(record.roofColor[1]),
+    b: linearByte(record.roofColor[2]),
+  };
+}
+
+export class Building {
+  readonly id: number;
+  readonly originX: number;
+  readonly originZ: number;
+  readonly cos: number;
+  readonly sin: number;
+  readonly nx: number;
+  readonly nz: number;
+  readonly baseY: number;
+  readonly style: number;
+  readonly color: VertexColor;
+  readonly roofColor: VertexColor;
+  readonly seed: number;
+  readonly initialHeights: Uint8Array;
+  readonly maxHeight: number;
+  readonly storyHeight: number;
+  readonly skeleton: boolean;
+  readonly boundingRadius: number;
+  voxels: Uint8Array | null = null;
+  collapsed = false;
+  removedMass = 0;
+  initialMass = 1;
+  initialSupport = 1;
+  currentSupport = 1;
+  private initialMassComputed = false;
+  meshDirty = true;
+  voxelVersion = 0;
+
+  constructor(record: BuildingRecord) {
+    this.id = record.id;
+    this.originX = record.originX;
+    this.originZ = record.originZ;
+    this.cos = record.cos;
+    this.sin = record.sin;
+    this.nx = record.nx;
+    this.nz = record.nz;
+    this.baseY = record.baseY;
+    this.style = record.style;
+    this.color = wallColor(record);
+    this.roofColor = roofColor(record);
+    this.seed = record.seed;
+    this.initialHeights = record.heights.slice();
+    this.skeleton = this.style === 2 || this.style === 9 || this.style === 10;
+    this.storyHeight = this.skeleton ? STORY.skeleton : STORY.masonry;
+    let maximum = 0;
+    for (const height of record.heights) maximum = Math.max(maximum, height);
+    this.maxHeight = maximum;
+    this.boundingRadius = Math.hypot(this.nx, this.nz) * 0.5 + 5;
+  }
+
+  toLocal(x: number, z: number): [number, number] {
+    const dx = x - this.originX;
+    const dz = z - this.originZ;
+    return [dx * this.cos - dz * this.sin + this.nx * 0.5, dx * this.sin + dz * this.cos + this.nz * 0.5];
+  }
+
+  toWorld(u: number, v: number, y = 0): Vec3 {
+    const a = u - this.nx * 0.5;
+    const b = v - this.nz * 0.5;
+    return [
+      this.originX + a * this.cos + b * this.sin,
+      this.baseY + y,
+      this.originZ - a * this.sin + b * this.cos,
+    ];
+  }
+
+  localDirection(x: number, z: number): Vec3 {
+    return [x * this.cos + z * this.sin, 0, -x * this.sin + z * this.cos];
+  }
+
+  containsLocal(x: number, z: number): boolean {
+    return x >= 0 && z >= 0 && x < this.nx && z < this.nz;
+  }
+
+  columnHeight(x: number, z: number): number {
+    if (!this.containsLocal(x, z)) return 0;
+    return this.initialHeights[Math.floor(z) * this.nx + Math.floor(x)]!;
+  }
+
+  ensureVoxels(): Uint8Array {
+    if (this.voxels) return this.voxels;
+    const count = this.nx * this.nz * this.maxHeight;
+    const voxels = new Uint8Array(count);
+    const grid = this.nx * this.nz;
+    let initialMass = 0;
+    let initialSupport = 0;
+    for (let z = 0; z < this.nz; z++) {
+      for (let x = 0; x < this.nx; x++) {
+        const cell = z * this.nx + x;
+        const height = this.initialHeights[cell]!;
+        if (height === 0) continue;
+        let minimumNeighbour = height;
+        for (const [dx, dz] of [
+          [1, 0],
+          [-1, 0],
+          [0, 1],
+          [0, -1],
+        ] as const) {
+          const neighbour = this.columnHeight(x + dx, z + dz);
+          minimumNeighbour = Math.min(minimumNeighbour, neighbour);
+        }
+        const longHall = this.style === 4 || this.style === 5;
+        const fx = longHall ? 9 : 7;
+        const fz = longHall ? 9 : 6;
+        let interior = x % fx === 0 || z % fz === 0;
+        let pillar = false;
+        if (this.skeleton) {
+          const edgeX = this.columnHeight(x - 1, z) === 0 || this.columnHeight(x + 1, z) === 0;
+          const edgeZ = this.columnHeight(x, z - 1) === 0 || this.columnHeight(x, z + 1) === 0;
+          pillar =
+            (x % 7 === 0 && z % 6 === 0) ||
+            (edgeZ && x % 7 === 0) ||
+            (edgeX && z % 6 === 0) ||
+            (edgeX && edgeZ);
+          interior =
+            x % 21 >= 7 &&
+            x % 21 <= 14 &&
+            z % 18 >= 6 &&
+            z % 18 <= 12 &&
+            (x % 21 === 7 || x % 21 === 14 || z % 18 === 6 || z % 18 === 12);
+        }
+        for (let y = 0; y < height; y++) {
+          let material: number = Material.Room;
+          if (pillar) material = Material.Pillar;
+          else if (y >= minimumNeighbour && (minimumNeighbour === 0 || height - minimumNeighbour > 2)) {
+            material = this.skeleton && y > 0 && y < height - 1 ? Material.Glass : Material.Wall;
+          } else if (
+            y >= minimumNeighbour ||
+            y === height - 1 ||
+            y === 0 ||
+            (y % this.storyHeight === 0 && !longHall)
+          ) {
+            material = Material.Ceiling;
+          } else if (interior) material = Material.Interior;
+          voxels[y * grid + cell] = material;
+          if (material !== Material.Room && material !== Material.Glass) initialMass++;
+          if (y === 1 && material !== Material.Room && material !== Material.Glass) initialSupport++;
+        }
+      }
+    }
+    this.voxels = voxels;
+    this.initialMassComputed = true;
+    this.initialMass = Math.max(1, initialMass);
+    this.initialSupport = Math.max(1, initialSupport);
+    this.currentSupport = this.initialSupport;
+    return voxels;
+  }
+
+  get hasGeneratedInterior(): boolean {
+    return this.initialMassComputed;
+  }
+
+  materialAtLocal(u: number, y: number, v: number): number {
+    if (!this.containsLocal(Math.floor(u), Math.floor(v)) || y < 0 || y >= this.maxHeight)
+      return Material.Air;
+    const x = Math.floor(u);
+    const z = Math.floor(v);
+    if (this.voxels) return this.voxels[Math.floor(y) * this.nx * this.nz + z * this.nx + x]!;
+    const height = this.initialHeights[z * this.nx + x]!;
+    return y < height ? Material.Wall : Material.Air;
+  }
+
+  solidLocal(u: number, y: number, v: number): boolean {
+    return isSolidMaterial(this.materialAtLocal(u, y, v));
+  }
+
+  solidWorld(x: number, y: number, z: number): boolean {
+    const [u, v] = this.toLocal(x, z);
+    if (!this.containsLocal(Math.floor(u), Math.floor(v))) return false;
+    const localY = y - this.baseY;
+    if (localY < 0 || localY >= this.maxHeight + 2) return false;
+    return this.solidLocal(u, localY, v);
+  }
+
+  mesh(): { vertices: Float32Array; indices: Uint32Array } {
+    const builder = new MeshBuilder();
+    if (!this.voxels) {
+      for (let z = 0; z < this.nz; z++) {
+        for (let x = 0; x < this.nx; x++) {
+          const height = this.initialHeights[z * this.nx + x]!;
+          if (height === 0) continue;
+          const emitWall = (
+            u0: number,
+            v0: number,
+            u1: number,
+            v1: number,
+            nx: number,
+            nz: number,
+            neighbourHeight: number,
+          ): void => {
+            if (height <= neighbourHeight) return;
+            builder.quad(
+              this.toWorld(u0, v0, neighbourHeight),
+              this.toWorld(u1, v1, neighbourHeight),
+              this.toWorld(u1, v1, height),
+              this.toWorld(u0, v0, height),
+              this.localDirection(nx, nz),
+              this.color,
+              16,
+            );
+          };
+          builder.quad(
+            this.toWorld(x, z + 1, height),
+            this.toWorld(x + 1, z + 1, height),
+            this.toWorld(x + 1, z, height),
+            this.toWorld(x, z, height),
+            [0, 1, 0],
+            this.roofColor,
+            17,
+          );
+          emitWall(x, z, x + 1, z, 0, -1, this.columnHeight(x, z - 1));
+          emitWall(x + 1, z + 1, x, z + 1, 0, 1, this.columnHeight(x, z + 1));
+          emitWall(x, z + 1, x, z, -1, 0, this.columnHeight(x - 1, z));
+          emitWall(x + 1, z, x + 1, z + 1, 1, 0, this.columnHeight(x + 1, z));
+        }
+      }
+      return builder.finish();
+    }
+
+    const voxels = this.voxels;
+    const grid = this.nx * this.nz;
+    const get = (x: number, y: number, z: number): number => {
+      if (!this.containsLocal(x, z) || y < 0 || y >= this.maxHeight) return Material.Air;
+      return voxels[y * grid + z * this.nx + x]!;
+    };
+    const faceColors: Record<number, VertexColor> = {
+      [Material.Wall]: this.color,
+      [Material.Ceiling]: { r: 0.09, g: 0.085, b: 0.08 },
+      [Material.Interior]: { r: 0.22, g: 0.19, b: 0.14 },
+      [Material.Pillar]: { r: 0.15, g: 0.145, b: 0.14 },
+      [Material.Glass]: { r: 0.06, g: 0.14, b: 0.17 },
+    };
+    for (let y = 0; y < this.maxHeight; y++) {
+      for (let z = 0; z < this.nz; z++) {
+        for (let x = 0; x < this.nx; x++) {
+          const material = get(x, y, z);
+          if (!isSolidMaterial(material)) continue;
+          const color = faceColors[material] ?? this.color;
+          const kind =
+            material === Material.Glass
+              ? 20
+              : material === Material.Wall && y < (this.initialHeights[z * this.nx + x] ?? 0) - 1
+                ? 21
+                : 18;
+          if (!isSolidMaterial(get(x, y, z + 1))) {
+            builder.quad(
+              this.toWorld(x, z + 1, y),
+              this.toWorld(x + 1, z + 1, y),
+              this.toWorld(x + 1, z + 1, y + 1),
+              this.toWorld(x, z + 1, y + 1),
+              this.localDirection(0, 1),
+              color,
+              kind,
+            );
+          }
+          if (!isSolidMaterial(get(x, y, z - 1))) {
+            builder.quad(
+              this.toWorld(x + 1, z, y),
+              this.toWorld(x, z, y),
+              this.toWorld(x, z, y + 1),
+              this.toWorld(x + 1, z, y + 1),
+              this.localDirection(0, -1),
+              color,
+              kind,
+            );
+          }
+          if (!isSolidMaterial(get(x - 1, y, z))) {
+            builder.quad(
+              this.toWorld(x, z + 1, y),
+              this.toWorld(x, z, y),
+              this.toWorld(x, z, y + 1),
+              this.toWorld(x, z + 1, y + 1),
+              this.localDirection(-1, 0),
+              color,
+              kind,
+            );
+          }
+          if (!isSolidMaterial(get(x + 1, y, z))) {
+            builder.quad(
+              this.toWorld(x + 1, z, y),
+              this.toWorld(x + 1, z + 1, y),
+              this.toWorld(x + 1, z + 1, y + 1),
+              this.toWorld(x + 1, z, y + 1),
+              this.localDirection(1, 0),
+              color,
+              kind,
+            );
+          }
+          if (!isSolidMaterial(get(x, y + 1, z))) {
+            builder.quad(
+              this.toWorld(x, z + 1, y + 1),
+              this.toWorld(x + 1, z + 1, y + 1),
+              this.toWorld(x + 1, z, y + 1),
+              this.toWorld(x, z, y + 1),
+              [0, 1, 0],
+              material === Material.Ceiling ? color : this.roofColor,
+              19,
+            );
+          }
+          if (y > 0 && !isSolidMaterial(get(x, y - 1, z))) {
+            builder.quad(
+              this.toWorld(x, z, y),
+              this.toWorld(x + 1, z, y),
+              this.toWorld(x + 1, z + 1, y),
+              this.toWorld(x, z + 1, y),
+              [0, -1, 0],
+              color,
+              19,
+            );
+          }
+        }
+      }
+    }
+    return builder.finish();
+  }
+
+  reset(): void {
+    this.voxels = null;
+    this.collapsed = false;
+    this.removedMass = 0;
+    this.initialMass = 1;
+    this.initialSupport = 1;
+    this.currentSupport = 1;
+    this.initialMassComputed = false;
+    this.meshDirty = true;
+    this.voxelVersion++;
+  }
+}

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Destructible tank duels in cities compiled from OpenStreetMap." />
+    <title>Atlas Duel</title>
+  </head>
+  <body>
+    <main id="arena">
+      <canvas id="world-canvas" aria-label="3D game view"></canvas>
+      <canvas id="overlay-canvas" aria-label="Game HUD"></canvas>
+
+      <div id="top-hud" class="hud-top" hidden>
+        <span id="round-label">Round 1</span>
+        <strong id="score-label">You 0 : 0 AI</strong>
+        <span id="weather-label">Clear · Day</span>
+      </div>
+
+      <div id="center-messages" aria-live="polite">
+        <div id="banner"></div>
+        <div id="reason"></div>
+        <div id="message"></div>
+      </div>
+
+      <div id="status-bar" hidden>
+        <div class="status-row">
+          <span id="reload-label">Ready</span><span id="armor-label">Armor intact</span
+          ><span id="smoke-label">Smoke 2</span>
+        </div>
+        <div class="reload-track"><div id="reload-fill"></div></div>
+      </div>
+
+      <section id="menu" class="panel" aria-label="Main menu">
+        <div class="eyebrow">OPENSTREETMAP · VOXEL DESTRUCTION</div>
+        <h1>Atlas Duel</h1>
+        <p class="lede">
+          Two tanks in a real city. Buildings collapse, craters persist, and every map can be compiled from
+          OpenStreetMap.
+        </p>
+        <label class="field-label" for="map-select">Map</label>
+        <div class="map-row">
+          <select id="map-select"></select>
+          <span id="map-status" class="small">Ready</span>
+        </div>
+        <h2>Fight the computer</h2>
+        <div class="difficulty-grid">
+          <button data-difficulty="easy">Easy</button>
+          <button data-difficulty="medium" class="primary">Medium</button>
+          <button data-difficulty="hard">Hard</button>
+        </div>
+        <h2>Weather and time</h2>
+        <div class="two-buttons">
+          <button id="weather-button">Weather: Clear</button>
+          <button id="night-button">Time: Day</button>
+        </div>
+        <h2>Controls</h2>
+        <dl class="controls">
+          <dt>W A S D</dt>
+          <dd>Drive and steer</dd>
+          <dt>Mouse</dt>
+          <dd>Aim turret</dd>
+          <dt>Left click / Space</dt>
+          <dd>Fire</dd>
+          <dt>N</dt>
+          <dd>Smoke screen (twice per round)</dd>
+          <dt>Wheel, Q, E</dt>
+          <dd>Zoom and rotate view</dd>
+          <dt>R, T</dt>
+          <dd>Weather and night</dd>
+          <dt>M, Esc</dt>
+          <dd>Sound and pause</dd>
+        </dl>
+        <p class="armor-note">Front armor absorbs one hit. Side, rear, and plunging hits are fatal.</p>
+        <button id="sound-button" class="text-button">Sound on</button>
+        <footer>
+          <span id="attribution-text">Map data © OpenStreetMap contributors</span>
+          <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">ODbL</a>
+        </footer>
+      </section>
+
+      <section id="pause-panel" class="pause-panel" hidden>
+        <h2>Paused</h2>
+        <button id="resume-button" class="primary">Resume</button>
+        <button id="leave-button">Leave duel</button>
+      </section>
+
+      <div id="error-panel" class="error-panel" hidden role="alert"></div>
+    </main>
+
+    <div id="loading-screen">
+      <div class="loading-content">
+        <div class="eyebrow">ATLAS DUEL</div>
+        <h2 id="loading-title">Compiling the view…</h2>
+        <p id="loading-detail">Loading map pack</p>
+        <div class="loading-track"><div id="loading-fill"></div></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

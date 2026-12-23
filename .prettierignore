@@ -1,0 +1,6 @@
+pnpm-lock.yaml
+Cargo.lock
+dist/
+target/
+public/maps/**
+PLAN.md

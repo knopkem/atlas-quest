@@ -1,0 +1,57 @@
+# Architecture notes
+
+## Boundary between compiler and runtime
+
+`mapforge` is a pure producer of versioned static assets. The TypeScript application has no compiler dependency, no OSM library, and no native runtime component. Its only build-time relationship to `mapforge` is the documented binary format.
+
+The manifest is validated before any chunk is fetched. Every chunk is length-checked, SHA-256-checked, and decoded with bounds-checked `DataView` accessors. Records cannot allocate more than their containing buffer permits.
+
+## Determinism boundaries
+
+Compiler output and gameplay physics use seeded PRNGs (`SeededRandom`, Mulberry32) and stable iteration order. Damage takes an explicit numeric seed. Modelled state that influences hits includes:
+
+- Terrain heights and building voxels.
+- Tank position, heading, turret angle, gun elevation, armour, and reload.
+- Projectile positions and velocities.
+- Smoke-screen positions and lifetimes.
+- Navigation occupancy.
+
+Cosmetic effects use `Math.random()` and never feed simulation state. They can differ between runs without changing game outcomes.
+
+## Voxel and support model
+
+Buildings start with compact 1 m column heights. An intact building renders only exposed shell walls and roofs. Interiors are generated lazily on the first damaging hit. Material values distinguish wall, slab, interior partition, pillar, glass, room air, and exterior air.
+
+A blast carves an ellipsoidal footprint in building-local space, scaled by material vulnerability and deterministic variance. Glass fragments and large areas shatter more readily; pillars resist.
+
+Support is solved layer-by-layer using bounded-cost BFS:
+
+- Ground and region boundary cells act as supports for partial analyses.
+- Vertical continuation preserves previous-layer support.
+- Masonry/partitions cost 2 to hang from, slabs/glass cost 1 to propagate through.
+- Masonry span is 4 cells; skeleton/concrete span is 5.
+- Glass cannot support material above it.
+
+Disconnected voxels are removed and returned to rubble masses. When initial ground support drops below 55% or cumulative removed mass exceeds 42%, full-building failure is triggered.
+
+## Rendering frame
+
+1. Shadow pass: directional light, 2048² depth map with comparison filtering, texel-snapped light frustum, polygon offset.
+2. Scene pass: orthographic camera at 42° pitch, low-resolution colour and depth targets. Terrain, buildings, model matrices, and instanced props share one vertex format and three small model programs.
+3. Post pass: sRGB conversion, depth/object outlines, procedural cloud shade, screen/world-locked style weather, Bayer dithering, and a 64-colour weighted palette search.
+4. Upscale pass: nearest-neighbour sampling to the device-resolution canvas.
+
+All GPU objects belong to `AtlasRenderer` or are replaced atomically in mesh maps. `dispose()` deletes VAOs, VBOs, EBOs, instance buffers, textures, framebuffers, and programs. A context-loss handler stops rendering and shows a readable error instead of leaving a frozen screen.
+
+## Performance behaviour
+
+- Terrain chunks are merged horizontally and rebuilt only when dirty and visible.
+- Damaged buildings are queued by ID and rebuilt with a per-frame millisecond budget.
+- Intact buildings get lazy mesh creation limited to a few buildings per frame.
+- Props and particles are grouped into one instanced draw per model type.
+- Collision uses a 16 m spatial hash and oriented local voxel lookups rather than iterating every city building.
+- Navigation uses a 4 m grid and binary-heap A*, with local dirty-cell updates after impacts.
+
+## Why there is no multiplayer or backend
+
+The requested scope is solo gameplay. Static map packs and client-side simulation avoid a server dependency and make offline play trivial. Multiplayer would require an explicit deterministic lockstep protocol and input/timestamp sequencing, not simply exposing simulation methods over WebSockets.

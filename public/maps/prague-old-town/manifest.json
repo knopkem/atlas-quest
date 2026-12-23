@@ -1,0 +1,2290 @@
+{
+  "formatVersion": 1,
+  "generatorVersion": "0.1.0",
+  "id": "prague-old-town",
+  "name": "Prague Old Town",
+  "generatedAt": "2026-12-23T00:00:00Z",
+  "contentHash": "d9b2a245baac93763c3a0e144d2ef33477ed1ebe35b3d837ff01eb4ce11f08d7",
+  "seed": 42,
+  "bounds": {
+    "west": 14.413799586841996,
+    "south": 50.083278141335214,
+    "east": 14.427800413158003,
+    "north": 50.09232185866479,
+    "centerLon": 14.4208,
+    "centerLat": 50.0878
+  },
+  "projection": {
+    "name": "local-tangent",
+    "centerLon": 14.4208,
+    "centerLat": 50.0878,
+    "equatorialRadiusMetres": 6371008.8
+  },
+  "world": {
+    "minX": -499.5,
+    "minZ": -503.0,
+    "width": 999.0,
+    "depth": 1006.0,
+    "minHeight": 0.0,
+    "maxHeight": 0.0
+  },
+  "terrain": {
+    "cellSize": 1.0,
+    "width": 999,
+    "height": 1006,
+    "chunkCells": 64,
+    "chunks": [
+      {
+        "x": 0,
+        "z": 0,
+        "path": "terrain/0-0.bin",
+        "byteLength": 12300,
+        "sha256": "2d72ddd97e3c3976c3a2ca9438877b9933aae2cb7a1864aa78493fe99b3fd074"
+      },
+      {
+        "x": 1,
+        "z": 0,
+        "path": "terrain/1-0.bin",
+        "byteLength": 12300,
+        "sha256": "03966abb7241af7e2ad5d9f9d3f8acacc799d9c499cc925a5e9ceea313bfbe54"
+      },
+      {
+        "x": 2,
+        "z": 0,
+        "path": "terrain/2-0.bin",
+        "byteLength": 12300,
+        "sha256": "636295a9fadeb4d00b9ac6fd0130b10b40411d72ea5c1ce329f391ac0026f2c7"
+      },
+      {
+        "x": 3,
+        "z": 0,
+        "path": "terrain/3-0.bin",
+        "byteLength": 12300,
+        "sha256": "5a6e286b33dffb21c197d31002d0bdd91627c8176ffc2a34d3544b3ccc03d560"
+      },
+      {
+        "x": 4,
+        "z": 0,
+        "path": "terrain/4-0.bin",
+        "byteLength": 12300,
+        "sha256": "797acaabfa4795a2c8d97c971b3efd41bd6bd6d655fe58117cf5142a2c96f8bc"
+      },
+      {
+        "x": 5,
+        "z": 0,
+        "path": "terrain/5-0.bin",
+        "byteLength": 12300,
+        "sha256": "8dc70f792b5d9f13b716b6a25dafda47659d6d3e1820a9625a80678d0fb574d1"
+      },
+      {
+        "x": 6,
+        "z": 0,
+        "path": "terrain/6-0.bin",
+        "byteLength": 12300,
+        "sha256": "e05ed0e4076945ea5a7d04f8c1615778f04cc642efa6472ccea65ae8a99f741b"
+      },
+      {
+        "x": 7,
+        "z": 0,
+        "path": "terrain/7-0.bin",
+        "byteLength": 12300,
+        "sha256": "0ac0a23e8fb912cc9142440d9d7790b3e704c5296755fe5505937d8b2c4fdc70"
+      },
+      {
+        "x": 8,
+        "z": 0,
+        "path": "terrain/8-0.bin",
+        "byteLength": 12300,
+        "sha256": "d98e6d71c6b0e4e968907de7b465bd89a3f03a0162d33536ebdce469850ea8f8"
+      },
+      {
+        "x": 9,
+        "z": 0,
+        "path": "terrain/9-0.bin",
+        "byteLength": 12300,
+        "sha256": "e9a180074091e831b5198d57a0e5e83d308b4740779d00f2d832954411301e10"
+      },
+      {
+        "x": 10,
+        "z": 0,
+        "path": "terrain/10-0.bin",
+        "byteLength": 12300,
+        "sha256": "51c4c3ffb1d7359378b1bf87e7fb8f93e467684f31789d13a3aaf7c19db11bf0"
+      },
+      {
+        "x": 11,
+        "z": 0,
+        "path": "terrain/11-0.bin",
+        "byteLength": 12300,
+        "sha256": "ba40052f3ec3eaa71b0328922c760d4b464fd9af5a5149b9fa6a9a7a4826db95"
+      },
+      {
+        "x": 12,
+        "z": 0,
+        "path": "terrain/12-0.bin",
+        "byteLength": 12300,
+        "sha256": "9550afa8245bb9af2d1dabcacb06b97dc6738b964874b1c3a93aad135bf814d2"
+      },
+      {
+        "x": 13,
+        "z": 0,
+        "path": "terrain/13-0.bin",
+        "byteLength": 12300,
+        "sha256": "707969b86c30de32e7eaff6d325dc8ea97abed3e83518f37ca75bd9d343b22c9"
+      },
+      {
+        "x": 14,
+        "z": 0,
+        "path": "terrain/14-0.bin",
+        "byteLength": 12300,
+        "sha256": "3a45d1ca87768714fd639adbdd5199308ad44f639f3379f88574d870d8082785"
+      },
+      {
+        "x": 15,
+        "z": 0,
+        "path": "terrain/15-0.bin",
+        "byteLength": 7500,
+        "sha256": "c7b70ea874058a81b346f14dfb6276953662192ff709252e19685ef3f2fcf0a9"
+      },
+      {
+        "x": 0,
+        "z": 1,
+        "path": "terrain/0-1.bin",
+        "byteLength": 12300,
+        "sha256": "03966abb7241af7e2ad5d9f9d3f8acacc799d9c499cc925a5e9ceea313bfbe54"
+      },
+      {
+        "x": 1,
+        "z": 1,
+        "path": "terrain/1-1.bin",
+        "byteLength": 12300,
+        "sha256": "8e3a95280deb7d5da6621e76b7351c110570d77f0afeb63c2e4b8e57063ac69b"
+      },
+      {
+        "x": 2,
+        "z": 1,
+        "path": "terrain/2-1.bin",
+        "byteLength": 12300,
+        "sha256": "c9caedcd69ba76e2181915af57cd61e34acd3e3232342ce83d59dcf20ee358f4"
+      },
+      {
+        "x": 3,
+        "z": 1,
+        "path": "terrain/3-1.bin",
+        "byteLength": 12300,
+        "sha256": "e62fa5edf62bf129e04a88ea85ad3f0584419ae2198a1095c9f3a168f1d88601"
+      },
+      {
+        "x": 4,
+        "z": 1,
+        "path": "terrain/4-1.bin",
+        "byteLength": 12300,
+        "sha256": "e542043c1d7adbeec08709fb23926b97478e41959ea9b791ec51608ff75ddb5b"
+      },
+      {
+        "x": 5,
+        "z": 1,
+        "path": "terrain/5-1.bin",
+        "byteLength": 12300,
+        "sha256": "82415ef43a7b0e0b1a521f285c994b6237f8b630bb53b5c00ff1626386461424"
+      },
+      {
+        "x": 6,
+        "z": 1,
+        "path": "terrain/6-1.bin",
+        "byteLength": 12300,
+        "sha256": "80e266cc49dc9cf255aef7ee878a6b7005fc063911d635ed1b9a02731a912378"
+      },
+      {
+        "x": 7,
+        "z": 1,
+        "path": "terrain/7-1.bin",
+        "byteLength": 12300,
+        "sha256": "76c3c23f906cf2fadd95502600362faff0a258c9c3e09f43ff658c910521cde2"
+      },
+      {
+        "x": 8,
+        "z": 1,
+        "path": "terrain/8-1.bin",
+        "byteLength": 12300,
+        "sha256": "8eb43b787cffc417cd0fc2c4c3becf753a498df41d854d5db0bde572bee15419"
+      },
+      {
+        "x": 9,
+        "z": 1,
+        "path": "terrain/9-1.bin",
+        "byteLength": 12300,
+        "sha256": "fe8c85402f8b21c7cc3f68945adb19c71640eade322acdb93d5d84acc9e965c8"
+      },
+      {
+        "x": 10,
+        "z": 1,
+        "path": "terrain/10-1.bin",
+        "byteLength": 12300,
+        "sha256": "8e921e3cd81dd81c7e0fd1c7cbc8b3fac12ff51efeb637801f0127b965363b01"
+      },
+      {
+        "x": 11,
+        "z": 1,
+        "path": "terrain/11-1.bin",
+        "byteLength": 12300,
+        "sha256": "f486114d9a1564605c7a947c2f08795528c03cf28f017584b2d16654735720f9"
+      },
+      {
+        "x": 12,
+        "z": 1,
+        "path": "terrain/12-1.bin",
+        "byteLength": 12300,
+        "sha256": "b86cb48424acc0872d89d34f6ef6b3916825be10692c141d43ae0359f1e46d10"
+      },
+      {
+        "x": 13,
+        "z": 1,
+        "path": "terrain/13-1.bin",
+        "byteLength": 12300,
+        "sha256": "e4e9780a56914e7f9cd75b8577ad339ec2ddd44e537fe39ed11f3db053d47c1f"
+      },
+      {
+        "x": 14,
+        "z": 1,
+        "path": "terrain/14-1.bin",
+        "byteLength": 12300,
+        "sha256": "87b47cb81d1bc2fd268efeefd85362dee760b621ab181fc53f124f37543a270d"
+      },
+      {
+        "x": 15,
+        "z": 1,
+        "path": "terrain/15-1.bin",
+        "byteLength": 7500,
+        "sha256": "bb1581831b2e061c6d0a27cf7ebdd0b2a2257521ac9b2eb6a2579a3e7e96ea2a"
+      },
+      {
+        "x": 0,
+        "z": 2,
+        "path": "terrain/0-2.bin",
+        "byteLength": 12300,
+        "sha256": "03966abb7241af7e2ad5d9f9d3f8acacc799d9c499cc925a5e9ceea313bfbe54"
+      },
+      {
+        "x": 1,
+        "z": 2,
+        "path": "terrain/1-2.bin",
+        "byteLength": 12300,
+        "sha256": "fac8e00ce5e1218ca61b9553de3d983edb2990dda019bec69c8fa9c14d5077df"
+      },
+      {
+        "x": 2,
+        "z": 2,
+        "path": "terrain/2-2.bin",
+        "byteLength": 12300,
+        "sha256": "39210e71e87aae2ec0d836f7e8ac89b2d25f52cb3625eaa182d17ea7e9bd8457"
+      },
+      {
+        "x": 3,
+        "z": 2,
+        "path": "terrain/3-2.bin",
+        "byteLength": 12300,
+        "sha256": "b486fcd03d33365c1267d7ca5a28ad5275234054e1407b395c3866fd833bd56f"
+      },
+      {
+        "x": 4,
+        "z": 2,
+        "path": "terrain/4-2.bin",
+        "byteLength": 12300,
+        "sha256": "cffe8f1a8a5e0d8b9c32665b82c8bf994d22ec3b68bd5a4ee0be5aeaf9608fb8"
+      },
+      {
+        "x": 5,
+        "z": 2,
+        "path": "terrain/5-2.bin",
+        "byteLength": 12300,
+        "sha256": "61893107bac92dff762227e1da5f8fa01503a7593af299383b47ad8d08f31377"
+      },
+      {
+        "x": 6,
+        "z": 2,
+        "path": "terrain/6-2.bin",
+        "byteLength": 12300,
+        "sha256": "7635fabfc5528e2bba459a58ab604a403ea0c3b0845bfdea22494eabe7f6a343"
+      },
+      {
+        "x": 7,
+        "z": 2,
+        "path": "terrain/7-2.bin",
+        "byteLength": 12300,
+        "sha256": "b2cd5d8178a6aa8a8f2f733b20df0893c2e6cf4077475d2fab4e9123f2f0c7a5"
+      },
+      {
+        "x": 8,
+        "z": 2,
+        "path": "terrain/8-2.bin",
+        "byteLength": 12300,
+        "sha256": "fbefd49875bca28fddbeab97cca8af443535565abf98938c99fa72b4039bf4bd"
+      },
+      {
+        "x": 9,
+        "z": 2,
+        "path": "terrain/9-2.bin",
+        "byteLength": 12300,
+        "sha256": "58cb7f09d8c9837fc4b04f8db6c2ca2c42fba1db978288e3992e2367d9471927"
+      },
+      {
+        "x": 10,
+        "z": 2,
+        "path": "terrain/10-2.bin",
+        "byteLength": 12300,
+        "sha256": "92c9d5c21ea9fcbe1620ed463ec8a130b59572a155f9a28d99785907e8b9f3b4"
+      },
+      {
+        "x": 11,
+        "z": 2,
+        "path": "terrain/11-2.bin",
+        "byteLength": 12300,
+        "sha256": "0322b71bf5568fbbc9863b62f825584fe677b639fa715f07106010eed669ce8f"
+      },
+      {
+        "x": 12,
+        "z": 2,
+        "path": "terrain/12-2.bin",
+        "byteLength": 12300,
+        "sha256": "3fdd2f364481490d2e6a8955116a34363a9770516b00a5c3c522b9e793560db6"
+      },
+      {
+        "x": 13,
+        "z": 2,
+        "path": "terrain/13-2.bin",
+        "byteLength": 12300,
+        "sha256": "9d07dcd5e9321af697bda8e47fb2fdc79d735940bd6a5544d5b8dc641c104bd8"
+      },
+      {
+        "x": 14,
+        "z": 2,
+        "path": "terrain/14-2.bin",
+        "byteLength": 12300,
+        "sha256": "5c1e4ac02e934241aec707abefbd90575d6235052b0ed3e8e6808655998da5c2"
+      },
+      {
+        "x": 15,
+        "z": 2,
+        "path": "terrain/15-2.bin",
+        "byteLength": 7500,
+        "sha256": "ef7891d1683467a4c54395d4e2cd1b66ec5fff084034be2d5b1d047865916f81"
+      },
+      {
+        "x": 0,
+        "z": 3,
+        "path": "terrain/0-3.bin",
+        "byteLength": 12300,
+        "sha256": "6ed49093bb876f1795f4b6bb73743ad641d40e0cf04b49acfc99aa6df477359c"
+      },
+      {
+        "x": 1,
+        "z": 3,
+        "path": "terrain/1-3.bin",
+        "byteLength": 12300,
+        "sha256": "f11587c35eb7788e4dc7798cd0cb849824cd260e391a696f593fbb3512fad3e5"
+      },
+      {
+        "x": 2,
+        "z": 3,
+        "path": "terrain/2-3.bin",
+        "byteLength": 12300,
+        "sha256": "711050f20af47f8d35c5a2f9ad76f862558a9d9643a809c09f294d2dd94d9ea2"
+      },
+      {
+        "x": 3,
+        "z": 3,
+        "path": "terrain/3-3.bin",
+        "byteLength": 12300,
+        "sha256": "8a68300c39cabb545b1cf26582c4c52b4a3ae9f5b5489fd132b11df4759961cd"
+      },
+      {
+        "x": 4,
+        "z": 3,
+        "path": "terrain/4-3.bin",
+        "byteLength": 12300,
+        "sha256": "83a4d4a56cdcb033ee4df145fea8490b19c9484a201a4f797e01ae07d58f5a48"
+      },
+      {
+        "x": 5,
+        "z": 3,
+        "path": "terrain/5-3.bin",
+        "byteLength": 12300,
+        "sha256": "4d070e4e9a8620c923018e366723fa003cf2b80e81d38b7734a8dd8cbc3daeba"
+      },
+      {
+        "x": 6,
+        "z": 3,
+        "path": "terrain/6-3.bin",
+        "byteLength": 12300,
+        "sha256": "ee79430d0850ea80574133e2746fee3f2627dc4fb36f697e5cf3afe0dd32a9d6"
+      },
+      {
+        "x": 7,
+        "z": 3,
+        "path": "terrain/7-3.bin",
+        "byteLength": 12300,
+        "sha256": "331a0c40f094e3d447097cbddea3fe232c2502c9bdb7ccfae177ecfb34d88bee"
+      },
+      {
+        "x": 8,
+        "z": 3,
+        "path": "terrain/8-3.bin",
+        "byteLength": 12300,
+        "sha256": "a54bd4e19d84924137c56d1e13cdacaec5fc2d081d0a90b6f0632641c97a0c97"
+      },
+      {
+        "x": 9,
+        "z": 3,
+        "path": "terrain/9-3.bin",
+        "byteLength": 12300,
+        "sha256": "5b02773941ae6405975dc11a37d58a119265ffd48aff29caa713b5bf346ad628"
+      },
+      {
+        "x": 10,
+        "z": 3,
+        "path": "terrain/10-3.bin",
+        "byteLength": 12300,
+        "sha256": "035630cadbeebff9191045023bfd236c2bad1387b92c7a6acc2710ad785846cb"
+      },
+      {
+        "x": 11,
+        "z": 3,
+        "path": "terrain/11-3.bin",
+        "byteLength": 12300,
+        "sha256": "3abd81d492dfe4d7da666363e490f382ade06434c6b98ec7639ef29339c9f85b"
+      },
+      {
+        "x": 12,
+        "z": 3,
+        "path": "terrain/12-3.bin",
+        "byteLength": 12300,
+        "sha256": "eaf48e07685e23c5f168056427c1a3d76903ec6f0b720f1044aa680283abe18b"
+      },
+      {
+        "x": 13,
+        "z": 3,
+        "path": "terrain/13-3.bin",
+        "byteLength": 12300,
+        "sha256": "152c9188c1292017fefe04e30cb5b4957c78b32f3ae6d1b6ac9811359e730fdd"
+      },
+      {
+        "x": 14,
+        "z": 3,
+        "path": "terrain/14-3.bin",
+        "byteLength": 12300,
+        "sha256": "3fe256bbe206033aa50a99d05b38e06ad7153fac2ca06c865537855114b3adf2"
+      },
+      {
+        "x": 15,
+        "z": 3,
+        "path": "terrain/15-3.bin",
+        "byteLength": 7500,
+        "sha256": "8a3e5f9dcaa2e19042bdd5c26785ccd87b2aa7c70e25acce2c6bd918a1b041a8"
+      },
+      {
+        "x": 0,
+        "z": 4,
+        "path": "terrain/0-4.bin",
+        "byteLength": 12300,
+        "sha256": "2e3a92552b4ee5cb0d08fdee30fa3dc04f0f3e28c536b4f4af99708fe7f807cb"
+      },
+      {
+        "x": 1,
+        "z": 4,
+        "path": "terrain/1-4.bin",
+        "byteLength": 12300,
+        "sha256": "2843e20bac1e8f0a8558b8eb6f84b8a4a226f8bd7e9d76b20e7d3128d0e36be5"
+      },
+      {
+        "x": 2,
+        "z": 4,
+        "path": "terrain/2-4.bin",
+        "byteLength": 12300,
+        "sha256": "a7ef456e70b16c12360ed4157819d30dc0d09d119f56ec4877a3296173a38b9f"
+      },
+      {
+        "x": 3,
+        "z": 4,
+        "path": "terrain/3-4.bin",
+        "byteLength": 12300,
+        "sha256": "618fe6884f552fb140ac8024b519c45f68edffc6838a5f033e596ee057a0109e"
+      },
+      {
+        "x": 4,
+        "z": 4,
+        "path": "terrain/4-4.bin",
+        "byteLength": 12300,
+        "sha256": "dc6dd913532d8ca34a481f6f9b6a836bea1f7bc6f1008393b8732034e88b73f3"
+      },
+      {
+        "x": 5,
+        "z": 4,
+        "path": "terrain/5-4.bin",
+        "byteLength": 12300,
+        "sha256": "1cca2ed42b0d62ea17fd5b8f5da905cb8f1801fa609a76b368cdd262d8e5e9ce"
+      },
+      {
+        "x": 6,
+        "z": 4,
+        "path": "terrain/6-4.bin",
+        "byteLength": 12300,
+        "sha256": "d64d8ed2ec0ad1364cbb03ab2b1759ee10a83bea0f31b064a792841481f4e88a"
+      },
+      {
+        "x": 7,
+        "z": 4,
+        "path": "terrain/7-4.bin",
+        "byteLength": 12300,
+        "sha256": "e88d84676862f9a1d9cda96795184cdbc4d4270c1757e3d1d440186aef5aae58"
+      },
+      {
+        "x": 8,
+        "z": 4,
+        "path": "terrain/8-4.bin",
+        "byteLength": 12300,
+        "sha256": "b23693d4f1a9a6bd56a3d150a5c4df7c64c5a13d47d4e643714c11d5c13b9cdf"
+      },
+      {
+        "x": 9,
+        "z": 4,
+        "path": "terrain/9-4.bin",
+        "byteLength": 12300,
+        "sha256": "6f1b365ebd52161d4b77535f96140192eebbbb52d78560282c66b3203409382a"
+      },
+      {
+        "x": 10,
+        "z": 4,
+        "path": "terrain/10-4.bin",
+        "byteLength": 12300,
+        "sha256": "109c7ce9ac493924998af6df8660f3063be3a6e9dc6af930b664ba7d69662ea2"
+      },
+      {
+        "x": 11,
+        "z": 4,
+        "path": "terrain/11-4.bin",
+        "byteLength": 12300,
+        "sha256": "8ba4e389fc794957d867289533a20122bd5d4ca52c91151395dd8254c2303906"
+      },
+      {
+        "x": 12,
+        "z": 4,
+        "path": "terrain/12-4.bin",
+        "byteLength": 12300,
+        "sha256": "d342283ff509d874468af5d2217cd69c328a3614ec4c5ba4b45ca0932974d070"
+      },
+      {
+        "x": 13,
+        "z": 4,
+        "path": "terrain/13-4.bin",
+        "byteLength": 12300,
+        "sha256": "8dd889f4a3e6327bfd835f4e60c7d20811bdafcf8d1576ad3cd48851ecfb9633"
+      },
+      {
+        "x": 14,
+        "z": 4,
+        "path": "terrain/14-4.bin",
+        "byteLength": 12300,
+        "sha256": "410cb71cb37b94cc3a18a2f0ed74486a30fbc24a8d5579e4a1f86cc003996f74"
+      },
+      {
+        "x": 15,
+        "z": 4,
+        "path": "terrain/15-4.bin",
+        "byteLength": 7500,
+        "sha256": "799d036b1d317f851ae44f2e4ec4f859fd8880be1a5c3354e56dcabc693b56b1"
+      },
+      {
+        "x": 0,
+        "z": 5,
+        "path": "terrain/0-5.bin",
+        "byteLength": 12300,
+        "sha256": "45852e0db881f710a4af2abff78e506c7bde8ec040d6c87567181d09749b66f3"
+      },
+      {
+        "x": 1,
+        "z": 5,
+        "path": "terrain/1-5.bin",
+        "byteLength": 12300,
+        "sha256": "12a7c57d064238dbda113add53fa62fbe84c3d1f06d7093b41877cf0d5d4602f"
+      },
+      {
+        "x": 2,
+        "z": 5,
+        "path": "terrain/2-5.bin",
+        "byteLength": 12300,
+        "sha256": "7945c60f67ee81cc27b1a9737782178ad4eb4ea160a1c16762f8263a8cc5a4e4"
+      },
+      {
+        "x": 3,
+        "z": 5,
+        "path": "terrain/3-5.bin",
+        "byteLength": 12300,
+        "sha256": "8e7f6d9793380090231b414ec5433d57b0aeeb9555b543207c8a6bb135a694cd"
+      },
+      {
+        "x": 4,
+        "z": 5,
+        "path": "terrain/4-5.bin",
+        "byteLength": 12300,
+        "sha256": "6f4a6c759535f8ce0aef0c164068266518998780d060c1dd193e36810e8b0a28"
+      },
+      {
+        "x": 5,
+        "z": 5,
+        "path": "terrain/5-5.bin",
+        "byteLength": 12300,
+        "sha256": "5293cd77edd0db9ce263f608e5481a8b348a321bd31fbb68c2d86ddfaefcce8c"
+      },
+      {
+        "x": 6,
+        "z": 5,
+        "path": "terrain/6-5.bin",
+        "byteLength": 12300,
+        "sha256": "43202a60ffd12be7f21b0627cf28ca5bee09a419e2acc1bf4416c41e0cea1b68"
+      },
+      {
+        "x": 7,
+        "z": 5,
+        "path": "terrain/7-5.bin",
+        "byteLength": 12300,
+        "sha256": "86333d27537d1d6b3765548af8d8fbdfdb486c104b3a497c5cee81725429f71e"
+      },
+      {
+        "x": 8,
+        "z": 5,
+        "path": "terrain/8-5.bin",
+        "byteLength": 12300,
+        "sha256": "3f587db5cd6339ffc546dd78662072d205dad7e646e590fd0b50ee24726a8749"
+      },
+      {
+        "x": 9,
+        "z": 5,
+        "path": "terrain/9-5.bin",
+        "byteLength": 12300,
+        "sha256": "190f513ad8eaaedbfcd547f9f0dc06dde5a93a6091e612ff14487c76a0f70e48"
+      },
+      {
+        "x": 10,
+        "z": 5,
+        "path": "terrain/10-5.bin",
+        "byteLength": 12300,
+        "sha256": "d00420fa5d92cf04e1e4c9fa7bdcde12acd5d51115883dd65bd1a0d07bce4b4e"
+      },
+      {
+        "x": 11,
+        "z": 5,
+        "path": "terrain/11-5.bin",
+        "byteLength": 12300,
+        "sha256": "b509c93dec3cc8f26d138df6aded653ec6de9443823e6106ba0c10f315853657"
+      },
+      {
+        "x": 12,
+        "z": 5,
+        "path": "terrain/12-5.bin",
+        "byteLength": 12300,
+        "sha256": "a68e73282fe41a376c37a4b0015305ed77b7f412ca614b4a99377d058baebf53"
+      },
+      {
+        "x": 13,
+        "z": 5,
+        "path": "terrain/13-5.bin",
+        "byteLength": 12300,
+        "sha256": "1e2bfda083b8ab042468ff71052eaf4401fb62f0cab6a64d4379892718612b3d"
+      },
+      {
+        "x": 14,
+        "z": 5,
+        "path": "terrain/14-5.bin",
+        "byteLength": 12300,
+        "sha256": "4938407f73bc68fe9ffe851bdb9d26f7de2f427a981080d1a2df224a7210e8cf"
+      },
+      {
+        "x": 15,
+        "z": 5,
+        "path": "terrain/15-5.bin",
+        "byteLength": 7500,
+        "sha256": "6bb292ca41b25cce3669fcaf08c070116790d933f458ac69523e4b8887196d48"
+      },
+      {
+        "x": 0,
+        "z": 6,
+        "path": "terrain/0-6.bin",
+        "byteLength": 12300,
+        "sha256": "91b4484dbda55d609fd90b5d342ac74b45fc8940d0366ac448e91f7f1821a748"
+      },
+      {
+        "x": 1,
+        "z": 6,
+        "path": "terrain/1-6.bin",
+        "byteLength": 12300,
+        "sha256": "0aaad06d2d202bbfb76796132fe1cdabed096b9f567c8f23b60ec41ca2bd620a"
+      },
+      {
+        "x": 2,
+        "z": 6,
+        "path": "terrain/2-6.bin",
+        "byteLength": 12300,
+        "sha256": "a10b640e46b283eca44d4587ed79d23b5f6a7edb1e43ea6cbb8597911cf1a9cc"
+      },
+      {
+        "x": 3,
+        "z": 6,
+        "path": "terrain/3-6.bin",
+        "byteLength": 12300,
+        "sha256": "f6055c32071d5125d624d45f347aeff1a538bf0fa21d68043affb87e4916ce15"
+      },
+      {
+        "x": 4,
+        "z": 6,
+        "path": "terrain/4-6.bin",
+        "byteLength": 12300,
+        "sha256": "bea3d47a3f383681982df1befb708029c8e118f49d56ec7ffd532e2e61a69581"
+      },
+      {
+        "x": 5,
+        "z": 6,
+        "path": "terrain/5-6.bin",
+        "byteLength": 12300,
+        "sha256": "f8fe2746fccf53f76f7157b7adcb5725396ad23e71ac21385fcaa20d80f610ad"
+      },
+      {
+        "x": 6,
+        "z": 6,
+        "path": "terrain/6-6.bin",
+        "byteLength": 12300,
+        "sha256": "a8e3d483ac6d71210522c62e422a12df9016f0ef0ccbcfad0720ac816a53dfa6"
+      },
+      {
+        "x": 7,
+        "z": 6,
+        "path": "terrain/7-6.bin",
+        "byteLength": 12300,
+        "sha256": "5ce2e86a0b1a7abfbd5e2f67a6b91a6b0ee919b36198c9170314b452e403b8d6"
+      },
+      {
+        "x": 8,
+        "z": 6,
+        "path": "terrain/8-6.bin",
+        "byteLength": 12300,
+        "sha256": "4a1bbf6589733832f4db861c6b685bd2f530eaff12896e970f847f3b99494c21"
+      },
+      {
+        "x": 9,
+        "z": 6,
+        "path": "terrain/9-6.bin",
+        "byteLength": 12300,
+        "sha256": "d3562121c7f3256c5bc0a1f0230b33003da95fd3eece6076cb6eea0a578095a7"
+      },
+      {
+        "x": 10,
+        "z": 6,
+        "path": "terrain/10-6.bin",
+        "byteLength": 12300,
+        "sha256": "3d59dd1b865457de3a69cbcdf0267c1922dd4fe5b7fc1cba2be4bd4fede4be59"
+      },
+      {
+        "x": 11,
+        "z": 6,
+        "path": "terrain/11-6.bin",
+        "byteLength": 12300,
+        "sha256": "4c0b50e4e8254fa786df4ac53650bc7d2b775277ebfd9299dc07c8167aeb323a"
+      },
+      {
+        "x": 12,
+        "z": 6,
+        "path": "terrain/12-6.bin",
+        "byteLength": 12300,
+        "sha256": "3f68c848a837eb141578210e4a334c831ec87b6d4aab1fb5168761b916e460d9"
+      },
+      {
+        "x": 13,
+        "z": 6,
+        "path": "terrain/13-6.bin",
+        "byteLength": 12300,
+        "sha256": "f1a42593c1278118697a58e10ba1c29a27dfa10b16cff30d1ccb8df4db83bdad"
+      },
+      {
+        "x": 14,
+        "z": 6,
+        "path": "terrain/14-6.bin",
+        "byteLength": 12300,
+        "sha256": "56aa039569ae13ee55b68ce93f88cd0a8f4c6076c79defb09f6730ad16d0e05e"
+      },
+      {
+        "x": 15,
+        "z": 6,
+        "path": "terrain/15-6.bin",
+        "byteLength": 7500,
+        "sha256": "8443caa1e71841ca623b36782851ab77fb98afc571c4630e2b46579f46336dc8"
+      },
+      {
+        "x": 0,
+        "z": 7,
+        "path": "terrain/0-7.bin",
+        "byteLength": 12300,
+        "sha256": "ff5b3575f3c0e39d470f0fc05930b0b3e5e70986bbc649d3073d6a40da318263"
+      },
+      {
+        "x": 1,
+        "z": 7,
+        "path": "terrain/1-7.bin",
+        "byteLength": 12300,
+        "sha256": "57b27d3a84122f3129acf86b575e980f408770dae089d41c01886c776b98b529"
+      },
+      {
+        "x": 2,
+        "z": 7,
+        "path": "terrain/2-7.bin",
+        "byteLength": 12300,
+        "sha256": "99d29756440fc9d13f040de6496c75bdb877caf14c5bb982cdb4c18dac62d2ab"
+      },
+      {
+        "x": 3,
+        "z": 7,
+        "path": "terrain/3-7.bin",
+        "byteLength": 12300,
+        "sha256": "d41ad78e7ccfdd9d59c3bbc40c69e272c7a50a9dc506ad6a9ccc5e2f345ed73b"
+      },
+      {
+        "x": 4,
+        "z": 7,
+        "path": "terrain/4-7.bin",
+        "byteLength": 12300,
+        "sha256": "4a6339fa31321a924d6f95f48ca8dbda3ef3b5cf512338b36fe26f86bf44f58e"
+      },
+      {
+        "x": 5,
+        "z": 7,
+        "path": "terrain/5-7.bin",
+        "byteLength": 12300,
+        "sha256": "59ebf56890a558efeba494e0754d55dd82e3b46a80eede89ebe0e7e7ee99a391"
+      },
+      {
+        "x": 6,
+        "z": 7,
+        "path": "terrain/6-7.bin",
+        "byteLength": 12300,
+        "sha256": "b6fc5e298e5b1ab2d18745876b4b6198f36865e193df9dec2977afa6cb5a97c3"
+      },
+      {
+        "x": 7,
+        "z": 7,
+        "path": "terrain/7-7.bin",
+        "byteLength": 12300,
+        "sha256": "e4c45575f8aeea441d93c4d0f27510851dbacc87ce457273f230cd386761aebf"
+      },
+      {
+        "x": 8,
+        "z": 7,
+        "path": "terrain/8-7.bin",
+        "byteLength": 12300,
+        "sha256": "6f0f4144eaacccd0af2640bbc8e26d2a6e3afbed647686d71a21b365121a3706"
+      },
+      {
+        "x": 9,
+        "z": 7,
+        "path": "terrain/9-7.bin",
+        "byteLength": 12300,
+        "sha256": "c43b88a4170c189e18d61ead7a9805648fce4b4493ef9b136a9cb2022b403ca8"
+      },
+      {
+        "x": 10,
+        "z": 7,
+        "path": "terrain/10-7.bin",
+        "byteLength": 12300,
+        "sha256": "8b20e3792c8f34e5e36773557117b42d1a9de3e6a740a7f11630810ece156eab"
+      },
+      {
+        "x": 11,
+        "z": 7,
+        "path": "terrain/11-7.bin",
+        "byteLength": 12300,
+        "sha256": "17688f0fd6c1280b436a534323afa9a4d1570cb4ba067299cdd1dc3c46fac525"
+      },
+      {
+        "x": 12,
+        "z": 7,
+        "path": "terrain/12-7.bin",
+        "byteLength": 12300,
+        "sha256": "85c82cf1f4931fe8849e8d6b03bb1a98bdae596ddc85529f6cbd16c61b9a7ded"
+      },
+      {
+        "x": 13,
+        "z": 7,
+        "path": "terrain/13-7.bin",
+        "byteLength": 12300,
+        "sha256": "6e45f925ce7855843a6a734cc6ab32fd3b6eb2dc112d814e04d284f494368566"
+      },
+      {
+        "x": 14,
+        "z": 7,
+        "path": "terrain/14-7.bin",
+        "byteLength": 12300,
+        "sha256": "c30731e51e846fe9c6feb054735ab5071901ba85a6cb7f8e3e63203da79e913d"
+      },
+      {
+        "x": 15,
+        "z": 7,
+        "path": "terrain/15-7.bin",
+        "byteLength": 7500,
+        "sha256": "e072c93dbcf1a2b52f4171f04d5f0d9302bc4af27a927ac848d3904df169d014"
+      },
+      {
+        "x": 0,
+        "z": 8,
+        "path": "terrain/0-8.bin",
+        "byteLength": 12300,
+        "sha256": "0a28c5f4f6bcbe39547ff3bf1b60eca8fd52934de3722dae3ce636a93c345e3b"
+      },
+      {
+        "x": 1,
+        "z": 8,
+        "path": "terrain/1-8.bin",
+        "byteLength": 12300,
+        "sha256": "20a97ffc42d19020125da5f049c84b5fb87b52d603bf450ac86e7fd5025bc95b"
+      },
+      {
+        "x": 2,
+        "z": 8,
+        "path": "terrain/2-8.bin",
+        "byteLength": 12300,
+        "sha256": "e717d0cc0f5a785a6e33b7d1cf9f26cc6d2b613ae614ce5b2b84610a390e22bc"
+      },
+      {
+        "x": 3,
+        "z": 8,
+        "path": "terrain/3-8.bin",
+        "byteLength": 12300,
+        "sha256": "b4dca4878ff18ebdaa4fc93f95cde33342b8550e10b91ac2b19f0f0e6af09023"
+      },
+      {
+        "x": 4,
+        "z": 8,
+        "path": "terrain/4-8.bin",
+        "byteLength": 12300,
+        "sha256": "02382fcbf05439c9bcf629ac982c5c08ac5ce59ba378b7416e7fb60146b23ae1"
+      },
+      {
+        "x": 5,
+        "z": 8,
+        "path": "terrain/5-8.bin",
+        "byteLength": 12300,
+        "sha256": "29f6af723363b010c592860895b257f656a05352f33f5befd1ff1dbf3b239e8a"
+      },
+      {
+        "x": 6,
+        "z": 8,
+        "path": "terrain/6-8.bin",
+        "byteLength": 12300,
+        "sha256": "dec6f1ba73f36d7509b04e383d9844f3a62ed253bfb97eed85e7d5b0c8b7d76c"
+      },
+      {
+        "x": 7,
+        "z": 8,
+        "path": "terrain/7-8.bin",
+        "byteLength": 12300,
+        "sha256": "898b929369cfcdbb29e430862d35d0bd7b5d70d6b7cd0835be66b61f5b3588d3"
+      },
+      {
+        "x": 8,
+        "z": 8,
+        "path": "terrain/8-8.bin",
+        "byteLength": 12300,
+        "sha256": "0c9f7c6c4008599719b050b9ae0ca89e5c1ddd89b79a8294f0ce1f32977c3bed"
+      },
+      {
+        "x": 9,
+        "z": 8,
+        "path": "terrain/9-8.bin",
+        "byteLength": 12300,
+        "sha256": "b09a4d51790b0cd66a3089f703c3340db876e2040e6a48c0df66a1b9a51aaf5f"
+      },
+      {
+        "x": 10,
+        "z": 8,
+        "path": "terrain/10-8.bin",
+        "byteLength": 12300,
+        "sha256": "533aefdce84fbebbd5708490eb53bf089c87ec35c6cad849f0abd263b83b060e"
+      },
+      {
+        "x": 11,
+        "z": 8,
+        "path": "terrain/11-8.bin",
+        "byteLength": 12300,
+        "sha256": "8300c096a65a8a43615ed41744e4a66ed93f8db1b32b7cef91178d99a4747c20"
+      },
+      {
+        "x": 12,
+        "z": 8,
+        "path": "terrain/12-8.bin",
+        "byteLength": 12300,
+        "sha256": "7b929894d138d4a72732938543de8e3f6cd568ba55d72252e051e1b19a03f035"
+      },
+      {
+        "x": 13,
+        "z": 8,
+        "path": "terrain/13-8.bin",
+        "byteLength": 12300,
+        "sha256": "98b23d6b4682665f50fc99d45ade21dbbeb1174b9d98310f0f5369c9d497992f"
+      },
+      {
+        "x": 14,
+        "z": 8,
+        "path": "terrain/14-8.bin",
+        "byteLength": 12300,
+        "sha256": "3625a4aa2a293c80eb0ee3e2465a3cc66ebe464f5036aec5947ecd4005278344"
+      },
+      {
+        "x": 15,
+        "z": 8,
+        "path": "terrain/15-8.bin",
+        "byteLength": 7500,
+        "sha256": "295ec26ba870c09bd4d0017dc7caf2394001cd7667e9f7473cab553aa549e144"
+      },
+      {
+        "x": 0,
+        "z": 9,
+        "path": "terrain/0-9.bin",
+        "byteLength": 12300,
+        "sha256": "7066f13d57577c50ba5509c180e1de9bcefc9c84b92d27f5a74296c4ec96e464"
+      },
+      {
+        "x": 1,
+        "z": 9,
+        "path": "terrain/1-9.bin",
+        "byteLength": 12300,
+        "sha256": "3c87022866095c0befaab7ca4efdb00e27dae120f30ae2c8b038673b0dbf141e"
+      },
+      {
+        "x": 2,
+        "z": 9,
+        "path": "terrain/2-9.bin",
+        "byteLength": 12300,
+        "sha256": "2ec6ebac5d02dab9c8df035ff9fceed15c14f043331cbd176f0486308e65ae90"
+      },
+      {
+        "x": 3,
+        "z": 9,
+        "path": "terrain/3-9.bin",
+        "byteLength": 12300,
+        "sha256": "c0cd2ab774879d3e7ddf101989bc42392ff27dbfc87f62ae37592768c57749a3"
+      },
+      {
+        "x": 4,
+        "z": 9,
+        "path": "terrain/4-9.bin",
+        "byteLength": 12300,
+        "sha256": "0f340b58f4b4c6431faa2e9af9c2d3bb641b50a9e697bb9d188d91a9b5eb8dcd"
+      },
+      {
+        "x": 5,
+        "z": 9,
+        "path": "terrain/5-9.bin",
+        "byteLength": 12300,
+        "sha256": "086b2ffa2ec1a133760a769892f4166efd5fe227fe9ef2c5cff5c1ecab38659d"
+      },
+      {
+        "x": 6,
+        "z": 9,
+        "path": "terrain/6-9.bin",
+        "byteLength": 12300,
+        "sha256": "fe196f7b20ab09c6e1648dd59b8d461c453b105869386e3b80c705e02ca3a2db"
+      },
+      {
+        "x": 7,
+        "z": 9,
+        "path": "terrain/7-9.bin",
+        "byteLength": 12300,
+        "sha256": "44477b9ac0780a6c73a08e9262dfd55de02bfd1e4749cc1c9c750cf2fd03f63a"
+      },
+      {
+        "x": 8,
+        "z": 9,
+        "path": "terrain/8-9.bin",
+        "byteLength": 12300,
+        "sha256": "93e498abeb35f76cb0a6b7ff747cb52cb0e0c150ef97f4576edba327c5f3f7e5"
+      },
+      {
+        "x": 9,
+        "z": 9,
+        "path": "terrain/9-9.bin",
+        "byteLength": 12300,
+        "sha256": "76848865473eda63bc65de0338f87caa4106e30819ab846c8b98f984f99c8f92"
+      },
+      {
+        "x": 10,
+        "z": 9,
+        "path": "terrain/10-9.bin",
+        "byteLength": 12300,
+        "sha256": "d28517b83c10eb75fc4f098d65515e4f58d3f4bdf75d1f1eb236d83f97a93fb9"
+      },
+      {
+        "x": 11,
+        "z": 9,
+        "path": "terrain/11-9.bin",
+        "byteLength": 12300,
+        "sha256": "663c9f646abda891cc30f48b5b8ca72e98e7759cff6bc1b2973ed6ecda1d23b4"
+      },
+      {
+        "x": 12,
+        "z": 9,
+        "path": "terrain/12-9.bin",
+        "byteLength": 12300,
+        "sha256": "65f3995487f7f37cfbd9258f27bcebe371cea392c73b4448486f77c40b48ea4f"
+      },
+      {
+        "x": 13,
+        "z": 9,
+        "path": "terrain/13-9.bin",
+        "byteLength": 12300,
+        "sha256": "daef133aa3f491adb8c18f5357d2a04406ed1a60851b8681600c075c47efb23f"
+      },
+      {
+        "x": 14,
+        "z": 9,
+        "path": "terrain/14-9.bin",
+        "byteLength": 12300,
+        "sha256": "b9b7749a8efa40a245737661a9ea03465ba29c4dc42beff5b7a043b4e8726b3a"
+      },
+      {
+        "x": 15,
+        "z": 9,
+        "path": "terrain/15-9.bin",
+        "byteLength": 7500,
+        "sha256": "38b88a1e7d582e74e769a4ea0ea31b86a2051a6e7743684a65cd0dea3bb575fe"
+      },
+      {
+        "x": 0,
+        "z": 10,
+        "path": "terrain/0-10.bin",
+        "byteLength": 12300,
+        "sha256": "f507652a0cf7865eeeecaf2ef09818b16735b7eb7b8d6a0b7815aef86098544a"
+      },
+      {
+        "x": 1,
+        "z": 10,
+        "path": "terrain/1-10.bin",
+        "byteLength": 12300,
+        "sha256": "359c9a7f0d3b153e561d266733dd4f5b20a7be9cac7c1c51449a4500f3a0e01d"
+      },
+      {
+        "x": 2,
+        "z": 10,
+        "path": "terrain/2-10.bin",
+        "byteLength": 12300,
+        "sha256": "d3cb6263f0fe749b8b2b11d4691c914783cf64e814e98aef429afff597d543a1"
+      },
+      {
+        "x": 3,
+        "z": 10,
+        "path": "terrain/3-10.bin",
+        "byteLength": 12300,
+        "sha256": "b1922e823b03b1303f87d87cc1ec60fc81535d4ec9bb732e06a34e395170634e"
+      },
+      {
+        "x": 4,
+        "z": 10,
+        "path": "terrain/4-10.bin",
+        "byteLength": 12300,
+        "sha256": "e4ba821de4d3602917e0b2fb51dca36f77362c51a08346e6e61aa1a43ad46ac1"
+      },
+      {
+        "x": 5,
+        "z": 10,
+        "path": "terrain/5-10.bin",
+        "byteLength": 12300,
+        "sha256": "4d2b46a580e95076e44cc7a2b83efe7f9ad8f9a99448ec3b50e18283d2a6f8af"
+      },
+      {
+        "x": 6,
+        "z": 10,
+        "path": "terrain/6-10.bin",
+        "byteLength": 12300,
+        "sha256": "119812e2a186209c53cd671d8406568d13c4186951bce51ae1bb543fd33dcf0e"
+      },
+      {
+        "x": 7,
+        "z": 10,
+        "path": "terrain/7-10.bin",
+        "byteLength": 12300,
+        "sha256": "dd90e190593266261e96068af3bb16309b7330c5f47a4870ce6026c944d5a9c4"
+      },
+      {
+        "x": 8,
+        "z": 10,
+        "path": "terrain/8-10.bin",
+        "byteLength": 12300,
+        "sha256": "02b43c4535660761c1ffb4218ebd911e91eb7811ce61144d66f0c2a8831a2011"
+      },
+      {
+        "x": 9,
+        "z": 10,
+        "path": "terrain/9-10.bin",
+        "byteLength": 12300,
+        "sha256": "e99e843faf59898bb0ac53996c9478ce399bf4f974376fff05bfd6f99e7f7f2b"
+      },
+      {
+        "x": 10,
+        "z": 10,
+        "path": "terrain/10-10.bin",
+        "byteLength": 12300,
+        "sha256": "d31805248c3b44d5cc58abd0e4fb3e836d9677710dcf8c6713c68d110730cf08"
+      },
+      {
+        "x": 11,
+        "z": 10,
+        "path": "terrain/11-10.bin",
+        "byteLength": 12300,
+        "sha256": "4eab680d0a34ca476cd23b0fafd365dc3ca6d05401815a185789bae1f145eeb1"
+      },
+      {
+        "x": 12,
+        "z": 10,
+        "path": "terrain/12-10.bin",
+        "byteLength": 12300,
+        "sha256": "d57b667a181d3532f6e640c7c7ad3268bce8e615a1c86c1f65584c8c73c94203"
+      },
+      {
+        "x": 13,
+        "z": 10,
+        "path": "terrain/13-10.bin",
+        "byteLength": 12300,
+        "sha256": "8dbf99fa0c1d5b71370730f3078365b22ca0768eefce95ffdbd95572361002a9"
+      },
+      {
+        "x": 14,
+        "z": 10,
+        "path": "terrain/14-10.bin",
+        "byteLength": 12300,
+        "sha256": "362e073f58ac3aca620ef67ee93ac17c39fcb7e51cdfa444efd8955b95b3c4dc"
+      },
+      {
+        "x": 15,
+        "z": 10,
+        "path": "terrain/15-10.bin",
+        "byteLength": 7500,
+        "sha256": "0bf9328496623a09ea9ef847e7d1ab576fc103aef66ae957619d8e522f762c8e"
+      },
+      {
+        "x": 0,
+        "z": 11,
+        "path": "terrain/0-11.bin",
+        "byteLength": 12300,
+        "sha256": "7cdda3a630f2f2019d073217fd2db9f7a5df9892a0f636ff6cce0ea88c91695f"
+      },
+      {
+        "x": 1,
+        "z": 11,
+        "path": "terrain/1-11.bin",
+        "byteLength": 12300,
+        "sha256": "9413edd027d8b64a268fbcd10174cc9c8368a3279ea2592159fac2ac5511306b"
+      },
+      {
+        "x": 2,
+        "z": 11,
+        "path": "terrain/2-11.bin",
+        "byteLength": 12300,
+        "sha256": "e44241c90e7d8bc158380ab651298e2f542ebefd378f31dd6d029b16baf7864b"
+      },
+      {
+        "x": 3,
+        "z": 11,
+        "path": "terrain/3-11.bin",
+        "byteLength": 12300,
+        "sha256": "91a7118668fce67d9d4174b3716e9565d1f0208d1d37251f3d685fb221de4834"
+      },
+      {
+        "x": 4,
+        "z": 11,
+        "path": "terrain/4-11.bin",
+        "byteLength": 12300,
+        "sha256": "d16a45dc28b571e7debfd93352c9f893bd56c2f40809f797fb60b865fec73d0f"
+      },
+      {
+        "x": 5,
+        "z": 11,
+        "path": "terrain/5-11.bin",
+        "byteLength": 12300,
+        "sha256": "49e9facf587262b029b1f25a8164f9c7ec15234526fdd39aca8e3edccc7090b1"
+      },
+      {
+        "x": 6,
+        "z": 11,
+        "path": "terrain/6-11.bin",
+        "byteLength": 12300,
+        "sha256": "cb2a47c2b190237607b9ab76d469092a24cdef00b5c61c4f32b4cf4e8e546301"
+      },
+      {
+        "x": 7,
+        "z": 11,
+        "path": "terrain/7-11.bin",
+        "byteLength": 12300,
+        "sha256": "254c9e282b97a32b84e4984866abf4dc3b732b25e47dfef3c35bfd5d7d3172fc"
+      },
+      {
+        "x": 8,
+        "z": 11,
+        "path": "terrain/8-11.bin",
+        "byteLength": 12300,
+        "sha256": "35a98be41db3c21fd4f471aed4e41b6979a6e4dbb0b87628f78afae1bd10cbe7"
+      },
+      {
+        "x": 9,
+        "z": 11,
+        "path": "terrain/9-11.bin",
+        "byteLength": 12300,
+        "sha256": "67bcc525854dec7b755dc3396c7198a9b458360bd923442574f639a1ae0d2d17"
+      },
+      {
+        "x": 10,
+        "z": 11,
+        "path": "terrain/10-11.bin",
+        "byteLength": 12300,
+        "sha256": "5b8d43f9c33e59f378b62b1404dc0cf65829b7a316c6660777a449406184a854"
+      },
+      {
+        "x": 11,
+        "z": 11,
+        "path": "terrain/11-11.bin",
+        "byteLength": 12300,
+        "sha256": "329cb75790d0b0206cacee9640f75d283e320bd967efe0b327d4b3e3a678244b"
+      },
+      {
+        "x": 12,
+        "z": 11,
+        "path": "terrain/12-11.bin",
+        "byteLength": 12300,
+        "sha256": "53464a5da8f56bede606ea292f3bc21e99ae7c1a518063725ec3db2fa844d320"
+      },
+      {
+        "x": 13,
+        "z": 11,
+        "path": "terrain/13-11.bin",
+        "byteLength": 12300,
+        "sha256": "7c49b405ce3ada55d0eebb481e5b6ba1835bb5aec1366fa632ca0b0f1541c1f5"
+      },
+      {
+        "x": 14,
+        "z": 11,
+        "path": "terrain/14-11.bin",
+        "byteLength": 12300,
+        "sha256": "32045e0b3d797266960cec6d830f1d4e570659c1506d3c56e3dc55ba57d6bdea"
+      },
+      {
+        "x": 15,
+        "z": 11,
+        "path": "terrain/15-11.bin",
+        "byteLength": 7500,
+        "sha256": "baf7438846459009d88b12b9be71ee7578228706753469f5bddb3af4b4245376"
+      },
+      {
+        "x": 0,
+        "z": 12,
+        "path": "terrain/0-12.bin",
+        "byteLength": 12300,
+        "sha256": "616facbc106c42591ca677805eb252edd7be0b0c2603f7df6a7854571d8057d6"
+      },
+      {
+        "x": 1,
+        "z": 12,
+        "path": "terrain/1-12.bin",
+        "byteLength": 12300,
+        "sha256": "7159b8896c0e4e5743d2b0d9d6cb31c5737fe3b164f61d554fa17ec60905567a"
+      },
+      {
+        "x": 2,
+        "z": 12,
+        "path": "terrain/2-12.bin",
+        "byteLength": 12300,
+        "sha256": "280eac459ecd4fdfbdef3168d4baeefae105c6934046cf8faa1d0ce37f0f6429"
+      },
+      {
+        "x": 3,
+        "z": 12,
+        "path": "terrain/3-12.bin",
+        "byteLength": 12300,
+        "sha256": "5496c4f0204e61b9becd4c8c0af258cfe46b872c177ec43e8900bba204c7ae22"
+      },
+      {
+        "x": 4,
+        "z": 12,
+        "path": "terrain/4-12.bin",
+        "byteLength": 12300,
+        "sha256": "896379454ba7b8c2530c3f1ae5886b9ca00088d3dc0f79fa1188b12279ebd457"
+      },
+      {
+        "x": 5,
+        "z": 12,
+        "path": "terrain/5-12.bin",
+        "byteLength": 12300,
+        "sha256": "fa107cb63aae0e53364efccd5023bfa51c7cfa16364299041b41374e5bd6b466"
+      },
+      {
+        "x": 6,
+        "z": 12,
+        "path": "terrain/6-12.bin",
+        "byteLength": 12300,
+        "sha256": "4ab83261bda8c76e57d5473fd3888f2ca101c22f6d3f90cba59b3cf9ee966a5f"
+      },
+      {
+        "x": 7,
+        "z": 12,
+        "path": "terrain/7-12.bin",
+        "byteLength": 12300,
+        "sha256": "32c907b053631527dc350423c23a2233e395c701b48e104291eb254b9485ab25"
+      },
+      {
+        "x": 8,
+        "z": 12,
+        "path": "terrain/8-12.bin",
+        "byteLength": 12300,
+        "sha256": "e23fc4033dafe5d28c8409a87dd19b376c6bd9c013eaa657b0fa328ba23d20ae"
+      },
+      {
+        "x": 9,
+        "z": 12,
+        "path": "terrain/9-12.bin",
+        "byteLength": 12300,
+        "sha256": "f7fd26a1ddbfea337316e5d10c0eb4fb2aaec2ed47e676c2be5ba84de8e2f66c"
+      },
+      {
+        "x": 10,
+        "z": 12,
+        "path": "terrain/10-12.bin",
+        "byteLength": 12300,
+        "sha256": "27787a54d7d95bb55bb6aa0cf5588baec859b5efdbb4c875762d7b6fbbe20003"
+      },
+      {
+        "x": 11,
+        "z": 12,
+        "path": "terrain/11-12.bin",
+        "byteLength": 12300,
+        "sha256": "556ac5f980df000703d88ccfd632f146b0ad885c2f86cf655a3889800c5a7b1f"
+      },
+      {
+        "x": 12,
+        "z": 12,
+        "path": "terrain/12-12.bin",
+        "byteLength": 12300,
+        "sha256": "d2fc5017f45d584d14905a9b574cffed3340c7860cbae122c8e4fe0ad889b736"
+      },
+      {
+        "x": 13,
+        "z": 12,
+        "path": "terrain/13-12.bin",
+        "byteLength": 12300,
+        "sha256": "4df5fe72986b61f33ec4c6628d078e95036fa5ee5d9b8c9c8da9169cfbf1fcf7"
+      },
+      {
+        "x": 14,
+        "z": 12,
+        "path": "terrain/14-12.bin",
+        "byteLength": 12300,
+        "sha256": "002712f4f8790c3db7cac98171277fd278d5b37c36ee2a8fca974a82812d954c"
+      },
+      {
+        "x": 15,
+        "z": 12,
+        "path": "terrain/15-12.bin",
+        "byteLength": 7500,
+        "sha256": "294f5a87fb66e6452c7370387a8f0a99f392b20d75e4671d62ef52126aea37d9"
+      },
+      {
+        "x": 0,
+        "z": 13,
+        "path": "terrain/0-13.bin",
+        "byteLength": 12300,
+        "sha256": "efc7630fec13e6284fd58890505d06bf4eb9be1ad409ebe47c98f88a0a2e7a0a"
+      },
+      {
+        "x": 1,
+        "z": 13,
+        "path": "terrain/1-13.bin",
+        "byteLength": 12300,
+        "sha256": "d7409309af45438c7087997c534bbe3e41a624bfb9c3b47a2702ff45f71ba3f0"
+      },
+      {
+        "x": 2,
+        "z": 13,
+        "path": "terrain/2-13.bin",
+        "byteLength": 12300,
+        "sha256": "559b23ad912e9b47b01524d130cca0f24990b8412a801fd0b51e413ebfb91b05"
+      },
+      {
+        "x": 3,
+        "z": 13,
+        "path": "terrain/3-13.bin",
+        "byteLength": 12300,
+        "sha256": "dc897fa76cf7887157e45cc1cd474b3329ba887f7bc252f0923c26a633b361fb"
+      },
+      {
+        "x": 4,
+        "z": 13,
+        "path": "terrain/4-13.bin",
+        "byteLength": 12300,
+        "sha256": "6ed7073d4a26c99a5c73a53985f3f2db1aa7760549d796fcab6cee1d0a528d84"
+      },
+      {
+        "x": 5,
+        "z": 13,
+        "path": "terrain/5-13.bin",
+        "byteLength": 12300,
+        "sha256": "273b6b8b0ca90d907ebb64195997c52ee4c8f38650748eb9c5c90d7f2dbf9a16"
+      },
+      {
+        "x": 6,
+        "z": 13,
+        "path": "terrain/6-13.bin",
+        "byteLength": 12300,
+        "sha256": "9bc37b81cb6093de5ebd1d975d0cae68a161818f806f21c81a7a2d88b205b7f9"
+      },
+      {
+        "x": 7,
+        "z": 13,
+        "path": "terrain/7-13.bin",
+        "byteLength": 12300,
+        "sha256": "3b7a0b1689d814ee324f614d518dac2de55df9fc0686a5263a1d1f11d203ddbe"
+      },
+      {
+        "x": 8,
+        "z": 13,
+        "path": "terrain/8-13.bin",
+        "byteLength": 12300,
+        "sha256": "5119115f4c2f842fa4d089b3b0fb002c8c7ee189f8ec9607aef3bded7102f80f"
+      },
+      {
+        "x": 9,
+        "z": 13,
+        "path": "terrain/9-13.bin",
+        "byteLength": 12300,
+        "sha256": "7386a56d687a1f4c3ae1767e4b3235a6f4694501c72c7963234204db37997593"
+      },
+      {
+        "x": 10,
+        "z": 13,
+        "path": "terrain/10-13.bin",
+        "byteLength": 12300,
+        "sha256": "af6fd71b0723e6365e1f8f59615158bece8403bd61b14d2b4d90ed0c6ae07238"
+      },
+      {
+        "x": 11,
+        "z": 13,
+        "path": "terrain/11-13.bin",
+        "byteLength": 12300,
+        "sha256": "ed1f5e6856983f00bb9e53ec95bd01a1c1d596c20d9b3374edfdd2917289a741"
+      },
+      {
+        "x": 12,
+        "z": 13,
+        "path": "terrain/12-13.bin",
+        "byteLength": 12300,
+        "sha256": "23d60754c3c29f54fe6e4e2442c2224b26c41d4eb5e524e8a4cbb38ebf82317c"
+      },
+      {
+        "x": 13,
+        "z": 13,
+        "path": "terrain/13-13.bin",
+        "byteLength": 12300,
+        "sha256": "69d0b23e5bd88877a7f70aad9bb78c3f6bb4384685de833961db37cfe01f9e21"
+      },
+      {
+        "x": 14,
+        "z": 13,
+        "path": "terrain/14-13.bin",
+        "byteLength": 12300,
+        "sha256": "02d9009ec1b4111b7ff18da573834416aa9d43a81c5296f005e5d78888a3c376"
+      },
+      {
+        "x": 15,
+        "z": 13,
+        "path": "terrain/15-13.bin",
+        "byteLength": 7500,
+        "sha256": "73996e7b020db28ebe7240ba36d3c1029d8e9a9d62f9586df1b5c3206e4a9f0c"
+      },
+      {
+        "x": 0,
+        "z": 14,
+        "path": "terrain/0-14.bin",
+        "byteLength": 12300,
+        "sha256": "f8287a218ebcfab1e6688cf11a7d4cddbf15341785549995976add8f4f8b6cda"
+      },
+      {
+        "x": 1,
+        "z": 14,
+        "path": "terrain/1-14.bin",
+        "byteLength": 12300,
+        "sha256": "1a645b8ff4ccc99ee157cb7d7e038f39e6b2b36d6d1839936b2eb37141455daf"
+      },
+      {
+        "x": 2,
+        "z": 14,
+        "path": "terrain/2-14.bin",
+        "byteLength": 12300,
+        "sha256": "db1881c24f439d0f8ab26d10ca62bfc9d5f3b449b1d1ae443fd834cb013878e3"
+      },
+      {
+        "x": 3,
+        "z": 14,
+        "path": "terrain/3-14.bin",
+        "byteLength": 12300,
+        "sha256": "60184006b9ccf9e2e379bbf34f77787493a2959a638e8aed2b21fd798fcf2dff"
+      },
+      {
+        "x": 4,
+        "z": 14,
+        "path": "terrain/4-14.bin",
+        "byteLength": 12300,
+        "sha256": "d4783ccff22dfbb5246d345e73c37432f146aef28bcd938931231464c3ff7311"
+      },
+      {
+        "x": 5,
+        "z": 14,
+        "path": "terrain/5-14.bin",
+        "byteLength": 12300,
+        "sha256": "e277a7407476d789a1c5878c64a4a583845aca672b4e092c32539e9a1976e224"
+      },
+      {
+        "x": 6,
+        "z": 14,
+        "path": "terrain/6-14.bin",
+        "byteLength": 12300,
+        "sha256": "ec0ab90ab5bf3cc1d0ac2f1845a29b5a48b730caf15b33d3c34cbe5a742909b1"
+      },
+      {
+        "x": 7,
+        "z": 14,
+        "path": "terrain/7-14.bin",
+        "byteLength": 12300,
+        "sha256": "cf75add414a67b933a58a7e5f1fcb6a16caa8702a5c23696087902c724cc7a14"
+      },
+      {
+        "x": 8,
+        "z": 14,
+        "path": "terrain/8-14.bin",
+        "byteLength": 12300,
+        "sha256": "da90034610b521f6280d88d67059957414fd89472c9f9836c4c10cee75a6afa3"
+      },
+      {
+        "x": 9,
+        "z": 14,
+        "path": "terrain/9-14.bin",
+        "byteLength": 12300,
+        "sha256": "679457f3115926d4f87289dad7221ecd2009f70ceee160c08baf2c096115f01f"
+      },
+      {
+        "x": 10,
+        "z": 14,
+        "path": "terrain/10-14.bin",
+        "byteLength": 12300,
+        "sha256": "9108bf21df58a318a329e9f6d9266705d207d8850d0f0fe4599318597c455846"
+      },
+      {
+        "x": 11,
+        "z": 14,
+        "path": "terrain/11-14.bin",
+        "byteLength": 12300,
+        "sha256": "b5d9df6c00fa18d21f184e07a458e54c8441a07fdb5f47c97889a3abc5806f58"
+      },
+      {
+        "x": 12,
+        "z": 14,
+        "path": "terrain/12-14.bin",
+        "byteLength": 12300,
+        "sha256": "ba195dabf41fd480ae1c56905181d5113235e4f0c40f219739a0620e58c8c984"
+      },
+      {
+        "x": 13,
+        "z": 14,
+        "path": "terrain/13-14.bin",
+        "byteLength": 12300,
+        "sha256": "8a7a8d5694173e1ee2faac990e2de1bb966bd04c3e077108f362aa1de384134e"
+      },
+      {
+        "x": 14,
+        "z": 14,
+        "path": "terrain/14-14.bin",
+        "byteLength": 12300,
+        "sha256": "68aca6f2abeb79cd3a8bb35885e75457e704d151177c36b75494fd4effc2918a"
+      },
+      {
+        "x": 15,
+        "z": 14,
+        "path": "terrain/15-14.bin",
+        "byteLength": 7500,
+        "sha256": "210d0d144aad41ea31add32ac31ffb0593ff4246cfef84a8670b32f5d160dfa4"
+      },
+      {
+        "x": 0,
+        "z": 15,
+        "path": "terrain/0-15.bin",
+        "byteLength": 8844,
+        "sha256": "63203d52d20764a717e4af2533dc63ed85f76f2f13b1df337aa17a4228771aa2"
+      },
+      {
+        "x": 1,
+        "z": 15,
+        "path": "terrain/1-15.bin",
+        "byteLength": 8844,
+        "sha256": "53655fb5bf51e014096a6e7affa6f3e929b581c3ebc4cdb56ee546e252f8401e"
+      },
+      {
+        "x": 2,
+        "z": 15,
+        "path": "terrain/2-15.bin",
+        "byteLength": 8844,
+        "sha256": "17c418c6dcbf2fe9495026ebc9682bf4f4e7375a01ea26f5fa44858b267a0ae0"
+      },
+      {
+        "x": 3,
+        "z": 15,
+        "path": "terrain/3-15.bin",
+        "byteLength": 8844,
+        "sha256": "4867bd44b89178219ca429e84165291fd6f23de8195a9c6b05d264bab4bd68fb"
+      },
+      {
+        "x": 4,
+        "z": 15,
+        "path": "terrain/4-15.bin",
+        "byteLength": 8844,
+        "sha256": "fa759cb607d927702070972e904775ef2d95930d8025e994f4aaf4b06eb6b29e"
+      },
+      {
+        "x": 5,
+        "z": 15,
+        "path": "terrain/5-15.bin",
+        "byteLength": 8844,
+        "sha256": "dbc7defd69bf252ec8b317e5ebd23350438cf44fd696123dd67d5b165fd7ad21"
+      },
+      {
+        "x": 6,
+        "z": 15,
+        "path": "terrain/6-15.bin",
+        "byteLength": 8844,
+        "sha256": "c6c67982e0eaaaab287df8a02578590b2b584e10d4d15d8abbcb9bfbe7313023"
+      },
+      {
+        "x": 7,
+        "z": 15,
+        "path": "terrain/7-15.bin",
+        "byteLength": 8844,
+        "sha256": "8db27b70754f350a200d32e6ea9b7abd285069d0e9cebbb1194d8ce1fc0dc27a"
+      },
+      {
+        "x": 8,
+        "z": 15,
+        "path": "terrain/8-15.bin",
+        "byteLength": 8844,
+        "sha256": "aa85899105723c1f9ad06bef15409613b1651cbf03823c38d4723a6956265c16"
+      },
+      {
+        "x": 9,
+        "z": 15,
+        "path": "terrain/9-15.bin",
+        "byteLength": 8844,
+        "sha256": "f5ad51ffcb02034d73a1a43c4ce8359433f6af7dabab5300bdfd3662bb8e0b3f"
+      },
+      {
+        "x": 10,
+        "z": 15,
+        "path": "terrain/10-15.bin",
+        "byteLength": 8844,
+        "sha256": "183f00e6a05ac75c6401a8a56d8d630301aa4a8355ef0524f8ae37fdd7e5c74e"
+      },
+      {
+        "x": 11,
+        "z": 15,
+        "path": "terrain/11-15.bin",
+        "byteLength": 8844,
+        "sha256": "c758194d73b5aa033cc6500c4e5db133b3138fd7e0e4c99e78360cbe25c5189a"
+      },
+      {
+        "x": 12,
+        "z": 15,
+        "path": "terrain/12-15.bin",
+        "byteLength": 8844,
+        "sha256": "b3647c88c9c8282f4590d7b82a6e0580c85c8cc82c4276bc18159a8b211c70eb"
+      },
+      {
+        "x": 13,
+        "z": 15,
+        "path": "terrain/13-15.bin",
+        "byteLength": 8844,
+        "sha256": "708b3a9bb23b3141a00783df16f16db7234db66c0f3e7851f3c19303e28a85b5"
+      },
+      {
+        "x": 14,
+        "z": 15,
+        "path": "terrain/14-15.bin",
+        "byteLength": 8844,
+        "sha256": "ff8c341a42a47fd2011aad84ee31df7a20693cebaceaa6d0c303da7227c75d06"
+      },
+      {
+        "x": 15,
+        "z": 15,
+        "path": "terrain/15-15.bin",
+        "byteLength": 5394,
+        "sha256": "924ccc5b4279646fa4ebab277277e73672ec48c39e4ea73ee346edd88627024d"
+      }
+    ]
+  },
+  "buildings": {
+    "chunkSizeMetres": 128,
+    "totalCount": 1331,
+    "chunks": [
+      {
+        "path": "buildings/part-0.bin",
+        "byteLength": 1966,
+        "sha256": "24dec66810f105303b072c184ca653bcbadea92ff02d616d86d287a50322e692",
+        "count": 3
+      },
+      {
+        "path": "buildings/part-1.bin",
+        "byteLength": 20896,
+        "sha256": "568e8d8a049c320777f02f97dd4cc86b33aad1aae55d92810e5ed4278c224a28",
+        "count": 8
+      },
+      {
+        "path": "buildings/part-2.bin",
+        "byteLength": 13541,
+        "sha256": "1db5c928423ebf8ea3eaf4daf24ab5829e7e6ed6e100215f42cd8d662ffdb381",
+        "count": 9
+      },
+      {
+        "path": "buildings/part-3.bin",
+        "byteLength": 32771,
+        "sha256": "58c9423bdc20e9e03ee642bb4473ce72c3a4a2e26edcaf3b1fe71ae8620d13d3",
+        "count": 17
+      },
+      {
+        "path": "buildings/part-4.bin",
+        "byteLength": 21072,
+        "sha256": "e794e0a347c468e88e9c9f651f190afa6187c1629fb3153a7fa6ef26ee605a28",
+        "count": 31
+      },
+      {
+        "path": "buildings/part-5.bin",
+        "byteLength": 15344,
+        "sha256": "74673e4710869134be16b1e505ea4d91ae9fbfcda999c2ca133593be6bd78481",
+        "count": 19
+      },
+      {
+        "path": "buildings/part-6.bin",
+        "byteLength": 29513,
+        "sha256": "1f1072c537d43c15eb929044c4885ef9c6a915a6c09d86746dcc42cfbd34bc42",
+        "count": 42
+      },
+      {
+        "path": "buildings/part-7.bin",
+        "byteLength": 8198,
+        "sha256": "abd030041c3046b2ae51ff8a91530ba85def457344d08596acf43060867618c9",
+        "count": 3
+      },
+      {
+        "path": "buildings/part-8.bin",
+        "byteLength": 9707,
+        "sha256": "e815489b7982fa238ff44695cf52c534f7b94f783e9fb2817587a0c96ed2ac3a",
+        "count": 12
+      },
+      {
+        "path": "buildings/part-9.bin",
+        "byteLength": 25085,
+        "sha256": "0717fdb0470668f5c3d2f62e98e403093897365c80a74029f85de6c199995e0f",
+        "count": 24
+      },
+      {
+        "path": "buildings/part-10.bin",
+        "byteLength": 15888,
+        "sha256": "6e2a5ab6d27d60d2eb11ec717cc2bf04b61c44c26c4e6709a581dc12153ca15c",
+        "count": 29
+      },
+      {
+        "path": "buildings/part-11.bin",
+        "byteLength": 46888,
+        "sha256": "9ca6249e41a4ff2add642461debe49eba037ce78fc76cac812ce360122ca2bcd",
+        "count": 20
+      },
+      {
+        "path": "buildings/part-12.bin",
+        "byteLength": 19037,
+        "sha256": "5450d798b5c94bb83c45d66cfa30894729a0fbfe3d33c770710e87a45e9a5f25",
+        "count": 27
+      },
+      {
+        "path": "buildings/part-13.bin",
+        "byteLength": 18408,
+        "sha256": "4be8d9f44e432d9ba66fb9b29d3783ae2ddffa56fa01a470f84b0905577b4056",
+        "count": 19
+      },
+      {
+        "path": "buildings/part-14.bin",
+        "byteLength": 16683,
+        "sha256": "f99da984ffa230c36463d1d3da408afdda5512044127d5242328042d4bff6506",
+        "count": 19
+      },
+      {
+        "path": "buildings/part-15.bin",
+        "byteLength": 3703,
+        "sha256": "767f80b402f78e82eff24f706fe4737a62ea079a610aa0944c2a3c9c960d6425",
+        "count": 1
+      },
+      {
+        "path": "buildings/part-16.bin",
+        "byteLength": 16361,
+        "sha256": "0f9da7f8f2c1f5c5210f1a86f5c08443122c75a06e2f8d89363e556863a548d1",
+        "count": 7
+      },
+      {
+        "path": "buildings/part-17.bin",
+        "byteLength": 14726,
+        "sha256": "65b8a573c72c7dffdb8529240cec917bba320490ec7baa304bfb8775e53d07f0",
+        "count": 20
+      },
+      {
+        "path": "buildings/part-18.bin",
+        "byteLength": 12643,
+        "sha256": "23fbb4088417c444dcf9027b16874b5731fd3b95b5fbe615020013acdd5e7752",
+        "count": 23
+      },
+      {
+        "path": "buildings/part-19.bin",
+        "byteLength": 15756,
+        "sha256": "a4baf05dc76df0ae853b100bd56d56cd323353ec68d86c7bb547ccade00c8bba",
+        "count": 22
+      },
+      {
+        "path": "buildings/part-20.bin",
+        "byteLength": 15273,
+        "sha256": "56b4767a9ac452ba1da41ac19c5b4a529fcd9e8078a26536b3e3fa0f1920d1be",
+        "count": 31
+      },
+      {
+        "path": "buildings/part-21.bin",
+        "byteLength": 22637,
+        "sha256": "ca68f5d7bb3f85ccda63e983c47112a4c50b61c85c33c3f730d2109f121ec47e",
+        "count": 33
+      },
+      {
+        "path": "buildings/part-22.bin",
+        "byteLength": 23961,
+        "sha256": "541e78c1036d8a3134f48fbbda8ee34566cea069b3f8db9cb19d2c8732cc821e",
+        "count": 17
+      },
+      {
+        "path": "buildings/part-23.bin",
+        "byteLength": 16983,
+        "sha256": "95323b78c43c31c2e9116b09c5c7f76aa7fe6b6688c6cbd166801534bece99bb",
+        "count": 14
+      },
+      {
+        "path": "buildings/part-24.bin",
+        "byteLength": 2568,
+        "sha256": "ed44c39f9b7d000954711916bffc06fdc1014f40f2ff095fec1d0db27a287a56",
+        "count": 1
+      },
+      {
+        "path": "buildings/part-25.bin",
+        "byteLength": 15577,
+        "sha256": "fefae586b95705982ccbdbb38c43fadde0bfebbdda09d6621af7cb63c814019a",
+        "count": 16
+      },
+      {
+        "path": "buildings/part-26.bin",
+        "byteLength": 18526,
+        "sha256": "1781f9f0a50924218c3744b4c279e920e8be165002fc8e5a84f53649ededc84e",
+        "count": 35
+      },
+      {
+        "path": "buildings/part-27.bin",
+        "byteLength": 18622,
+        "sha256": "56a797af854d10f22fab769fdb29de6d9ce0e32f502f3d1e74ee0ff14a047c5e",
+        "count": 29
+      },
+      {
+        "path": "buildings/part-28.bin",
+        "byteLength": 19476,
+        "sha256": "f7e658bc2c995e42a65ab20bc91898c5e542256feeb27ba31253fe4faa3be260",
+        "count": 28
+      },
+      {
+        "path": "buildings/part-29.bin",
+        "byteLength": 14935,
+        "sha256": "36efa17f50338ca4039cda26c257cd74cfa41b875308997e656091aefd8a0856",
+        "count": 32
+      },
+      {
+        "path": "buildings/part-30.bin",
+        "byteLength": 21330,
+        "sha256": "523f67a5fcf5c6a27f0b9744a13a9ceb19ecc86b0d0a6b0bed1754e69f64f7ff",
+        "count": 32
+      },
+      {
+        "path": "buildings/part-31.bin",
+        "byteLength": 24660,
+        "sha256": "092729319365568c5228d45a0976c60c0338f5ae2f2f2d93a283104d6b2e47db",
+        "count": 33
+      },
+      {
+        "path": "buildings/part-32.bin",
+        "byteLength": 18343,
+        "sha256": "3761f10c03a493a1b074c4d5c99d869875a9529536df0a2113a6d56cd6556523",
+        "count": 21
+      },
+      {
+        "path": "buildings/part-33.bin",
+        "byteLength": 22991,
+        "sha256": "80ad3db6edb4b26a529318beb796f367eaec25d91ceb8af5f5288fa951fc2b8c",
+        "count": 27
+      },
+      {
+        "path": "buildings/part-34.bin",
+        "byteLength": 15374,
+        "sha256": "06575eeaca250c3ac01464edbc9ba8c68890b1926442fa0f9782740b86db4b28",
+        "count": 28
+      },
+      {
+        "path": "buildings/part-35.bin",
+        "byteLength": 15596,
+        "sha256": "5f0241028e6971536826a34275e0d4903b9447f5e3f0e35c9675154b15547257",
+        "count": 26
+      },
+      {
+        "path": "buildings/part-36.bin",
+        "byteLength": 21310,
+        "sha256": "2dcfa9f7de8903de7759260849683ee1746a432f970b4f3a1a309821693ad7a9",
+        "count": 30
+      },
+      {
+        "path": "buildings/part-37.bin",
+        "byteLength": 20102,
+        "sha256": "48b51b68e2aed46d47daef71f176a8449e5528fb7515094a3b10d6cf1247d42c",
+        "count": 26
+      },
+      {
+        "path": "buildings/part-38.bin",
+        "byteLength": 23106,
+        "sha256": "f584131f1f07e3413be19c0ff46db46869b3894bb46ef82887a63c8834b104dd",
+        "count": 30
+      },
+      {
+        "path": "buildings/part-39.bin",
+        "byteLength": 11057,
+        "sha256": "812caa45f886c34ad2ffc4c1b6db3e76766392f3c31cbdac92888072bae4dfde",
+        "count": 24
+      },
+      {
+        "path": "buildings/part-40.bin",
+        "byteLength": 19278,
+        "sha256": "1f13cb5d8977adb6b97f0f0e25977fb46a0c9ead84199c9bf8f547ba15e4189c",
+        "count": 23
+      },
+      {
+        "path": "buildings/part-41.bin",
+        "byteLength": 20016,
+        "sha256": "49887255244d8b7dced1bd86d1d745cae353944401570007f5df90a3b6dcf031",
+        "count": 30
+      },
+      {
+        "path": "buildings/part-42.bin",
+        "byteLength": 19563,
+        "sha256": "17ab6a4b8af6c49ef61e3f27bb652acd76f704a02ac6c000ab3e4bcc18e9b38f",
+        "count": 27
+      },
+      {
+        "path": "buildings/part-43.bin",
+        "byteLength": 18355,
+        "sha256": "8f50e942ce30c8b8033c69a79d8a9142cc7376dbbfa76a5eec0866f3d727d84c",
+        "count": 22
+      },
+      {
+        "path": "buildings/part-44.bin",
+        "byteLength": 20815,
+        "sha256": "e23a635c4d1f50e7944df90d20c11acacd41cf3a01101b3051637b4f3b664fb4",
+        "count": 28
+      },
+      {
+        "path": "buildings/part-45.bin",
+        "byteLength": 21182,
+        "sha256": "05e4a38f87edd97f95d3d52cd48356f6d6f5a3b703b5a54a4f5db3a38d0655e8",
+        "count": 24
+      },
+      {
+        "path": "buildings/part-46.bin",
+        "byteLength": 11296,
+        "sha256": "5b589625cbaf660df5922927201a0b581bc3f1f614d76307d5ea15a379b23cb9",
+        "count": 11
+      },
+      {
+        "path": "buildings/part-47.bin",
+        "byteLength": 18446,
+        "sha256": "08e1d460058cd22ba652b1ca22c480a7feed0a171f1afd10709d01613160bc00",
+        "count": 19
+      },
+      {
+        "path": "buildings/part-48.bin",
+        "byteLength": 6471,
+        "sha256": "9207c5ffa5ee27804af975c56593b7fbad645bcbabcbb64ce993a44ab76fe72f",
+        "count": 13
+      },
+      {
+        "path": "buildings/part-49.bin",
+        "byteLength": 1170,
+        "sha256": "a716e8ccaab55ed452b95f4046e789ab16d811f32303ceab7ff4ea9a70a746b7",
+        "count": 1
+      },
+      {
+        "path": "buildings/part-50.bin",
+        "byteLength": 12964,
+        "sha256": "cbf1bdda6abf40ed75d1186003bfc0f5938acb2863abe7fdf79a17ca7bd8a60b",
+        "count": 21
+      },
+      {
+        "path": "buildings/part-51.bin",
+        "byteLength": 20555,
+        "sha256": "e2e6aa4c2df0376e0f1c326d16d90d6e2b356b3cf44a198deaa943c3382194b1",
+        "count": 17
+      },
+      {
+        "path": "buildings/part-52.bin",
+        "byteLength": 16282,
+        "sha256": "fe980e09cd51b81705ab8c2010a2ed4c8b1e0538328160597029fd20bad35b2a",
+        "count": 20
+      },
+      {
+        "path": "buildings/part-53.bin",
+        "byteLength": 17493,
+        "sha256": "83d0426701b83fe394829b73b51be8bcdb0f4daea978641f1479df63bef6ef63",
+        "count": 27
+      },
+      {
+        "path": "buildings/part-54.bin",
+        "byteLength": 21872,
+        "sha256": "cf55712b973d71eb324316ddf8fe42ef8d73def79b928652247a8e23b2e18941",
+        "count": 18
+      },
+      {
+        "path": "buildings/part-55.bin",
+        "byteLength": 12853,
+        "sha256": "8c531a70a877a1df8f2f44240632cf0232f28fff62e5bf4435f6b11b8f9fba22",
+        "count": 10
+      },
+      {
+        "path": "buildings/part-56.bin",
+        "byteLength": 13563,
+        "sha256": "015eaa611f96c825136a65ae5b7cfc07fe5ba7905a7aedfa27c9cc0cd4ecea2a",
+        "count": 11
+      },
+      {
+        "path": "buildings/part-57.bin",
+        "byteLength": 16197,
+        "sha256": "212fd59d0ca6a290a388a3f11a1e03e4488b9b68bd9bfd1280cb9601f95a111f",
+        "count": 18
+      },
+      {
+        "path": "buildings/part-58.bin",
+        "byteLength": 17372,
+        "sha256": "001082d15ca2faec7141a715d7136ec7726b46593dfa14a62c79f0c3a7aa1230",
+        "count": 19
+      },
+      {
+        "path": "buildings/part-59.bin",
+        "byteLength": 18312,
+        "sha256": "ca47b78655169cdf201927c433295ba5f002a324c70f2f57585751a19cbf72b8",
+        "count": 22
+      },
+      {
+        "path": "buildings/part-60.bin",
+        "byteLength": 26908,
+        "sha256": "4b6680a30a4595d620ee4155876244df46657a94da4de5e13a75087891d48465",
+        "count": 16
+      },
+      {
+        "path": "buildings/part-61.bin",
+        "byteLength": 12565,
+        "sha256": "c5b5157fc9db1916ebafeca18334903fd8343581e363985306cd6ae4d6b1d361",
+        "count": 15
+      },
+      {
+        "path": "buildings/part-62.bin",
+        "byteLength": 20079,
+        "sha256": "662b0abff03360d9e7f8a84effdd124399b0a6fc0eb6333111332ec8717ffead",
+        "count": 13
+      },
+      {
+        "path": "buildings/part-63.bin",
+        "byteLength": 14617,
+        "sha256": "a24c8a8b94b7074936dde550b664a2c7f7c498ea54b401e02d9640b8a0d51263",
+        "count": 6
+      },
+      {
+        "path": "buildings/part-64.bin",
+        "byteLength": 22610,
+        "sha256": "0566438351eeff99dbfde1ebb10fbc5d38d3cb3323971cd343c5d4928e4ad501",
+        "count": 19
+      },
+      {
+        "path": "buildings/part-65.bin",
+        "byteLength": 9656,
+        "sha256": "ae06eb019afa3dd21d756a221668c526610d21c499f2dacd93f500105446f065",
+        "count": 11
+      },
+      {
+        "path": "buildings/part-66.bin",
+        "byteLength": 3117,
+        "sha256": "e94ccc387122556f9cc39528efb82735f40bd95162aa279d6b43f3d3416ec31f",
+        "count": 1
+      },
+      {
+        "path": "buildings/part-67.bin",
+        "byteLength": 11200,
+        "sha256": "b84f7b0d08b81d3ad56ec2723515dca453ee69c92a8fabac41b368c9f052f330",
+        "count": 1
+      }
+    ]
+  },
+  "props": {
+    "chunkSizeMetres": 128,
+    "totalCount": 2759,
+    "chunks": [
+      {
+        "path": "props/part-0.bin",
+        "byteLength": 66224,
+        "sha256": "66eb82cb2dfc02fa243b068bc1b8d7896012ae44d6d1811935efb19a633f1f9d",
+        "count": 2759
+      }
+    ]
+  },
+  "spawns": [
+    {
+      "x": 0.0,
+      "z": 0.5,
+      "heading": -0.7813659271863549
+    },
+    {
+      "x": -494.0,
+      "z": 498.5,
+      "heading": 2.3683766286452768
+    },
+    {
+      "x": 479.0,
+      "z": -498.5,
+      "heading": -0.0030090179998046255
+    },
+    {
+      "x": 476.0,
+      "z": 498.5,
+      "heading": -2.511545101665194
+    },
+    {
+      "x": -251.0,
+      "z": -498.5,
+      "heading": -0.48950391436006585
+    },
+    {
+      "x": -495.0,
+      "z": -40.5,
+      "heading": 1.4881566832275404
+    }
+  ],
+  "attributionFile": "attribution.json"
+}
