@@ -118,10 +118,19 @@ void main() {
       vec2 grid = floor(vWorld.xz * (groundKind == 2 ? 1.0 : 0.5));
       vec2 local = fract(vWorld.xz * (groundKind == 2 ? 1.0 : 0.5));
       color = (groundKind == 2 ? vec3(0.335, 0.32, 0.29) : vec3(0.222, 0.216, 0.208)) * (0.86 + 0.22 * hash21(grid));
-      if (min(local.x, local.y) < 0.13) color *= 0.8;
+      if (min(local.x, local.y) < 0.085) color *= 0.52;
       if (groundKind == 4 && medium > 0.725) color = grass[1];
     } else if (groundKind == 3) {
+      vec2 local = fract(vWorld.xz);
       color = vec3(0.335, 0.31, 0.275) * (0.86 + 0.2 * hash21(floor(vWorld.xz * vec2(1, 2))));
+      if (min(local.x, local.y) < 0.055) color *= 0.42;
+      if (min(local.x, local.y) > 0.92) color *= 1.06;
+    } else if (groundKind == 5) {
+      color = vec3(0.60, 0.59, 0.54) * (0.92 + 0.12 * fine);
+    } else if (groundKind == 11) {
+      float sleepers = step(0.72, fract(vWorld.x * 1.25)) + step(0.72, fract(vWorld.z * 1.25));
+      color = mix(vec3(0.09, 0.08, 0.075), vec3(0.16, 0.13, 0.095), clamp(sleepers, 0.0, 1.0));
+      if (fract(vWorld.x * 0.16) < 0.05 || fract(vWorld.z * 0.16) < 0.05) color = vec3(0.22, 0.23, 0.24);
     } else if (groundKind == 12) {
       color = vec3(0.25, 0.235, 0.215) * (0.72 + 0.52 * fine);
     } else if (groundKind == 6) {
@@ -153,7 +162,8 @@ void main() {
       vec3 glass = vec3(0.028, 0.05, 0.08), bright = color * 1.35;
       if (style == 0 || style == 6) {
         if (style == 6 && fine > 0.75) color *= 0.75;
-        if (v < 3.8) {
+        if (v < 0.45) color *= 0.55;
+        if (uBuildingHeight > 9.0 && v < 3.8) {
           color = mix(color, vec3(0.2, 0.18, 0.155), 0.55);
           float x = mod(u, 3.4);
           if (x > 0.7 && x < 2.8 && v > 0.4 && v < 3.0) color = hash21(vec2(floor(u / 3.4), float(uStyle))) > 0.75 ? vec3(0.42, 0.3, 0.13) : glass * 1.3;
@@ -168,6 +178,7 @@ void main() {
               if (abs(x - 1.3) < 0.08 || abs(y - 1.9) < 0.08) color = bright * 0.8;
             } else if (x > 0.6 && x < 2.0 && ((y > 0.65 && y < 0.9) || (y > 2.5 && y < 2.72))) color = bright;
           }
+          if (uBuildingHeight > 9.0 && mod(v - 3.8, floorHeight) < 0.09) color = bright;
           if (v > uBuildingHeight - 0.55) color = bright;
           else if (v > uBuildingHeight - 0.8) color *= 0.55;
         }

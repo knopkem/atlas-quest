@@ -282,6 +282,7 @@ export class Building {
           emitWall(x + 1, z, x + 1, z + 1, h10, h11, 1, 0, this.columnHeight(x + 1, z));
         }
       }
+      this.addRoofDetails(builder);
       return builder.finish();
     }
 
@@ -380,6 +381,93 @@ export class Building {
       }
     }
     return builder.finish();
+  }
+
+  private addRoofDetails(builder: MeshBuilder): void {
+    const dark: VertexColor = { r: 0.035, g: 0.035, b: 0.04 };
+    const brick: VertexColor = { r: 0.18, g: 0.09, b: 0.05 };
+    const skylight: VertexColor = { r: 0.02, g: 0.04, b: 0.055 };
+    const vent: VertexColor = { r: 0.11, g: 0.105, b: 0.095 };
+    const hash = (x: number, z: number, salt: number): number => {
+      let value = (this.seed ^ Math.imul(x + 11, 374761393) ^ Math.imul(z + 17, 668265263) ^ salt) >>> 0;
+      value = Math.imul(value ^ (value >>> 13), 1274126177) >>> 0;
+      return value ^ (value >>> 16);
+    };
+    const isFlatStyle = this.style === 1 || this.style === 2 || this.style === 4 || this.style === 10;
+    const step = isFlatStyle ? 7 : 6;
+    for (let z = 1; z < this.nz - 1; z += step) {
+      for (let x = 1; x < this.nx - 1; x += step) {
+        const height = this.initialHeights[z * this.nx + x]!;
+        if (height < 4) continue;
+        const selector = hash(x, z, 73);
+        if (isFlatStyle) {
+          if (selector % 5 === 0) {
+            // Small framed roof skylight with a dark inset glass top.
+            builder.box(
+              this.toWorld(x - 0.2, z - 0.35, height + 0.02),
+              this.toWorld(x + 1.2, z + 0.75, height + 0.28),
+              vent,
+              100,
+            );
+            builder.box(
+              this.toWorld(x - 0.05, z - 0.2, height + 0.28),
+              this.toWorld(x + 1.05, z + 0.6, height + 0.36),
+              skylight,
+              100,
+            );
+          } else if (selector % 4 === 0) {
+            builder.box(
+              this.toWorld(x + 0.1, z, height),
+              this.toWorld(x + 0.7, z + 0.55, height + 0.55),
+              vent,
+              100,
+            );
+            builder.box(
+              this.toWorld(x + 0.05, z - 0.05, height + 0.55),
+              this.toWorld(x + 0.75, z + 0.6, height + 0.65),
+              dark,
+              100,
+            );
+          }
+        } else {
+          if (selector % 7 === 0 && height > 7) {
+            // Dormers sit on a pitched surface and are intentionally decorative, not collision voxels.
+            builder.box(
+              this.toWorld(x - 0.15, z - 0.25, height - 0.15),
+              this.toWorld(x + 1.25, z + 0.75, height + 0.9),
+              this.color,
+              18,
+            );
+            builder.box(
+              this.toWorld(x - 0.25, z - 0.35, height + 0.9),
+              this.toWorld(x + 1.35, z + 0.85, height + 1.12),
+              this.roofColor,
+              17,
+            );
+            builder.box(
+              this.toWorld(x + 0.2, z - 0.29, height + 0.05),
+              this.toWorld(x + 0.9, z - 0.25, height + 0.65),
+              dark,
+              20,
+            );
+          }
+          if (selector % 11 === 0) {
+            builder.box(
+              this.toWorld(x + 0.15, z + 0.1, height),
+              this.toWorld(x + 0.65, z + 0.55, height + 1.05),
+              brick,
+              18,
+            );
+            builder.box(
+              this.toWorld(x + 0.08, z + 0.03, height + 1.05),
+              this.toWorld(x + 0.72, z + 0.62, height + 1.18),
+              dark,
+              100,
+            );
+          }
+        }
+      }
+    }
   }
 
   reset(): void {

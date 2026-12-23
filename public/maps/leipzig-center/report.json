@@ -5,7 +5,7 @@
   "wayCount": 5806,
   "relationCount": 526,
   "buildingCount": 775,
-  "propCount": 2179,
+  "propCount": 2178,
   "stats": {
     "building_relations": 70,
     "building_ways": 1615,
@@ -14,7 +14,7 @@
     "clipped_building_columns": 0,
     "road_segments_rasterized": 5887,
     "surface_polygons": 260,
-    "source_trees": 843,
+    "source_trees": 842,
     "source_lamps": 54,
     "source_benches": 167,
     "inferred_trees": 0,

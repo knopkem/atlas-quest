@@ -203,6 +203,7 @@ pub fn rasterize(
             stats.surface_polygons += 1;
         }
     }
+    raster_crosswalks(data, projection, &mut terrain);
 
     let mut buildings = Vec::new();
     for relation in data.relations.values() {
@@ -243,7 +244,7 @@ pub fn rasterize(
     let mut props = Vec::new();
     collect_node_props(data, projection, &terrain, &mut props, &mut stats);
     if options.infer_props {
-        infer_props(data, projection, &terrain, &mut props, &mut stats);
+        infer_props(data, projection, &mut terrain, &mut props, &mut stats);
     }
 
     RasterOutput { terrain, buildings, props, stats }
@@ -287,6 +288,18 @@ fn raster_polyline(
     };
     let half_width = if is_rail { 2.0 } else { classify::road_width(&way.tags) * 0.5 };
     let points = data.way_points(way, projection);
+    let marking = !is_rail
+        && matches!(
+            way.tags.get("highway").map(String::as_str).unwrap_or(""),
+            "primary"
+                | "secondary"
+                | "tertiary"
+                | "residential"
+                | "unclassified"
+                | "service"
+                | "motorway"
+                | "trunk"
+        );
     for (a, b) in points.iter().zip(points.iter().skip(1)) {
         if a.distance(*b) < 0.05 {
             continue;
@@ -310,7 +323,97 @@ fn raster_polyline(
                 }
             }
         }
+        if marking {
+            raster_road_markings(terrain, *a, *b, classify::road_width(&way.tags));
+        }
         *counter += 1;
+    }
+}
+
+fn raster_road_markings(terrain: &mut TerrainGrid, a: Point, b: Point, width: f64) {
+    let length = a.distance(b);
+    if length < 3.0 || width < 6.0 {
+        return;
+    }
+    let dx = b.x - a.x;
+    let dz = b.z - a.z;
+    let ux = dx / length;
+    let uz = dz / length;
+    let mut start = 1.0;
+    while start < length {
+        let dash_length = 2.8_f64.min(length - start);
+        let mut distance = 0.0;
+        while distance < dash_length {
+            let along = start + distance;
+            let point = Point { x: a.x + ux * along, z: a.z + uz * along };
+            paint_cell(terrain, point, ground::MARKING);
+            distance += 0.28;
+        }
+        start += 7.0;
+    }
+}
+
+fn paint_cell(terrain: &mut TerrainGrid, point: Point, kind: u8) {
+    let (u, v) = terrain.grid_coordinates(point);
+    if u < 0.0 || v < 0.0 || u >= terrain.width as f64 || v >= terrain.height as f64 {
+        return;
+    }
+    let x = u.floor() as usize;
+    let z = v.floor() as usize;
+    let index = z * terrain.width + x;
+    if terrain.kinds[index] == ground::ASPHALT {
+        terrain.kinds[index] = kind;
+    }
+}
+
+fn raster_crosswalks(data: &SourceData, projection: Projection, terrain: &mut TerrainGrid) {
+    for node in data.nodes.values() {
+        if !node.tags.get("highway").is_some_and(|value| value == "crossing") {
+            continue;
+        }
+        let point = projection.to_local(node.lon, node.lat);
+        let mut nearest: Option<(Point, Point, f64)> = None;
+        for way in data.ways.values() {
+            if !way.tags.contains_key("highway") {
+                continue;
+            }
+            let points = data.way_points(way, projection);
+            for (a, b) in points.iter().zip(points.iter().skip(1)) {
+                let result = point_segment_distance(point, *a, *b);
+                if nearest.is_none_or(|current| result.distance < current.2) {
+                    nearest = Some((*a, *b, result.distance));
+                }
+            }
+        }
+        let Some((a, b, distance)) = nearest else { continue };
+        if distance > 12.0 {
+            continue;
+        }
+        let dx = b.x - a.x;
+        let dz = b.z - a.z;
+        let length = dx.hypot(dz);
+        if length < 0.01 {
+            continue;
+        }
+        let ux = dx / length;
+        let uz = dz / length;
+        let px = -uz;
+        let pz = ux;
+        for stripe in -4..=4 {
+            let center = Point {
+                x: point.x + ux * (stripe as f64 * 0.7),
+                z: point.z + uz * (stripe as f64 * 0.7),
+            };
+            for along in -2..=2 {
+                for across in -3..=3 {
+                    let u = along as f64 * 0.15;
+                    let v = across as f64 * 0.35;
+                    let position =
+                        Point { x: center.x + ux * u + px * v, z: center.z + uz * u + pz * v };
+                    paint_cell(terrain, position, ground::MARKING);
+                }
+            }
+        }
     }
 }
 
@@ -509,7 +612,7 @@ fn collect_node_props(
 fn infer_props(
     data: &SourceData,
     projection: Projection,
-    terrain: &TerrainGrid,
+    terrain: &mut TerrainGrid,
     props: &mut Vec<CompiledProp>,
     stats: &mut BuildStats,
 ) {
@@ -518,6 +621,7 @@ fn infer_props(
     for way in data.ways.values() {
         if way.tags.get("amenity").is_some_and(|value| value == "parking") {
             for polygon in data.way_polygons(way, projection) {
+                raster_parking_stall_lines(terrain, &polygon);
                 let Some(obb) = crate::geo::oriented_box(&polygon.outer) else { continue };
                 if obb.nx > 512 || obb.nz > 512 {
                     continue;
@@ -611,6 +715,45 @@ fn infer_props(
     if props.len() > 60_000 {
         stats.dropped_props = props.len() - 60_000;
         props.truncate(60_000);
+    }
+}
+
+fn raster_parking_stall_lines(terrain: &mut TerrainGrid, polygon: &Polygon) {
+    if polygon.outer.is_empty() {
+        return;
+    }
+    let Some(obb) = crate::geo::oriented_box(&polygon.outer) else { return };
+    if obb.nx > 512 || obb.nz > 512 {
+        return;
+    }
+    let mut v = 2.7;
+    while v < obb.nz as f64 {
+        let mut u = 0.0;
+        while u < obb.nx as f64 {
+            let start = obb.world_of(u, v);
+            let end = obb.world_of((u + 2.7).min(obb.nx as f64), v);
+            let steps = (start.distance(end) / 0.4).ceil().max(1.0) as usize;
+            for step in 0..=steps {
+                let t = step as f64 / steps as f64;
+                let point = Point {
+                    x: start.x + (end.x - start.x) * t,
+                    z: start.z + (end.z - start.z) * t,
+                };
+                let (gx, gz) = terrain.grid_coordinates(point);
+                if gx >= 0.0
+                    && gz >= 0.0
+                    && (gx as usize) < terrain.width
+                    && (gz as usize) < terrain.height
+                {
+                    let index = (gz as usize) * terrain.width + gx as usize;
+                    if terrain.kinds[index] == ground::PARKING {
+                        terrain.kinds[index] = ground::MARKING;
+                    }
+                }
+            }
+            u += 2.9;
+        }
+        v += 5.4;
     }
 }
 

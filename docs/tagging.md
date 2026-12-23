@@ -48,7 +48,7 @@ Names never trigger special classes.
 
 Ground starts as grass. Polygon layers are ordered by priority and source ID so water is applied after ordinary land cover. Roads are rasterized as polyline corridors using `width` when present and class defaults otherwise.
 
-Supported `highway` surfaces distinguish asphalt roads, paved footways/cycleways, plazas, and pedestrian areas. Water comes from `natural=water`, waterway area tags, bays, ponds, lakes, and swimming pools. Forests, scrub, farmland/dirt, parking, grass/meadow, parks/gardens, railways, and plazas have dedicated ground kinds.
+Supported `highway` surfaces distinguish asphalt roads, paved footways/cycleways, plazas, and pedestrian areas. Major roads receive deterministic dashed centre markings, and parking polygons receive stall stripes. These are encoded as ground kind 5 rather than extra geometry. Water comes from `natural=water`, waterway area tags, bays, ponds, lakes, and swimming pools. Forests, scrub, farmland/dirt, parking, grass/meadow, parks/gardens, railways, and plazas have dedicated ground kinds.
 
 ## Props and spawns
 

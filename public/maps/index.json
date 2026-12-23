@@ -6,14 +6,14 @@
       "id": "leipzig-center",
       "name": "Leipzig Centre",
       "path": "/maps/leipzig-center/manifest.json",
-      "terrainCellCount": 1053690
+      "terrainCellCount": 4214760
     },
     {
       "buildingCount": 1331,
       "id": "prague-old-town",
       "name": "Prague Old Town",
       "path": "/maps/prague-old-town/manifest.json",
-      "terrainCellCount": 1004994
+      "terrainCellCount": 4019976
     }
   ]
 }

@@ -14,6 +14,8 @@ All binary files are little-endian. Offsets below are byte offsets. Floats are I
 | 12           | i16 × cells   | elevation in quarter metres |
 | 12 + 2×cells | u8 × cells    | ground kind                 |
 
+Ground kinds currently use 0–15. Kind 5 is road and parking-lot paint; kind 15 is rubble. Road dashes and parking stall lines are generated during rasterization, not painted as separate meshes.
+
 Cells are row-major, with world z increasing by row. The manifest provides chunk coordinates `x,z`; local cell `(cx,cz)` is global cell `(x×chunkCells+cx, z×chunkCells+cz)`.
 
 ## Building chunks (`BLD1`)

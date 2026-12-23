@@ -6,6 +6,7 @@ pub mod ground {
     pub const PAVEMENT: u8 = 2;
     pub const PLAZA: u8 = 3;
     pub const COURTYARD: u8 = 4;
+    pub const MARKING: u8 = 5;
     pub const WATER: u8 = 6;
     pub const PARKING: u8 = 7;
     pub const FOREST: u8 = 8;
@@ -169,11 +170,23 @@ fn default_wall_color(style: u8, seed: u32) -> [u8; 3] {
         [190, 174, 145],
         [184, 156, 124],
         [210, 199, 174],
+        [164, 160, 148],
+        [174, 102, 76],
+        [188, 188, 168],
         [176, 168, 153],
         [196, 156, 124],
+        [152, 156, 158],
+        [196, 182, 160],
+        [142, 86, 64],
     ];
-    const MODERN: &[[u8; 3]] =
-        &[[178, 176, 166], [152, 155, 155], [194, 190, 178], [164, 157, 145]];
+    const MODERN: &[[u8; 3]] = &[
+        [178, 176, 166],
+        [152, 155, 155],
+        [194, 190, 178],
+        [164, 157, 145],
+        [118, 132, 146],
+        [174, 164, 146],
+    ];
     match style {
         style::HOUSE => [214, 203, 175],
         style::HALL => [152, 154, 150],
