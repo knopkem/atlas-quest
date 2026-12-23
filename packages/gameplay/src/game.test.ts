@@ -30,8 +30,8 @@ const manifest: MapManifest = {
   attributionFile: 'attribution.json',
 };
 
-function makeWorld(): GameWorld {
-  const pack = { manifest, terrain: [], buildings: [], props: [] } as unknown as LoadedMapPack;
+function makeWorld(props: LoadedMapPack['props'] = []): GameWorld {
+  const pack = { manifest, terrain: [], buildings: [], props } as unknown as LoadedMapPack;
   return new GameWorld(pack);
 }
 
@@ -66,6 +66,22 @@ describe('gameplay', () => {
     game.step(0.02);
     expect(game.round).toBe(2);
     expect(game.phase).toBe('playing');
+  });
+
+  it('crushes a car under the driving tank and emits debris', () => {
+    const world = makeWorld([
+      { x: 0, z: 0, baseHeight: 0, yaw: 0, kind: 2, variant: 0, colorIndex: 0, flags: 0, scale: 1 },
+    ]);
+    const game = new SoloGame(world, 'medium');
+    game.player.x = 0;
+    game.player.z = 4;
+    game.player.heading = 0;
+    game.player.speed = 0;
+    game.player.updateMatrices();
+    game.input.throttle = 1;
+    for (let step = 0; step < 90 && !world.isPropOccupied(0); step++) game.step(1 / 60);
+    expect(world.isPropOccupied(0)).toBe(true);
+    expect(game.effects.debrisInstances().length).toBeGreaterThan(0);
   });
 
   it('allows an unopposed AI with a clear firing lane to engage', () => {

@@ -110,9 +110,9 @@ void main() {
       outlineMark = groundKind == 15 ? 0.0 : 1.0;
     } else if (groundKind == 1 || groundKind == 7) {
       color = mix(grau[1], grau[2], clamp(coarse * 0.9 + (medium - 0.5) * 0.7, 0.0, 1.0));
-      if (medium > 0.68) color = grau[1] * 0.8;
+      color *= 1.0 - smoothstep(0.63, 0.78, medium) * 0.16;
       if (fine > 0.95) color *= 1.35;
-      if (groundKind == 7 && fine > 0.1) color = vec3(0.56, 0.545, 0.48);
+      if (groundKind == 7) color *= 1.06;
       if (uWet > 0.3) {
         float puddle = noise2(vWorld.xz * 0.18) * 0.75 + medium * 0.25;
         if (puddle > 0.75 - 0.13 * uWet) {
@@ -134,7 +134,7 @@ void main() {
       if (min(local.x, local.y) < 0.055) color *= 0.42;
       if (min(local.x, local.y) > 0.92) color *= 1.06;
     } else if (groundKind == 5) {
-      color = vec3(0.60, 0.59, 0.54) * (0.92 + 0.12 * fine);
+      color = vec3(0.42, 0.41, 0.37) * (0.94 + 0.10 * fine);
     } else if (groundKind == 11) {
       float sleepers = step(0.72, fract(vWorld.x * 1.25)) + step(0.72, fract(vWorld.z * 1.25));
       color = mix(vec3(0.09, 0.08, 0.075), vec3(0.16, 0.13, 0.095), clamp(sleepers, 0.0, 1.0));

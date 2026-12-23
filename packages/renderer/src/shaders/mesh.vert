@@ -22,9 +22,10 @@ mat3 rotateY(float angle) {
   float c = cos(angle), s = sin(angle);
   return mat3(c, 0, -s, 0, 1, 0, s, 0, c);
 }
-mat3 rotateZ(float angle) {
+vec3 rotateFall(vec3 value, float angle, float direction) {
   float c = cos(angle), s = sin(angle);
-  return mat3(c, s, 0, -s, c, 0, 0, 0, 1);
+  vec3 axis = vec3(sin(direction), 0.0, cos(direction));
+  return value * c + cross(axis, value) * s + axis * dot(axis, value) * (1.0 - c);
 }
 
 void main() {
@@ -34,9 +35,8 @@ void main() {
   if (uInstanced == 1) {
     position *= iScaleTilt.xyz;
     normal /= max(iScaleTilt.xyz, vec3(0.001));
-    mat3 tilt = rotateZ(iScaleTilt.w);
-    position = tilt * position;
-    normal = tilt * normal;
+    position = rotateFall(position, iScaleTilt.w, iTint.w);
+    normal = rotateFall(normal, iScaleTilt.w, iTint.w);
     mat3 turn = rotateY(iPositionYaw.w);
     position = turn * position + iPositionYaw.xyz;
     normal = turn * normal;

@@ -1,4 +1,5 @@
 import { clamp, SeededRandom, wrapAngle, type Vec3 } from '@atlas/core';
+import { PropKind } from '@atlas/map-format';
 import type { GameWorld } from '@atlas/world';
 import { EffectsSystem, type ParticleInstance } from './effects';
 import { Tank, TANK } from './tank';
@@ -208,6 +209,7 @@ export class SoloGame {
     this.time += dt;
     this.shake = Math.max(0, this.shake - dt * 1.6);
     this.effects.update(dt);
+    this.world.updateProps(dt);
 
     if (this.phase === 'ended') {
       this.endTimer -= dt;
@@ -221,21 +223,28 @@ export class SoloGame {
     this.player.tickTimers(dt);
     this.enemy.tickTimers(dt);
     this.player.drive(this.input.turn, this.input.throttle, dt);
-    for (const tank of [this.player, this.enemy]) {
-      if (Math.abs(tank.speed) > 1) {
-        const [fx, fz] = tank.forward;
-        this.world.flattenProps(
-          tank.x + fx * 2.5 * Math.sign(tank.speed),
-          tank.z + fz * 2.5 * Math.sign(tank.speed),
-          2.4,
-          this.flattenScratch,
-        );
-      }
-    }
     if (this.input.aimWorld) this.player.aimAt(this.input.aimWorld, dt);
     if (this.input.fire) this.fireTank(this.player);
 
     this.updateAi(dt);
+    for (const tank of [this.player, this.enemy]) {
+      if (Math.abs(tank.speed) <= 1) continue;
+      const [fx, fz] = tank.forward;
+      const sign = Math.sign(tank.speed);
+      const directionX = fx * sign;
+      const directionZ = fz * sign;
+      const rightX = Math.cos(tank.heading);
+      const rightZ = -Math.sin(tank.heading);
+      for (const side of [-1.35, 0, 1.35]) {
+        this.damageProps(
+          tank.x + directionX * 2.5 + rightX * side,
+          tank.z + directionZ * 2.5 + rightZ * side,
+          1.8,
+          directionX,
+          directionZ,
+        );
+      }
+    }
     this.updateProjectiles(dt);
 
     this.smokeScreens = this.smokeScreens.filter((screen) => screen.expiresAt > this.time);
@@ -425,6 +434,30 @@ export class SoloGame {
     this.effects.smokeWall([x, this.world.terrain.height(x, z) + 1.5, z]);
   }
 
+  private damageProps(
+    x: number,
+    z: number,
+    radius: number,
+    directionX = 0,
+    directionZ = 0,
+    radial = false,
+  ): void {
+    this.world.flattenProps(x, z, radius, this.flattenScratch, directionX, directionZ, radial);
+    for (const index of this.flattenScratch) {
+      const prop = this.world.props[index]!;
+      if (prop.kind !== PropKind.Car && prop.kind !== PropKind.Bench) continue;
+      const y = this.world.terrain.height(prop.x, prop.z);
+      this.effects.rubble(
+        [prop.x, y + 0.8, prop.z],
+        5,
+        prop.kind === PropKind.Car ? [0.12, 0.12, 0.13] : [0.3, 0.18, 0.08],
+        3,
+        0.25,
+      );
+      if (radial && prop.kind === PropKind.Car) this.effects.addFire([prop.x, y + 0.6, prop.z], 14, 0.7);
+    }
+  }
+
   private updateProjectiles(dt: number): void {
     for (const projectile of this.projectiles) {
       const steps = Math.max(1, Math.ceil((TANK.muzzleVelocity * dt) / 0.4));
@@ -476,7 +509,7 @@ export class SoloGame {
               this.effects.rubble(p, 12, [0.2, 0.5, 0.5], 4, 0.25);
               this.events.push({ type: 'glass', position: [...p] });
             }
-            this.world.flattenProps(p[0], p[2], 3.2, this.flattenScratch);
+            this.damageProps(p[0], p[2], 3.2, 0, 0, true);
             if (result.removedVoxels > 10) {
               this.effects.rubble(p, 26, [building.color.r, building.color.g, building.color.b], 5, 0.45);
             }
@@ -492,7 +525,7 @@ export class SoloGame {
             }
           } else {
             this.world.explode(p, direction, Math.floor(this.aiRandom.next() * 0xffffffff));
-            this.world.flattenProps(p[0], p[2], 3.2, this.flattenScratch);
+            this.damageProps(p[0], p[2], 3.2, 0, 0, true);
             this.effects.explosion(p, 0.9, true);
             this.events.push({ type: 'impact', position: [...p] });
             for (const tank of [this.player, this.enemy]) {

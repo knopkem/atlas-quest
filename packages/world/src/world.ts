@@ -1,5 +1,5 @@
 import { SpatialHash, SeededRandom, type Vec3 } from '@atlas/core';
-import type { LoadedMapPack, PropRecord } from '@atlas/map-format';
+import { PropKind, type LoadedMapPack, type PropRecord } from '@atlas/map-format';
 import { Building, EFFECT, Material } from './building';
 import { NavigationGrid } from './navigation';
 import { GroundKind, Terrain } from './terrain';
@@ -30,6 +30,11 @@ export class GameWorld {
   readonly manifest: LoadedMapPack['manifest'];
   readonly dirtyBuildings = new Set<number>();
   private readonly propOccupied: Uint8Array;
+  private readonly propTilt: Float32Array;
+  private readonly propTargetTilt: Float32Array;
+  private readonly propFallDirectionX: Float32Array;
+  private readonly propFallDirectionZ: Float32Array;
+  private readonly fallingProps = new Set<number>();
 
   constructor(pack: LoadedMapPack) {
     this.manifest = pack.manifest;
@@ -57,6 +62,10 @@ export class GameWorld {
         ),
     );
     this.propOccupied = new Uint8Array(this.props.length);
+    this.propTilt = new Float32Array(this.props.length);
+    this.propTargetTilt = new Float32Array(this.props.length);
+    this.propFallDirectionX = new Float32Array(this.props.length);
+    this.propFallDirectionZ = new Float32Array(this.props.length);
   }
 
   candidates(x: number, z: number, radius = 0): Building[] {
@@ -379,21 +388,67 @@ export class GameWorld {
     return { kind: 'ground', position, damage: null };
   }
 
-  /** Returns props that are destructible in a radius, plus marks them visually flattened. */
-  flattenProps(x: number, z: number, radius: number, result: number[]): void {
+  /** Damage previously untouched props in a radius and return their stable indices. */
+  flattenProps(
+    x: number,
+    z: number,
+    radius: number,
+    result: number[],
+    directionX = 0,
+    directionZ = 0,
+    radial = false,
+  ): void {
     result.length = 0;
     for (let index = 0; index < this.props.length; index++) {
-      if (this.propOccupied[index]) continue;
       const prop = this.props[index]!;
-      if (Math.hypot(prop.x - x, prop.z - z) <= radius) {
+      const crushable = prop.kind === PropKind.Car || prop.kind === PropKind.Bench;
+      if ((crushable && this.propOccupied[index]) || (!crushable && this.propTargetTilt[index]! > 0))
+        continue;
+      const dx = prop.x - x;
+      const dz = prop.z - z;
+      if (Math.hypot(dx, dz) > radius) continue;
+      if (crushable) {
         this.propOccupied[index] = 1;
-        result.push(index);
+      } else {
+        let fallX = radial || Math.hypot(directionX, directionZ) < 0.001 ? dx : directionX;
+        let fallZ = radial || Math.hypot(directionX, directionZ) < 0.001 ? dz : directionZ;
+        const length = Math.hypot(fallX, fallZ) || 1;
+        fallX /= length;
+        fallZ /= length;
+        this.propTargetTilt[index] = 1.5;
+        this.propFallDirectionX[index] = fallX;
+        this.propFallDirectionZ[index] = fallZ;
+        this.fallingProps.add(index);
       }
+      result.push(index);
+    }
+  }
+
+  updateProps(dt: number): void {
+    for (const index of this.fallingProps) {
+      const tilt = Math.min(
+        this.propTargetTilt[index]!,
+        this.propTilt[index]! + dt * (0.35 + this.propTilt[index]! * 2.6),
+      );
+      this.propTilt[index] = tilt;
+      if (tilt >= this.propTargetTilt[index]!) this.fallingProps.delete(index);
     }
   }
 
   isPropOccupied(index: number): boolean {
     return this.propOccupied[index] === 1;
+  }
+
+  propTiltAt(index: number): number {
+    return this.propTilt[index]!;
+  }
+
+  propFallDirectionXAt(index: number): number {
+    return this.propFallDirectionX[index]!;
+  }
+
+  propFallDirectionZAt(index: number): number {
+    return this.propFallDirectionZ[index]!;
   }
 
   reset(): void {
@@ -405,5 +460,10 @@ export class GameWorld {
       if (dirty) this.dirtyBuildings.add(building.id);
     }
     this.propOccupied.fill(0);
+    this.propTilt.fill(0);
+    this.propTargetTilt.fill(0);
+    this.propFallDirectionX.fill(0);
+    this.propFallDirectionZ.fill(0);
+    this.fallingProps.clear();
   }
 }

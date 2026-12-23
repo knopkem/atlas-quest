@@ -594,6 +594,14 @@ export class AtlasRenderer {
       if (!this.isVisible(prop.x, prop.z, 8, 10)) continue;
       const model = this.propModel(prop);
       const occupied = this.world.isPropOccupied(index);
+      const tilt = this.world.propTiltAt(index);
+      const fallX = this.world.propFallDirectionXAt(index);
+      const fallZ = this.world.propFallDirectionZAt(index);
+      const cos = Math.cos(prop.yaw);
+      const sin = Math.sin(prop.yaw);
+      const localFallX = cos * fallX - sin * fallZ;
+      const localFallZ = sin * fallX + cos * fallZ;
+      const fallDirection = tilt > 0 ? Math.atan2(localFallZ, -localFallX) : 0;
       const y = this.world.terrain.height(prop.x, prop.z);
       if (prop.kind === PropKind.Tree) {
         const size = prop.scale;
@@ -605,14 +613,15 @@ export class AtlasRenderer {
           size * 0.58,
           size,
           size * 0.58,
-          occupied ? 1.45 : 0,
+          tilt,
           1,
           1,
           1,
-          1,
+          fallDirection,
         ]);
       } else if (prop.kind === PropKind.Car) {
         const color = CAR_COLORS[prop.colorIndex % CAR_COLORS.length]!;
+        const brightness = occupied ? 0.55 : 1;
         push(model, [
           prop.x,
           y,
@@ -622,15 +631,15 @@ export class AtlasRenderer {
           occupied ? prop.scale * 0.42 : prop.scale,
           prop.scale,
           0,
-          color[0],
-          color[1],
-          color[2],
-          1,
+          color[0] * brightness,
+          color[1] * brightness,
+          color[2] * brightness,
+          0,
         ]);
       } else if (prop.kind === PropKind.Lamp) {
-        push(model, [prop.x, y, prop.z, prop.yaw, 1, occupied ? 0.95 : 1, 1, occupied ? 1.5 : 0, 1, 1, 1, 1]);
+        push(model, [prop.x, y, prop.z, prop.yaw, 1, 1, 1, tilt, 1, 1, 1, fallDirection]);
       } else {
-        push(model, [prop.x, y, prop.z, prop.yaw, 1, occupied ? 0.42 : 1, 1, 0, 1, 1, 1, 1]);
+        push(model, [prop.x, y, prop.z, prop.yaw, 1, occupied ? 0.42 : 1, 1, 0, 1, 1, 1, 0]);
       }
     }
     for (const instance of extra) {
@@ -646,7 +655,7 @@ export class AtlasRenderer {
         instance.color[0],
         instance.color[1],
         instance.color[2],
-        1,
+        0,
       ]);
     }
     return groups;

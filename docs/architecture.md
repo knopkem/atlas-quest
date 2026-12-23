@@ -49,7 +49,7 @@ All GPU objects belong to `AtlasRenderer` or are replaced atomically in mesh map
 - Terrain chunks are merged horizontally and rebuilt only when dirty and visible.
 - Damaged buildings are queued by ID and rebuilt with a per-frame millisecond budget.
 - Intact buildings get lazy mesh creation limited to a few buildings per frame.
-- Props and physical debris are grouped into one instanced draw per model type. Smoke, fire, flashes, and dust use a separate instanced camera-facing quad pass with quantized pixel cells and Bayer-dithered fade, avoiding solid cube-shaped smoke.
+- Props and physical debris are grouped into one instanced draw per model type. Tank tracks crush cars and benches with debris feedback; trees and lamps store an impact direction and advance through an accelerating fall animation in the fixed simulation step. Smoke, fire, flashes, and dust use a separate instanced camera-facing quad pass with quantized pixel cells and Bayer-dithered fade, avoiding solid cube-shaped smoke.
 - Collision uses a 16 m spatial hash and oriented local voxel lookups rather than iterating every city building.
 - Navigation uses a 4 m grid and binary-heap A*, with local dirty-cell updates after impacts.
 

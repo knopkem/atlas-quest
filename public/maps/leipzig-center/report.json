@@ -5,7 +5,7 @@
   "wayCount": 5806,
   "relationCount": 526,
   "buildingCount": 775,
-  "propCount": 2178,
+  "propCount": 1780,
   "stats": {
     "building_relations": 70,
     "building_ways": 1615,
@@ -18,7 +18,7 @@
     "source_lamps": 54,
     "source_benches": 167,
     "inferred_trees": 0,
-    "inferred_cars": 860,
+    "inferred_cars": 462,
     "inferred_lamps": 255,
     "dropped_props": 0,
     "warnings": []

@@ -48,14 +48,14 @@ Names never trigger special classes.
 
 Ground starts as grass. Polygon layers are ordered by priority and source ID so water is applied after ordinary land cover. Roads are rasterized as polyline corridors using `width` when present and class defaults otherwise.
 
-Supported `highway` surfaces distinguish asphalt roads, paved footways/cycleways, plazas, and pedestrian areas. Major roads receive deterministic dashed centre markings, and parking polygons receive stall stripes. These are encoded as ground kind 5 rather than extra geometry. Water comes from `natural=water`, waterway area tags, bays, ponds, lakes, and swimming pools. Forests, scrub, farmland/dirt, parking, grass/meadow, parks/gardens, railways, and plazas have dedicated ground kinds.
+Supported `highway` surfaces distinguish asphalt roads, paved footways/cycleways, plazas, and pedestrian areas. Major roads receive deterministic dashed centre markings with continuous spacing across OSM way segments. `highway=crossing` nodes generate full-width zebra stripes aligned to their vehicular road, never to a nearby footpath. Parking polygons receive stall stripes. Paint is encoded as ground kind 5 rather than extra geometry. Water comes from `natural=water`, waterway area tags, bays, ponds, lakes, and swimming pools. Forests, scrub, farmland/dirt, parking, grass/meadow, parks/gardens, railways, and plazas have dedicated ground kinds.
 
 ## Props and spawns
 
 - Trees: nodes with `natural=tree`; height uses `height` or a deterministic 8–16 m estimate.
 - Lamps: nodes with `highway=street_lamp`, plus optional inference along major roads every ~36 m at road edge + 1 m.
 - Benches: nodes with `amenity=bench`.
-- Cars: inferred only on `amenity=parking` polygons in deterministic 2.9 m × 5.4 m layouts, never inside building occupancy. Inferred props can be disabled with `--no-inferred-props`.
+- Cars: inferred only on `amenity=parking` polygons in deterministic 3.1 m × 6.2 m layouts. Cars are centred in stalls, approximately 58% of stalls are occupied, and candidates too close to existing props or inside building occupancy are rejected. Inferred props can be disabled with `--no-inferred-props`.
 
 Props falling inside raster building occupancy are skipped. Spawn candidates come from unblocked road cells near the map interior and are expanded to multiple candidates for round selection. The runtime also checks hull clearance and chooses an initial heading with open space ahead.
 

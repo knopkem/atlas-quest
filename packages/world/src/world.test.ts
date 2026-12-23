@@ -108,4 +108,32 @@ describe('voxel building damage', () => {
     world.terrain.crater(0, 0, 2, 1, new SeededRandom(4));
     expect(world.terrain.height(0, 0)).toBeLessThan(0);
   });
+
+  it('animates directional tree falls and crushes cars only once', () => {
+    const props = [
+      { x: -1, z: 0, baseHeight: 0, yaw: 0, kind: 1, variant: 0, colorIndex: 0, flags: 0, scale: 10 },
+      { x: 1, z: 0, baseHeight: 0, yaw: 0, kind: 2, variant: 0, colorIndex: 0, flags: 0, scale: 1 },
+    ];
+    const pack = { manifest, terrain: [], buildings: [], props } as unknown as LoadedMapPack;
+    const world = new GameWorld(pack);
+    const hits: number[] = [];
+    world.flattenProps(0, 0, 3, hits, 1, 0);
+    expect(hits).toEqual([0, 1]);
+    expect(world.propTiltAt(0)).toBe(0);
+    expect(world.propFallDirectionXAt(0)).toBe(1);
+    expect(world.propFallDirectionZAt(0)).toBe(0);
+    expect(world.isPropOccupied(1)).toBe(true);
+
+    world.updateProps(0.5);
+    expect(world.propTiltAt(0)).toBeGreaterThan(0);
+    expect(world.propTiltAt(0)).toBeLessThan(1.5);
+    world.updateProps(10);
+    expect(world.propTiltAt(0)).toBe(1.5);
+    world.flattenProps(0, 0, 3, hits, 1, 0);
+    expect(hits).toEqual([]);
+
+    world.reset();
+    expect(world.propTiltAt(0)).toBe(0);
+    expect(world.isPropOccupied(1)).toBe(false);
+  });
 });
