@@ -567,7 +567,7 @@ export class SoloGame {
         : tank.team === 0
           ? [0.52, 0.34, 0.08]
           : [0.12, 0.18, 0.24];
-      const highlight = charred ? 0 : tank.team === 0 ? 0.2 : 0.14;
+      const highlight = charred ? 0 : 0.07;
       result.push(
         { model: `hull${tank.team}`, matrix: tank.hullMatrix, tint, charred, highlight },
         { model: `turret${tank.team}`, matrix: tank.turretMatrix, tint, charred, highlight },

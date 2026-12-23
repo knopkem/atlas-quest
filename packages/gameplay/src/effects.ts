@@ -55,39 +55,29 @@ interface FireSource {
   timer: number;
 }
 
-type PaletteName = 'flash' | 'fire' | 'smoke' | 'dust' | 'glass' | 'smokeScreen';
+type PaletteName = 'flash' | 'fire' | 'smoke' | 'muzzleSmoke' | 'dust' | 'glass' | 'smokeScreen';
+
+function linearChannel(channel: number): number {
+  const value = channel / 255;
+  return value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4;
+}
+
+function hexColor(hex: string): Vec3 {
+  return [0, 2, 4].map((offset) => linearChannel(parseInt(hex.slice(offset, offset + 2), 16))) as Vec3;
+}
+
+function palette(hexes: [string, string, string]): [Vec3, Vec3, Vec3] {
+  return [hexColor(hexes[0]), hexColor(hexes[1]), hexColor(hexes[2])];
+}
 
 const PALETTES: Record<PaletteName, [Vec3, Vec3, Vec3]> = {
-  flash: [
-    [1, 0.85, 0.25],
-    [1, 0.5, 0.1],
-    [0.5, 0.1, 0.03],
-  ],
-  fire: [
-    [1, 0.55, 0.12],
-    [0.7, 0.15, 0.03],
-    [0.12, 0.1, 0.1],
-  ],
-  smoke: [
-    [0.25, 0.25, 0.27],
-    [0.13, 0.13, 0.14],
-    [0.06, 0.06, 0.07],
-  ],
-  dust: [
-    [0.38, 0.34, 0.27],
-    [0.25, 0.22, 0.18],
-    [0.15, 0.14, 0.12],
-  ],
-  glass: [
-    [0.35, 0.65, 0.65],
-    [0.2, 0.4, 0.45],
-    [0.1, 0.2, 0.24],
-  ],
-  smokeScreen: [
-    [0.58, 0.57, 0.53],
-    [0.38, 0.38, 0.37],
-    [0.22, 0.22, 0.22],
-  ],
+  flash: palette(['fff3b0', 'ffd35a', 'f7a83b']),
+  fire: palette(['fff3b0', 'f7a83b', '9c2c22']),
+  smoke: palette(['43414a', '5d5b62', '7c7a7c']),
+  muzzleSmoke: palette(['bcb9b0', '9c9a96', '7c7a7c']),
+  dust: palette(['bcb9b0', '9c9a96', '8d7f6a']),
+  glass: palette(['f7f4ea', '9ad4cb', '5fa8b0']),
+  smokeScreen: palette(['bcb9b0', '9c9a96', '7c7a7c']),
 };
 
 export class EffectsSystem {
@@ -112,7 +102,7 @@ export class EffectsSystem {
     drag: number,
   ): void {
     const kind =
-      palette === 'smokeScreen' || palette === 'smoke'
+      palette === 'smokeScreen' || palette === 'smoke' || palette === 'muzzleSmoke'
         ? 1
         : palette === 'fire'
           ? 2
@@ -154,20 +144,20 @@ export class EffectsSystem {
   }
 
   explosion(position: Vec3, scale = 1, earth = false): void {
-    this.emit('flash', position, 10, [0, 1, 0], 0.8, 3, 12, 0.2, 1.2 * scale, 0.45, 0, 4);
-    this.emit('fire', position, Math.round(14 * scale), [0, 1, 0], 0.9, 2, 8, 0.7, 0.85 * scale, 0.3, 2, 2);
+    this.emit('flash', position, 7, [0, 1, 0], 0.8, 4, 16, 0.14, 1.2 * scale, 2.4 * scale, 0, 4);
+    this.emit('fire', position, Math.round(9 * scale), [0, 1, 0], 0.8, 3, 9, 0.65, 0.8 * scale, 0.35, 1, 2);
     this.emit(
       'smoke',
       position,
-      Math.round(12 * scale),
+      Math.round(9 * scale),
       [0, 1, 0],
       0.6,
       1,
-      4,
-      2.8,
+      5,
+      2.3,
       0.8 * scale,
-      2.4 * scale,
-      1.2,
+      2.0 * scale,
+      1.4,
       1.2,
     );
     if (earth) this.emit('dust', position, 20, [0, 1.5, 0], 0.5, 4, 10, 1.2, 0.4, 0.8, 10, 0.4);
@@ -204,7 +194,7 @@ export class EffectsSystem {
 
   muzzle(position: Vec3, direction: Vec3): void {
     this.emit('flash', position, 7, direction, 0.3, 4, 14, 0.14, 1.0, 0.3, 0, 4);
-    this.emit('smoke', position, 8, direction, 0.45, 1, 4, 1.4, 0.4, 1.6, 0.8, 2);
+    this.emit('muzzleSmoke', position, 11, direction, 0.45, 1, 8, 1.3, 0.6, 1.6, 0.35, 2);
   }
 
   update(dt: number): void {

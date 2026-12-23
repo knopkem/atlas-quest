@@ -217,43 +217,69 @@ export class Building {
   mesh(): { vertices: Float32Array; indices: Uint32Array } {
     const builder = new MeshBuilder();
     if (!this.voxels) {
+      const cornerTop = (x: number, z: number, fallback: number): number => {
+        let sum = 0;
+        let count = 0;
+        for (let dz = -1; dz <= 0; dz++) {
+          for (let dx = -1; dx <= 0; dx++) {
+            const height = this.columnHeight(x + dx, z + dz);
+            if (height > 0) {
+              sum += height;
+              count++;
+            }
+          }
+        }
+        return count > 0 ? sum / count : fallback;
+      };
       for (let z = 0; z < this.nz; z++) {
         for (let x = 0; x < this.nx; x++) {
           const height = this.initialHeights[z * this.nx + x]!;
           if (height === 0) continue;
+          const h00 = cornerTop(x, z, height);
+          const h10 = cornerTop(x + 1, z, height);
+          const h11 = cornerTop(x + 1, z + 1, height);
+          const h01 = cornerTop(x, z + 1, height);
           const emitWall = (
             u0: number,
             v0: number,
             u1: number,
             v1: number,
+            top0: number,
+            top1: number,
             nx: number,
             nz: number,
             neighbourHeight: number,
           ): void => {
-            if (height <= neighbourHeight) return;
+            if (top0 <= neighbourHeight && top1 <= neighbourHeight) return;
             builder.quad(
               this.toWorld(u0, v0, neighbourHeight),
               this.toWorld(u1, v1, neighbourHeight),
-              this.toWorld(u1, v1, height),
-              this.toWorld(u0, v0, height),
+              this.toWorld(u1, v1, top1),
+              this.toWorld(u0, v0, top0),
               this.localDirection(nx, nz),
               this.color,
               16,
             );
           };
-          builder.quad(
-            this.toWorld(x, z + 1, height),
-            this.toWorld(x + 1, z + 1, height),
-            this.toWorld(x + 1, z, height),
-            this.toWorld(x, z, height),
-            [0, 1, 0],
-            this.roofColor,
-            17,
-          );
-          emitWall(x, z, x + 1, z, 0, -1, this.columnHeight(x, z - 1));
-          emitWall(x + 1, z + 1, x, z + 1, 0, 1, this.columnHeight(x, z + 1));
-          emitWall(x, z + 1, x, z, -1, 0, this.columnHeight(x - 1, z));
-          emitWall(x + 1, z, x + 1, z + 1, 1, 0, this.columnHeight(x + 1, z));
+          const topA = this.toWorld(x, z + 1, h01);
+          const topB = this.toWorld(x + 1, z + 1, h11);
+          const topC = this.toWorld(x + 1, z, h10);
+          const topD = this.toWorld(x, z, h00);
+          const e1 = [topB[0] - topA[0], topB[1] - topA[1], topB[2] - topA[2]] as Vec3;
+          const e2 = [topD[0] - topA[0], topD[1] - topA[1], topD[2] - topA[2]] as Vec3;
+          let normal: Vec3 = [
+            e1[1] * e2[2] - e1[2] * e2[1],
+            e1[2] * e2[0] - e1[0] * e2[2],
+            e1[0] * e2[1] - e1[1] * e2[0],
+          ];
+          if (normal[1] < 0) normal = [-normal[0], -normal[1], -normal[2]];
+          const length = Math.hypot(...normal) || 1;
+          normal = [normal[0] / length, normal[1] / length, normal[2] / length];
+          builder.quad(topA, topB, topC, topD, normal, this.roofColor, 17);
+          emitWall(x, z, x + 1, z, h00, h10, 0, -1, this.columnHeight(x, z - 1));
+          emitWall(x + 1, z + 1, x, z + 1, h11, h01, 0, 1, this.columnHeight(x, z + 1));
+          emitWall(x, z + 1, x, z, h01, h00, -1, 0, this.columnHeight(x - 1, z));
+          emitWall(x + 1, z, x + 1, z + 1, h10, h11, 1, 0, this.columnHeight(x + 1, z));
         }
       }
       return builder.finish();

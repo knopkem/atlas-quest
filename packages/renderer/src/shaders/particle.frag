@@ -16,12 +16,9 @@ void main() {
   float shape = vParams.z;
 
   // Quantize each billboard into chunky cells before shaping and fading it.
-  ivec2 cell = ivec2(floor((vUv * 0.5 + 0.5) * 7.0));
-  vec2 center = (vec2(cell) + 0.5) / 7.0 * 2.0 - 1.0;
-  float radial = length(center);
-  float noise = (hash(vec2(cell) + seed * 13.7) - 0.5) * 0.55;
-  float limit = shape > 2.5 ? 0.88 : 0.92;
-  if (radial + noise > limit) discard;
+  vec2 cell = floor(vUv * 5.0) / 5.0 + 0.1;
+  float radial = length(cell) + (hash(cell * 7.0 + seed) - 0.5) * 0.55;
+  if (radial > 0.86) discard;
 
   const float bayer[16] = float[16](0.0, 0.53, 0.13, 0.67, 0.8, 0.33, 0.93, 0.2, 0.47, 1.0, 0.07, 0.73, 0.6, 0.27, 0.87, 0.4);
   ivec2 p = ivec2(gl_FragCoord.xy) & ivec2(3);
@@ -31,7 +28,7 @@ void main() {
 
   vec3 color = vColorAlpha.rgb;
   if (brightness > 0.01) {
-    float core = 1.0 - smoothstep(0.0, 0.85, radial);
+    float core = 1.0 - smoothstep(0.0, 0.86, radial);
     color *= 1.0 + brightness * (0.5 + core * 0.9);
   }
   outColor = vec4(color, 0.0);

@@ -13,6 +13,7 @@ uniform mat4 uModel;
 uniform int uInstanced;
 
 out vec3 vWorld;
+out vec3 vLocal;
 out vec3 vNormal;
 out vec2 vUv;
 out vec4 vColorKind;
@@ -45,6 +46,7 @@ void main() {
     normal = mat3(uModel) * normal;
   }
   vWorld = position;
+  vLocal = aPosition;
   vNormal = normal;
   vUv = aUv;
   vColorKind = vec4(color, aColorKind.w);

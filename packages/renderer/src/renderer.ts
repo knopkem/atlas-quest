@@ -652,7 +652,7 @@ export class AtlasRenderer {
   }
 
   private propModel(prop: PropRecord): string {
-    if (prop.kind === PropKind.Tree) return `tree${prop.variant % 6}`;
+    if (prop.kind === PropKind.Tree) return `tree${prop.variant % 6}${(prop.variant >> 1) % 2}`;
     if (prop.kind === PropKind.Car) return `car${prop.variant % 5}`;
     if (prop.kind === PropKind.Lamp) return 'lamp';
     return 'bench';
@@ -681,6 +681,7 @@ export class AtlasRenderer {
       gl.uniform3fv(this.uniform(info, 'uSunDirection'), new Float32Array(SUN_DIRECTION));
       gl.uniform3fv(this.uniform(info, 'uSunLight'), new Float32Array(lighting.sun));
       gl.uniform3fv(this.uniform(info, 'uAmbient'), new Float32Array(lighting.ambient));
+      gl.uniform1f(this.uniform(info, 'uTime'), frame.time);
       gl.uniform1f(this.uniform(info, 'uNight'), frame.weather.night);
       gl.uniform1f(this.uniform(info, 'uWet'), frame.weather.wet);
       gl.uniform1f(this.uniform(info, 'uSnow'), frame.weather.snow);
@@ -728,6 +729,7 @@ export class AtlasRenderer {
       )
         continue;
       gl.uniform1i(this.uniform(info, 'uStyle'), building.style);
+      gl.uniform1f(this.uniform(info, 'uBuildingHeight'), building.maxHeight);
       gl.uniform1i(this.uniform(info, 'uBubbleOccluder'), 1);
       this.drawMesh(entry.gpu);
     }
@@ -744,6 +746,7 @@ export class AtlasRenderer {
       gl.uniform1f(this.uniform(info, 'uCharred'), item.charred ? 1 : 0);
       gl.uniform1f(this.uniform(info, 'uHighlight'), shadow ? 0 : (item.highlight ?? 0));
       this.drawMesh(mesh);
+      gl.uniform1f(this.uniform(info, 'uHighlight'), 0);
     }
 
     // Props and particles. Reset tint strength so instance tint owns kind 101.
@@ -896,9 +899,8 @@ export class AtlasRenderer {
     gl.bindVertexArray(this.particleVao);
     gl.bindBuffer(gl.ARRAY_BUFFER, this.particleInstanceBuffer);
     gl.bufferData(gl.ARRAY_BUFFER, values, gl.DYNAMIC_DRAW);
-    gl.depthMask(false);
-    gl.drawArraysInstanced(gl.TRIANGLES, 0, 6, particles.length);
     gl.depthMask(true);
+    gl.drawArraysInstanced(gl.TRIANGLES, 0, 6, particles.length);
     this.stats.drawCalls++;
   }
 
