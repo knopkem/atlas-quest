@@ -16,13 +16,14 @@ This repository is independent of the reference prototype. The prototype remains
 - Solo gameplay against an A*-based opponent with line-of-sight and ballistic firing.
 - Map selection and attribution, with offline runtime operation after map packs are built.
 - Offline unit, property, golden, integration, and browser tests.
+- A development-only Leipzig reference-fidelity track with paired camera captures, image diffs, measurable rendering metrics, and iterative comparison against the external original game. Where source-only OSM inference is insufficient, an offline importer may convert licensed reference geometry and textures into the built-in static Leipzig pack with attribution preserved.
 
 ### Out of scope
 
 - Multiplayer, rooms, authoritative servers, and matchmaking.
 - Runtime OSM or Overpass requests.
 - Required elevation, aerial-imagery, or government data services. These remain optional provider interfaces; terrain defaults to flat without an elevation provider.
-- Exact visual or behavioural parity with Leipzig-specific buildings. Classification is generic and driven by tags.
+- Any runtime dependency on the external reference game or its source directory. Generic maps remain OSM-driven; Leipzig-specific reference data is only an optional offline input for the built-in comparison map.
 
 ## 2. Architecture
 
@@ -192,7 +193,17 @@ Shaders are standalone `.glsl` files imported through Vite and written in GLSL E
 - Automated script starts the app, drives the tank, fires at a building, and asserts that voxel/material state and terrain state change.
 - A real second city/district generated from OSM PBF proves that no Leipzig-specific data or identifiers are required.
 
-## 6. Performance targets
+## 6. Leipzig visual-fidelity process
+
+1. Run the unmodified external reference and Atlas Duel in the same WebGL2 browser backend. Freeze simulation time, weather, camera target, yaw, zoom, and viewport for each paired capture.
+2. Register both worlds in their shared metric coordinate system. Use named central-Leipzig views, close tank/prop views, and a short camera-motion sequence rather than unrelated menu screenshots.
+3. Save original, Atlas, absolute-difference, blended, and per-region heatmap images plus machine-readable reports. Measure RGB error, luminance and palette distributions, edge density, structural similarity, and temporal stability. Keep raw pixel error separate from geometry disagreement so style changes cannot be justified by unrelated map movement.
+4. Maintain a ranked discrepancy ledger. Address the largest verified category first: geometry registration and terrain, building walls/roofs, props and tanks, then lighting, particles, outlines, and post-processing. Do not compensate for missing geometry with generic shader noise.
+5. Port exact reference formulas and geometry where applicable. If OSM-only data cannot reproduce the reference geometry, use the documented offline reference importer for the built-in Leipzig pack while preserving the generic `mapforge bake` workflow for other cities.
+6. Repeat the same captures after every focused change and record metric deltas. A change is accepted only when the relevant views improve without a regression in the other views or in motion.
+7. Finish with `pnpm verify:all`, a reproducible comparison report, and documented remaining differences. Reference captures and generated comparison artifacts stay out of production assets and the runtime network path.
+
+## 7. Performance targets
 
 On a typical desktop laptop for a 1 km x 1 km map:
 
@@ -203,7 +214,7 @@ On a typical desktop laptop for a 1 km x 1 km map:
 
 Targets are verified with in-app debug metrics (frame time, visible chunks, draw calls, voxel rebuild count) rather than unmeasured assertions.
 
-## 7. Implementation order
+## 8. Implementation order
 
 1. Scaffold repository, pnpm workspace, Cargo workspace, strict configuration, CI verification, and English-only documentation.
 2. Implement `mapforge` CLI, geometry, classification, rasterization, binary writers, deterministic fixtures, and map registry generation.
@@ -213,10 +224,11 @@ Targets are verified with in-app debug metrics (frame time, visible chunks, draw
 6. Implement gameplay, AI, effects, audio, HUD, minimap, map selection, and English menu.
 7. Run full quality gates, browser tests, visual review, and documented production build.
 
-## 8. Definition of done
+## 9. Definition of done
 
 - `mapforge bake` turns a supplied OSM PBF/XML extract into a playable map pack without modifying code.
 - The app offers multiple generated maps, including Leipzig generated from real OSM and at least one non-German city or district.
 - The solo game includes tank driving, aiming, firing, AI combat, building and ground destruction, structural collapse, rubble, rounds, weather, and day/night.
 - All new code, comments, documentation, and UI are English.
+- The Leipzig comparison command produces repeatable paired artifacts and shows a substantial, documented fidelity improvement over its initial baseline, with remaining differences explicitly listed.
 - `pnpm verify` and `cargo test` pass, and a production Vite build succeeds.
