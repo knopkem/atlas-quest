@@ -189,45 +189,59 @@ function benchModel(): ModelGeometry {
   return builder.finish();
 }
 
-function tankModels(part: 'hull' | 'turret' | 'gun'): ModelGeometry {
+function tankModels(part: 'hull' | 'turret' | 'gun', team: number): ModelGeometry {
   const builder = new MeshBuilder();
-  const dark = C(0.03, 0.03, 0.03);
-  const mid = C(0.42, 0.42, 0.42);
-  const light = C(0.56, 0.56, 0.56);
+  const dark = C(0.025, 0.025, 0.028);
+  const mid = C(0.32, 0.32, 0.31);
+  const light = C(0.5, 0.5, 0.48);
+  const accent = team === 0 ? C(1, 0.58, 0.06) : C(1, 0.2, 0.08);
   if (part === 'hull') {
-    trapezoid(builder, [0.35, 1.1, -3.0, 2.7], [0.95, 1.1, -3.35, 3.35], mid, 101);
-    trapezoid(builder, [0.85, 1.65, -3.45, 3.35], [1.3, 1.35, -1.75, 3.25], PAINT, 101);
-    builder.box([-1.1, 1.6, 1.95], [1.1, 1.72, 3.1], mid, 101);
-    builder.box([-0.85, 1.72, 2.15], [0.85, 1.76, 2.9], dark, 100);
+    // Distinct side tracks and wheels instead of overlapping center volumes.
     for (const side of [-1, 1]) {
-      trapezoid(builder, [0, 0.42, -2.45, 2.55], [1.12, 0.42, -3.5, 3.5], dark, 100);
+      const x0 = side < 0 ? -2.0 : 1.12;
+      const x1 = side < 0 ? -1.12 : 2.0;
+
+      builder.box([x0, 0.05, -3.35], [x1, 0.45, 3.25], dark, 100);
       for (let wheel = 0; wheel < 5; wheel++) {
-        const z = -2.2 + wheel * 1.1;
-        frustum(builder, [side * 1.65, 0.46, z], [side * 1.92, 0.46, z], 0.34, 0.34, 8, mid, 100);
+        const z = -2.25 + wheel * 1.1;
+        frustum(builder, [side * 1.88, 0.43, z], [side * 2.04, 0.43, z], 0.32, 0.32, 8, mid, 100);
       }
-      builder.box([side * 1.16 - 0.42, 1.12, -3.3], [side * 1.16 + 0.42, 1.34, 3.4], PAINT, 101);
-      builder.box(
-        [side * 1.16 - 0.42, 1.12, -3.52],
-        [side * 1.16 + 0.42, 1.35, -2.75],
-        C(0.6, 0.12, 0.05),
-        100,
-      );
+      // Side skirts with a crisp top edge.
+      builder.box([side < 0 ? -1.98 : 1.2, 0.85, -3.1], [side < 0 ? -1.2 : 1.98, 1.16, 3.15], PAINT, 101);
+      builder.box([side < 0 ? -1.99 : 1.21, 1.16, -3.1], [side < 0 ? -1.21 : 1.99, 1.23, 3.15], accent, 103);
     }
+    // Lower hull, sloped glacis, engine deck and driver details.
+    trapezoid(builder, [0.35, 1.15, -3.1, 2.9], [0.95, 1.15, -3.4, 3.35], mid, 101);
+    trapezoid(builder, [0.88, 1.62, -3.5, 3.35], [1.38, 1.3, -1.85, 3.15], PAINT, 101);
+    builder.box([-1.05, 1.38, 1.85], [1.05, 1.52, 3.1], mid, 101);
+    builder.box([-0.8, 1.52, 2.1], [0.8, 1.57, 2.85], dark, 100);
+    builder.box([-0.95, 1.38, -2.4], [-0.25, 1.52, -1.55], mid, 101);
+    // Recognition lamps on the front corners.
+    builder.box([-1.15, 1.22, -3.48], [-0.75, 1.36, -3.4], accent, 103);
+    builder.box([0.75, 1.22, -3.48], [1.15, 1.36, -3.4], accent, 103);
   } else if (part === 'turret') {
-    builder.box([-1.65, -0.1, -2.0], [1.65, 0.1, 2.35], dark, 100);
-    trapezoid(builder, [0, 1.5, -1.8, 1.4], [0.8, 0.85, -1.35, 1.25], light, 101);
-    builder.box([-1.25, 0.1, 1.3], [1.25, 0.7, 2.1], mid, 101);
-    builder.box([-1.0, 0.85, 0.72], [1.0, 0.92, 1.2], PAINT, 101);
-    frustum(builder, [0.5, 0.8, 0], [0.5, 1.22, 0], 0.42, 0.38, 8, mid, 101);
-    frustum(builder, [0.5, 1.22, 0], [0.5, 1.27, 0], 0.26, 0.24, 8, dark, 100);
-    builder.box([-0.85, 0.82, -0.75], [-0.4, 1.15, -0.3], mid, 100);
-    builder.box([-1.06, 0.65, 1.75], [-0.94, 2.5, 1.85], dark, 100);
+    frustum(builder, [0, -0.12, 0], [0, 0.08, 0], 1.52, 1.48, 12, dark, 100);
+    trapezoid(builder, [0, 1.5, -1.95, 1.55], [0.92, 1.12, -1.5, 1.2], PAINT, 101);
+    // Gun mantlet, bustle and storage boxes make the turret silhouette readable.
+    builder.box([-0.62, 0.2, -2.2], [0.62, 0.78, -1.4], light, 101);
+    builder.box([-1.2, 0.16, 1.2], [1.2, 0.68, 2.05], mid, 101);
+    builder.box([-1.32, 0.2, 0.25], [-1.05, 0.7, 1.1], mid, 100);
+    builder.box([1.05, 0.2, 0.25], [1.32, 0.7, 1.1], mid, 100);
+    // Team stripes on both cheeks.
+    builder.box([-1.5, 0.55, -1.15], [-1.34, 0.8, -0.25], accent, 103);
+    builder.box([1.34, 0.55, -1.15], [1.5, 0.8, -0.25], accent, 103);
+    // Hatches, periscopes, and antenna.
+    frustum(builder, [0.48, 0.88, 0.1], [0.48, 1.22, 0.1], 0.4, 0.37, 8, light, 101);
+    frustum(builder, [0.48, 1.22, 0.1], [0.48, 1.27, 0.1], 0.25, 0.24, 8, dark, 100);
+    builder.box([-0.88, 0.9, -0.8], [-0.45, 1.14, -0.35], mid, 101);
+    builder.box([-1.0, 0.88, 1.55], [-0.92, 2.65, 1.63], dark, 100);
   } else {
-    builder.box([-0.46, -0.28, -0.45], [0.46, 0.3, 0.3], mid, 101);
-    frustum(builder, [0, 0, -0.3], [0, 0, -2.1], 0.19, 0.18, 8, PAINT, 101);
-    frustum(builder, [0, 0, -2.0], [0, 0, -2.8], 0.26, 0.26, 8, mid, 101);
-    frustum(builder, [0, 0, -2.8], [0, 0, -4.9], 0.16, 0.16, 8, PAINT, 101);
-    frustum(builder, [0, 0, -4.4], [0, 0, -4.93], 0.23, 0.23, 8, dark, 100);
+    builder.box([-0.48, -0.28, -0.42], [0.48, 0.3, 0.3], mid, 101);
+    frustum(builder, [0, 0, -0.3], [0, 0, -2.05], 0.23, 0.21, 8, PAINT, 101);
+    frustum(builder, [0, 0, -1.95], [0, 0, -2.65], 0.29, 0.29, 8, light, 101);
+    frustum(builder, [0, 0, -2.65], [0, 0, -4.85], 0.2, 0.19, 8, PAINT, 101);
+    frustum(builder, [0, 0, -4.4], [0, 0, -4.92], 0.29, 0.29, 8, dark, 100);
+    frustum(builder, [0, 0, -4.2], [0, 0, -4.28], 0.22, 0.22, 8, accent, 103);
   }
   return builder.finish();
 }
@@ -242,9 +256,9 @@ export function createModels(): Map<string, ModelGeometry> {
   cube.box([-0.5, -0.5, -0.5], [0.5, 0.5, 0.5], C(1, 1, 1), 102);
   models.set('cube', cube.finish());
   for (let team = 0; team < 2; team++) {
-    models.set(`hull${team}`, tankModels('hull'));
-    models.set(`turret${team}`, tankModels('turret'));
-    models.set(`gun${team}`, tankModels('gun'));
+    models.set(`hull${team}`, tankModels('hull', team));
+    models.set(`turret${team}`, tankModels('turret', team));
+    models.set(`gun${team}`, tankModels('gun', team));
   }
   return models;
 }

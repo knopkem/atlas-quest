@@ -20,9 +20,12 @@ uniform float uSnow;
 uniform int uStyle;
 uniform vec3 uTint;
 uniform float uTintStrength;
+uniform float uCharred;
+uniform float uHighlight;
 uniform vec4 uHeadPosition[2];
 uniform vec4 uHeadDirection[2];
 uniform vec4 uBubbles[2];
+uniform int uBubbleOccluder;
 
 float hash21(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
 float hash31(vec3 p) { return fract(sin(dot(p, vec3(12.9898, 78.233, 37.719))) * 43758.5453); }
@@ -48,10 +51,16 @@ void main() {
   const int bayer[16] = int[16](0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5);
   ivec2 ditherCell = ivec2(gl_FragCoord.xy) & ivec2(3);
   float dither = (float(bayer[ditherCell.y * 4 + ditherCell.x]) + 0.5) / 16.0;
-  for (int i = 0; i < 2; i++) {
-    if (uBubbles[i].w > 0.0 && length(vWorld - uBubbles[i].xyz) < uBubbles[i].w && dither < 0.78) discard;
+  if (uBubbleOccluder == 1) {
+    for (int i = 0; i < 2; i++) {
+      if (uBubbles[i].w > 0.0 && length(vWorld - uBubbles[i].xyz) < uBubbles[i].w && dither < 0.78) discard;
+    }
   }
   float kind = floor(vColorKind.w + 0.5);
+  if (kind == 103.0) {
+    outColor = vec4(clamp(vColorKind.rgb * 1.8, 0.0, 1.0), 0.0);
+    return;
+  }
   vec3 color = vColorKind.rgb;
   vec3 normal = normalize(vNormal);
   float outlineMark = 0.0;
@@ -128,10 +137,10 @@ void main() {
     outlineMark = 1.0;
   } else {
     if (kind >= 101.0 && kind < 102.0) {
-      color = mix(color, color * uTint, uTintStrength);
-      vec3 overlay = mix(vec3(0.32, 0.3, 0.15), vec3(0.015), uTintStrength);
-      float camo = step(0.56, hash31(floor(vWorld * 1.4)));
-      color = mix(color, overlay, 0.65 * camo + uTintStrength * 0.4);
+      color *= mix(vec3(1.0), uTint, step(0.01, uTintStrength));
+      float camo = step(0.66, hash31(floor(vWorld * 1.4)));
+      color = mix(color, color * 0.62, camo * 0.35);
+      color = mix(color, vec3(0.025, 0.022, 0.02), uCharred * 0.92);
     }
     outlineMark = 1.0;
   }
@@ -150,6 +159,6 @@ void main() {
       visibility = texture(uShadowMap, vec3(projected.xy, projected.z - 0.0007));
     }
   }
-  vec3 lit = color * (uSunLight * diffuse * visibility + uAmbient + nightLights(vWorld, normal));
+  vec3 lit = color * (uSunLight * diffuse * visibility + uAmbient + uHighlight + nightLights(vWorld, normal));
   outColor = vec4(clamp(lit, 0.0, 1.0), outlineMark);
 }

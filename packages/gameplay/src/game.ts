@@ -1,6 +1,6 @@
 import { clamp, SeededRandom, wrapAngle, type Vec3 } from '@atlas/core';
 import type { GameWorld } from '@atlas/world';
-import { EffectsSystem } from './effects';
+import { EffectsSystem, type ParticleInstance } from './effects';
 import { Tank, TANK } from './tank';
 import { WeatherSystem } from './weather';
 
@@ -543,9 +543,21 @@ export class SoloGame {
     this.endReason = reason;
   }
 
-  modelDraws(): Array<{ model: string; matrix: Float32Array; tint: Vec3; charred?: boolean }> {
+  modelDraws(): Array<{
+    model: string;
+    matrix: Float32Array;
+    tint: Vec3;
+    charred?: boolean;
+    highlight?: number;
+  }> {
     const tanks = [this.player, this.enemy, ...this.wrecks];
-    const result: Array<{ model: string; matrix: Float32Array; tint: Vec3; charred?: boolean }> = [];
+    const result: Array<{
+      model: string;
+      matrix: Float32Array;
+      tint: Vec3;
+      charred?: boolean;
+      highlight?: number;
+    }> = [];
     for (const tank of tanks) {
       if (!tank) continue;
       if (tank === this.enemy && !tank.destroyed && !this.enemyVisible) continue;
@@ -553,12 +565,13 @@ export class SoloGame {
       const tint: Vec3 = charred
         ? [0.04, 0.04, 0.04]
         : tank.team === 0
-          ? [0.36, 0.28, 0.09]
-          : [0.12, 0.11, 0.1];
+          ? [0.52, 0.34, 0.08]
+          : [0.12, 0.18, 0.24];
+      const highlight = charred ? 0 : tank.team === 0 ? 0.2 : 0.14;
       result.push(
-        { model: `hull${tank.team}`, matrix: tank.hullMatrix, tint },
-        { model: `turret${tank.team}`, matrix: tank.turretMatrix, tint },
-        { model: `gun${tank.team}`, matrix: tank.gunMatrix, tint },
+        { model: `hull${tank.team}`, matrix: tank.hullMatrix, tint, charred, highlight },
+        { model: `turret${tank.team}`, matrix: tank.turretMatrix, tint, charred, highlight },
+        { model: `gun${tank.team}`, matrix: tank.gunMatrix, tint, charred, highlight },
       );
     }
     return result;
@@ -571,12 +584,16 @@ export class SoloGame {
       return {
         model: 'cube',
         position: projectile.position,
-        scale: [0.2, 0.2, 2.2],
+        scale: [0.16, 0.16, 1.4],
         yaw,
         color: [1, 0.55, 0.12],
       };
     });
-    return [...projectiles, ...this.effects.instances()];
+    return [...projectiles, ...this.effects.debrisInstances()];
+  }
+
+  particleDraws(): ParticleInstance[] {
+    return this.effects.particleInstances();
   }
 
   drainEvents(): GameEvent[] {

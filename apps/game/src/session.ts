@@ -401,6 +401,7 @@ export class GameSession {
       weather: { rain, snow, wet, night },
       models: game ? game.modelDraws() : [],
       instances: game ? game.instanceDraws() : [],
+      particles: game ? game.particleDraws() : [],
       headlights,
       bubbles: game
         ? [
@@ -494,6 +495,19 @@ export class GameSession {
     context.moveTo(px, py);
     context.lineTo(px + game.player.forward[0] * 11, py + game.player.forward[1] * 11);
     context.stroke();
+
+    // Small overhead chevron keeps the player's tank identifiable without replacing its silhouette.
+    const [markerX, markerY] = this.renderer.project([game.player.x, game.player.y + 4.6, game.player.z]);
+    context.fillStyle = '#ffd35a';
+    context.strokeStyle = '#0d0c12';
+    context.lineWidth = 3;
+    context.beginPath();
+    context.moveTo(markerX - 6, markerY - 7);
+    context.lineTo(markerX + 6, markerY - 7);
+    context.lineTo(markerX, markerY);
+    context.closePath();
+    context.stroke();
+    context.fill();
 
     // Turret target and current barrel aim markers.
     const pivot = game.player.pivot;

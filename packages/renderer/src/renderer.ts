@@ -31,6 +31,8 @@ import meshFragment from './shaders/mesh.frag?raw';
 import fullscreenVertex from './shaders/fullscreen.vert?raw';
 import postFragment from './shaders/post.frag?raw';
 import upscaleFragment from './shaders/upscale.frag?raw';
+import particleVertex from './shaders/particle.vert?raw';
+import particleFragment from './shaders/particle.frag?raw';
 
 const PALETTE_HEX = [
   '0d0c12',
@@ -134,6 +136,18 @@ export interface ModelDraw {
   matrix: Mat4;
   tint: Vec3;
   tintStrength?: number;
+  charred?: boolean;
+  highlight?: number;
+}
+
+export interface ParticleDraw {
+  position: Vec3;
+  size: number;
+  color: Vec3;
+  alpha: number;
+  seed: number;
+  brightness: number;
+  kind: number;
 }
 
 export interface InstanceDraw {
@@ -171,6 +185,7 @@ export interface RenderFrame {
   instances: InstanceDraw[];
   headlights: HeadlightInput[];
   bubbles: VisibilityBubble[];
+  particles: ParticleDraw[];
 }
 
 export interface RendererStats {
@@ -278,6 +293,10 @@ export class AtlasRenderer {
   };
   contextLost = false;
   private readonly programs: Record<'mesh' | 'depth' | 'post' | 'upscale', ProgramInfo>;
+  private readonly particleProgram: ProgramInfo;
+  private readonly particleVao: WebGLVertexArrayObject;
+  private readonly particleQuadBuffer: WebGLBuffer;
+  private readonly particleInstanceBuffer: WebGLBuffer;
   private readonly models = new Map<string, GpuMesh>();
   private readonly buildingMeshes = new Map<number, { gpu: GpuMesh; version: number }>();
   private readonly terrainMeshes = new Map<string, GpuMesh>();
@@ -317,6 +336,36 @@ export class AtlasRenderer {
       post: createProgram(gl, fullscreenVertex, postFragment, 'palette post-process'),
       upscale: createProgram(gl, fullscreenVertex, upscaleFragment, 'upscale'),
     };
+    this.particleProgram = createProgram(gl, particleVertex, particleFragment, 'pixel particles');
+    const particleVao = gl.createVertexArray();
+    const quadBuffer = gl.createBuffer();
+    const instanceBuffer = gl.createBuffer();
+    if (!particleVao || !quadBuffer || !instanceBuffer)
+      throw new Error('Unable to allocate particle buffers');
+    this.particleVao = particleVao;
+    this.particleQuadBuffer = quadBuffer;
+    this.particleInstanceBuffer = instanceBuffer;
+    gl.bindVertexArray(particleVao);
+    gl.bindBuffer(gl.ARRAY_BUFFER, quadBuffer);
+    gl.bufferData(
+      gl.ARRAY_BUFFER,
+      new Float32Array([-1, -1, 1, -1, 1, 1, -1, -1, 1, 1, -1, 1]),
+      gl.STATIC_DRAW,
+    );
+    gl.enableVertexAttribArray(0);
+    gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 8, 0);
+    gl.bindBuffer(gl.ARRAY_BUFFER, instanceBuffer);
+    for (const [location, offset] of [
+      [4, 0],
+      [5, 16],
+      [6, 32],
+    ] as const) {
+      gl.enableVertexAttribArray(location);
+      gl.vertexAttribPointer(location, 4, gl.FLOAT, false, 48, offset);
+      gl.vertexAttribDivisor(location, 1);
+    }
+    gl.bindVertexArray(null);
+
     for (const [name, geometry] of createModels())
       this.models.set(name, uploadMesh(gl, geometry.vertices, geometry.indices, true));
 
@@ -617,6 +666,9 @@ export class AtlasRenderer {
     gl.uniform1i(this.uniform(info, 'uInstanced'), 0);
     gl.uniform3fv(this.uniform(info, 'uTint'), new Float32Array([1, 1, 1]));
     gl.uniform1f(this.uniform(info, 'uTintStrength'), 0);
+    gl.uniform1f(this.uniform(info, 'uHighlight'), 0);
+    gl.uniform1f(this.uniform(info, 'uCharred'), 0);
+    gl.uniform1i(this.uniform(info, 'uBubbleOccluder'), 0);
 
     if (!shadow) {
       gl.activeTexture(gl.TEXTURE0);
@@ -676,8 +728,10 @@ export class AtlasRenderer {
       )
         continue;
       gl.uniform1i(this.uniform(info, 'uStyle'), building.style);
+      gl.uniform1i(this.uniform(info, 'uBubbleOccluder'), 1);
       this.drawMesh(entry.gpu);
     }
+    gl.uniform1i(this.uniform(info, 'uBubbleOccluder'), 0);
 
     // Model matrices for tanks and other individual objects.
     for (const item of frame.models) {
@@ -687,6 +741,8 @@ export class AtlasRenderer {
       gl.uniform1i(this.uniform(info, 'uInstanced'), 0);
       gl.uniform3fv(this.uniform(info, 'uTint'), new Float32Array(item.tint));
       gl.uniform1f(this.uniform(info, 'uTintStrength'), item.tintStrength ?? 1);
+      gl.uniform1f(this.uniform(info, 'uCharred'), item.charred ? 1 : 0);
+      gl.uniform1f(this.uniform(info, 'uHighlight'), shadow ? 0 : (item.highlight ?? 0));
       this.drawMesh(mesh);
     }
 
@@ -695,6 +751,9 @@ export class AtlasRenderer {
     gl.uniform1i(this.uniform(info, 'uInstanced'), 1);
     gl.uniform3fv(this.uniform(info, 'uTint'), new Float32Array([1, 1, 1]));
     gl.uniform1f(this.uniform(info, 'uTintStrength'), 0);
+    gl.uniform1f(this.uniform(info, 'uHighlight'), 0);
+    gl.uniform1f(this.uniform(info, 'uCharred'), 0);
+    gl.uniform1i(this.uniform(info, 'uBubbleOccluder'), 1);
     for (const [modelName, values] of propGroups) {
       const mesh = this.models.get(modelName);
       if (mesh) this.drawInstanced(mesh, values);
@@ -758,6 +817,7 @@ export class AtlasRenderer {
     gl.clearColor(0.16, 0.17, 0.19, 0);
     gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
     this.drawWorldPass(false, frame, propGroups);
+    this.drawParticles(frame.particles);
 
     gl.disable(gl.DEPTH_TEST);
     gl.bindVertexArray(this.emptyVao);
@@ -802,6 +862,44 @@ export class AtlasRenderer {
     this.stats.drawCalls++;
 
     this.stats.frameMilliseconds = performance.now() - start;
+  }
+
+  private drawParticles(particles: ParticleDraw[]): void {
+    if (particles.length === 0) return;
+    const gl = this.gl;
+    const values = new Float32Array(particles.length * 12);
+    for (let index = 0; index < particles.length; index++) {
+      const particle = particles[index]!;
+      values.set(
+        [
+          particle.position[0],
+          particle.position[1],
+          particle.position[2],
+          particle.size,
+          particle.color[0],
+          particle.color[1],
+          particle.color[2],
+          particle.alpha,
+          particle.seed,
+          particle.brightness,
+          particle.kind,
+          0,
+        ],
+        index * 12,
+      );
+    }
+    const info = this.particleProgram;
+    gl.useProgram(info.program);
+    gl.uniformMatrix4fv(this.uniform(info, 'uViewProj'), false, this.viewProj);
+    gl.uniform3fv(this.uniform(info, 'uCameraRight'), new Float32Array(this.cameraRight));
+    gl.uniform3fv(this.uniform(info, 'uCameraUp'), new Float32Array(this.cameraUp));
+    gl.bindVertexArray(this.particleVao);
+    gl.bindBuffer(gl.ARRAY_BUFFER, this.particleInstanceBuffer);
+    gl.bufferData(gl.ARRAY_BUFFER, values, gl.DYNAMIC_DRAW);
+    gl.depthMask(false);
+    gl.drawArraysInstanced(gl.TRIANGLES, 0, 6, particles.length);
+    gl.depthMask(true);
+    this.stats.drawCalls++;
   }
 
   private lightSpaceOrigin(radius: number): Vec3 {
@@ -870,6 +968,10 @@ export class AtlasRenderer {
     for (const entry of this.buildingMeshes.values()) destroyGpuMesh(gl, entry.gpu);
     for (const mesh of this.terrainMeshes.values()) destroyGpuMesh(gl, mesh);
     for (const program of Object.values(this.programs)) gl.deleteProgram(program.program);
+    gl.deleteProgram(this.particleProgram.program);
+    gl.deleteBuffer(this.particleQuadBuffer);
+    gl.deleteBuffer(this.particleInstanceBuffer);
+    gl.deleteVertexArray(this.particleVao);
     destroyTarget(gl, this.sceneTarget);
     destroyTarget(gl, this.paletteTarget);
     gl.deleteTexture(this.shadowTexture);

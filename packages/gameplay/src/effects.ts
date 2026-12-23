@@ -1,6 +1,24 @@
 import type { Vec3 } from '@atlas/core';
 import type { GameWorld } from '@atlas/world';
-import type { InstanceDraw } from './game';
+
+export interface ParticleInstance {
+  position: Vec3;
+  size: number;
+  color: Vec3;
+  alpha: number;
+  seed: number;
+  brightness: number;
+  kind: number;
+}
+
+export interface DebrisInstance {
+  model: 'cube';
+  position: Vec3;
+  scale: Vec3;
+  yaw: number;
+  tilt: number;
+  color: Vec3;
+}
 
 interface Particle {
   position: Vec3;
@@ -12,6 +30,9 @@ interface Particle {
   gravity: number;
   drag: number;
   colors: [Vec3, Vec3, Vec3];
+  seed: number;
+  kind: number;
+  brightness: number;
 }
 
 interface Debris {
@@ -34,7 +55,9 @@ interface FireSource {
   timer: number;
 }
 
-const PALETTES: Record<string, [Vec3, Vec3, Vec3]> = {
+type PaletteName = 'flash' | 'fire' | 'smoke' | 'dust' | 'glass' | 'smokeScreen';
+
+const PALETTES: Record<PaletteName, [Vec3, Vec3, Vec3]> = {
   flash: [
     [1, 0.85, 0.25],
     [1, 0.5, 0.1],
@@ -61,9 +84,9 @@ const PALETTES: Record<string, [Vec3, Vec3, Vec3]> = {
     [0.1, 0.2, 0.24],
   ],
   smokeScreen: [
-    [0.5, 0.5, 0.48],
-    [0.35, 0.35, 0.34],
-    [0.2, 0.2, 0.2],
+    [0.58, 0.57, 0.53],
+    [0.38, 0.38, 0.37],
+    [0.22, 0.22, 0.22],
   ],
 };
 
@@ -75,7 +98,7 @@ export class EffectsSystem {
   constructor(private readonly world: GameWorld) {}
 
   private emit(
-    palette: keyof typeof PALETTES,
+    palette: PaletteName,
     position: Vec3,
     count: number,
     direction: Vec3,
@@ -88,6 +111,15 @@ export class EffectsSystem {
     gravity: number,
     drag: number,
   ): void {
+    const kind =
+      palette === 'smokeScreen' || palette === 'smoke'
+        ? 1
+        : palette === 'fire'
+          ? 2
+          : palette === 'flash'
+            ? 3
+            : 4;
+    const brightness = palette === 'flash' ? 2.2 : palette === 'fire' ? 1.2 : 0;
     for (let index = 0; index < count && this.particles.length < 1800; index++) {
       const randomVector = normalizeRandom();
       const velocity: Vec3 = [
@@ -109,7 +141,10 @@ export class EffectsSystem {
         endSize: sizeEnd,
         gravity,
         drag,
-        colors: PALETTES[palette]!,
+        colors: PALETTES[palette],
+        seed: Math.random() * 100,
+        kind,
+        brightness,
       });
     }
   }
@@ -119,28 +154,28 @@ export class EffectsSystem {
   }
 
   explosion(position: Vec3, scale = 1, earth = false): void {
-    this.emit('flash', position, 9, [0, 1, 0], 0.8, 3, 12, 0.18, 1.4 * scale, 0.5, 0, 4);
-    this.emit('fire', position, Math.round(14 * scale), [0, 1, 0], 0.9, 2, 8, 0.65, 1.1 * scale, 0.4, 2, 2);
+    this.emit('flash', position, 10, [0, 1, 0], 0.8, 3, 12, 0.2, 1.2 * scale, 0.45, 0, 4);
+    this.emit('fire', position, Math.round(14 * scale), [0, 1, 0], 0.9, 2, 8, 0.7, 0.85 * scale, 0.3, 2, 2);
     this.emit(
       'smoke',
       position,
-      Math.round(10 * scale),
+      Math.round(12 * scale),
       [0, 1, 0],
       0.6,
       1,
-      5,
+      4,
       2.8,
-      1.2 * scale,
-      3.5 * scale,
-      1.5,
+      0.8 * scale,
+      2.4 * scale,
+      1.2,
       1.2,
     );
-    if (earth) this.emit('dust', position, 22, [0, 1.5, 0], 0.5, 4, 12, 1.2, 0.45, 0.3, 12, 0.2);
+    if (earth) this.emit('dust', position, 20, [0, 1.5, 0], 0.5, 4, 10, 1.2, 0.4, 0.8, 10, 0.4);
   }
 
   rubble(position: Vec3, count: number, color: Vec3, speed = 5, size = 0.5): void {
     for (let index = 0; index < count && this.debris.length < 700; index++) {
-      const scale = size * (0.6 + Math.random() * 0.8);
+      const scale = size * (0.55 + Math.random() * 0.7);
       this.debris.push({
         position: [...position],
         velocity: [
@@ -148,7 +183,7 @@ export class EffectsSystem {
           (0.3 + Math.random() * 1.4) * speed,
           (Math.random() - 0.5) * speed * 2,
         ],
-        size: [scale, scale * (0.6 + Math.random() * 0.5), scale],
+        size: [scale, scale * (0.55 + Math.random() * 0.45), scale * (0.8 + Math.random() * 0.5)],
         color: [
           color[0] * (0.8 + Math.random() * 0.4),
           color[1] * (0.8 + Math.random() * 0.4),
@@ -164,12 +199,12 @@ export class EffectsSystem {
   }
 
   smokeWall(position: Vec3): void {
-    this.emit('smokeScreen', position, 24, [0, 0.4, 0], 0.8, 0.2, 1.6, 13, 3, 6, 0.03, 1.5);
+    this.emit('smokeScreen', position, 14, [0, 0.5, 0], 0.8, 0.2, 1.2, 13, 1.4, 3.0, 0.02, 1.5);
   }
 
   muzzle(position: Vec3, direction: Vec3): void {
-    this.emit('flash', position, 6, direction, 0.3, 4, 14, 0.12, 1.5, 0.4, 0, 4);
-    this.emit('smoke', position, 10, direction, 0.45, 1, 5, 1.5, 0.6, 2.4, 1, 2);
+    this.emit('flash', position, 7, direction, 0.3, 4, 14, 0.14, 1.0, 0.3, 0, 4);
+    this.emit('smoke', position, 8, direction, 0.45, 1, 4, 1.4, 0.4, 1.6, 0.8, 2);
   }
 
   update(dt: number): void {
@@ -177,9 +212,9 @@ export class EffectsSystem {
       fire.age += dt;
       fire.timer -= dt;
       if (fire.timer <= 0) {
-        fire.timer = 0.11;
+        fire.timer = 0.13;
         const position = typeof fire.position === 'function' ? fire.position() : fire.position;
-        this.emit('fire', position, 1, [0, 1, 0], 0.5, 0.5, 3, 0.65, 0.8 * fire.scale, 0.3, 2, 2);
+        this.emit('fire', position, 1, [0, 1, 0], 0.5, 0.5, 3, 0.65, 0.6 * fire.scale, 0.25, 2, 2);
         this.emit(
           'smoke',
           [position[0], position[1] + 0.8, position[2]],
@@ -189,8 +224,8 @@ export class EffectsSystem {
           0.4,
           1.2,
           3.2,
-          0.8 * fire.scale,
-          2.5 * fire.scale,
+          0.6 * fire.scale,
+          2.0 * fire.scale,
           2,
           0.5,
         );
@@ -236,8 +271,19 @@ export class EffectsSystem {
       if (this.debris[index]!.age > 10) this.debris.splice(index, 1);
   }
 
-  instances(): InstanceDraw[] {
-    const result: InstanceDraw[] = [];
+  debrisInstances(): DebrisInstance[] {
+    return this.debris.map((item) => ({
+      model: 'cube',
+      position: item.position,
+      scale: item.size,
+      yaw: item.yaw,
+      tilt: item.tilt,
+      color: item.color,
+    }));
+  }
+
+  particleInstances(): ParticleInstance[] {
+    const result: ParticleInstance[] = [];
     for (const particle of this.particles) {
       const t = Math.min(1, particle.age / particle.life);
       const color =
@@ -245,16 +291,20 @@ export class EffectsSystem {
           ? mixColor(particle.colors[0], particle.colors[1], t * 2)
           : mixColor(particle.colors[1], particle.colors[2], (t - 0.5) * 2);
       const size = particle.startSize + (particle.endSize - particle.startSize) * Math.sqrt(t);
-      result.push({ model: 'cube', position: particle.position, scale: [size, size, size], color });
-    }
-    for (const item of this.debris) {
+      const fade =
+        particle.kind === 1
+          ? t < 0.65
+            ? Math.min(1, t * 8 + 0.35)
+            : (1 - (t - 0.65) / 0.35) * 0.85
+          : Math.max(0.15, 1 - t * 0.85);
       result.push({
-        model: 'cube',
-        position: item.position,
-        scale: item.size,
-        yaw: item.yaw,
-        tilt: item.tilt,
-        color: item.color,
+        position: particle.position,
+        size,
+        color,
+        alpha: fade,
+        seed: particle.seed,
+        brightness: particle.brightness,
+        kind: particle.kind,
       });
     }
     return result;
