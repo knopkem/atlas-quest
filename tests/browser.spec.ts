@@ -24,6 +24,10 @@ test('both generated OSM maps render, run solo rounds, and accept voxel damage',
   await page.waitForTimeout(1500);
 
   await page.click('[data-difficulty="medium"]');
+  await expect(page.locator('#menu')).toBeVisible();
+  await expect(page.locator('#play-summary')).toContainText('Medium · Prague Old Town');
+  await expect(page.locator('#play-button')).toBeEnabled();
+  await page.click('#play-button');
   await expect(page.locator('#top-hud')).toBeVisible();
   const before = await page.evaluate(() => window.__atlasSession!.snapshot());
   await page.evaluate(() => window.__atlasSession!.testDrive(1));

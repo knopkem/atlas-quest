@@ -19,7 +19,7 @@ pnpm install
 pnpm dev
 ```
 
-Open `http://127.0.0.1:5173/`. Choose a map and difficulty. The game runs entirely offline after map packs exist; it never contacts OSM while playing.
+Open `http://127.0.0.1:5173/`. Choose a map, difficulty, and weather, then click **▶ Play game**. The game runs entirely offline after map packs exist; it never contacts OSM while playing.
 
 For the browser test suite, install Chromium once:
 

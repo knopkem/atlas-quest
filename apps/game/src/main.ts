@@ -46,6 +46,18 @@ async function boot(): Promise<void> {
 
   let session: GameSession | null = null;
   let switching = false;
+  let selectedDifficulty: Difficulty = 'medium';
+
+  const updatePlaySummary = (): void => {
+    for (const button of document.querySelectorAll<HTMLButtonElement>('[data-difficulty]')) {
+      const selected = button.dataset.difficulty === selectedDifficulty;
+      button.classList.toggle('selected', selected);
+      button.setAttribute('aria-pressed', String(selected));
+    }
+    const mapName = registry.maps.find((entry) => entry.id === select.value)?.name ?? 'Selected map';
+    const difficultyName = selectedDifficulty[0]!.toUpperCase() + selectedDifficulty.slice(1);
+    element('play-summary').textContent = `${difficultyName} · ${mapName}`;
+  };
 
   const switchMap = async (id: string): Promise<void> => {
     if (switching) return;
@@ -53,6 +65,7 @@ async function boot(): Promise<void> {
     if (!entry) return;
     switching = true;
     select.disabled = true;
+    element<HTMLButtonElement>('play-button').disabled = true;
     for (const button of document.querySelectorAll<HTMLButtonElement>('[data-difficulty]'))
       button.disabled = true;
     element('map-status').textContent = 'Loading…';
@@ -83,27 +96,35 @@ async function boot(): Promise<void> {
       element('loading-screen').hidden = true;
       document.title = `Atlas Duel — ${entry.name}`;
       window.__atlasSession = session;
-      if (new URLSearchParams(location.search).get('autostart')) session.startSolo('medium');
+      updatePlaySummary();
+      if (new URLSearchParams(location.search).get('autostart')) session.startSolo(selectedDifficulty);
     } catch (error) {
       showError(error);
       throw error;
     } finally {
       switching = false;
       select.disabled = false;
+      element<HTMLButtonElement>('play-button').disabled = false;
       for (const button of document.querySelectorAll<HTMLButtonElement>('[data-difficulty]'))
         button.disabled = false;
     }
   };
 
   select.addEventListener('change', () => {
+    updatePlaySummary();
     void switchMap(select.value).catch(showError);
   });
   for (const button of document.querySelectorAll<HTMLButtonElement>('[data-difficulty]')) {
     button.addEventListener('click', () => {
-      session?.sound.unlock();
-      session?.startSolo(button.dataset.difficulty as Difficulty);
+      selectedDifficulty = button.dataset.difficulty as Difficulty;
+      updatePlaySummary();
     });
   }
+  element('play-button').addEventListener('click', () => {
+    if (!session || switching) return;
+    session.sound.unlock();
+    session.startSolo(selectedDifficulty);
+  });
   element('weather-button').addEventListener('click', () => session?.cycleWeather());
   element('night-button').addEventListener('click', () => session?.toggleNight());
   element('sound-button').addEventListener('click', () => session?.toggleSound());

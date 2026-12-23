@@ -153,6 +153,34 @@ a {
   grid-template-columns: repeat(3, 1fr);
   gap: 9px;
 }
+.difficulty-grid button.selected {
+  outline: 3px solid #ffd35a;
+  outline-offset: 1px;
+  background: #f7f4ea;
+}
+.play-button {
+  margin-top: 8px;
+  min-height: 62px;
+  width: 100%;
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  background: #9df58a;
+  color: #0d0c12;
+  box-shadow: 0 6px 0 #3c7d32;
+}
+.play-button:hover {
+  background: #c4ffba;
+}
+.play-button:active {
+  box-shadow: 0 2px 0 #3c7d32;
+}
+.play-summary {
+  margin: -4px 0 4px;
+  text-align: center;
+  font-size: 13px;
+  color: #bcb9b0;
+}
 .two-buttons {
   display: grid;
   grid-template-columns: 1fr 1fr;
