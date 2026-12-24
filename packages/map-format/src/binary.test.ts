@@ -37,19 +37,26 @@ describe('map format readers', () => {
     }
   });
 
-  it('decodes flagged reference roof payloads and manifest features', () => {
-    const directory = new URL('public/maps/leipzig-center/', root);
-    const manifest = parseMapManifest(JSON.parse(readFileSync(new URL('manifest.json', directory), 'utf8')));
-    expect(manifest.features?.referenceGround).toBe(true);
-    const ref = manifest.buildings.chunks[0]!;
-    const building = decodeBuildingChunk(
-      new Uint8Array(readFileSync(new URL(ref.path, directory))),
-      ref.path,
-    )[0]!;
-    expect(building.flags).toBe(1);
-    expect(building.roofEdges).toHaveLength(building.nx * building.nz * 4);
-    expect(building.roofMaterials).toHaveLength(building.nx * building.nz);
-    expect(building.roofPalette).toHaveLength(33);
+  it('decodes directional roof payloads for every built-in city', () => {
+    const registry = parseMapRegistry(
+      JSON.parse(readFileSync(new URL('public/maps/index.json', root), 'utf8')),
+    );
+    for (const entry of registry.maps) {
+      const directory = new URL(`public/maps/${entry.id}/`, root);
+      const manifest = parseMapManifest(
+        JSON.parse(readFileSync(new URL('manifest.json', directory), 'utf8')),
+      );
+      expect(manifest.features?.referenceGround ?? false).toBe(entry.id === 'leipzig-center');
+      const ref = manifest.buildings.chunks[0]!;
+      const building = decodeBuildingChunk(
+        new Uint8Array(readFileSync(new URL(ref.path, directory))),
+        ref.path,
+      )[0]!;
+      expect(building.flags).toBe(1);
+      expect(building.roofEdges).toHaveLength(building.nx * building.nz * 4);
+      expect(building.roofMaterials).toHaveLength(building.nx * building.nz);
+      expect(building.roofPalette).toHaveLength(33);
+    }
   });
 
   it('rejects traversal paths and corrupt lengths', () => {

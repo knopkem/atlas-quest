@@ -5,6 +5,7 @@ use serde::Serialize;
 use crate::classify::{self, RoofShape, ground, hash_random};
 use crate::geo::{Bounds, OrientedBox, Point, Polygon, Projection, point_segment_distance};
 use crate::osm::{SourceData, SourceWay, Tags, deduplicate_relation_ways};
+use crate::reference::{ROOF_COLOURS, reference_colour};
 
 #[derive(Debug)]
 pub struct TerrainGrid {
@@ -448,6 +449,36 @@ fn raster_crosswalks(data: &SourceData, projection: Projection, terrain: &mut Te
     }
 }
 
+fn roof_material(spec: &classify::BuildingSpec, seed: u32) -> u8 {
+    let [red, green, blue] = spec.roof_color.map(f64::from);
+    if blue > red * 1.08 {
+        return 8;
+    }
+    if green > red * 1.05 && green > blue * 0.9 {
+        return if seed & 1 == 0 { 3 } else { 7 };
+    }
+    if red > green * 1.25 {
+        return (seed % 2) as u8;
+    }
+    let luminance = red * 0.2126 + green * 0.7152 + blue * 0.0722;
+    if (red - green).abs() < 24.0 && (green - blue).abs() < 24.0 {
+        return if luminance > 175.0 {
+            4
+        } else if luminance > 115.0 {
+            5
+        } else {
+            6
+        };
+    }
+    match spec.style {
+        classify::style::HALL | classify::style::OFFICE | classify::style::GLASS => {
+            5 + (seed % 2) as u8
+        }
+        classify::style::CHURCH => 2,
+        _ => (seed % 3) as u8,
+    }
+}
+
 fn add_building(
     polygon: &Polygon,
     tags: &Tags,
@@ -473,20 +504,35 @@ fn add_building(
     if spec.inferred_height {
         stats.inferred_building_heights += 1;
     }
+    let seed = classify::stable_seed(identity);
+    let roof_material = roof_material(&spec, seed);
     let mut heights = vec![0u8; obb.nx * obb.nz];
+    let mut roof_edges = vec![0u8; obb.nx * obb.nz * 4];
+    let roof_materials = vec![roof_material; obb.nx * obb.nz];
     for v in 0..obb.nz {
         for u in 0..obb.nx {
             let world = obb.world_of(u as f64 + 0.5, v as f64 + 0.5);
             if !polygon.contains(world) {
                 continue;
             }
-            let roof_offset =
-                roof_offset(&spec, u as f64 + 0.5, v as f64 + 0.5, obb.nx as f64, obb.nz as f64);
-            let total = (spec.wall_height + roof_offset).round().clamp(1.0, 255.0);
-            if spec.wall_height + roof_offset > 255.0 {
+            let wall = spec.wall_height.round().clamp(1.0, 255.0) as u8;
+            let corners = [
+                roof_offset(&spec, u as f64, v as f64, obb.nx as f64, obb.nz as f64),
+                roof_offset(&spec, u as f64 + 1.0, v as f64, obb.nx as f64, obb.nz as f64),
+                roof_offset(&spec, u as f64, v as f64 + 1.0, obb.nx as f64, obb.nz as f64),
+                roof_offset(&spec, u as f64 + 1.0, v as f64 + 1.0, obb.nx as f64, obb.nz as f64),
+            ];
+            let cell = v * obb.nx + u;
+            let mut minimum = u8::MAX;
+            for (edge, offset) in corners.into_iter().enumerate() {
+                let value = (offset * 4.0).round().clamp(0.0, 255.0) as u8;
+                minimum = minimum.min(value);
+                roof_edges[cell * 4 + edge] = value;
+            }
+            heights[cell] = wall.saturating_add(minimum >> 2);
+            if u16::from(wall) + u16::from(minimum >> 2) > 255 {
                 stats.clipped_building_columns += 1;
             }
-            heights[v * obb.nx + u] = total as u8;
             let (gx, gz) = (
                 (world.x - terrain.min_x) / terrain.cell_size,
                 (world.z - terrain.min_z) / terrain.cell_size,
@@ -524,14 +570,17 @@ fn add_building(
         obb,
         base_y: base_y as f32,
         style: spec.style,
-        wall_color: spec.color,
-        roof_color: spec.roof_color,
-        seed: classify::stable_seed(identity),
-        flags: 0,
+        wall_color: reference_colour(spec.color, 0.75, seed as usize),
+        roof_color: reference_colour(ROOF_COLOURS[roof_material as usize], 0.85, seed as usize),
+        seed,
+        flags: 1,
         heights,
-        roof_edges: Vec::new(),
-        roof_materials: Vec::new(),
-        roof_palette: Vec::new(),
+        roof_edges,
+        roof_materials,
+        roof_palette: ROOF_COLOURS
+            .iter()
+            .flat_map(|color| reference_colour(*color, 0.85, seed as usize))
+            .collect(),
         inferred_height: spec.inferred_height,
     });
 }
@@ -597,21 +646,35 @@ fn collect_node_props(
         let base_height = sample_height(terrain, point) as f32;
         let yaw = (hash_random(seed, 1) * std::f64::consts::TAU) as f32;
         if node.tags.get("natural").is_some_and(|value| value == "tree") {
-            let height =
-                node.tags
-                    .get("height")
-                    .and_then(|value| classify::parse_length(value))
-                    .unwrap_or_else(|| 8.0 + hash_random(seed, 2) * 8.0) as f32;
+            let mut height = node
+                .tags
+                .get("height")
+                .and_then(|value| classify::parse_length(value))
+                .unwrap_or_else(|| 8.0 + hash_random(seed, 2) * 8.0);
+            if height > 8.0 {
+                height = 8.0 + (height - 8.0) * 0.34;
+            }
+            let tagged_diameter =
+                ["diameter_crown", "crown:diameter", "diameter"].iter().find_map(|key| {
+                    node.tags.get(*key).and_then(|value| classify::parse_length(value))
+                });
+            let variation = 0.8 + hash_random(seed, 4) * 0.42;
+            let mut radius = tagged_diameter.map_or(height * 0.24, |diameter| diameter * 0.5);
+            radius = radius.clamp(height * 0.2, (height * 0.45).min(5.2));
+            if height < 3.6 {
+                radius = radius.clamp(1.2, 2.2);
+            }
+            let horizontal = radius * variation;
             props.push(CompiledProp {
                 x: point.x as f32,
                 z: point.z as f32,
-                base_height,
+                base_height: base_height - 0.12,
                 yaw,
                 kind: 1,
-                variant: (seed % 6) as u8,
-                color_index: 0,
-                flags: 0,
-                scale: height,
+                variant: ((seed % 6) + ((seed >> 3) & 1) * 16) as u8,
+                color_index: (horizontal * 4.0).round().clamp(1.0, 255.0) as u8,
+                flags: 15,
+                scale: (height * variation) as f32,
             });
             stats.source_trees += 1;
         } else if node.tags.get("highway").is_some_and(|value| value == "street_lamp") {

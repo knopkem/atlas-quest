@@ -103,7 +103,8 @@ Observed where present:
 Inferred deterministically where missing:
 
 - Building heights and facade style defaults.
-- Roof shapes, colours, and roof profiles.
+- Directional roof profiles, per-cell materials, and seeded roof palettes.
+- Tree crown dimensions and variant proportions when crown-diameter tags are absent.
 - Some parked cars on parking polygons and street lamps on major roads.
 
 Terrain elevation defaults to **flat**, because OSM does not provide a general elevation raster. The runtime already models heightfields and craters; the compiler’s terrain stage is the seam for an optional DEM provider.

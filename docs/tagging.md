@@ -40,19 +40,19 @@ Names never trigger special classes.
 
 ### Colours and roofs
 
-`building:colour`/`building:color` and `roof:colour`/`roof:color` accept `#rrggbb` and a small named-colour vocabulary. Absent colours come from a seeded palette by class. Very red walls and roofs are kept stylized to match the palette post-process.
+`building:colour`/`building:color` and `roof:colour`/`roof:color` accept `#rrggbb` and a small named-colour vocabulary. Absent colours come from a seeded palette by class. Walls use the same saturation-aware colour transform as the reference renderer. Roof colours select one of eleven material profiles (red/dark tile, slate, metal, light/dark gravel, green, blue, or tan) while preserving tag-derived hue classes.
 
-`roof:shape` supports flat, gabled, hipped, pyramidal, and skillion. Without tags, houses and a seeded subset of masonry buildings get gabled roofs; office/hall/glass classes default to flat. `roof:height` overrides inferred roof height.
+`roof:shape` supports flat, gabled, hipped, pyramidal, and skillion. Without tags, houses and a seeded subset of masonry buildings get gabled roofs; office/hall/glass classes default to flat. `roof:height` overrides inferred roof height. Every building emits four directional corner heights per occupied column, a roof material, and a seeded eleven-entry palette. This gives generic cities the same sloped-roof geometry and facade/roof variation as the reference mesher without requiring Leipzig data.
 
 ## Ground surfaces
 
 Ground starts as grass. Polygon layers are ordered by priority and source ID so water is applied after ordinary land cover. Roads are rasterized as polyline corridors using `width` when present and class defaults otherwise.
 
-Supported `highway` surfaces distinguish asphalt roads, paved footways/cycleways, plazas, and pedestrian areas. Major roads receive deterministic dashed centre markings with continuous spacing across OSM way segments. `highway=crossing` nodes generate full-width zebra stripes aligned to their vehicular road, never to a nearby footpath. Parking polygons receive stall stripes. Paint is encoded as ground kind 5 rather than extra geometry. Water comes from `natural=water`, waterway area tags, bays, ponds, lakes, and swimming pools. Forests, scrub, farmland/dirt, parking, grass/meadow, parks/gardens, railways, and plazas have dedicated ground kinds.
+Supported `highway` surfaces distinguish asphalt roads, paved footways/cycleways, plazas, and pedestrian areas. Major roads receive deterministic dashed centre markings with continuous spacing across OSM way segments. `highway=crossing` nodes generate full-width zebra stripes aligned to their vehicular road, never to a nearby footpath. Parking polygons receive stall stripes. Paint is encoded as ground kind 5 rather than extra geometry. Water comes from `natural=water`, waterway area tags, bays, ponds, lakes, and swimming pools. Forests, scrub, farmland/dirt, parking, grass/meadow, parks/gardens, railways, and plazas have dedicated ground kinds. Maps without aerial imagery use deterministic low-frequency tone variation on plazas and paving instead of the reference's per-cell aerial brightness.
 
 ## Props and spawns
 
-- Trees: nodes with `natural=tree`; height uses `height` or a deterministic 8–16 m estimate.
+- Trees: nodes with `natural=tree`; height uses `height` or a deterministic 8–16 m estimate. Heights above 8 m use the reference's compressed crown profile. Crown diameter can come from `diameter_crown`, `crown:diameter`, or `diameter`; otherwise it is inferred from height and deterministic variation. Variant, yaw, and horizontal/vertical proportions are seeded independently of building placement.
 - Lamps: nodes with `highway=street_lamp`, plus optional inference along major roads every ~36 m at road edge + 1 m.
 - Benches: nodes with `amenity=bench`.
 - Cars: inferred only on `amenity=parking` polygons in deterministic 3.1 m × 6.2 m layouts. Cars are centred in stalls, approximately 58% of stalls are occupied, and candidates too close to existing props or inside building occupancy are rejected. Inferred props can be disabled with `--no-inferred-props`.

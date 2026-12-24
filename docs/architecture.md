@@ -8,6 +8,8 @@ The manifest is validated before any chunk is fetched. Every chunk is length-che
 
 `mapforge reference-bake` is an optional offline importer for the licensed Leipzig source dataset. It reuses the same static pack writer and hash validation, preserving directional roof data, source colour palettes, exact prop placement, and original ground bytes. `features.referenceGround` selects the reference ground decoder and shader rules; generic OSM packs omit it. The original source directory is never a runtime dependency. See `docs/visual-fidelity.md` for the comparison harness and measured baselines.
 
+Generic OSM bakes emit the same directional roof and palette payload. Roof profiles are derived from tags or seeded class defaults, wall/roof colours use the reference saturation-aware transform, and tree crowns use tag/height-derived proportions. This keeps the fidelity improvements automatic for new cities without copying Leipzig geometry or colours.
+
 ## Determinism boundaries
 
 Compiler output and gameplay physics use seeded PRNGs (`SeededRandom`, Mulberry32) and stable iteration order. Damage takes an explicit numeric seed. Modelled state that influences hits includes:

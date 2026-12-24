@@ -4,7 +4,7 @@
   "id": "prague-old-town",
   "name": "Prague Old Town",
   "generatedAt": "2026-12-23T00:00:00Z",
-  "contentHash": "a01f99ae98defe2c738c389c817c56d3cfeba6c486f82c061e2e4f055c087c8c",
+  "contentHash": "e985ca403580dce02244614f30a4507c173e7c337b272ea6a616cc4cd003dd33",
   "seed": 42,
   "bounds": {
     "west": 14.413799586841996,
@@ -7210,410 +7210,410 @@
     "chunks": [
       {
         "path": "buildings/part-0.bin",
-        "byteLength": 1966,
-        "sha256": "fc55dc6a6822114be88ae3729e068f55cfefdc53fb235f204dfc5dc32abbf6b9",
+        "byteLength": 11255,
+        "sha256": "966eb4e5f7a1285b074d0fb0e02665832c448ebf33c7552228352be68e31563c",
         "count": 3
       },
       {
         "path": "buildings/part-1.bin",
-        "byteLength": 20896,
-        "sha256": "96c5b798cc93deef5d73546ced1557727232e939db3338cdc6b3ce2f61fcbfc5",
+        "byteLength": 124000,
+        "sha256": "13c226c9748f03e73c69645ec8cabfab5dcf9b373dd7188b992d264cbda037a8",
         "count": 8
       },
       {
         "path": "buildings/part-2.bin",
-        "byteLength": 13541,
-        "sha256": "90880e5232c2ba6aed491cbfbc05fd3efb845a4dc5ceb5a247a7adb2cc5601a8",
+        "byteLength": 79703,
+        "sha256": "1221d412ed02fbc325a7127f92c1d55e291b29b4927e2a119c9214e87bd34160",
         "count": 9
       },
       {
         "path": "buildings/part-3.bin",
-        "byteLength": 32771,
-        "sha256": "7ad03dc0fa9214f314005a94a79aa03bf6fc7ddc07c6091cc8b91a93273b10de",
+        "byteLength": 193747,
+        "sha256": "13342b99021fc4799dca34f8bc0d42bab764983c695cb075f22f89cacbf3fdb2",
         "count": 17
       },
       {
         "path": "buildings/part-4.bin",
-        "byteLength": 21072,
-        "sha256": "cc2755c706721ac763c0e53c63923219246f777944a3c2f173eeb8e9569ebcfd",
+        "byteLength": 121215,
+        "sha256": "29b9ff071229a56f97af867144a71fb472f93f810dcf2f1fa6e5f916d7c7e5c8",
         "count": 31
       },
       {
         "path": "buildings/part-5.bin",
-        "byteLength": 15344,
-        "sha256": "53db69c7bf1582e1ce7887f69fdd716f8e470c8565f9c776bf740c60f294c82d",
+        "byteLength": 88851,
+        "sha256": "663ef2105ca8029476130b0fd03b7fd09c8ef68858ee2796123a8774d97697c8",
         "count": 19
       },
       {
         "path": "buildings/part-6.bin",
-        "byteLength": 29513,
-        "sha256": "74d79b1f46000fd6e5a2346148492d4ff88afe5d0d75725f27a585faebedd4f3",
+        "byteLength": 170024,
+        "sha256": "0efd06631c1bc40d68ea08089213d93871ff8ef9eac11f0968536cc9da84200c",
         "count": 42
       },
       {
         "path": "buildings/part-7.bin",
-        "byteLength": 8198,
-        "sha256": "b43264df366996754e87d12c5ee359cbbc1ec89928ddfbbb0c06873a409512e2",
+        "byteLength": 48647,
+        "sha256": "d3dcdd474a46754c06bc685de3406c0648179f327826aba93927c7a65cd374e1",
         "count": 3
       },
       {
         "path": "buildings/part-8.bin",
-        "byteLength": 9707,
-        "sha256": "760cc052eae129c298b9f50eb0a77b9b7318f54fcdc09af331c43577cd7dc0fc",
+        "byteLength": 56198,
+        "sha256": "c31bf33433421dfeff6c8057e39c7618896cf1318a24cff3fb2a2633f502014e",
         "count": 12
       },
       {
         "path": "buildings/part-9.bin",
-        "byteLength": 25085,
-        "sha256": "4c4525960f136ca112e81c43347b1915c8ab6a9c27d9ad40f7c09726b793181c",
+        "byteLength": 146462,
+        "sha256": "4895af7a636070b04bc3486a796d96780d70382acfa0356c60f43a251ebb9915",
         "count": 24
       },
       {
         "path": "buildings/part-10.bin",
-        "byteLength": 15888,
-        "sha256": "28f2eedc9e1c465840cbd377bb0e0f7875bd88e660e3fdaf87b637247f1c8c40",
+        "byteLength": 90445,
+        "sha256": "63f2dc4c80ac48d31a80a16338a84366288f979c5c5d4a52bea178754e7206d8",
         "count": 29
       },
       {
         "path": "buildings/part-11.bin",
-        "byteLength": 46888,
-        "sha256": "321f00f531ddca7b921b60a814a6785f74b7a442a4b09a454927022ad9865bb6",
+        "byteLength": 277948,
+        "sha256": "8a11bfa01dad05a1164db51c9f8caafae74b772733f413af330819f2fa51b49d",
         "count": 20
       },
       {
         "path": "buildings/part-12.bin",
-        "byteLength": 19037,
-        "sha256": "8ac5df5c3dbe344d654096d4df1c825b57a21ebf6876ddfa108438a169af7d26",
+        "byteLength": 109673,
+        "sha256": "0f51ee0732bd19195f491f49ed8c4a2494bb479b1ff0cdf4c8bb991078ee9a26",
         "count": 27
       },
       {
         "path": "buildings/part-13.bin",
-        "byteLength": 18408,
-        "sha256": "ba475de02506c53fb2643af1cb3850fb9b2ceea2fe0ec4cfd9a0a525acbca6f9",
+        "byteLength": 107235,
+        "sha256": "188f9dc945c4c075dbb384dd82cf2e1ebe26cae657e1959c872f4c87d2a71508",
         "count": 19
       },
       {
         "path": "buildings/part-14.bin",
-        "byteLength": 16683,
-        "sha256": "d7ea41022a5e90b456825ab88e2f001efee8a632eb45218ec87a5ff27d7c2e4a",
+        "byteLength": 96885,
+        "sha256": "bf510442c956294001b0af86e2d2a3928484b09161db602cda78d6221990b8db",
         "count": 19
       },
       {
         "path": "buildings/part-15.bin",
-        "byteLength": 3703,
-        "sha256": "edf110852a283b0a20035f4883b7fa96de5576c31e484ea7056b678b1a31d961",
+        "byteLength": 22011,
+        "sha256": "06b7bc2769a7941eb89ea14ea3034181a6d1661381cfcc1a855f39cf0959b605",
         "count": 1
       },
       {
         "path": "buildings/part-16.bin",
-        "byteLength": 16361,
-        "sha256": "2478a2fb97e4af4660df935c25988bdf2993337a3341856c795a748068da63e4",
+        "byteLength": 96957,
+        "sha256": "77ad37e3e002717916b83058c1b4bede0e23d3acf836b10ebf54feef65a71d85",
         "count": 7
       },
       {
         "path": "buildings/part-17.bin",
-        "byteLength": 14726,
-        "sha256": "11af0dd335e708203baac7b848c49317d576d04fc24ad4227863391155a5caa5",
+        "byteLength": 84976,
+        "sha256": "446acfc8f91e29f49b82a2d4f456780c872706f7eadfbc3214e71e7e9fd9dd1a",
         "count": 20
       },
       {
         "path": "buildings/part-18.bin",
-        "byteLength": 12643,
-        "sha256": "45db66b38976f0c2b255e161cde7dd9861bb71a44b6624a68d816f69e29e0602",
+        "byteLength": 71977,
+        "sha256": "8d184dc1c5671a8687fa36b7c4622a13142fd272ecfb14e3d3a441f9c47fd6cc",
         "count": 23
       },
       {
         "path": "buildings/part-19.bin",
-        "byteLength": 15756,
-        "sha256": "cbe02c2e3c3d1a2f72478b286ac801df4b443ff680a73aa397647aff10c84fb8",
+        "byteLength": 90822,
+        "sha256": "057a0f26b6debc8814aa64a7019eb54aedc1f85f15cd92fd10cf61baf5d56fbe",
         "count": 22
       },
       {
         "path": "buildings/part-20.bin",
-        "byteLength": 15273,
-        "sha256": "8e25b465e6026d99d6e3bb5dd1ecd0b3af8f767e7c9fffef52e483eea17289f6",
+        "byteLength": 86421,
+        "sha256": "8d48602483d29e406f9a40e070458bb3af5138f325de950e7f74a87794d1ac4e",
         "count": 31
       },
       {
         "path": "buildings/part-21.bin",
-        "byteLength": 22637,
-        "sha256": "c1f7d07c5ef2fac22da9aa7406afbd9ead5e079885aaf08e12361a2121277383",
+        "byteLength": 130271,
+        "sha256": "29b17bd8dcb60ff8d6ca47fd8f1886f46a2d3b8e544c60210ba4e922ef8058ed",
         "count": 33
       },
       {
         "path": "buildings/part-22.bin",
-        "byteLength": 23961,
-        "sha256": "ebdbc6aaeb7d6e0bb90b12233a193018a8298d7ce452935e6ad4f368d6535a4f",
+        "byteLength": 140887,
+        "sha256": "9fb98b2a1b5e082466643259382cb9d3681b1eb4880995bce2341278deef0063",
         "count": 17
       },
       {
         "path": "buildings/part-23.bin",
-        "byteLength": 16983,
-        "sha256": "37a1b3ac4ac82512f6d66e6593008f3a72f782c69cba1e66d67061b2cc62f530",
+        "byteLength": 99520,
+        "sha256": "ad8f37c73ecf8f4ec6c5fa985d35d14ba48a60ad92d236efc8981c7f5bd0eaba",
         "count": 14
       },
       {
         "path": "buildings/part-24.bin",
-        "byteLength": 2568,
-        "sha256": "ed44c39f9b7d000954711916bffc06fdc1014f40f2ff095fec1d0db27a287a56",
+        "byteLength": 15201,
+        "sha256": "afc4cb3d0046f9daac652bcc5e75f64b90897fc6b84ae28970ee2a6ae4f95996",
         "count": 1
       },
       {
         "path": "buildings/part-25.bin",
-        "byteLength": 15577,
-        "sha256": "1cf54836befc15106bdcf6a80880bc2228943bf0b1540a43b65fb49f2da0ab04",
+        "byteLength": 90750,
+        "sha256": "69e265e55cfa36c11a1c0cb8d03f47db3a49b74095fb0c0dea273ee9a49e1502",
         "count": 16
       },
       {
         "path": "buildings/part-26.bin",
-        "byteLength": 18526,
-        "sha256": "a097065aeeeb7d115aee361afd703f4257283edae21100571e78ef76f2dbe6fa",
+        "byteLength": 105271,
+        "sha256": "5971a3160442b4458247e4e0c3b8224e2fe601dec34f92f9e014db1cbf3fff70",
         "count": 35
       },
       {
         "path": "buildings/part-27.bin",
-        "byteLength": 18622,
-        "sha256": "3af2b8b1b9e7a57f2473dc4097620918f74c3b7a44b2a181548f1e33b9973cd3",
+        "byteLength": 106849,
+        "sha256": "6bf7cd46419f46134d664a0f60f7fd047fc0635ba3565079de8e902db134515c",
         "count": 29
       },
       {
         "path": "buildings/part-28.bin",
-        "byteLength": 19476,
-        "sha256": "da38f00c77fedc30a8eb2a8ee2502bbc1f7a4ab415b011d48586d3f8a69a57b2",
+        "byteLength": 112140,
+        "sha256": "08bd1ca0b29b4e1cd3249f5f66d5259aae6bfc028bfbde43627a0f2b08acc0f5",
         "count": 28
       },
       {
         "path": "buildings/part-29.bin",
-        "byteLength": 14935,
-        "sha256": "c0e525cdd4d74ee8fbbfc5a33179d455e4a8f2fe0b8675d45f2a8de0ab35fe5a",
+        "byteLength": 84226,
+        "sha256": "065acf9eef5cd510bb6d57021aad9979e5672a7702ba4c74f98d905249a99bca",
         "count": 32
       },
       {
         "path": "buildings/part-30.bin",
-        "byteLength": 21330,
-        "sha256": "226307a04582a56a66c0e275ab29ff5ecd9982632ea39088164a8da8024eb0d5",
+        "byteLength": 122596,
+        "sha256": "57af7916414cb0ec8f75aae1156f74ab044305bd7d5f4a17d8917196b92bea2b",
         "count": 32
       },
       {
         "path": "buildings/part-31.bin",
-        "byteLength": 24660,
-        "sha256": "b55556298c4b5eee060520977155b0a3e4600d027b6997a3903a9e6ae7c01f62",
+        "byteLength": 142409,
+        "sha256": "e7ecc054cd291d8e250982eb20b32613e22fb00bfa337815b0ec3b9964d2f2cb",
         "count": 33
       },
       {
         "path": "buildings/part-32.bin",
-        "byteLength": 18343,
-        "sha256": "26b4f0969993cf3c94259f7650b134f5cbf4c66046fcafeb10237189b4393668",
+        "byteLength": 106511,
+        "sha256": "45ebb2e6e0690819b16188473154b0f0d1fdb30a784822720e9ac59ea4136a9c",
         "count": 21
       },
       {
         "path": "buildings/part-33.bin",
-        "byteLength": 22991,
-        "sha256": "41193b703216695af965bfc085851d3f988877387c7fec07a83787a547a85685",
+        "byteLength": 133397,
+        "sha256": "9297e845cfaa91f12cd0968da26cfa5ab593dd654e5d49f9596c834dc4fa98ea",
         "count": 27
       },
       {
         "path": "buildings/part-34.bin",
-        "byteLength": 15374,
-        "sha256": "700230ce3edbab19ae5be5dc3b09d684238738e743710aaa5780eddd9e78f3cd",
+        "byteLength": 87528,
+        "sha256": "07cd4da15d7a15c7866428fcfed0eceba4e79b42a4cb6e3e54aacce18091736d",
         "count": 28
       },
       {
         "path": "buildings/part-35.bin",
-        "byteLength": 15596,
-        "sha256": "2173db6287428dcc620eb60bfe009a296a1d9cd55db10d7b52d1d12b7ec34b29",
+        "byteLength": 89194,
+        "sha256": "5dcc7804f1fb296db20f2fb66ff203656f79ba2944aecc1afe321c0b8eafbb3e",
         "count": 26
       },
       {
         "path": "buildings/part-36.bin",
-        "byteLength": 21310,
-        "sha256": "fcbc5d99fb91de21642f7d849e3f54ef69458a2e8d3fa3f6fa81502c78352878",
+        "byteLength": 122810,
+        "sha256": "dc03a603f8c98e296d84def4410200b6e532fc70292861d2bf010360cbc883c2",
         "count": 30
       },
       {
         "path": "buildings/part-37.bin",
-        "byteLength": 20102,
-        "sha256": "4c963a2f7d189894dc314faf4c437c3b6484ac0c8ffa4455762e6cfbc3605f8f",
+        "byteLength": 116230,
+        "sha256": "167581a6e9fe1ea4734fcf87bc64b8bed603c2dcf1390568317a028eed709100",
         "count": 26
       },
       {
         "path": "buildings/part-38.bin",
-        "byteLength": 23106,
-        "sha256": "ae185d439df01445b5140dd3dbcce6afad3dda12c88319c742b028ea9e4d658a",
+        "byteLength": 133586,
+        "sha256": "4ba33cd4b70dcc5a65202fade95e325b29d6e08ff8f4626c1671ef93b7b0f083",
         "count": 30
       },
       {
         "path": "buildings/part-39.bin",
-        "byteLength": 11057,
-        "sha256": "3913a037256c76942f70ddca48f40c900e81f3974c957370fa46c0eace48608f",
+        "byteLength": 62294,
+        "sha256": "59038ad2673a86485b1690966457651aafeadde900af3f298215c5fcc59b4e4a",
         "count": 24
       },
       {
         "path": "buildings/part-40.bin",
-        "byteLength": 19278,
-        "sha256": "5fd340ff5ef92c7c7f12dbf43c3acf6ce3dc9e069fac172d0f2d09d563f1e118",
+        "byteLength": 111787,
+        "sha256": "cfcbf5c107edba8cd24021ee0ab806582defed04ce214acbf8116d96054d99ac",
         "count": 23
       },
       {
         "path": "buildings/part-41.bin",
-        "byteLength": 20016,
-        "sha256": "95566a00cd00b281e79f7dfab56fa69fa2b2445b3f20fddc191c21131073526d",
+        "byteLength": 115046,
+        "sha256": "988f077dfe02a4b80de016ec67472aef74245609eb1892df6b622eb7e209fcef",
         "count": 30
       },
       {
         "path": "buildings/part-42.bin",
-        "byteLength": 19563,
-        "sha256": "dac32954e481aa57919777bfd1e8a82f392c577985d666a20bbfcf38ddd12e9f",
+        "byteLength": 112829,
+        "sha256": "1407b74b9902f45fcb60c19b57ef8d701f8648935aa8f3a541aeb8020a886619",
         "count": 27
       },
       {
         "path": "buildings/part-43.bin",
-        "byteLength": 18355,
-        "sha256": "9041acdc3ff3389ef498c981b03a82622e1094a302893148a007d33773b2e4db",
+        "byteLength": 106416,
+        "sha256": "46782068e9736377e4d135c7c09c4657c140c565196c35988dd90c4da8ddd751",
         "count": 22
       },
       {
         "path": "buildings/part-44.bin",
-        "byteLength": 20815,
-        "sha256": "3efa3d8b861b5feaebc353d92a7bd0912294e547a6e2edaaeff781ce85308131",
+        "byteLength": 120174,
+        "sha256": "ed5a780cd64ebdfaceff00e71e4e9742cfb8662aafdb129ea88f0b73b143c72d",
         "count": 28
       },
       {
         "path": "buildings/part-45.bin",
-        "byteLength": 21182,
-        "sha256": "6b546ce9026802b9010a6582fe0a3475cd46c4104b8e08e121cff2a80efe5e3b",
+        "byteLength": 123044,
+        "sha256": "2f56e80f666f291e1e7e1969c426a8a903fe200c74533ab4598424b505460493",
         "count": 24
       },
       {
         "path": "buildings/part-46.bin",
-        "byteLength": 11296,
-        "sha256": "4fe4079671d64cb1cfe6d48f2ab1166394175914600e76b1284fc7bcf4f61e53",
+        "byteLength": 65899,
+        "sha256": "6d6798bcf131a2474f91f484a379691f01573d169a47e102e03a08be2f2cbf6c",
         "count": 11
       },
       {
         "path": "buildings/part-47.bin",
-        "byteLength": 18446,
-        "sha256": "98019069c858372a11ae400802415c43146bea14f2f355354d80e4b06e81f77c",
+        "byteLength": 107463,
+        "sha256": "74e7c18e79d542fe696a95faa5969ae5df1008c6995587b1031d7cf1e495277e",
         "count": 19
       },
       {
         "path": "buildings/part-48.bin",
-        "byteLength": 6471,
-        "sha256": "554bc95bdc777a8c0bf0fba92f67f5795b45526da37d92d35ab0f8d4f251e476",
+        "byteLength": 36615,
+        "sha256": "d91ece6bca4978e1966ad0aa7acfbc26fd87a8c8c92ac1a9a5eec164680355d8",
         "count": 13
       },
       {
         "path": "buildings/part-49.bin",
-        "byteLength": 1170,
-        "sha256": "db8124ce830ad5dfe5c392d051551e90a46d669a8d97647a7afc93481dfcfe81",
+        "byteLength": 6813,
+        "sha256": "93ecbffdeb526a7f538052f2efbf286a6a5c303f5309b10df7e421cae30d4ca0",
         "count": 1
       },
       {
         "path": "buildings/part-50.bin",
-        "byteLength": 12964,
-        "sha256": "5138fc7f091b8eb92386769519a10b35314ac5c86a8f6e96a6f7f862d09d73c9",
+        "byteLength": 74237,
+        "sha256": "081da1ab579c9cad8b868c054f3a51646f28d5b6bb76611134d5797f634aa997",
         "count": 21
       },
       {
         "path": "buildings/part-51.bin",
-        "byteLength": 20555,
-        "sha256": "d3a70e6bf84aee589ab3aacb2640bbad194fdab16dba09e8e2dc47df7acd0676",
+        "byteLength": 120451,
+        "sha256": "67d1114df2404bdbd104e17a30cfc2713b3a73ae3a428e3da438c73b515161f8",
         "count": 17
       },
       {
         "path": "buildings/part-52.bin",
-        "byteLength": 16282,
-        "sha256": "1393b22dea5e852f3bc75163d5ed046424ed3589b9c40dee192e3ea361828356",
+        "byteLength": 94312,
+        "sha256": "a15a522369839509c22638f6464567d9cb40a8708a4c6c695000997bf01a54af",
         "count": 20
       },
       {
         "path": "buildings/part-53.bin",
-        "byteLength": 17493,
-        "sha256": "62922ac3498218756e5c51b37ad4d26321ba9ff691715278907ca306d1b78190",
+        "byteLength": 100409,
+        "sha256": "22d55f580f2cd7fbc0c3072712fce9db529a3e6c36eae374d459f49801688e5c",
         "count": 27
       },
       {
         "path": "buildings/part-54.bin",
-        "byteLength": 21872,
-        "sha256": "76cd36fe7707860b364cfa3d5dbe2b306a422e48ad48f101f8685ebfe06e2e35",
+        "byteLength": 128186,
+        "sha256": "006f910bf82c4abfba2de8b38cc4698ec013ba07b35d77d7e95458e78e3e4d97",
         "count": 18
       },
       {
         "path": "buildings/part-55.bin",
-        "byteLength": 12853,
-        "sha256": "736d6111d31200a29276cf2c236c374f340ddadf931eda8253197e4a4d8cdfea",
+        "byteLength": 75408,
+        "sha256": "fcb7bdc211a4e2e2fcfe1d8d75fba36f9355b304597626526dac41af246ba48b",
         "count": 10
       },
       {
         "path": "buildings/part-56.bin",
-        "byteLength": 13563,
-        "sha256": "97f03dc37aff909e1b3bb72c08860a7e51656eddf8759dbf5080369a0ba208e6",
+        "byteLength": 79501,
+        "sha256": "dfe4fdd19474f7f51841759141be4624c46a0d5ad0fec32a51f2f3e23130c84d",
         "count": 11
       },
       {
         "path": "buildings/part-57.bin",
-        "byteLength": 16197,
-        "sha256": "0ad5bc47b7544574206f4082db650d6101158b07069a6729172c893f55601105",
+        "byteLength": 94136,
+        "sha256": "af269b258b45e1dca18afef6adeb98bdef61ee563fd9430491850d3628c64e1a",
         "count": 18
       },
       {
         "path": "buildings/part-58.bin",
-        "byteLength": 17372,
-        "sha256": "6f1cdeee62020d12c8f73487f8d206106cddce3cb5aebacbc9e6c93d1146ef3a",
+        "byteLength": 101019,
+        "sha256": "b41ee210aa54090852896c95cb6a73d10546d46a6deb94b6b4caa2a16dbb5483",
         "count": 19
       },
       {
         "path": "buildings/part-59.bin",
-        "byteLength": 18312,
-        "sha256": "e91027adbdf8e6b734e7643e1ea3bd1fa42065bba08f72f5dd509086ec349f7a",
+        "byteLength": 106158,
+        "sha256": "fc6d32ac48a775e59f600ccd09334b73c5a7d361022eb24443ed79dc3df71a3d",
         "count": 22
       },
       {
         "path": "buildings/part-60.bin",
-        "byteLength": 26908,
-        "sha256": "aa8de3eb6f556c219983dcf507ac82a12e8f577d2fdd08be9cba2d7a42c53bc9",
+        "byteLength": 158736,
+        "sha256": "93255334637bbb6b7a456c0adb67a2170e69723a2dce70ffbb6aa76c149cffa0",
         "count": 16
       },
       {
         "path": "buildings/part-61.bin",
-        "byteLength": 12565,
-        "sha256": "7bead22847501cb7e9f49a151af5f02b06f091e784dca114b2b52cefd838e8d6",
+        "byteLength": 72845,
+        "sha256": "b5d8a40b5f0b91f26d8f2a9bbd25676dc935776c8a139ec4256b34c0de0c9bab",
         "count": 15
       },
       {
         "path": "buildings/part-62.bin",
-        "byteLength": 20079,
-        "sha256": "2d1c5177f94c7617a18070bdd550c3762014a0251700bc3a14b7c7fb21055dac",
+        "byteLength": 118263,
+        "sha256": "ec5b6b1bd849c6b9d095db47d083cdfca684264921f76cc916c9ffc8b993e4d5",
         "count": 13
       },
       {
         "path": "buildings/part-63.bin",
-        "byteLength": 14617,
-        "sha256": "e560ec4ba9739832881e7e489ed2261f628d6653a1495583ebc5b50dc3204ef2",
+        "byteLength": 86660,
+        "sha256": "3acafc7802e0d2fbdcfbc2da6c4067da13971b952c9e43f225f90d7a2107891e",
         "count": 6
       },
       {
         "path": "buildings/part-64.bin",
-        "byteLength": 22610,
-        "sha256": "a79b79234a34e27e570c5c728ef749a3982f0cec05e43e08c0c328d952008ec2",
+        "byteLength": 132447,
+        "sha256": "95d6c85ddcf94d54134b7a990d41efcbbcd21416268919c904b7524fc864fd07",
         "count": 19
       },
       {
         "path": "buildings/part-65.bin",
-        "byteLength": 9656,
-        "sha256": "d5711dde6db7768ba9ad54242c9df17aa8669506a4ea5dfc1316a6cb28a9d703",
+        "byteLength": 56059,
+        "sha256": "e65a06d35977484a0d258702fdb95ed89fca07a8483334141ac8560f4f052003",
         "count": 11
       },
       {
         "path": "buildings/part-66.bin",
-        "byteLength": 3117,
-        "sha256": "e94ccc387122556f9cc39528efb82735f40bd95162aa279d6b43f3d3416ec31f",
+        "byteLength": 18495,
+        "sha256": "dcd472f89b21257bc54f7391e21acc1dec7a341640d2187ea0cad89c977a1779",
         "count": 1
       },
       {
         "path": "buildings/part-67.bin",
-        "byteLength": 11200,
-        "sha256": "b84f7b0d08b81d3ad56ec2723515dca453ee69c92a8fabac41b368c9f052f330",
+        "byteLength": 66993,
+        "sha256": "aa355d13240e1e45796e8af3c37084ff137456a74e92c18b1d5241b30d31f448",
         "count": 1
       }
     ]
@@ -7625,7 +7625,7 @@
       {
         "path": "props/part-0.bin",
         "byteLength": 47768,
-        "sha256": "bad93e2edff7163dae2a299dea96888be4e9105b54b4f13f43df1c3fa6a9c4ac",
+        "sha256": "ba06ee5262a2bef0651012b58aa50c62bf3a4b54a80eb52916c0b9abfe9a13c9",
         "count": 1990
       }
     ]

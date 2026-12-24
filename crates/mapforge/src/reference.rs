@@ -11,7 +11,7 @@ use crate::raster::{BuildStats, CompiledBuilding, CompiledProp, TerrainGrid, sam
 use crate::{BakeSummary, bounds_from_center};
 
 const SIZE: usize = 2048;
-const ROOF_COLOURS: [[u8; 3]; 11] = [
+pub(crate) const ROOF_COLOURS: [[u8; 3]; 11] = [
     [176, 88, 60],
     [122, 64, 52],
     [86, 90, 100],
@@ -154,7 +154,7 @@ fn root_byte(value: f64) -> u8 {
     (value.clamp(0.0, 1.0).sqrt() * 255.0).round() as u8
 }
 
-fn reference_colour(input: [u8; 3], saturation: f64, index: usize) -> [u8; 3] {
+pub(crate) fn reference_colour(input: [u8; 3], saturation: f64, index: usize) -> [u8; 3] {
     let mut values = input.map(|channel| f64::from(channel) / 255.0);
     if values[0] > values[1] * 1.9 {
         let brick = BRICK_COLOURS[index % BRICK_COLOURS.len()];

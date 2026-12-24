@@ -110,6 +110,12 @@ The largest individual corrections were:
 5. Restoring the whole-pixel scene camera and fractional nearest-neighbour upscale.
 6. Porting facade styles, per-building seeds, roof palettes, tree models and source colours.
 
+## Generic-city fidelity
+
+The reference improvements are not restricted to the Leipzig importer. Generic OSM bakes also emit directional roof edges, per-cell materials, and seeded roof palettes, then render through the same intact mesher and facade shaders. Tree crown proportions are derived from crown-diameter tags or height-based inference. Large plazas without aerial imagery receive deterministic low-frequency tone variation rather than fabricated aerial bytes.
+
+This means a newly baked city receives the same rendering fidelity automatically while keeping its own footprints, heights, colours, roads, and local character. It does not copy Leipzig landmarks or force the Leipzig palette onto every building. Prague Old Town was rebaked and visually reviewed with the same fixed clear-day camera and mesh-draining procedure used for the reference comparisons.
+
 Remaining differences are primarily local shadow-texel coverage, small tree-silhouette/weathering differences, and palette choices at object edges. Rain, snow, night lighting, particle effects and damaged-building interiors are not part of this fixed baseline; they require their own paired poses before making parity claims.
 
 When making another change, review the same pairs and regional heatmaps, record the metric delta, and reject changes that merely trade one large discrepancy for another. Do not use generic noise to hide missing source geometry.

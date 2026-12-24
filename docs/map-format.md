@@ -38,7 +38,7 @@ Header: `BLD1`, u16 version = 1, u16 record count. Each record is 40 bytes plus 
 | 36     | u32            | deterministic seed                           |
 | 40     | u8 × (`nx×nz`) | column height above `baseY`, in whole metres |
 
-Flag bit 0 marks a reference-style building. It is followed by `4 × nx × nz` directional roof-edge bytes, `nx × nz` roof-material bytes, and 33 bytes for the eleven-colour roof palette. Generic OSM buildings use flags 0 and have no trailing payload. Readers use the flag to calculate the exact record length and reject truncation or trailing data.
+Flag bit 0 marks a directional-roof building. It is followed by `4 × nx × nz` directional roof-edge bytes, `nx × nz` roof-material bytes, and 33 bytes for the eleven-colour roof palette. Current reference and OSM bakes emit this payload; legacy packs may use flags 0 with no trailing payload. Readers use the flag to calculate the exact record length and reject truncation or trailing data.
 
 Local coordinates `(u,v)` convert to world by:
 `x = originX + (u - nx/2) × cos + (v - nz/2) × sin`,

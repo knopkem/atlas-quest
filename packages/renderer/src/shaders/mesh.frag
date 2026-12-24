@@ -168,12 +168,17 @@ void main() {
       if (referenceGround && min(local.x, local.y) < 0.13) color *= 0.8;
       else if (!referenceGround && min(local.x, local.y) < 0.085) color *= 0.52;
       if (referenceGround) color *= sourceBrightness;
+      else color *= 0.88 + coarse * 0.22;
       if (groundKind == 4 && medium > 0.725) color = grass[1];
     } else if (groundKind == 3) {
       vec2 local = fract(vWorld.xz);
       float variation = referenceGround ? hash31(vec3(floor(vWorld.xz * vec2(1, 2)), 6.0)) : hash21(floor(vWorld.xz * vec2(1, 2)));
       color = vec3(0.335, 0.31, 0.275) * (0.86 + 0.2 * variation);
       if (referenceGround) color *= sourceBrightness * sourceBrightness;
+      else {
+        float inferredTone = clamp(0.78 + coarse * 0.38 + (medium - 0.5) * 0.16, 0.55, 1.25);
+        color *= inferredTone * inferredTone;
+      }
       if (!referenceGround && min(local.x, local.y) < 0.055) color *= 0.42;
       if (!referenceGround && min(local.x, local.y) > 0.92) color *= 1.06;
     } else if (groundKind == 5 && !referenceGround) {
@@ -186,6 +191,7 @@ void main() {
       float variation = referenceGround ? hash31(vec3(floor(vWorld.xz * 4.0), 7.0)) : fine;
       color = vec3(0.25, 0.235, 0.215) * (0.72 + 0.52 * variation);
       if (referenceGround) color *= sourceBrightness;
+      else color *= 0.88 + coarse * 0.2;
     } else if (groundKind == 6) {
       float a = noise2(vWorld.xz * vec2(0.21, 0.29) + uTime * vec2(0.05, 0.03));
       float b = noise2(vWorld.xz * vec2(0.31, 0.23) - uTime * vec2(0.04, 0.05));

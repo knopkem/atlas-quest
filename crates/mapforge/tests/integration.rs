@@ -20,7 +20,7 @@ fn write_fixture_xml() -> String {
       <node id="10" lat="50.99985" lon="-0.0015"/>
       <node id="11" lat="50.99985" lon="0.0015"/>
       <node id="12" lat="50.99988" lon="0" natural="tree" height="12"/>
-      <way id="20"><nd ref="1"/><nd ref="2"/><nd ref="3"/><nd ref="4"/><nd ref="1"/><tag k="building" v="apartments"/><tag k="building:levels" v="5"/><tag k="building:colour" v="#c4b08a"/></way>
+      <way id="20"><nd ref="1"/><nd ref="2"/><nd ref="3"/><nd ref="4"/><nd ref="1"/><tag k="building" v="apartments"/><tag k="building:levels" v="5"/><tag k="building:colour" v="#c4b08a"/><tag k="roof:shape" v="gabled"/></way>
       <way id="30"><nd ref="10"/><nd ref="11"/><tag k="highway" v="residential"/><tag k="width" v="8"/></way>
     </osm>"##.into()
 }
@@ -86,6 +86,15 @@ fn xml_bake_is_deterministic_and_has_expected_binary_records() {
     let bytes = fs::read(first.join(building_chunk)).unwrap();
     assert_eq!(&bytes[0..4], b"BLD1");
     assert!(bytes.len() > 48);
+    let nx = u16::from_le_bytes([bytes[28], bytes[29]]) as usize;
+    let nz = u16::from_le_bytes([bytes[30], bytes[31]]) as usize;
+    assert_eq!(bytes[43] & 1, 1, "generic buildings need directional roof payloads");
+    assert_eq!(bytes.len(), 81 + nx * nz * 6, "flagged payload length must include roof data");
+    let edge_start = 48 + nx * nz;
+    assert!(
+        bytes[edge_start..edge_start + nx * nz * 4].iter().any(|value| *value > 0),
+        "gabled fixture must have raised roof edges"
+    );
 
     let terrain_chunk = manifest["terrain"]["chunks"][0]["path"].as_str().unwrap();
     let terrain = fs::read(first.join(terrain_chunk)).unwrap();
