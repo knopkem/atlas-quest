@@ -4,11 +4,13 @@ import {
   cross3,
   dot3,
   identity4,
+  lerp,
   lookAt4,
   multiply4,
   normalize3,
   ortho4,
   scale3,
+  SeededRandom,
   sub3,
   type Mat4,
   type Vec3,
@@ -114,14 +116,14 @@ const SUN_DIRECTION = (() => {
   ]);
 })();
 const CAR_COLORS: Vec3[] = [
-  [0.35, 0.35, 0.37],
-  [0.06, 0.06, 0.07],
-  [0.6, 0.59, 0.55],
-  [0.3, 0.035, 0.03],
-  [0.05, 0.09, 0.3],
+  [0.42, 0.42, 0.44],
+  [0.1, 0.1, 0.12],
+  [0.62, 0.61, 0.58],
+  [0.3, 0.05, 0.04],
+  [0.07, 0.13, 0.27],
   [0.25, 0.26, 0.27],
-  [0.06, 0.14, 0.08],
-  [0.4, 0.3, 0.16],
+  [0.1, 0.17, 0.11],
+  [0.44, 0.36, 0.24],
 ];
 
 interface RenderTarget {
@@ -304,10 +306,16 @@ export class AtlasRenderer {
   private readonly shadowTexture: WebGLTexture;
   private readonly shadowFbo: WebGLFramebuffer;
   private readonly lampTexture: WebGLTexture;
+  private readonly groundTexture: WebGLTexture;
+  private readonly noiseTexture: WebGLTexture;
   private readonly emptyVao: WebGLVertexArrayObject;
   private sceneTarget: RenderTarget | undefined;
   private paletteTarget: RenderTarget | undefined;
   private viewProj: Mat4 = identity4();
+  private renderViewProj: Mat4 = identity4();
+  private renderFocus: Vec3 = [0, 0, 0];
+  private pixelFactor = 1;
+  private pixelShift: [number, number] = [0, 0];
   private lightSpace: Mat4 = identity4();
   private viewHeight = 50;
   private aspect = 1;
@@ -373,6 +381,8 @@ export class AtlasRenderer {
     this.shadowTexture = this.createShadowTexture();
     this.shadowFbo = this.createShadowFramebuffer(this.shadowTexture);
     this.lampTexture = this.createLampTexture();
+    this.groundTexture = this.createGroundTexture();
+    this.noiseTexture = this.createNoiseTexture();
     const emptyVao = gl.createVertexArray();
     if (!emptyVao) throw new Error('Unable to allocate fullscreen VAO');
     this.emptyVao = emptyVao;
@@ -464,6 +474,97 @@ export class AtlasRenderer {
     return texture;
   }
 
+  private createGroundTexture(): WebGLTexture {
+    const gl = this.gl;
+    const terrain = this.world.terrain;
+    const data = new Uint8Array(terrain.width * terrain.rows * 4);
+    for (let index = 0; index < terrain.kinds.length; index++) {
+      data[index * 4] = terrain.kinds[index]!;
+      data[index * 4 + 1] = Math.round((terrain.sourceBrightness[index]! - 0.6) * 20);
+      data[index * 4 + 2] = clamp(Math.round((terrain.heights[index]! + 10) * 4), 0, 255);
+      data[index * 4 + 3] = 255;
+    }
+    const texture = gl.createTexture();
+    if (!texture) throw new Error('Unable to allocate ground texture');
+    gl.bindTexture(gl.TEXTURE_2D, texture);
+    gl.texImage2D(
+      gl.TEXTURE_2D,
+      0,
+      gl.RGBA8,
+      terrain.width,
+      terrain.rows,
+      0,
+      gl.RGBA,
+      gl.UNSIGNED_BYTE,
+      data,
+    );
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    return texture;
+  }
+
+  private createNoiseTexture(): WebGLTexture {
+    const gl = this.gl;
+    const size = 512;
+    const values = new Float32Array(size * size);
+    const random = new SeededRandom(5);
+    let strength = 1;
+    for (let cells = 10; cells <= 160; cells *= 2, strength *= 0.5) {
+      const gradients = Array.from({ length: cells * cells }, () => {
+        const angle = random.next() * Math.PI * 2;
+        return [Math.cos(angle), Math.sin(angle)] as const;
+      });
+      const smooth = (value: number): number => value ** 3 * (value * (value * 6 - 15) + 10);
+      for (let y = 0; y < size; y++) {
+        const v = (y / size) * cells;
+        const row = Math.floor(v);
+        const fractionY = smooth(v - row);
+        const row0 = (row % cells) * cells;
+        const row1 = ((row + 1) % cells) * cells;
+        for (let x = 0; x < size; x++) {
+          const u = (x / size) * cells;
+          const column = Math.floor(u);
+          const fractionX = smooth(u - column);
+          const column0 = column % cells;
+          const column1 = (column + 1) % cells;
+          const topLeft = gradients[row0 + column0]!;
+          const topRight = gradients[row0 + column1]!;
+          const bottomLeft = gradients[row1 + column0]!;
+          const bottomRight = gradients[row1 + column1]!;
+          const top = lerp(
+            topLeft[0] * fractionX + topLeft[1] * fractionY,
+            topRight[0] * (fractionX - 1) + topRight[1] * fractionY,
+            fractionX,
+          );
+          const bottom = lerp(
+            bottomLeft[0] * fractionX + bottomLeft[1] * (fractionY - 1),
+            bottomRight[0] * (fractionX - 1) + bottomRight[1] * (fractionY - 1),
+            fractionX,
+          );
+          values[y * size + x]! += lerp(top, bottom, fractionY) * strength;
+        }
+      }
+    }
+    let minimum = Infinity;
+    let maximum = -Infinity;
+    for (const value of values) {
+      minimum = Math.min(minimum, value);
+      maximum = Math.max(maximum, value);
+    }
+    const bytes = Uint8Array.from(values, (value) => ((value - minimum) / (maximum - minimum)) * 255);
+    const texture = gl.createTexture();
+    if (!texture) throw new Error('Unable to allocate noise texture');
+    gl.bindTexture(gl.TEXTURE_2D, texture);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.R8, size, size, 0, gl.RED, gl.UNSIGNED_BYTE, bytes);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.REPEAT);
+    return texture;
+  }
+
   private resizeTargets(force = false): void {
     const gl = this.gl;
     const ratio = Math.min(window.devicePixelRatio || 1, 2);
@@ -473,6 +574,7 @@ export class AtlasRenderer {
     this.canvas.width = width;
     this.canvas.height = height;
     const factor = clamp(Math.round(height / 470), 1, 5);
+    this.pixelFactor = factor;
     const lowWidth = Math.ceil(width / factor) + 2;
     const lowHeight = Math.ceil(height / factor) + 2;
     destroyTarget(gl, this.sceneTarget);
@@ -602,23 +704,12 @@ export class AtlasRenderer {
       const localFallX = cos * fallX - sin * fallZ;
       const localFallZ = sin * fallX + cos * fallZ;
       const fallDirection = tilt > 0 ? Math.atan2(localFallZ, -localFallX) : 0;
-      const y = this.world.terrain.height(prop.x, prop.z);
+      const y = prop.baseHeight;
       if (prop.kind === PropKind.Tree) {
         const size = prop.scale;
-        push(model, [
-          prop.x,
-          y,
-          prop.z,
-          prop.yaw,
-          size * 0.58,
-          size,
-          size * 0.58,
-          tilt,
-          1,
-          1,
-          1,
-          fallDirection,
-        ]);
+        const width = prop.colorIndex > 0 ? prop.colorIndex / 4 : size * 0.58;
+        const depth = prop.colorIndex > 0 && prop.flags > 0 ? width * (prop.flags / 16) : width;
+        push(model, [prop.x, y, prop.z, prop.yaw, width, size, depth, tilt, 1, 1, 1, fallDirection]);
       } else if (prop.kind === PropKind.Car) {
         const color = CAR_COLORS[prop.colorIndex % CAR_COLORS.length]!;
         const brightness = occupied ? 0.55 : 1;
@@ -662,7 +753,7 @@ export class AtlasRenderer {
   }
 
   private propModel(prop: PropRecord): string {
-    if (prop.kind === PropKind.Tree) return `tree${prop.variant % 6}${(prop.variant >> 1) % 2}`;
+    if (prop.kind === PropKind.Tree) return `tree${prop.variant % 16}${prop.variant >= 16 ? 1 : 0}`;
     if (prop.kind === PropKind.Car) return `car${prop.variant % 5}`;
     if (prop.kind === PropKind.Lamp) return 'lamp';
     return 'bench';
@@ -672,22 +763,37 @@ export class AtlasRenderer {
     const gl = this.gl;
     const info = shadow ? this.programs.depth : this.programs.mesh;
     gl.useProgram(info.program);
-    this.setMatrices(info, shadow ? this.lightSpace : this.viewProj, identity4(), this.lightSpace);
+    this.setMatrices(info, shadow ? this.lightSpace : this.renderViewProj, identity4(), this.lightSpace);
     gl.uniform1i(this.uniform(info, 'uInstanced'), 0);
     gl.uniform3fv(this.uniform(info, 'uTint'), new Float32Array([1, 1, 1]));
     gl.uniform1f(this.uniform(info, 'uTintStrength'), 0);
     gl.uniform1f(this.uniform(info, 'uHighlight'), 0);
     gl.uniform1f(this.uniform(info, 'uCharred'), 0);
     gl.uniform1i(this.uniform(info, 'uBubbleOccluder'), 0);
+    gl.uniform1i(this.uniform(info, 'uPropKind'), 0);
 
     if (!shadow) {
       gl.activeTexture(gl.TEXTURE0);
       gl.bindTexture(gl.TEXTURE_2D, this.shadowTexture);
       gl.activeTexture(gl.TEXTURE1);
       gl.bindTexture(gl.TEXTURE_2D, this.lampTexture);
+      gl.activeTexture(gl.TEXTURE2);
+      gl.bindTexture(gl.TEXTURE_2D, this.groundTexture);
+      gl.activeTexture(gl.TEXTURE3);
+      gl.bindTexture(gl.TEXTURE_2D, this.noiseTexture);
       const lighting = lightColors(frame.weather);
       gl.uniform1i(this.uniform(info, 'uShadowMap'), 0);
       gl.uniform1i(this.uniform(info, 'uLampMap'), 1);
+      gl.uniform1i(this.uniform(info, 'uGroundMap'), 2);
+      gl.uniform1i(this.uniform(info, 'uNoiseMap'), 3);
+      gl.uniform4f(
+        this.uniform(info, 'uGroundGrid'),
+        this.world.terrain.minX,
+        this.world.terrain.minZ,
+        this.world.terrain.cellSize,
+        0,
+      );
+      gl.uniform2f(this.uniform(info, 'uGroundSize'), this.world.terrain.width, this.world.terrain.rows);
       gl.uniform3fv(this.uniform(info, 'uSunDirection'), new Float32Array(SUN_DIRECTION));
       gl.uniform3fv(this.uniform(info, 'uSunLight'), new Float32Array(lighting.sun));
       gl.uniform3fv(this.uniform(info, 'uAmbient'), new Float32Array(lighting.ambient));
@@ -741,6 +847,7 @@ export class AtlasRenderer {
         continue;
       gl.uniform1i(this.uniform(info, 'uStyle'), building.style);
       gl.uniform1f(this.uniform(info, 'uBuildingHeight'), building.maxHeight);
+      gl.uniform1f(this.uniform(info, 'uBuildingSeed'), building.seed % 256);
       gl.uniform1i(this.uniform(info, 'uBubbleOccluder'), 1);
       this.drawMesh(entry.gpu);
     }
@@ -750,7 +857,7 @@ export class AtlasRenderer {
     for (const item of frame.models) {
       const mesh = this.models.get(item.model);
       if (!mesh) continue;
-      this.setMatrices(info, shadow ? this.lightSpace : this.viewProj, item.matrix, this.lightSpace);
+      this.setMatrices(info, shadow ? this.lightSpace : this.renderViewProj, item.matrix, this.lightSpace);
       gl.uniform1i(this.uniform(info, 'uInstanced'), 0);
       gl.uniform3fv(this.uniform(info, 'uTint'), new Float32Array(item.tint));
       gl.uniform1f(this.uniform(info, 'uTintStrength'), item.tintStrength ?? 1);
@@ -761,7 +868,7 @@ export class AtlasRenderer {
     }
 
     // Props and particles. Reset tint strength so instance tint owns kind 101.
-    this.setMatrices(info, shadow ? this.lightSpace : this.viewProj, identity4(), this.lightSpace);
+    this.setMatrices(info, shadow ? this.lightSpace : this.renderViewProj, identity4(), this.lightSpace);
     gl.uniform1i(this.uniform(info, 'uInstanced'), 1);
     gl.uniform3fv(this.uniform(info, 'uTint'), new Float32Array([1, 1, 1]));
     gl.uniform1f(this.uniform(info, 'uTintStrength'), 0);
@@ -772,6 +879,18 @@ export class AtlasRenderer {
       const mesh = this.models.get(modelName);
       if (!mesh) continue;
       gl.uniform1i(this.uniform(info, 'uBubbleOccluder'), modelName.startsWith('tree') ? 2 : 0);
+      gl.uniform1i(
+        this.uniform(info, 'uPropKind'),
+        modelName.startsWith('tree')
+          ? 1
+          : modelName.startsWith('car')
+            ? 2
+            : modelName === 'lamp'
+              ? 3
+              : modelName === 'bench'
+                ? 4
+                : 0,
+      );
       this.drawInstanced(mesh, values);
     }
     gl.uniform1i(this.uniform(info, 'uBubbleOccluder'), 0);
@@ -783,8 +902,9 @@ export class AtlasRenderer {
     this.stats.drawCalls = 0;
     this.stats.triangleEstimate = 0;
     this.resizeTargets();
+    const scene = this.sceneTarget!;
     this.zoomIndex = clamp(Math.round(frame.zoomIndex), 0, ZOOM_LEVELS.length - 1);
-    this.viewHeight = 420 / ZOOM_LEVELS[this.zoomIndex]!;
+    this.viewHeight = (scene.height * Math.SQRT2) / ZOOM_LEVELS[this.zoomIndex]!;
     this.aspect = this.canvas.clientWidth / Math.max(1, this.canvas.clientHeight);
     this.focus = frame.cameraTarget;
 
@@ -804,8 +924,38 @@ export class AtlasRenderer {
       ortho4(-halfWidth, halfWidth, -halfHeight, halfHeight, 1, 900),
       lookAt4(eye, this.focus),
     );
+    const worldPixel = Math.SQRT2 / ZOOM_LEVELS[this.zoomIndex]!;
+    const pixelX = dot3(this.focus, this.cameraRight) / worldPixel;
+    const pixelY = dot3(this.focus, this.cameraUp) / worldPixel;
+    const roundedX = Math.round(pixelX);
+    const roundedY = Math.round(pixelY);
+    const forwardOffset = dot3(this.focus, this.cameraForward);
+    this.renderFocus = [
+      this.cameraRight[0] * roundedX * worldPixel +
+        this.cameraUp[0] * roundedY * worldPixel +
+        this.cameraForward[0] * forwardOffset,
+      this.cameraRight[1] * roundedX * worldPixel +
+        this.cameraUp[1] * roundedY * worldPixel +
+        this.cameraForward[1] * forwardOffset,
+      this.cameraRight[2] * roundedX * worldPixel +
+        this.cameraUp[2] * roundedY * worldPixel +
+        this.cameraForward[2] * forwardOffset,
+    ];
+    const renderEye: Vec3 = [
+      this.renderFocus[0] + Math.sin(frame.cameraYaw) * cp * 400,
+      this.renderFocus[1] + sp * 400,
+      this.renderFocus[2] + Math.cos(frame.cameraYaw) * cp * 400,
+    ];
+    this.renderViewProj = multiply4(
+      ortho4(-halfWidth, halfWidth, -halfHeight, halfHeight, 1, 900),
+      lookAt4(renderEye, this.renderFocus),
+    );
+    this.pixelShift = [
+      (scene.width * this.pixelFactor - this.canvas.width) * 0.5 + (pixelX - roundedX) * this.pixelFactor,
+      (scene.height * this.pixelFactor - this.canvas.height) * 0.5 + (pixelY - roundedY) * this.pixelFactor,
+    ];
 
-    const lightRadius = Math.hypot(halfWidth, halfHeight / sp) + 25;
+    const lightRadius = Math.hypot(halfWidth, halfHeight / sp) + 4;
     const lightOrigin = this.lightSpaceOrigin(lightRadius);
     this.lightSpace = multiply4(
       ortho4(-lightRadius, lightRadius, -lightRadius, lightRadius, 10, 650),
@@ -828,7 +978,6 @@ export class AtlasRenderer {
     this.drawWorldPass(true, frame, propGroups);
     gl.disable(gl.POLYGON_OFFSET_FILL);
 
-    const scene = this.sceneTarget!;
     gl.bindFramebuffer(gl.FRAMEBUFFER, scene.fbo);
     gl.viewport(0, 0, scene.width, scene.height);
     gl.clearColor(0.16, 0.17, 0.19, 0);
@@ -848,8 +997,11 @@ export class AtlasRenderer {
     gl.bindTexture(gl.TEXTURE_2D, scene.texture);
     gl.activeTexture(gl.TEXTURE1);
     gl.bindTexture(gl.TEXTURE_2D, scene.depth);
+    gl.activeTexture(gl.TEXTURE2);
+    gl.bindTexture(gl.TEXTURE_2D, this.noiseTexture);
     gl.uniform1i(this.uniform(post, 'uScene'), 0);
     gl.uniform1i(this.uniform(post, 'uDepth'), 1);
+    gl.uniform1i(this.uniform(post, 'uNoiseMap'), 2);
     const lighting = lightColors(frame.weather);
     const paletteValues: number[] = [];
     for (const hex of PALETTE_HEX) {
@@ -865,21 +1017,22 @@ export class AtlasRenderer {
     gl.uniform1f(this.uniform(post, 'uRain'), frame.weather.rain);
     gl.uniform1f(this.uniform(post, 'uSnow'), frame.weather.snow);
     gl.uniform1f(this.uniform(post, 'uNight'), frame.weather.night);
-    gl.uniform3fv(this.uniform(post, 'uCameraTarget'), new Float32Array(this.focus));
+    gl.uniform1f(
+      this.uniform(post, 'uClouds'),
+      (1 - Math.max(frame.weather.rain, frame.weather.snow)) * (1 - frame.weather.night),
+    );
+    gl.uniform3fv(this.uniform(post, 'uCameraTarget'), new Float32Array(this.renderFocus));
     gl.uniform3fv(this.uniform(post, 'uCameraRight'), new Float32Array(this.cameraRight));
     gl.uniform3fv(this.uniform(post, 'uCameraUp'), new Float32Array(this.cameraUp));
     gl.uniform3fv(this.uniform(post, 'uCameraForward'), new Float32Array(this.cameraForward));
     gl.uniform3fv(this.uniform(post, 'uSunDirection'), new Float32Array(SUN_DIRECTION));
     gl.uniform2f(this.uniform(post, 'uViewSize'), halfWidth, halfHeight);
     // Counter-translate the screen-space Bayer grid in whole low-resolution pixel steps.
-    const worldPixel = this.viewHeight / scene.height;
-    const cameraPixelX = dot3(this.focus, this.cameraRight) / worldPixel;
-    const cameraPixelY = dot3(this.focus, this.cameraUp) / worldPixel;
     const wrapPixel = (value: number): number => ((value % 4) + 4) % 4;
     gl.uniform2i(
       this.uniform(post, 'uDitherOffset'),
-      wrapPixel(Math.round(cameraPixelX) - (scene.width >> 1)),
-      wrapPixel(Math.round(cameraPixelY) - (scene.height >> 1)),
+      wrapPixel(roundedX - (scene.width >> 1)),
+      wrapPixel(roundedY - (scene.height >> 1)),
     );
     gl.drawArrays(gl.TRIANGLES, 0, 3);
     this.stats.drawCalls++;
@@ -891,6 +1044,8 @@ export class AtlasRenderer {
     gl.activeTexture(gl.TEXTURE0);
     gl.bindTexture(gl.TEXTURE_2D, paletteTarget.texture);
     gl.uniform1i(this.uniform(upscale, 'uImage'), 0);
+    gl.uniform1f(this.uniform(upscale, 'uFactor'), this.pixelFactor);
+    gl.uniform2f(this.uniform(upscale, 'uShift'), this.pixelShift[0], this.pixelShift[1]);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
     this.stats.drawCalls++;
 
@@ -923,7 +1078,7 @@ export class AtlasRenderer {
     }
     const info = this.particleProgram;
     gl.useProgram(info.program);
-    gl.uniformMatrix4fv(this.uniform(info, 'uViewProj'), false, this.viewProj);
+    gl.uniformMatrix4fv(this.uniform(info, 'uViewProj'), false, this.renderViewProj);
     gl.uniform3fv(this.uniform(info, 'uCameraRight'), new Float32Array(this.cameraRight));
     gl.uniform3fv(this.uniform(info, 'uCameraUp'), new Float32Array(this.cameraUp));
     gl.bindVertexArray(this.particleVao);
@@ -1009,6 +1164,8 @@ export class AtlasRenderer {
     gl.deleteTexture(this.shadowTexture);
     gl.deleteFramebuffer(this.shadowFbo);
     gl.deleteTexture(this.lampTexture);
+    gl.deleteTexture(this.groundTexture);
+    gl.deleteTexture(this.noiseTexture);
     gl.deleteVertexArray(this.emptyVao);
   }
 }

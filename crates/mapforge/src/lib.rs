@@ -4,6 +4,7 @@ pub mod geo;
 pub mod osm;
 pub mod pack;
 pub mod raster;
+pub mod reference;
 pub mod spawns_type;
 
 use std::path::{Path, PathBuf};
@@ -68,6 +69,8 @@ pub fn bake(options: &BakeOptions) -> Result<BakeSummary, String> {
         way_count: data.ways.len(),
         relation_count: data.relations.len(),
         spawns: chosen_spawns,
+        attribution: None,
+        reference_ground: false,
     };
     write_map_pack(&options.output, &output.terrain, &output.buildings, &output.props, &input)?;
     Ok(BakeSummary {

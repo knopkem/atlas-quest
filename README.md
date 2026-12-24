@@ -4,7 +4,7 @@ Atlas Duel turns OpenStreetMap data into a playable, destructible 3D tank game. 
 
 The look combines low-resolution 3D rendering, directional shadows, a fixed colour palette, ordered dithering, and pixelated nearest-neighbour scaling. Buildings are irregular 1 m voxel envelopes with lazy interiors, material-weighted blast damage, a structural support solver, collapse, craters, and rubble.
 
-**Built-in maps:** Leipzig Centre (775 buildings) and Prague Old Town (1,331 buildings), both compiled from real OpenStreetMap data.
+**Built-in maps:** Leipzig Centre (560 buildings from the licensed Leipzig reference dataset) and Prague Old Town (1,331 buildings compiled from real OpenStreetMap data). The generic `mapforge bake` workflow remains OSM-driven; Leipzig uses a separate offline reference importer for close visual fidelity.
 
 ## Quick start
 
@@ -70,6 +70,26 @@ cargo run -p mapforge --release -- bake \
 ```
 
 `--bbox` uses geographic degrees. Keep bounding boxes small (at most 2 degrees wide/high, and normally a few kilometres): `mapforge` projects the extract into a local tangent plane for consistent metre-based physics. Input files are capped at 512 MB.
+
+## Leipzig reference import and visual comparison
+
+The built-in Leipzig pack can be regenerated offline from the licensed source directory containing `karte.json`, `boden.png`, `hoehe.png`, and `haus.png`:
+
+```bash
+cargo run -p mapforge --release -- reference-bake \
+  --input ../daten \
+  --output public/maps/leipzig-center \
+  --id leipzig-center \
+  --name "Leipzig Centre"
+```
+
+To produce paired original/Atlas screenshots, image diffs, registration overlays, regional heatmaps, and SSIM/RGB/palette metrics:
+
+```bash
+pnpm compare:visual
+```
+
+See [docs/visual-fidelity.md](docs/visual-fidelity.md) for endpoint configuration, metrics, baselines, and the measured fidelity ledger. The external original is development-only and is never contacted by the game.
 
 ## What comes from OSM vs what is inferred
 
@@ -142,4 +162,4 @@ The static deployment directory is `dist/` and includes the built JS/CSS and eve
 
 ## Data licence
 
-Own source code is available under the MIT licence (`LICENSE`). Map data is © OpenStreetMap contributors and licensed under ODbL 1.0. The UI and `attribution.json` in each map pack carry the required attribution and links. Inferred data does not remove attribution obligations for source OSM data.
+Own source code is available under the MIT licence (`LICENSE`). OSM map data is © OpenStreetMap contributors and licensed under ODbL 1.0. The Leipzig reference pack also contains adapted building, elevation, tree and aerial data © GeoSN under dl-de/by-2-0. The UI and `attribution.json` in each map pack carry the required attribution and links. Inferred data does not remove attribution obligations for source data.

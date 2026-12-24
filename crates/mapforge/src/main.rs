@@ -2,6 +2,7 @@ use std::path::PathBuf;
 
 use clap::{Parser, Subcommand};
 use mapforge::fetch::fetch_overpass;
+use mapforge::reference::{ReferenceBakeOptions, bake_reference};
 use mapforge::{BakeOptions, bake, bounds_from_center, ensure_parent, parse_bbox};
 use tracing_subscriber::EnvFilter;
 
@@ -40,6 +41,25 @@ enum Command {
         seed: u32,
         #[arg(long)]
         no_inferred_props: bool,
+        #[arg(long, hide = true)]
+        generated_at: Option<String>,
+    },
+    /// Import the licensed Leipzig reference dataset without a runtime dependency.
+    ReferenceBake {
+        #[arg(long, help = "directory containing karte.json and the three PNGs")]
+        input: PathBuf,
+        #[arg(long)]
+        output: PathBuf,
+        #[arg(long)]
+        id: String,
+        #[arg(long)]
+        name: Option<String>,
+        #[arg(long, default_value = "12.3765,51.3398")]
+        center: String,
+        #[arg(long, default_value_t = 512.0)]
+        radius: f64,
+        #[arg(long, default_value_t = 42)]
+        seed: u32,
         #[arg(long, hide = true)]
         generated_at: Option<String>,
     },
@@ -122,6 +142,28 @@ fn run(cli: Cli) -> Result<(), String> {
             })?;
             println!(
                 "Built {}: {} buildings, {} props, terrain {}x{} -> {}",
+                summary.id,
+                summary.buildings,
+                summary.props,
+                summary.terrain_width,
+                summary.terrain_height,
+                summary.output.display()
+            );
+        }
+        Command::ReferenceBake { input, output, id, name, center, radius, seed, generated_at } => {
+            let display_name = name.unwrap_or_else(|| id.replace('-', " "));
+            let summary = bake_reference(&ReferenceBakeOptions {
+                input,
+                output,
+                id,
+                name: display_name,
+                center,
+                radius,
+                seed,
+                generated_at,
+            })?;
+            println!(
+                "Imported {}: {} buildings, {} props, terrain {}x{} -> {}",
                 summary.id,
                 summary.buildings,
                 summary.props,

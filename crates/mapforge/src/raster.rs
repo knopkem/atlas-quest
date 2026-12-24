@@ -58,7 +58,11 @@ pub struct CompiledBuilding {
     pub wall_color: [u8; 3],
     pub roof_color: [u8; 3],
     pub seed: u32,
+    pub flags: u8,
     pub heights: Vec<u8>,
+    pub roof_edges: Vec<u8>,
+    pub roof_materials: Vec<u8>,
+    pub roof_palette: Vec<u8>,
     pub inferred_height: bool,
 }
 
@@ -523,7 +527,11 @@ fn add_building(
         wall_color: spec.color,
         roof_color: spec.roof_color,
         seed: classify::stable_seed(identity),
+        flags: 0,
         heights,
+        roof_edges: Vec::new(),
+        roof_materials: Vec::new(),
+        roof_palette: Vec::new(),
         inferred_height: spec.inferred_height,
     });
 }

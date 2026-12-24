@@ -164,7 +164,7 @@ function crown(
         points[ring + 1]![segment]!,
         center,
         shade,
-        100,
+        105,
       );
     }
   }
@@ -238,10 +238,13 @@ function seeded(seed: number): { next: () => number; range: (a: number, b: numbe
   return { next, range: (a, b) => a + (b - a) * next() };
 }
 
-function treeModel(variant: number, leafVariant: number): ModelGeometry {
-  const random = seeded(77 + variant * 31 + leafVariant * 7);
+function treeModel(variant: number, random: ReturnType<typeof seeded>): ModelGeometry {
   const builder = new MeshBuilder();
-  const bark = C(0.034, 0.016, 0.0064);
+  const mix = (a: Color, b: Color): Color => {
+    const t = random.next();
+    return C(a.r + (b.r - a.r) * t, a.g + (b.g - a.g) * t, a.b + (b.b - a.b) * t);
+  };
+  const bark = C(0.185, 0.125, 0.08);
   const origin: Vec3 = [0, 0, 0];
   if (variant === 0) {
     frustum(builder, origin, [0, 0.3, 0], 0.13, 0.1, 5, bark);
@@ -267,7 +270,7 @@ function treeModel(variant: number, leafVariant: number): ModelGeometry {
         builder,
         [Math.cos(angle) * 0.55, 0.44 + 0.1 * (index % 2), Math.sin(angle) * 0.55],
         [0.44, 0.17, 0.44],
-        leaf,
+        mix(leaf, C(0.165, 0.275, 0.05)),
         random.next,
       );
     }
@@ -278,6 +281,7 @@ function treeModel(variant: number, leafVariant: number): ModelGeometry {
     for (let index = 0; index < 8; index++) {
       const angle = (Math.PI * 2 * index) / 7 + random.range(0, 0.4);
       const radius = index < 7 ? 0.62 : 0;
+      const scale = random.range(0.9, 1.15);
       crown(
         builder,
         [
@@ -285,8 +289,8 @@ function treeModel(variant: number, leafVariant: number): ModelGeometry {
           0.47 + random.range(-0.05, 0.12) + (index === 7 ? 0.26 : 0),
           Math.sin(angle) * radius,
         ],
-        [0.48, 0.2, 0.48],
-        leaf,
+        [0.48 * scale, 0.2 * scale, 0.48 * scale],
+        mix(leaf, C(0.14, 0.215, 0.045)),
         random.next,
       );
     }
@@ -299,19 +303,19 @@ function treeModel(variant: number, leafVariant: number): ModelGeometry {
         builder,
         [random.range(-0.15, 0.15), 0.28 + index * 0.15, random.range(-0.15, 0.15)],
         [radius, 0.17, radius],
-        C(0.11 + index * 0.014, 0.2 + index * 0.016, 0.045),
+        C(0.11 + index * 0.014, 0.2 + index * 0.016, 0.045 + index * 0.002),
         random.next,
       );
     }
   } else if (variant === 4) {
-    frustum(builder, origin, [0.05, 0.7, 0], 0.08, 0.04, 5, C(0.25, 0.25, 0.22));
+    frustum(builder, origin, [0.05, 0.7, 0], 0.08, 0.04, 5, C(0.56, 0.54, 0.49));
     for (let index = 0; index < 6; index++) {
       const angle = index * 2.4;
       crown(
         builder,
         [Math.cos(angle) * 0.38, 0.42 + index * 0.09, Math.sin(angle) * 0.38],
         [0.46, 0.13, 0.46],
-        C(0.22, 0.28, 0.06),
+        mix(C(0.2, 0.29, 0.055), C(0.3, 0.35, 0.08)),
         random.next,
       );
     }
@@ -323,7 +327,7 @@ function treeModel(variant: number, leafVariant: number): ModelGeometry {
         builder,
         [Math.cos(angle) * radius, 0.4 + (index === 4 ? 0.18 : 0), Math.sin(angle) * radius],
         [0.58, 0.44, 0.58],
-        C(0.11, 0.2, 0.05),
+        mix(C(0.095, 0.17, 0.04), C(0.17, 0.24, 0.055)),
         random.next,
         3,
         6,
@@ -336,7 +340,7 @@ function treeModel(variant: number, leafVariant: number): ModelGeometry {
 function carModel(variant: number): ModelGeometry {
   const builder = new MeshBuilder();
   const white = PAINT;
-  const glass = C(0.05, 0.08, 0.1);
+  const glass = C(0.07, 0.1, 0.13);
   const tire = C(0.035, 0.035, 0.04);
   const wheel = (positions: number[], x: number, radius: number): void => {
     for (const z of positions)
@@ -353,7 +357,7 @@ function carModel(variant: number): ModelGeometry {
         side * x + 0.17,
         y + 0.2,
         frontZ + 0.1,
-        C(0.7, 0.62, 0.4),
+        C(0.85, 0.82, 0.65),
       );
       box(
         builder,
@@ -404,17 +408,17 @@ function carModel(variant: number): ModelGeometry {
 
 function lampModel(): ModelGeometry {
   const builder = new MeshBuilder();
-  const metal = C(0.1, 0.14, 0.11);
+  const metal = C(0.1, 0.12, 0.11);
   frustum(builder, [0, 0, 0], [0, 5.2, 0], 0.11, 0.08, 5, metal);
   box(builder, -0.09, 5.1, -0.9, 0.09, 5.25, 0.1, metal);
-  box(builder, -0.2, 4.95, -1.25, 0.2, 5.2, -0.65, C(0.64, 0.55, 0.25));
+  box(builder, -0.2, 4.95, -1.25, 0.2, 5.2, -0.65, C(0.8, 0.74, 0.5));
   return builder.finish();
 }
 
 function benchModel(): ModelGeometry {
   const builder = new MeshBuilder();
-  const metal = C(0.1, 0.14, 0.11);
-  const wood = C(0.084, 0.029, 0.006);
+  const metal = C(0.1, 0.12, 0.11);
+  const wood = C(0.29, 0.17, 0.08);
   for (const x of [-0.7, 0.7]) box(builder, x - 0.06, 0, -0.25, x + 0.06, 0.42, 0.25, metal);
   box(builder, -0.95, 0.4, -0.28, 0.95, 0.5, 0.28, wood);
   box(builder, -0.95, 0.55, 0.22, 0.95, 0.95, 0.32, wood);
@@ -423,8 +427,9 @@ function benchModel(): ModelGeometry {
 
 export function createModels(): Map<string, ModelGeometry> {
   const models = new Map<string, ModelGeometry>();
+  const treeRandom = seeded(77);
   for (let variant = 0; variant < 6; variant++) {
-    for (let leaf = 0; leaf < 2; leaf++) models.set(`tree${variant}${leaf}`, treeModel(variant, leaf));
+    for (let leaf = 0; leaf < 2; leaf++) models.set(`tree${variant}${leaf}`, treeModel(variant, treeRandom));
   }
   for (let variant = 0; variant < 5; variant++) models.set(`car${variant}`, carModel(variant));
   models.set('lamp', lampModel());

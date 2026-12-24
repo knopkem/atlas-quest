@@ -6,6 +6,8 @@
 
 The manifest is validated before any chunk is fetched. Every chunk is length-checked, SHA-256-checked, and decoded with bounds-checked `DataView` accessors. Records cannot allocate more than their containing buffer permits.
 
+`mapforge reference-bake` is an optional offline importer for the licensed Leipzig source dataset. It reuses the same static pack writer and hash validation, preserving directional roof data, source colour palettes, exact prop placement, and original ground bytes. `features.referenceGround` selects the reference ground decoder and shader rules; generic OSM packs omit it. The original source directory is never a runtime dependency. See `docs/visual-fidelity.md` for the comparison harness and measured baselines.
+
 ## Determinism boundaries
 
 Compiler output and gameplay physics use seeded PRNGs (`SeededRandom`, Mulberry32) and stable iteration order. Damage takes an explicit numeric seed. Modelled state that influences hits includes:
@@ -37,10 +39,10 @@ Disconnected voxels are removed and returned to rubble masses. When initial grou
 ## Rendering frame
 
 1. Shadow pass: directional light, 2048² depth map with comparison filtering, texel-snapped light frustum, polygon offset.
-2. Scene pass: orthographic camera at 42° pitch, low-resolution colour and depth targets. Terrain, buildings, model matrices, and instanced props share one vertex format and three small model programs.
+2. Scene pass: orthographic camera at 42° pitch, low-resolution colour and depth targets. Camera height is `lowResolutionHeight × √2 / zoom`; the scene camera snaps to whole low-resolution pixels. Terrain, buildings, model matrices, and instanced props share one vertex format and three small model programs.
    Camera-aligned visibility cylinders cut soft ordered-dither openings through occluding buildings and tree crowns; they never discard ground or tank meshes. The cylinder test removes foreground geometry at any building height rather than only fragments close to the tank in 3D space.
-3. Post pass: sRGB conversion, depth/object outlines, cloud shade reconstructed at world positions, screen/world-locked style weather, camera-offset Bayer dithering, and a 64-colour weighted palette search. Clouds and dithering therefore remain attached to the city during camera travel instead of crawling across the ground.
-4. Upscale pass: nearest-neighbour sampling to the device-resolution canvas.
+3. Post pass: sRGB conversion, depth/object outlines, cloud shade reconstructed at world positions using the seeded 512² noise texture, screen/world-locked style weather, camera-offset Bayer dithering, and a 64-colour weighted palette search. Clouds and dithering therefore remain attached to the city during camera travel instead of crawling across the ground.
+4. Upscale pass: nearest-neighbour sampling with the fractional camera translation applied at output resolution, matching the snapped scene camera.
 
 All GPU objects belong to `AtlasRenderer` or are replaced atomically in mesh maps. `dispose()` deletes VAOs, VBOs, EBOs, instance buffers, textures, framebuffers, and programs. A context-loss handler stops rendering and shows a readable error instead of leaving a frozen screen.
 

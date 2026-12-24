@@ -1,26 +1,28 @@
 {
   "formatVersion": 1,
   "mapId": "leipzig-center",
-  "nodeCount": 26168,
-  "wayCount": 5806,
-  "relationCount": 526,
-  "buildingCount": 775,
-  "propCount": 1780,
+  "nodeCount": 0,
+  "wayCount": 0,
+  "relationCount": 0,
+  "buildingCount": 560,
+  "propCount": 4120,
   "stats": {
-    "building_relations": 70,
-    "building_ways": 1615,
-    "rejected_buildings": 910,
-    "inferred_building_heights": 582,
+    "building_relations": 0,
+    "building_ways": 0,
+    "rejected_buildings": 0,
+    "inferred_building_heights": 0,
     "clipped_building_columns": 0,
-    "road_segments_rasterized": 5887,
-    "surface_polygons": 260,
-    "source_trees": 842,
-    "source_lamps": 54,
-    "source_benches": 167,
+    "road_segments_rasterized": 0,
+    "surface_polygons": 0,
+    "source_trees": 1734,
+    "source_lamps": 829,
+    "source_benches": 489,
     "inferred_trees": 0,
-    "inferred_cars": 462,
-    "inferred_lamps": 255,
+    "inferred_cars": 0,
+    "inferred_lamps": 0,
     "dropped_props": 0,
-    "warnings": []
+    "warnings": [
+      "Licensed reference import; coordinates use the source local Leipzig frame."
+    ]
   }
 }

@@ -18,7 +18,24 @@ export const GroundKind = {
   Scrub: 13,
   Garden: 14,
   Rubble: 15,
+  ReferenceBase: 128,
 } as const;
+
+const REFERENCE_LOGICAL: Record<number, number> = {
+  1: GroundKind.Asphalt,
+  2: GroundKind.Pavement,
+  3: GroundKind.Plaza,
+  4: GroundKind.Courtyard,
+  6: GroundKind.Water,
+  7: GroundKind.Parking,
+  8: GroundKind.Pavement,
+  9: GroundKind.Dirt,
+  10: GroundKind.Dirt,
+  11: GroundKind.Rail,
+  12: GroundKind.Cobble,
+  13: GroundKind.Forest,
+  14: GroundKind.Garden,
+};
 
 const COLORS: Record<number, VertexColor> = {
   0: { r: 0.085, g: 0.135, b: 0.035 },
@@ -47,6 +64,8 @@ export class Terrain {
   readonly minZ: number;
   readonly heights: Float32Array;
   readonly originalHeights: Float32Array;
+  readonly originalKinds: Uint8Array;
+  readonly sourceBrightness: Float32Array;
   readonly kinds: Uint8Array;
   readonly scorch: Uint8Array;
   readonly dirtyChunks = new Set<string>();
@@ -76,7 +95,16 @@ export class Terrain {
         this.kinds.set(chunk.kinds.subarray(source, source + copyLength), destination);
       }
     }
+    this.sourceBrightness = new Float32Array(count).fill(1);
+    if (manifest.features?.referenceGround) {
+      for (let index = 0; index < count; index++) {
+        const source = this.kinds[index]!;
+        this.kinds[index] = GroundKind.ReferenceBase + (source >> 4);
+        this.sourceBrightness[index] = 0.6 + (source & 15) * 0.05;
+      }
+    }
     this.originalHeights = this.heights.slice();
+    this.originalKinds = this.kinds.slice();
     this.markAllDirty();
   }
 
@@ -125,7 +153,10 @@ export class Terrain {
   kind(x: number, z: number): number {
     const gx = (x - this.minX) / this.cellSize;
     const gz = (z - this.minZ) / this.cellSize;
-    return this.kinds[this.index(gx, gz)]!;
+    const kind = this.kinds[this.index(gx, gz)]!;
+    if (kind < GroundKind.ReferenceBase) return kind;
+    const source = kind - GroundKind.ReferenceBase;
+    return REFERENCE_LOGICAL[source] ?? GroundKind.Grass;
   }
 
   crater(x: number, z: number, radius: number, depth: number, random: SeededRandom): void {
@@ -184,6 +215,7 @@ export class Terrain {
 
   reset(): void {
     this.heights.set(this.originalHeights);
+    this.kinds.set(this.originalKinds);
     this.scorch.fill(0);
     this.markAllDirty();
   }
@@ -215,7 +247,11 @@ export class Terrain {
         const x1 = minX + runEnd * cell;
         const z0 = minZ + z * cell;
         const z1 = z0 + cell;
-        const baseColor = COLORS[kind] ?? COLORS[0]!;
+        const brightness = this.sourceBrightness[z * this.width + x]!;
+        const baseColor =
+          kind >= GroundKind.ReferenceBase
+            ? { r: brightness, g: brightness, b: brightness }
+            : (COLORS[kind] ?? COLORS[0]!);
         const burned = this.scorch[z * this.width + x]! / 255;
         const color: VertexColor = {
           r: baseColor.r * (1 - burned * 0.75),

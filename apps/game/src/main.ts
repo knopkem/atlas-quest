@@ -87,11 +87,17 @@ async function boot(): Promise<void> {
       session = await GameSession.load(entry.path, canvas, element('overlay-canvas'), () =>
         showError('WebGL context was lost. Reload the page to continue.'),
       );
+      const attribution = (await fetchJson(entry.path.replace(/manifest\.json$/, 'attribution.json'))) as {
+        attribution?: unknown;
+      };
       session.updateWeatherButtons();
       setProgress(0.88, 'Preparing city…', 'Generating building and ground meshes');
       await new Promise((resolve) => setTimeout(resolve, 80));
       session.start();
-      element('attribution-text').textContent = 'Map data © OpenStreetMap contributors';
+      element('attribution-text').textContent =
+        typeof attribution.attribution === 'string'
+          ? attribution.attribution
+          : 'Map data © OpenStreetMap contributors';
       element('map-status').textContent = `${entry.buildingCount} buildings`;
       element('loading-screen').hidden = true;
       document.title = `Atlas Duel — ${entry.name}`;

@@ -20,8 +20,22 @@ export const STORY = { masonry: 3, skeleton: 4 } as const;
 const isSolidMaterial = (material: number): boolean =>
   material !== Material.Air && material !== Material.Room;
 
+const REFERENCE_CORNERS = [
+  [0, 1, 2, 3, 0, -1],
+  [2, 3, 0, 1, 0, 1],
+  [0, 2, 1, 3, -1, 0],
+  [1, 3, 0, 2, 1, 0],
+] as const;
+const REFERENCE_DIRECTIONS = [
+  [0, 0, -1],
+  [0, 0, 1],
+  [-1, 0, 0],
+  [1, 0, 0],
+] as const;
+const REFERENCE_BOTTOM = -2;
+
 function linearByte(byte: number): number {
-  return (byte / 255) ** 2.2;
+  return (byte / 255) ** 2;
 }
 
 function wallColor(record: BuildingRecord): VertexColor {
@@ -53,7 +67,11 @@ export class Building {
   readonly color: VertexColor;
   readonly roofColor: VertexColor;
   readonly seed: number;
+  readonly flags: number;
   readonly initialHeights: Uint8Array;
+  readonly roofEdges: Uint8Array | null;
+  readonly roofMaterials: Uint8Array | null;
+  readonly roofPalette: Uint8Array | null;
   readonly maxHeight: number;
   readonly storyHeight: number;
   readonly skeleton: boolean;
@@ -81,7 +99,11 @@ export class Building {
     this.color = wallColor(record);
     this.roofColor = roofColor(record);
     this.seed = record.seed;
+    this.flags = record.flags ?? 0;
     this.initialHeights = record.heights.slice();
+    this.roofEdges = record.roofEdges?.slice() ?? null;
+    this.roofMaterials = record.roofMaterials?.slice() ?? null;
+    this.roofPalette = record.roofPalette?.slice() ?? null;
     this.skeleton = this.style === 2 || this.style === 9 || this.style === 10;
     this.storyHeight = this.skeleton ? STORY.skeleton : STORY.masonry;
     let maximum = 0;
@@ -214,7 +236,192 @@ export class Building {
     return this.solidLocal(u, localY, v);
   }
 
+  private referenceRoofHeight(x: number, z: number, edge: number): number {
+    const index = z * this.nx + x;
+    const edges = this.roofEdges!;
+    let minimum = 255;
+    for (let side = 0; side < 4; side++) minimum = Math.min(minimum, edges[index * 4 + side]!);
+    const wall = this.initialHeights[index]! - (minimum >> 2);
+    return wall + edges[index * 4 + edge]! * 0.25;
+  }
+
+  private referenceRoofColor(material: number): VertexColor {
+    const palette = this.roofPalette!;
+    const offset = Math.min(material, 10) * 3;
+    return {
+      r: linearByte(palette[offset]!),
+      g: linearByte(palette[offset + 1]!),
+      b: linearByte(palette[offset + 2]!),
+    };
+  }
+
+  private referenceMesh(): { vertices: Float32Array; indices: Uint32Array } {
+    const builder = new MeshBuilder();
+    const materials = this.roofMaterials!;
+    const hasCell = (x: number, z: number): boolean =>
+      x >= 0 && z >= 0 && x < this.nx && z < this.nz && this.initialHeights[z * this.nx + x]! > 0;
+    const roofQuad = (
+      x0: number,
+      x1: number,
+      z: number,
+      a: number,
+      b: number,
+      c: number,
+      d: number,
+    ): void => {
+      const rx = x1 - x0;
+      const ry = d - a;
+      const qy = b - c;
+      let nx = -ry - qy;
+      let ny = 2 * rx;
+      let nz = rx * qy - ry * rx;
+      const length = Math.hypot(nx, ny, nz) || 1;
+      nx /= length;
+      ny /= length;
+      nz /= length;
+      const normal = this.localDirection(nx, nz);
+      normal[1] = ny;
+      builder.quadUv(
+        this.toWorld(x0, z, a),
+        this.toWorld(x1, z, b),
+        this.toWorld(x1, z + 1, d),
+        this.toWorld(x0, z + 1, c),
+        normal,
+        this.referenceRoofColor(materials[z * this.nx + x0]!),
+        17,
+        [
+          [x0, z],
+          [x1, z],
+          [x1, z + 1],
+          [x0, z + 1],
+        ],
+      );
+    };
+    const wallQuad = (
+      side: number,
+      from: number,
+      to: number,
+      across: number,
+      bottom0: number,
+      bottom1: number,
+      top0: number,
+      top1: number,
+    ): void => {
+      const direction = REFERENCE_DIRECTIONS[side]!;
+      const ax = side < 2 ? from : across;
+      const az = side < 2 ? across : from;
+      const bx = side < 2 ? to : across;
+      const bz = side < 2 ? across : to;
+      builder.quadUv(
+        this.toWorld(ax, az, bottom0),
+        this.toWorld(ax, az, top0),
+        this.toWorld(bx, bz, top1),
+        this.toWorld(bx, bz, bottom1),
+        this.localDirection(direction[0], direction[2]),
+        this.color,
+        16,
+        [
+          [from, bottom0],
+          [from, top0],
+          [to, top1],
+          [to, bottom1],
+        ],
+      );
+    };
+
+    for (let z = 0; z < this.nz; z++) {
+      for (let x = 0; x < this.nx;) {
+        const index = z * this.nx + x;
+        if (this.initialHeights[index] === 0) {
+          x++;
+          continue;
+        }
+        let end = x + 1;
+        const d0 = this.roofEdges![index * 4]!;
+        const d2 = this.roofEdges![index * 4 + 2]!;
+        if (this.roofEdges![index * 4 + 1] === d0 && this.roofEdges![index * 4 + 3] === d2) {
+          while (end < this.nx) {
+            const next = z * this.nx + end;
+            if (
+              this.initialHeights[next] !== this.initialHeights[index] ||
+              materials[next] !== materials[index] ||
+              this.roofEdges![next * 4] !== d0 ||
+              this.roofEdges![next * 4 + 1] !== d0 ||
+              this.roofEdges![next * 4 + 2] !== d2 ||
+              this.roofEdges![next * 4 + 3] !== d2
+            )
+              break;
+            end++;
+          }
+        }
+        roofQuad(
+          x,
+          end,
+          z,
+          this.referenceRoofHeight(x, z, 0),
+          this.referenceRoofHeight(end - 1, z, 1),
+          this.referenceRoofHeight(x, z, 2),
+          this.referenceRoofHeight(end - 1, z, 3),
+        );
+        x = end;
+      }
+    }
+
+    for (let side = 0; side < 4; side++) {
+      const corner = REFERENCE_CORNERS[side]!;
+      const alongX = side < 2;
+      const limit = alongX ? this.nx : this.nz;
+      const crossLimit = alongX ? this.nz : this.nx;
+      for (let across = 0; across < crossLimit; across++) {
+        let run = -1;
+        let runBottom = 0;
+        let runTop = 0;
+        for (let along = 0; along <= limit; along++) {
+          let open = false;
+          let bottom0 = 0;
+          let bottom1 = 0;
+          let top0 = 0;
+          let top1 = 0;
+          if (along < limit) {
+            const x = alongX ? along : across;
+            const z = alongX ? across : along;
+            if (hasCell(x, z)) {
+              top0 = this.referenceRoofHeight(x, z, corner[0]);
+              top1 = this.referenceRoofHeight(x, z, corner[1]);
+              const bx = x + corner[4];
+              const bz = z + corner[5];
+              bottom0 = REFERENCE_BOTTOM;
+              bottom1 = REFERENCE_BOTTOM;
+              if (hasCell(bx, bz)) {
+                bottom0 = Math.min(this.referenceRoofHeight(bx, bz, corner[2]), top0);
+                bottom1 = Math.min(this.referenceRoofHeight(bx, bz, corner[3]), top1);
+              }
+              open = top0 > bottom0 + 0.01 || top1 > bottom1 + 0.01;
+            }
+          }
+          const smooth = open && top0 === top1 && bottom0 === bottom1;
+          const position = across + (side === 1 || side === 3 ? 1 : 0);
+          if (run >= 0 && !(smooth && top0 === runTop && bottom0 === runBottom)) {
+            wallQuad(side, run, along, position, runBottom, runBottom, runTop, runTop);
+            run = -1;
+          }
+          if (smooth && run < 0) {
+            run = along;
+            runBottom = bottom0;
+            runTop = top0;
+          } else if (open && !smooth) {
+            wallQuad(side, along, along + 1, position, bottom0, bottom1, top0, top1);
+          }
+        }
+      }
+    }
+    return builder.finish();
+  }
+
   mesh(): { vertices: Float32Array; indices: Uint32Array } {
+    if (!this.voxels && (this.flags & 1) !== 0 && this.roofEdges && this.roofMaterials && this.roofPalette) {
+      return this.referenceMesh();
+    }
     const builder = new MeshBuilder();
     if (!this.voxels) {
       const cornerTop = (x: number, z: number, fallback: number): number => {
@@ -282,7 +489,7 @@ export class Building {
           emitWall(x + 1, z, x + 1, z + 1, h10, h11, 1, 0, this.columnHeight(x + 1, z));
         }
       }
-      this.addRoofDetails(builder);
+      if ((this.flags & 1) === 0) this.addRoofDetails(builder);
       return builder.finish();
     }
 

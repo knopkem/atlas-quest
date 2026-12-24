@@ -22,16 +22,28 @@ export class MeshBuilder {
   }
 
   quad(a: Vec3, b: Vec3, c: Vec3, d: Vec3, normal: Vec3, color: VertexColor, kind: number): void {
-    if (this.vertexCount >= 16_000_000) throw new Error('Mesh vertex limit exceeded');
-    const base = this.vertexCount;
     const width = Math.max(0.001, Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]));
     const height = Math.max(0.001, Math.hypot(d[0] - a[0], d[1] - a[1], d[2] - a[2]));
-    const uvs: Array<[number, number]> = [
+    this.quadUv(a, b, c, d, normal, color, kind, [
       [0, 0],
       [width, 0],
       [width, height],
       [0, height],
-    ];
+    ]);
+  }
+
+  quadUv(
+    a: Vec3,
+    b: Vec3,
+    c: Vec3,
+    d: Vec3,
+    normal: Vec3,
+    color: VertexColor,
+    kind: number,
+    uvs: Array<[number, number]>,
+  ): void {
+    if (this.vertexCount >= 16_000_000) throw new Error('Mesh vertex limit exceeded');
+    const base = this.vertexCount;
     const points = [a, b, c, d];
     for (let i = 0; i < 4; i++) {
       const p = points[i]!;

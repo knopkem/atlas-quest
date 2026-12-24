@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { BuildingRecord, LoadedMapPack, MapManifest } from '@atlas/map-format';
 import { SeededRandom } from '@atlas/core';
 import { Building } from './building';
+import { Terrain } from './terrain';
 import { GameWorld } from './world';
 
 const manifest: MapManifest = {
@@ -135,5 +136,41 @@ describe('voxel building damage', () => {
     world.reset();
     expect(world.propTiltAt(0)).toBe(0);
     expect(world.isPropOccupied(1)).toBe(false);
+  });
+
+  it('preserves directional reference roof heights and facade UVs', () => {
+    const building = new Building({
+      ...record(2, 1, 10),
+      flags: 1,
+      roofEdges: new Uint8Array([0, 4, 0, 4, 0, 4, 0, 4]),
+      roofMaterials: new Uint8Array([1, 1]),
+      roofPalette: new Uint8Array(33).fill(128),
+    });
+    const mesh = building.mesh();
+    const raisedEdge = Array.from({ length: mesh.vertices.length / 12 }, (_, index) => {
+      const offset = index * 12;
+      return { y: mesh.vertices[offset + 1], u: mesh.vertices[offset + 6], v: mesh.vertices[offset + 7] };
+    }).find((vertex) => vertex.y === 11);
+    expect(raisedEdge).toBeDefined();
+    expect(raisedEdge!.u).toBeGreaterThan(0);
+    expect(raisedEdge!.v).toBe(0);
+  });
+
+  it('decodes reference ground kind and aerial brightness per cell', () => {
+    const terrain = new Terrain({ ...manifest, features: { referenceGround: true } }, [
+      {
+        cx: 0,
+        cz: 0,
+        width: 2,
+        height: 1,
+        heights: new Float32Array([0, 0]),
+        kinds: new Uint8Array([0x3b, 0x48]),
+      },
+    ]);
+    expect(terrain.kinds[0]).toBe(131);
+    expect(terrain.sourceBrightness[0]).toBeCloseTo(1.15);
+    expect(terrain.kind(manifest.world.minX + 0.25, manifest.world.minZ + 0.25)).toBe(3);
+    expect(terrain.kinds[1]).toBe(132);
+    expect(terrain.sourceBrightness[1]).toBeCloseTo(1.0);
   });
 });

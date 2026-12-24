@@ -14,7 +14,9 @@ All binary files are little-endian. Offsets below are byte offsets. Floats are I
 | 12           | i16 × cells   | elevation in quarter metres |
 | 12 + 2×cells | u8 × cells    | ground kind                 |
 
-Ground kinds currently use 0–15. Kind 5 is road and parking-lot paint; kind 15 is rubble. Road dashes and parking stall lines are generated during rasterization, not painted as separate meshes.
+Ground kinds normally use 0–15. Kind 5 is road and parking-lot paint; kind 15 is rubble. Road dashes and parking stall lines are generated during rasterization, not painted as separate meshes.
+
+When the optional manifest field `features.referenceGround` is true, each terrain kind byte instead contains the original four-bit ground class in its high nibble and four-bit aerial-brightness level in its low nibble. At load time the class is mapped to shader kinds 128–143 and brightness is preserved separately. This keeps source-specific data out of normal road/building material IDs and preserves per-cell values even when terrain quads are merged.
 
 Cells are row-major, with world z increasing by row. The manifest provides chunk coordinates `x,z`; local cell `(cx,cz)` is global cell `(x×chunkCells+cx, z×chunkCells+cz)`.
 
@@ -32,9 +34,11 @@ Header: `BLD1`, u16 version = 1, u16 record count. Each record is 40 bytes plus 
 | 28     | u8             | facade style                                 |
 | 29–31  | u8 × 3         | wall RGB                                     |
 | 32–34  | u8 × 3         | roof RGB                                     |
-| 35     | u8             | reserved (0)                                 |
+| 35     | u8             | feature flags                                |
 | 36     | u32            | deterministic seed                           |
 | 40     | u8 × (`nx×nz`) | column height above `baseY`, in whole metres |
+
+Flag bit 0 marks a reference-style building. It is followed by `4 × nx × nz` directional roof-edge bytes, `nx × nz` roof-material bytes, and 33 bytes for the eleven-colour roof palette. Generic OSM buildings use flags 0 and have no trailing payload. Readers use the flag to calculate the exact record length and reject truncation or trailing data.
 
 Local coordinates `(u,v)` convert to world by:
 `x = originX + (u - nx/2) × cos + (v - nz/2) × sin`,
@@ -52,7 +56,7 @@ Header: `PRP1`, u16 version = 1, u16 record count. Each record is exactly 24 byt
 | 16, 17, 18, 19 | u8   | kind, variant, palette index, flags |
 | 20             | f32  | uniform scale multiplier            |
 
-Kinds: 1 tree, 2 car, 3 lamp, 4 bench.
+Kinds: 1 tree, 2 car, 3 lamp, 4 bench. For reference trees, `variant` stores model 0–5 plus 16 for the second leaf variant. `palette index` stores horizontal crown radius in quarter metres and `flags` stores the depth/width ratio in sixteenths. Other tree records use variant 0–15, palette index 0, and the renderer's default aspect ratio.
 
 ## Integrity and limits
 

@@ -75,6 +75,9 @@ export interface MapManifest {
   };
   spawns: SpawnPoint[];
   attributionFile: string;
+  features?: {
+    referenceGround?: boolean;
+  };
 }
 
 export interface MapRegistryEntry {
@@ -222,6 +225,12 @@ export function parseMapManifest(value: unknown): MapManifest {
     reqNum(spawn, 'heading');
   }
   reqStr(value, 'attributionFile', 128);
+  if (value.features !== undefined) {
+    const features = reqObj(value, 'features');
+    if (features.referenceGround !== undefined && typeof features.referenceGround !== 'boolean') {
+      fail('features.referenceGround must be a boolean');
+    }
+  }
 
   return value as unknown as MapManifest;
 }

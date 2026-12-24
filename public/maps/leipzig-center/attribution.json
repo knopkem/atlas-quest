@@ -1,11 +1,13 @@
 {
   "sources": [
-    "OpenStreetMap contributors"
+    "OpenStreetMap contributors",
+    "GeoSN"
   ],
-  "attribution": "Map data © OpenStreetMap contributors, licensed under ODbL 1.0",
+  "attribution": "Map data © OpenStreetMap contributors (ODbL 1.0); building, elevation, tree and aerial data © GeoSN (dl-de/by-2-0), adapted.",
   "license_urls": [
     "https://www.openstreetmap.org/copyright",
-    "https://opendatacommons.org/licenses/odbl/"
+    "https://opendatacommons.org/licenses/odbl/",
+    "https://www.govdata.de/dl-de/by-2-0"
   ],
-  "notes": "Building heights, roof shapes, colours, terrain elevation, and some props may be inferred where source tags are absent. Terrain is flat unless supplied by an elevation provider."
+  "notes": "Built from the licensed Leipzig reference dataset offline. Generic cities continue to use the OSM map compiler."
 }

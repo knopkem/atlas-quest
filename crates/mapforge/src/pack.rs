@@ -17,6 +17,14 @@ const TERRAIN_CHUNK_CELLS: usize = 64;
 const ASSET_CHUNK_METRES: u32 = 128;
 
 #[derive(Debug, Clone)]
+pub struct AttributionInput {
+    pub sources: Vec<String>,
+    pub attribution: String,
+    pub license_urls: Vec<String>,
+    pub notes: String,
+}
+
+#[derive(Debug, Clone)]
 pub struct PackInput {
     pub id: String,
     pub name: String,
@@ -29,6 +37,8 @@ pub struct PackInput {
     pub way_count: usize,
     pub relation_count: usize,
     pub spawns: Vec<(f64, f64, f64)>,
+    pub attribution: Option<AttributionInput>,
+    pub reference_ground: bool,
 }
 
 #[derive(Debug, Serialize)]
@@ -117,14 +127,22 @@ struct ManifestJson {
     props: AssetGroupJson,
     spawns: Vec<Spawn>,
     attribution_file: &'static str,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    features: Option<FeaturesJson>,
 }
 
 #[derive(Debug, Serialize)]
 struct AttributionJson {
-    sources: Vec<&'static str>,
+    sources: Vec<String>,
     attribution: String,
-    license_urls: Vec<&'static str>,
+    license_urls: Vec<String>,
     notes: String,
+}
+
+#[derive(Debug, Serialize)]
+#[serde(rename_all = "camelCase")]
+struct FeaturesJson {
+    reference_ground: bool,
 }
 
 #[derive(Debug, Serialize)]
@@ -249,9 +267,14 @@ fn build_building_chunks(
                 buffer.push(building.style);
                 buffer.extend_from_slice(&building.wall_color);
                 buffer.extend_from_slice(&building.roof_color);
-                buffer.push(0);
+                buffer.push(building.flags);
                 put_u32(&mut buffer, building.seed);
                 buffer.extend_from_slice(&building.heights);
+                if building.flags & 1 != 0 {
+                    buffer.extend_from_slice(&building.roof_edges);
+                    buffer.extend_from_slice(&building.roof_materials);
+                    buffer.extend_from_slice(&building.roof_palette);
+                }
             }
             let path = format!("buildings/part-{serial}.bin");
             write_file(stage, &path, &buffer)?;
@@ -327,11 +350,22 @@ pub fn write_map_pack(
         let min_height = terrain.heights.iter().copied().fold(f32::INFINITY, f32::min);
         let max_height = terrain.heights.iter().copied().fold(f32::NEG_INFINITY, f32::max);
         let (center_lon, center_lat) = input.bounds.center();
-        let attribution = AttributionJson {
-            sources: vec!["OpenStreetMap contributors"],
-            attribution: "Map data © OpenStreetMap contributors, licensed under ODbL 1.0".into(),
-            license_urls: vec!["https://www.openstreetmap.org/copyright", "https://opendatacommons.org/licenses/odbl/"],
-            notes: "Building heights, roof shapes, colours, terrain elevation, and some props may be inferred where source tags are absent. Terrain is flat unless supplied by an elevation provider.".into(),
+        let attribution = match input.attribution.clone() {
+            Some(custom) => AttributionJson {
+                sources: custom.sources,
+                attribution: custom.attribution,
+                license_urls: custom.license_urls,
+                notes: custom.notes,
+            },
+            None => AttributionJson {
+                sources: vec!["OpenStreetMap contributors".into()],
+                attribution: "Map data © OpenStreetMap contributors, licensed under ODbL 1.0".into(),
+                license_urls: vec![
+                    "https://www.openstreetmap.org/copyright".into(),
+                    "https://opendatacommons.org/licenses/odbl/".into(),
+                ],
+                notes: "Building heights, roof shapes, colours, terrain elevation, and some props may be inferred where source tags are absent. Terrain is flat unless supplied by an elevation provider.".into(),
+            },
         };
         write_json(&stage, "attribution.json", &attribution).map_err(|error| error.to_string())?;
 
@@ -411,6 +445,7 @@ pub fn write_map_pack(
             },
             spawns,
             attribution_file: "attribution.json",
+            features: input.reference_ground.then_some(FeaturesJson { reference_ground: true }),
         };
         write_json(&stage, "manifest.json", &manifest).map_err(|error| error.to_string())?;
 
@@ -469,4 +504,15 @@ fn update_registry(
         serde_json::to_vec_pretty(&serde_json::json!({ "formatVersion": 1, "maps": entries }))?;
     bytes.push(b'\n');
     fs::write(path, bytes)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn reference_feature_uses_the_typescript_manifest_casing() {
+        let json = serde_json::to_string(&FeaturesJson { reference_ground: true }).unwrap();
+        assert_eq!(json, "{\"referenceGround\":true}");
+    }
 }

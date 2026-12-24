@@ -24,7 +24,11 @@ export interface BuildingRecord {
   color: [number, number, number];
   roofColor: [number, number, number];
   seed: number;
+  flags?: number;
   heights: Uint8Array;
+  roofEdges?: Uint8Array;
+  roofMaterials?: Uint8Array;
+  roofPalette?: Uint8Array;
 }
 
 export const PropKind = {
@@ -165,18 +169,21 @@ export function decodeBuildingChunk(bytes: Uint8Array, label = 'building chunk')
     const roofRed = r.u8();
     const roofGreen = r.u8();
     const roofBlue = r.u8();
-    r.u8();
+    const flags = r.u8();
     const seed = r.u32();
     const cells = nx * nz;
     if (nx === 0 || nz === 0 || nx > 512 || nz > 512 || Math.abs(Math.hypot(cos, sin) - 1) > 1e-3) {
       throw new Error(`${label}: invalid building record ${index}`);
     }
-    r.ensure(cells);
-    const heights = new Uint8Array(
-      r.view.buffer.slice(r.view.byteOffset + r.offset, r.view.byteOffset + r.offset + cells),
-    );
-    r.offset += cells;
-    result.push({
+    const takeBytes = (count: number): Uint8Array => {
+      r.ensure(count);
+      const bytes = new Uint8Array(
+        r.view.buffer.slice(r.view.byteOffset + r.offset, r.view.byteOffset + r.offset + count),
+      );
+      r.offset += count;
+      return bytes;
+    };
+    const record: BuildingRecord = {
       id,
       originX,
       originZ,
@@ -189,8 +196,15 @@ export function decodeBuildingChunk(bytes: Uint8Array, label = 'building chunk')
       color: [red, green, blue],
       roofColor: [roofRed, roofGreen, roofBlue],
       seed,
-      heights,
-    });
+      flags,
+      heights: takeBytes(cells),
+    };
+    if ((flags & 1) !== 0) {
+      record.roofEdges = takeBytes(cells * 4);
+      record.roofMaterials = takeBytes(cells);
+      record.roofPalette = takeBytes(33);
+    }
+    result.push(record);
   }
   r.end();
   return result;
