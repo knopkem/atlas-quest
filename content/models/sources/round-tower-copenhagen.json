@@ -3,7 +3,7 @@
   "cityId": "copenhagen-indre-by",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": -323.3,
     "z": -362.7
   },
-  "scaleNote": "Cylindrical Round Tower with observation platform at 34.8 m (verified Wikipedia platform height) and attached Trinitatis hall block.",
-  "triangleCount": 932,
+  "scaleNote": "Brick Round Tower (Rundetaarn) with balustraded observatory platform at 34.8 m and small dark copper observatory cap to ~41 m, attached to Trinitatis hall.",
+  "triangleCount": 2480,
   "boundsLocal": {
     "min": [
-      -9.5,
+      -10.1,
       0,
-      -9
+      -9.15
     ],
     "max": [
-      9.5,
-      42.1,
-      27
+      10.1,
+      41.8,
+      28.8
     ]
   },
   "references": [

@@ -4,12 +4,12 @@ Atlas Quest is an offline-capable, static HTML5 game for learning European citie
 
 The release content build ships **9 bundled cities** (Berlin, Vienna, Paris, Amsterdam, Barcelona, Copenhagen, Prague, London plus Leipzig as a bonus high-fidelity city) with **54 explicitly modelled, reviewed quiz-ready landmarks** (6 per city — 48 across the eight initial release cities) and 6 additional `exploration-only` landmark records. Every fact card cites verified sources, licences and exact Wikipedia revisions.
 
-The authoritative product and engineering roadmap is [PLAN.md](PLAN.md). Atlas Quest supersedes the earlier Atlas Duel combat prototype: there are no tanks, weapons, health, or destruction mechanics.
+Product scope and detailed design are documented in [PLAN.md](PLAN.md), and runtime/pipeline ownership in [docs/architecture.md](docs/architecture.md).
 
 ## Game modes
 
-- **Grand Tour:** a seeded 10-round journey of landmark and city recognition questions. You can orbit, pan within limits, zoom, and take up to three score-affecting hints. A wrong first answer gives one retry; a second miss reveals the answer and adds the landmark to your review list. Every answered question opens a fact card.
-- **City Explorer:** free, non-combat exploration of a city with clickable landmark labels, a minimap, fact cards, and a reset-view control. Keyboard, mouse, and touch controls are supported.
+- **Grand Tour:** a seeded 10-round journey of landmark and city recognition questions. You can orbit, pan within limits, zoom, and take up to three score-affecting hints. As you rotate around a landmark, a pre-downloaded reference photograph crossfades in, holds clearly resolved for 3 seconds and fades back to the diorama (toggleable via **Photo blend** in the top bar or Settings). A wrong first answer gives one retry; a second miss reveals the answer and adds the landmark to your review list. Every answered question opens a fact card (with the reference photograph included).
+- **City Explorer:** free exploration of a city with clickable landmark labels, a minimap (click or drag on it to move the camera quickly), fact cards docked on the right side so landmarks stay visible while you keep exploring, and a reset-view control. Keyboard, mouse, and touch controls are supported.
 - **Journal & Settings:** postcards, missed-landmark review, tour history, daily seeded tours, and accessibility settings (choice count, reduced motion, text size, sound) are stored locally in your browser. No account, login, or analytics is used.
 
 ## Quick start
@@ -38,13 +38,14 @@ pnpm test:browser
 
 Cities ship as single indexed `ATP1` bundles (`public/cities/<cityId>.pack`) so a release ZIP stays well under itch.io's 1,000-file limit. Each bundle consolidates the city manifest, terrain, building and prop chunks, attribution, compiled `LMR1` landmark models, and reviewed landmark metadata. The browser downloads a whole city bundle on demand, verifies SHA-256 digests, and caches at most two cities in memory.
 
-Reviewed metadata and model sources live under `content/`. Common commands:
+Reviewed metadata, model specs (`tools/models/`) and pre-downloaded WebP reference photos (`content/images/`, manifest in `content/images-manifest.json`) live under `content/`. Common commands:
 
 ```bash
 pnpm content validate                       # schema, source/licence and model reference checks
 pnpm content:validate                       # release-profile check (>=6 quiz-ready landmarks per city)
 pnpm bake:cities -- --offline               # rebuild intermediate OSM maps from cached extracts (omit --offline to fetch)
-pnpm models:build                           # author GLBs -> mapforge LMR1 -> ATP1 city bundles + content index
+pnpm images:fetch                          # build-time Wikimedia reference photos -> content/images/*.webp + attribution
+pnpm models:build                           # author GLBs -> mapforge LMR1 -> ATP1 city bundles (models + photos) + content index
 pnpm cameras:optimize                       # line-of-sight camera yaw selection in real WebGL2 -> content/camera-presets.json
 pnpm build && pnpm contact-sheets           # render quiz/explorer contact sheets, previews and occlusion metrics
 cargo run -p mapforge --release -- landmark --help
@@ -71,7 +72,9 @@ cargo run -p mapforge --release -- bake \
   --center 13.391,52.5175 --radius 1200 --resolution 1
 ```
 
-Committed directories in `public/maps/` are also unit-test fixtures. Leipzig's reference map can be rebuilt offline with `mapforge reference-bake` from the licensed source files described in `docs/visual-fidelity.md`.
+Committed directories in `public/maps/` are also unit-test fixtures. Leipzig's reference map can be rebuilt offline with `mapforge reference-bake` from its licensed GeoSN source data (see the attribution in its map pack).
+
+Landmark models are specified per city in `tools/models/<city>.mjs` and compiled by `pnpm models:build`. For fast isolated geometry review without rewriting bundles or metadata, run `pnpm models:preview -- --city paris,berlin` (outputs contact sheets and OSM alignment context under `.cache/model-preview/`).
 
 ## Release packaging
 
@@ -102,6 +105,7 @@ node tools/static-server.mjs --root dist --mount /nested/atlas/ --port 4173
 | Explorer   | Mouse drag / one-finger drag       | Orbit view                               |
 | Explorer   | Mouse wheel / two-finger pinch     | Zoom                                     |
 | Explorer   | Space / Ctrl (or altitude buttons) | Raise / lower camera                     |
+| Explorer   | Click or drag on minimap           | Move camera target to that map position  |
 | Anywhere   | Escape                             | Close fact card, pause panel, or go Home |
 
 ## Quality gates
@@ -120,7 +124,7 @@ pnpm verify:all      # all of the above
 - `apps/game`: start, tour, explorer, journal, settings, fact-card UI, input, and sound.
 - `packages/core`: math, matrices, seeded RNG, journal persistence/migrations, async LRU cache.
 - `packages/map-format`: binary readers, ATP1 city bundles, LMR1 landmark meshes, content schemas.
-- `packages/world`: static terrain/building geometry and meshing (no combat or damage).
+- `packages/world`: static terrain/building geometry and meshing.
 - `packages/renderer`: custom WebGL2 renderer, depth/shadow pipeline, custom landmark meshes.
 - `packages/quiz`: seeded tours, distractors, scoring, hints, retry/reveal flow.
 - `packages/exploration`: bounded orbit and free-flight cameras, label layout, picking.

@@ -3,7 +3,7 @@
   "cityId": "copenhagen-indre-by",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": -60,
     "z": 225
   },
-  "scaleNote": "Baroque palace wings (~82×52 m) with green copper hip roofs and tall palace tower to ~106 m at measured OSM tower location (-34.1, 208.3).",
-  "triangleCount": 1534,
+  "scaleNote": "Palace courtyard wings (~88×84 m outer envelope) with verdigris copper hip roofs and tall square central palace tower to ~106 m at measured OSM tower offset.",
+  "triangleCount": 10988,
   "boundsLocal": {
     "min": [
-      -43,
+      -44.9,
       0,
-      -27
+      -42.9
     ],
     "max": [
-      43,
-      102.4,
-      27
+      44.9,
+      106.05,
+      42.9
     ]
   },
   "references": [

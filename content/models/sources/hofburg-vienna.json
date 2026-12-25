@@ -3,7 +3,7 @@
   "cityId": "vienna-innere-stadt",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": -102,
     "z": -178
   },
-  "scaleNote": "Michaelertrakt / Hofburg wing model (~86×60 m block) crowned by the green Michaeler baroque dome and lantern.",
-  "triangleCount": 3604,
+  "scaleNote": "Michaelertrakt / Hofburg wing model (~88×60 m block) with curved columned portico and green Michaeler baroque dome and lantern to ~64.5 m.",
+  "triangleCount": 18002,
   "boundsLocal": {
     "min": [
-      -43,
+      -44,
       0,
-      -30.5
+      -32
     ],
     "max": [
-      43,
-      69.9,
-      48.76
+      44,
+      64.5,
+      40.4
     ]
   },
   "references": [

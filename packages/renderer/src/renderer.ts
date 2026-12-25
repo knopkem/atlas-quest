@@ -106,6 +106,16 @@ const PALETTE_HEX = [
 
 const ZOOM_LEVELS = [4, 6, 8, 10, 12, 16];
 const PITCH = (42 * Math.PI) / 180;
+// Orthographic eye distance and clip span. Orthographic projection is invariant to eye offset along the
+// view direction, so a generous 2 km standoff with a 4 km clip span eliminates near/far plane slicing
+// across low-pitch and zoomed-out views while keeping 24-bit depth precision below 0.25 mm.
+const CAMERA_DISTANCE = 2000;
+const DEPTH_NEAR = 1;
+const DEPTH_SPAN = 4000;
+const DEPTH_FAR = CAMERA_DISTANCE * 2 + DEPTH_NEAR;
+const SHADOW_DISTANCE = 1200;
+const SHADOW_NEAR = 10;
+const SHADOW_FAR = 2600;
 const SUN_DIRECTION = (() => {
   const elevation = (42 * Math.PI) / 180;
   const azimuth = (48 * Math.PI) / 180;
@@ -305,6 +315,10 @@ export class AtlasRenderer {
   private readonly models = new Map<string, GpuMesh>();
   private readonly buildingMeshes = new Map<number, { gpu: GpuMesh; version: number }>();
   private readonly terrainMeshes = new Map<string, GpuMesh>();
+  private apronMesh: GpuMesh | null = null;
+  /** Diagnostic view filter used by model audit tooling; default is full city rendering. */
+  debugViewMode: 'normal' | 'terrain-and-landmarks' | 'single-landmark' = 'normal';
+  debugLandmarkId: string | null = null;
   private readonly landmarkMeshes = new Map<
     string,
     { gpu: GpuMesh; position: Vec3; yaw: number; radius: number }
@@ -384,6 +398,8 @@ export class AtlasRenderer {
 
     for (const [name, geometry] of createModels())
       this.models.set(name, uploadMesh(gl, geometry.vertices, geometry.indices, true));
+
+    this.apronMesh = this.createApronMesh();
 
     this.shadowTexture = this.createShadowTexture();
     this.shadowFbo = this.createShadowFramebuffer(this.shadowTexture);
@@ -570,6 +586,62 @@ export class AtlasRenderer {
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.REPEAT);
     return texture;
+  }
+
+  /** Flat ground apron outside the baked map rectangle so wide views never show an empty void. */
+  private createApronMesh(): GpuMesh {
+    const t = this.world.terrain;
+    const minX = t.minX,
+      maxX = t.minX + t.width * t.cellSize,
+      minZ = t.minZ,
+      maxZ = t.minZ + t.rows * t.cellSize;
+    const outer = 8000;
+    const sample = (x: number, z: number): number => t.rawHeight(x, z);
+    let minEdge = Infinity;
+    for (let x = minX; x <= maxX; x += t.cellSize) {
+      minEdge = Math.min(minEdge, sample(x, minZ), sample(x, maxZ - 0.01));
+    }
+    for (let z = minZ; z <= maxZ; z += t.cellSize) {
+      minEdge = Math.min(minEdge, sample(minX, z), sample(maxX - 0.01, z));
+    }
+    const y = minEdge - 0.3;
+    // Four non-overlapping strips at one shared elevation cover the entire outer plane including corners.
+    const quads: Array<[number[], number[], number[], number[]]> = [
+      [
+        [-outer, y, minZ],
+        [outer, y, minZ],
+        [outer, y, -outer],
+        [-outer, y, -outer],
+      ],
+      [
+        [-outer, y, maxZ],
+        [outer, y, maxZ],
+        [outer, y, outer],
+        [-outer, y, outer],
+      ],
+      [
+        [minX, y, minZ],
+        [minX, y, maxZ],
+        [-outer, y, maxZ],
+        [-outer, y, minZ],
+      ],
+      [
+        [maxX, y, minZ],
+        [maxX, y, maxZ],
+        [outer, y, maxZ],
+        [outer, y, minZ],
+      ],
+    ];
+    const vertices: number[] = [];
+    const indices: number[] = [];
+    quads.forEach((q, qi) => {
+      const base = qi * 4;
+      for (const p of q) {
+        vertices.push(p[0]!, p[1]!, p[2]!, 0, 1, 0, 0, 0, 0.2, 0.32, 0.12, 8);
+      }
+      indices.push(base, base + 1, base + 2, base, base + 2, base + 3);
+    });
+    return uploadMesh(this.gl, new Float32Array(vertices), new Uint32Array(indices), false);
   }
 
   private resizeTargets(force = false): void {
@@ -828,7 +900,7 @@ export class AtlasRenderer {
       gl.uniform3fv(this.uniform(info, 'uCameraForward'), new Float32Array(this.cameraForward));
     }
 
-    // Terrain chunks.
+    // Terrain chunks and outer ground apron.
     const chunkCells = this.world.terrain.chunkCells;
     for (const [key, mesh] of this.terrainMeshes) {
       const [cxText, czText] = key.split(',');
@@ -840,6 +912,27 @@ export class AtlasRenderer {
         (Number(czText) * chunkCells + chunkCells * 0.5) * this.world.terrain.cellSize;
       if (this.isVisible(wx, wz, chunkCells * this.world.terrain.cellSize, shadow ? 100 : 20))
         this.drawMesh(mesh);
+    }
+    if (this.apronMesh) this.drawMesh(this.apronMesh);
+
+    if (this.debugViewMode !== 'normal') {
+      for (const [id, item] of this.landmarkMeshes) {
+        if (this.debugViewMode === 'single-landmark' && id !== this.debugLandmarkId) continue;
+        if (!this.isVisible(item.position[0], item.position[2], item.radius, shadow ? 40 : 0)) continue;
+        const matrix = modelMatrix(item.position[0], item.position[1], item.position[2], item.yaw);
+        this.setMatrices(info, shadow ? this.lightSpace : this.renderViewProj, matrix, this.lightSpace);
+        gl.uniform1i(this.uniform(info, 'uInstanced'), 0);
+        gl.uniform1i(this.uniform(info, 'uStyle'), 0);
+        gl.uniform1f(this.uniform(info, 'uBuildingHeight'), 20);
+        gl.uniform1i(this.uniform(info, 'uPropKind'), 0);
+        gl.uniform1i(this.uniform(info, 'uBubbleOccluder'), 0);
+        gl.uniform3fv(this.uniform(info, 'uTint'), new Float32Array([1, 1, 1]));
+        gl.uniform1f(this.uniform(info, 'uTintStrength'), 0);
+        gl.uniform1f(this.uniform(info, 'uCharred'), 0);
+        gl.uniform1f(this.uniform(info, 'uHighlight'), 0);
+        this.drawMesh(item.gpu);
+      }
+      return;
     }
 
     for (const building of this.world.buildings) {
@@ -945,9 +1038,9 @@ export class AtlasRenderer {
     const cp = Math.cos(this.pitchRadians),
       sp = Math.sin(this.pitchRadians);
     const eye: Vec3 = [
-      this.focus[0] + Math.sin(frame.cameraYaw) * cp * 400,
-      this.focus[1] + sp * 400,
-      this.focus[2] + Math.cos(frame.cameraYaw) * cp * 400,
+      this.focus[0] + Math.sin(frame.cameraYaw) * cp * CAMERA_DISTANCE,
+      this.focus[1] + sp * CAMERA_DISTANCE,
+      this.focus[2] + Math.cos(frame.cameraYaw) * cp * CAMERA_DISTANCE,
     ];
     this.cameraForward = normalize3(sub3(this.focus, eye));
     this.cameraRight = normalize3(cross3([0, 1, 0], scale3(this.cameraForward, -1)));
@@ -955,7 +1048,7 @@ export class AtlasRenderer {
     const halfHeight = this.viewHeight * 0.5;
     const halfWidth = halfHeight * this.aspect;
     this.viewProj = multiply4(
-      ortho4(-halfWidth, halfWidth, -halfHeight, halfHeight, 1, 900),
+      ortho4(-halfWidth, halfWidth, -halfHeight, halfHeight, DEPTH_NEAR, DEPTH_FAR),
       lookAt4(eye, this.focus),
     );
     const worldPixel = Math.SQRT2 / this.zoomIndex;
@@ -976,12 +1069,12 @@ export class AtlasRenderer {
         this.cameraForward[2] * forwardOffset,
     ];
     const renderEye: Vec3 = [
-      this.renderFocus[0] + Math.sin(frame.cameraYaw) * cp * 400,
-      this.renderFocus[1] + sp * 400,
-      this.renderFocus[2] + Math.cos(frame.cameraYaw) * cp * 400,
+      this.renderFocus[0] + Math.sin(frame.cameraYaw) * cp * CAMERA_DISTANCE,
+      this.renderFocus[1] + sp * CAMERA_DISTANCE,
+      this.renderFocus[2] + Math.cos(frame.cameraYaw) * cp * CAMERA_DISTANCE,
     ];
     this.renderViewProj = multiply4(
-      ortho4(-halfWidth, halfWidth, -halfHeight, halfHeight, 1, 900),
+      ortho4(-halfWidth, halfWidth, -halfHeight, halfHeight, DEPTH_NEAR, DEPTH_FAR),
       lookAt4(renderEye, this.renderFocus),
     );
     this.pixelShift = [
@@ -992,7 +1085,7 @@ export class AtlasRenderer {
     const lightRadius = Math.hypot(halfWidth, halfHeight / sp) + 4;
     const lightOrigin = this.lightSpaceOrigin(lightRadius);
     this.lightSpace = multiply4(
-      ortho4(-lightRadius, lightRadius, -lightRadius, lightRadius, 10, 650),
+      ortho4(-lightRadius, lightRadius, -lightRadius, lightRadius, SHADOW_NEAR, SHADOW_FAR),
       lookAt4(lightOrigin, this.focus, [0, 1, 0]),
     );
 
@@ -1061,6 +1154,8 @@ export class AtlasRenderer {
     gl.uniform3fv(this.uniform(post, 'uCameraForward'), new Float32Array(this.cameraForward));
     gl.uniform3fv(this.uniform(post, 'uSunDirection'), new Float32Array(SUN_DIRECTION));
     gl.uniform2f(this.uniform(post, 'uViewSize'), halfWidth, halfHeight);
+    gl.uniform1f(this.uniform(post, 'uDepthSpan'), DEPTH_SPAN);
+    gl.uniform1f(this.uniform(post, 'uDepthOffset'), DEPTH_NEAR - CAMERA_DISTANCE);
     // Counter-translate the screen-space Bayer grid in whole low-resolution pixel steps.
     const wrapPixel = (value: number): number => ((value % 4) + 4) % 4;
     gl.uniform2i(
@@ -1152,9 +1247,9 @@ export class AtlasRenderer {
             this.focus[2] * SUN_DIRECTION[2]),
     ];
     return [
-      base[0] + SUN_DIRECTION[0] * 220,
-      base[1] + SUN_DIRECTION[1] * 220,
-      base[2] + SUN_DIRECTION[2] * 220,
+      base[0] + SUN_DIRECTION[0] * SHADOW_DISTANCE,
+      base[1] + SUN_DIRECTION[1] * SHADOW_DISTANCE,
+      base[2] + SUN_DIRECTION[2] * SHADOW_DISTANCE,
     ];
   }
 
@@ -1175,9 +1270,15 @@ export class AtlasRenderer {
     const v = (this.canvas.clientHeight * 0.5 - y) * (this.viewHeight / this.canvas.clientHeight);
     return {
       origin: [
-        this.focus[0] + this.cameraRight[0] * u + this.cameraUp[0] * v - this.cameraForward[0] * 250,
-        this.focus[1] + this.cameraUp[1] * v - this.cameraForward[1] * 250,
-        this.focus[2] + this.cameraRight[2] * u + this.cameraUp[2] * v - this.cameraForward[2] * 250,
+        this.focus[0] +
+          this.cameraRight[0] * u +
+          this.cameraUp[0] * v -
+          this.cameraForward[0] * (CAMERA_DISTANCE - 2),
+        this.focus[1] + this.cameraUp[1] * v - this.cameraForward[1] * (CAMERA_DISTANCE - 2),
+        this.focus[2] +
+          this.cameraRight[2] * u +
+          this.cameraUp[2] * v -
+          this.cameraForward[2] * (CAMERA_DISTANCE - 2),
       ],
       direction: this.cameraForward,
     };
@@ -1189,8 +1290,13 @@ export class AtlasRenderer {
     if (existing) destroyGpuMesh(this.gl, existing.gpu);
     const gpu = uploadMesh(this.gl, mesh.vertices, mesh.indices, false);
     const radius =
-      Math.hypot(mesh.bounds.max[0] - mesh.bounds.min[0], mesh.bounds.max[2] - mesh.bounds.min[2]) * 0.65 +
-      10;
+      Math.hypot(
+        mesh.bounds.max[0] - mesh.bounds.min[0],
+        (mesh.bounds.max[1] - mesh.bounds.min[1]) * 1.2,
+        mesh.bounds.max[2] - mesh.bounds.min[2],
+      ) *
+        0.65 +
+      12;
     this.landmarkMeshes.set(id, { gpu, position: [...position] as Vec3, yaw, radius });
   }
 
@@ -1229,6 +1335,7 @@ export class AtlasRenderer {
     gl.deleteBuffer(this.particleQuadBuffer);
     gl.deleteBuffer(this.particleInstanceBuffer);
     gl.deleteVertexArray(this.particleVao);
+    if (this.apronMesh) destroyGpuMesh(gl, this.apronMesh);
     destroyTarget(gl, this.sceneTarget);
     destroyTarget(gl, this.paletteTarget);
     gl.deleteTexture(this.shadowTexture);

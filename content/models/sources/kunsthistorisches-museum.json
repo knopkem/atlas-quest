@@ -3,7 +3,7 @@
   "cityId": "vienna-innere-stadt",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": -377.7,
     "z": 102.5
   },
-  "scaleNote": "Sandstone Renaissance Revival museum block (~78×62 m core) with octagonal central dome to 60 m (verified Wikipedia dome height 60 m).",
-  "triangleCount": 1436,
+  "scaleNote": "Sandstone Renaissance Revival museum block (~168×74 m along OSM envelope) with octagonal central dome, lantern and bronze finial to ~62.1 m (Wikipedia dome height 60 m, OSM finial part 60 m).",
+  "triangleCount": 35798,
   "boundsLocal": {
     "min": [
-      -40,
+      -85.8,
       0,
-      -32
+      -21.25
     ],
     "max": [
-      40,
-      59.4,
-      32
+      85.8,
+      62.08,
+      60.25
     ]
   },
   "references": [

@@ -24,7 +24,7 @@
   },
   "labelAnchor": {
     "x": -9.3,
-    "y": 74,
+    "y": 74.5,
     "z": 83.8
   },
   "explorerCamera": {
@@ -63,25 +63,32 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 10,
+  "footprintRadius": 7.5,
   "model": {
     "section": "landmarks/old-town-hall-tower.lmr",
     "bounds": {
       "min": [
-        -7.2,
+        -7.3,
         0,
-        -7.2
+        -7.3
       ],
       "max": [
-        7.2,
-        70.7,
-        7.2
+        7.3,
+        70.5,
+        7.3
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-43e434e7b947",
-    "sourceSha256": "43e434e7b947ed7f3984f179b1b6963413ea4b104bb2d9e877c92e63766b806c",
+    "sourceRevision": "atlas-landmarks-v1.0.0-94790265e0c6",
+    "sourceSha256": "94790265e0c667d6976631685c2960dcda7bdc8220908a70869ddea283b35cef",
     "validated": true,
     "yaw": 0
+  },
+  "image": {
+    "section": "images/old-town-hall-tower.webp",
+    "alt": "Photograph of Old Town Hall Tower in prague-old-town showing the landmark's real architecture",
+    "author": "Hans Peter Schaefer, http://www.reserv-a-rt.de",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prag_Altstaedter_Ring_rathaus.jpg"
   },
   "quizCamera": {
     "target": [

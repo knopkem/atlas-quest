@@ -3,7 +3,7 @@
   "cityId": "barcelona-gotic",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": -260.45,
     "z": 309.89
   },
-  "scaleNote": "Gaudí mansion block (23×24 m footprint) with parabolic entrance arches and distinctive mosaic-clad rooftop chimneys/mushroom spires.",
-  "triangleCount": 2708,
+  "scaleNote": "Gaudí mansion block (23×24 m footprint) with parabolic entrance arches and distinctive mosaic-clad rooftop chimneys/mushroom spires (~37 m).",
+  "triangleCount": 12304,
   "boundsLocal": {
     "min": [
-      -11.5,
-      0,
-      -11.5
+      -12.68,
+      -0.043,
+      -11.8
     ],
     "max": [
-      11.5,
-      38,
-      11.9
+      11.9,
+      36.8,
+      11.8
     ]
   },
   "references": [

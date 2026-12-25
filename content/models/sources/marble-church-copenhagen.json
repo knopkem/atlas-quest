@@ -3,7 +3,7 @@
   "cityId": "copenhagen-indre-by",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": 539.2,
     "z": -764.1
   },
-  "scaleNote": "Baroque domed church with 31 m diameter dome span (verified Wikipedia: largest church dome in Scandinavia), colonnaded drum and dome apex around 70 m.",
-  "triangleCount": 2684,
+  "scaleNote": "Baroque domed Marble Church (Frederik’s Church) with ~32 m dome span, full peristyle colonnaded drum, front pedimented portico and lantern/cross apex to ~73 m.",
+  "triangleCount": 5860,
   "boundsLocal": {
     "min": [
-      -23,
+      -28,
       0,
-      -23
+      -28
     ],
     "max": [
-      23,
-      73.5,
-      26.174
+      28,
+      72.7,
+      31.9
     ]
   },
   "references": [

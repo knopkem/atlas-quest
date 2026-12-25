@@ -3,7 +3,7 @@
   "cityId": "leipzig-center",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-landmarks-v1.0.0",
-  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,11 +14,19 @@
     "x": 190,
     "z": 210
   },
-  "scaleNote": "142.5 m tower formed from two slightly angled slabs (\"open book\" plan) with vertical granite/glass stripes and split crown.",
-  "triangleCount": 810,
+  "scaleNote": "142.5 m twin-slab curtain-wall tower with limestone pilasters, window grids on all 4 sides and signature split parallel crown slabs.",
+  "triangleCount": 14042,
   "boundsLocal": {
-    "min": [-18.102, 0, -14.567],
-    "max": [18.102, 142.5, 11.954]
+    "min": [
+      -17.62,
+      0,
+      -13.12
+    ],
+    "max": [
+      17.62,
+      142.5,
+      13.12
+    ]
   },
   "references": [
     {

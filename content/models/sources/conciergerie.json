@@ -3,7 +3,7 @@
   "cityId": "paris-ile-louvre",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": -72,
     "z": 102
   },
-  "scaleNote": "Medieval royal fortress river facade (~62×38 m stone body) with round conical-roof towers and corner clock tower.",
-  "triangleCount": 1292,
+  "scaleNote": "Medieval royal fortress river facade (~62×38 m stone body) with round conical-roof towers and corner clock tower (~49 m).",
+  "triangleCount": 6928,
   "boundsLocal": {
     "min": [
-      -31,
+      -32,
       0,
       -19
     ],
     "max": [
-      36.65,
-      47,
-      30.604
+      34.58,
+      49.7,
+      25.8
     ]
   },
   "references": [

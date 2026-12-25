@@ -3,7 +3,7 @@
   "cityId": "barcelona-gotic",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -15,7 +15,7 @@
     "z": 644.76
   },
   "scaleNote": "60 m monument (verified Wikipedia height 60 m) with octagonal stepped plinth, granite column shaft and bronze Columbus statue.",
-  "triangleCount": 622,
+  "triangleCount": 1288,
   "boundsLocal": {
     "min": [
       -11,
@@ -24,7 +24,7 @@
     ],
     "max": [
       11,
-      59.96,
+      59.75,
       11
     ]
   },

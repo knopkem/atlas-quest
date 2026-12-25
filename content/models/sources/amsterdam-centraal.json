@@ -3,7 +3,7 @@
   "cityId": "amsterdam-centrum",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": 543.9,
     "z": -617.75
   },
-  "scaleNote": "Gothic/Renaissance Revival red-brick station facade with two measured entrance towers and arched glass train-shed roofs toward the platforms.",
-  "triangleCount": 1812,
+  "scaleNote": "Gothic/Renaissance Revival red-brick station facade (~156 m wide, 3 grand portals) with twin towers to ~57 m and four pitched glass-and-steel train-shed roofs behind (local -z).",
+  "triangleCount": 16902,
   "boundsLocal": {
     "min": [
-      -34,
+      -78.5,
       0,
-      -12
+      -86.55
     ],
     "max": [
-      34,
-      58.8,
-      46.4
+      78.5,
+      56.8,
+      6.05
     ]
   },
   "references": [

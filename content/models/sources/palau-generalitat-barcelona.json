@@ -3,7 +3,7 @@
   "cityId": "barcelona-gotic",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": -59.9,
     "z": -145.8
   },
-  "scaleNote": "Gothic/Renaissance palazzo block (~35×32 m, matching BLD1 block 37×41 m) with arched gallery facade and clock pediment.",
-  "triangleCount": 1624,
+  "scaleNote": "Gothic/Renaissance palazzo block (~35×32 m, matching BLD1 block 37×41 m) with classical columned balcony facade, pediment and rooftop cupola (~37 m).",
+  "triangleCount": 3754,
   "boundsLocal": {
     "min": [
-      -17.5,
+      -17.6,
       0,
-      -15.5
+      -15.6
     ],
     "max": [
-      17.5,
-      37.5,
-      15.5
+      17.6,
+      37.2,
+      17.44
     ]
   },
   "references": [

@@ -6,27 +6,27 @@
       "z": 83.8
     },
     "yaw": 0,
-    "height": 70,
+    "height": 70.5,
     "footprint": [
-      20,
-      20
+      15,
+      15
     ],
     "modelRef": {
       "section": "landmarks/old-town-hall-tower.lmr",
       "bounds": {
         "min": [
-          -7.2,
+          -7.3,
           0,
-          -7.2
+          -7.3
         ],
         "max": [
-          7.2,
-          70.7,
-          7.2
+          7.3,
+          70.5,
+          7.3
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-43e434e7b947",
-      "sourceSha256": "43e434e7b947ed7f3984f179b1b6963413ea4b104bb2d9e877c92e63766b806c",
+      "sourceRevision": "atlas-landmarks-v1.0.0-94790265e0c6",
+      "sourceSha256": "94790265e0c667d6976631685c2960dcda7bdc8220908a70869ddea283b35cef",
       "validated": true,
       "yaw": 0
     },
@@ -53,25 +53,25 @@
     "yaw": -1.244,
     "height": 80,
     "footprint": [
-      44,
-      58
+      34,
+      56
     ],
     "modelRef": {
       "section": "landmarks/church-of-our-lady-before-tyn.lmr",
       "bounds": {
         "min": [
-          -15.75,
+          -15.58,
           0,
-          -27
+          -29.4
         ],
         "max": [
-          15.75,
-          81.3,
-          27
+          15.58,
+          80,
+          26.35
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-e6d7203c28c3",
-      "sourceSha256": "e6d7203c28c38062714e41a47aa882f75ab8aaf3149df1291a6175e34e9d8c80",
+      "sourceRevision": "atlas-landmarks-v1.0.0-75e44e845bff",
+      "sourceSha256": "75e44e845bff1ee8478dde10216c23770c0ace68ead3f700465855103e0a0c4a",
       "validated": true,
       "yaw": -1.244
     },
@@ -96,27 +96,27 @@
       "z": -10
     },
     "yaw": 0.19,
-    "height": 45,
+    "height": 45.55,
     "footprint": [
-      40,
-      28
+      37,
+      27
     ],
     "modelRef": {
       "section": "landmarks/st-nicholas-church-old-town.lmr",
       "bounds": {
         "min": [
-          -18.6,
+          -17.9,
           0,
-          -12.5
+          -13.3
         ],
         "max": [
-          18.6,
-          46.1,
-          19.1
+          17.9,
+          45.55,
+          12.7
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-663b4be9f396",
-      "sourceSha256": "663b4be9f3966dd2562bc92002b39dcc96cd200efda9f09773326477a80e8fc8",
+      "sourceRevision": "atlas-landmarks-v1.0.0-af03aa093a0b",
+      "sourceSha256": "af03aa093a0b974a6272737f1cb78f0ccc486cddd61dc9de767653607a61dcea",
       "validated": true,
       "yaw": 0.19
     },
@@ -140,28 +140,28 @@
       "y": 0,
       "z": 204.5
     },
-    "yaw": -1.5707963267948966,
-    "height": 29,
+    "yaw": -1.5708,
+    "height": 28.75,
     "footprint": [
       42,
-      52
+      48
     ],
     "modelRef": {
       "section": "landmarks/estates-theatre.lmr",
       "bounds": {
         "min": [
-          -20.75,
+          -20.945,
           0,
-          -28
+          -25.1
         ],
         "max": [
-          20.75,
-          28.84,
-          21.59
+          20.945,
+          28.75,
+          23.48
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-bb294d18899f",
-      "sourceSha256": "bb294d18899f61b2ced7b861be347e63ee86476d8456d8e6da3c11e8d88dd925",
+      "sourceRevision": "atlas-landmarks-v1.0.0-972d42a66031",
+      "sourceSha256": "972d42a660319cf063be3640897718e0b3ca29ee063168f6a483126c4b46362e",
       "validated": true,
       "yaw": -1.5708
     },
@@ -186,27 +186,27 @@
       "z": -60.5
     },
     "yaw": 0.0937,
-    "height": 74,
+    "height": 74.5,
     "footprint": [
-      26,
-      72
+      78,
+      28
     ],
     "modelRef": {
       "section": "landmarks/st-james-church-prague.lmr",
       "bounds": {
         "min": [
-          -35.1,
+          -39.45,
           0,
-          -12
+          -10.75
         ],
         "max": [
-          35,
-          75.3,
-          12
+          38.406,
+          74.5,
+          15.65
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-0d3de4454732",
-      "sourceSha256": "0d3de445473201389b589504296ab68a05d0b50f68758922f21028663c24ed05",
+      "sourceRevision": "atlas-landmarks-v1.0.0-89191dac524f",
+      "sourceSha256": "89191dac524f9fd57e851bf9fa24e95101ec65b3d142aed9789d838ce015931a",
       "validated": true,
       "yaw": 0.0937
     },
@@ -231,27 +231,27 @@
       "z": -285.9
     },
     "yaw": 0,
-    "height": 35,
+    "height": 35.4,
     "footprint": [
       28,
-      29
+      28
     ],
     "modelRef": {
       "section": "landmarks/spanish-synagogue-prague.lmr",
       "bounds": {
         "min": [
-          -14.3,
+          -14.4,
           0,
-          -13.325
+          -13.5
         ],
         "max": [
-          14.3,
-          36.6,
-          22.2
+          14.4,
+          35.4,
+          14.4
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-f576c0b1031e",
-      "sourceSha256": "f576c0b1031e227d852ff06838e4f2aef0ebd2f7d4b6899bbecb17c5a10e2208",
+      "sourceRevision": "atlas-landmarks-v1.0.0-a9a403c23463",
+      "sourceSha256": "a9a403c23463e89fc2d88e38bd9badb6aec301546f89cb6d3e2b1b6adda9d6cb",
       "validated": true,
       "yaw": 0
     },
@@ -279,24 +279,24 @@
     "height": 44,
     "footprint": [
       94,
-      23
+      25
     ],
     "modelRef": {
       "section": "landmarks/old-town-hall-leipzig.lmr",
       "bounds": {
         "min": [
-          -47.1,
+          -47.32,
           0,
           -10.9
         ],
         "max": [
-          47.1,
-          42.7,
-          12.64
+          47.32,
+          44,
+          13.52
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-0edc68c41c60",
-      "sourceSha256": "0edc68c41c60e312cb7277c0ab073f20ee33388ca51460adc4bdbca5cadfc60e",
+      "sourceRevision": "atlas-landmarks-v1.0.0-57ebf3a653af",
+      "sourceSha256": "57ebf3a653af86b2f799804c8a137b63cf7819eb1006f9c689c0453c4513f1cc",
       "validated": true,
       "yaw": -1.6
     },
@@ -323,25 +323,25 @@
     "yaw": 0.12,
     "height": 68,
     "footprint": [
-      76,
-      34
+      82,
+      30
     ],
     "modelRef": {
       "section": "landmarks/st-thomas-church-leipzig.lmr",
       "bounds": {
         "min": [
-          -33.6,
+          -37.2,
           0,
-          -13.25
+          -12.95
         ],
         "max": [
-          49,
-          68.3,
-          13.25
+          46.05,
+          68,
+          12.95
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-f0c85b0cf151",
-      "sourceSha256": "f0c85b0cf1517e8ab08029624140387d2d86f9dc7b3fc2f4d3e489e5b4ee7455",
+      "sourceRevision": "atlas-landmarks-v1.0.0-e1a11ff846b9",
+      "sourceSha256": "e1a11ff846b953e95db9a2cc4462ff8a648cd9172a1c2158a077db0caed66bc2",
       "validated": true,
       "yaw": 0.12
     },
@@ -368,25 +368,25 @@
     "yaw": 0.12,
     "height": 78,
     "footprint": [
-      58,
-      34
+      52,
+      30
     ],
     "modelRef": {
       "section": "landmarks/st-nicholas-church-leipzig.lmr",
       "bounds": {
         "min": [
-          -20.2,
+          -20.53,
           0,
-          -14.25
+          -16.35
         ],
         "max": [
-          30.5,
-          78.3,
-          14.25
+          30.897,
+          78,
+          10.55
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-2b4efe9db121",
-      "sourceSha256": "2b4efe9db1212935bb2a97ad22b279fb9081007898243ddf670eecf89921659b",
+      "sourceRevision": "atlas-landmarks-v1.0.0-8f65547b6138",
+      "sourceSha256": "8f65547b6138d54c920b432ba5a974a008c77781c6755dd9bf4833748b7f5cd9",
       "validated": true,
       "yaw": 0.12
     },
@@ -410,28 +410,28 @@
       "y": 0,
       "z": -14.1
     },
-    "yaw": -1.5707963267948966,
-    "height": 43,
+    "yaw": -1.5708,
+    "height": 43.6,
     "footprint": [
-      22,
+      23,
       18
     ],
     "modelRef": {
       "section": "landmarks/krochhochhaus-leipzig.lmr",
       "bounds": {
         "min": [
-          -11.7,
+          -11.8,
           0,
-          -8.7
+          -8.8
         ],
         "max": [
-          11.7,
-          43.1,
-          8.7
+          11.8,
+          43.6,
+          8.8
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-8547613e18cc",
-      "sourceSha256": "8547613e18ccb2950a400ccb11fe6a988fb9204c8a107f973a8d857ba264881a",
+      "sourceRevision": "atlas-landmarks-v1.0.0-c781d03ad1e5",
+      "sourceSha256": "c781d03ad1e5c2fdd20a11550202e861935ecfbb1551426c14638efac28180a3",
       "validated": true,
       "yaw": -1.5708
     },
@@ -458,25 +458,25 @@
     "yaw": 0.18,
     "height": 142.5,
     "footprint": [
-      40,
-      36
+      36,
+      28
     ],
     "modelRef": {
       "section": "landmarks/city-hochhaus-leipzig.lmr",
       "bounds": {
         "min": [
-          -18.102,
+          -17.62,
           0,
-          -14.567
+          -13.12
         ],
         "max": [
-          18.102,
+          17.62,
           142.5,
-          11.954
+          13.12
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-93d40c9218a5",
-      "sourceSha256": "93d40c9218a5f00977a7e4620f3b80c334052031fc1ff0fcdf7eaac1e2c2f0f8",
+      "sourceRevision": "atlas-landmarks-v1.0.0-1ebd2c124aeb",
+      "sourceSha256": "1ebd2c124aeba9f2465030352190dd4687c811599dcf2d830d70ae7e3d3b3af3",
       "validated": true,
       "yaw": 0.18
     },
@@ -503,25 +503,25 @@
     "yaw": -0.23,
     "height": 55,
     "footprint": [
-      40,
-      54
+      43,
+      45
     ],
     "modelRef": {
       "section": "landmarks/paulinum-leipzig.lmr",
       "bounds": {
         "min": [
-          -21,
+          -20.82,
           0,
-          -12.5
+          -24.08
         ],
         "max": [
-          21.57,
+          21.37,
           55,
-          21
+          20
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-721d31caeedf",
-      "sourceSha256": "721d31caeedfd37bb336a0dad3632e7f21d49a577d9cb0b91429a00f3e48abf5",
+      "sourceRevision": "atlas-landmarks-v1.0.0-745eb69509f6",
+      "sourceSha256": "745eb69509f63db079a2b7401d7b27d15c6887da46f4b772dc49578397a52d8a",
       "validated": true,
       "yaw": -0.23
     },
@@ -545,28 +545,28 @@
       "y": 0,
       "z": 136.2
     },
-    "yaw": 1.5707963267948966,
+    "yaw": 1.5708,
     "height": 26,
     "footprint": [
-      74,
-      16
+      70,
+      17
     ],
     "modelRef": {
       "section": "landmarks/brandenburg-gate.lmr",
       "bounds": {
         "min": [
-          -45.6,
+          -35.4,
           0,
-          -8.9
+          -8.6
         ],
         "max": [
-          45.6,
-          26.1,
-          6.9
+          35.4,
+          25.99,
+          8.6
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-0f6520fc6bc0",
-      "sourceSha256": "0f6520fc6bc0ca7e8d3ef0bd504134338de087b447be769fef4ac3525b7ed29c",
+      "sourceRevision": "atlas-landmarks-v1.0.0-528bb4f049e0",
+      "sourceSha256": "528bb4f049e03fdfe5945e945c1a425a5a1094f7b8fddd21f85a8d69efafa850",
       "validated": true,
       "yaw": 1.5708
     },
@@ -590,28 +590,28 @@
       "y": 0,
       "z": -121.7
     },
-    "yaw": -1.5707963267948966,
-    "height": 47.5,
+    "yaw": -1.5708,
+    "height": 47.35,
     "footprint": [
-      112,
-      86
+      128,
+      96
     ],
     "modelRef": {
       "section": "landmarks/reichstag-berlin.lmr",
       "bounds": {
         "min": [
-          -56.5,
+          -64.8,
           0,
-          -60.5
+          -45
         ],
         "max": [
-          56.5,
-          48,
-          60.5
+          64.8,
+          47.35,
+          51
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-f9612d46af5d",
-      "sourceSha256": "f9612d46af5d29731551cd93842e2a895d6ebe6daf5fc491e94d15bd27ce9d18",
+      "sourceRevision": "atlas-landmarks-v1.0.0-e636baf8fc14",
+      "sourceSha256": "e636baf8fc14dc98c370847e0cc6fbba14e0711674f47abe3ff161dc0bd6435e",
       "validated": true,
       "yaw": -1.5708
     },
@@ -635,28 +635,28 @@
       "y": 0,
       "z": -178
     },
-    "yaw": -1.5707963267948966,
-    "height": 102,
+    "yaw": -1.5708,
+    "height": 101.65,
     "footprint": [
-      92,
-      94
+      90,
+      86
     ],
     "modelRef": {
       "section": "landmarks/berlin-cathedral.lmr",
       "bounds": {
         "min": [
-          -42,
+          -45,
           0,
-          -42
+          -43
         ],
         "max": [
-          42,
-          102.2,
-          45.22
+          45,
+          101.65,
+          43
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-30545acea78a",
-      "sourceSha256": "30545acea78a4b19d23ba17d25da4f81450f83c3b22a019b023d709c56364f6d",
+      "sourceRevision": "atlas-landmarks-v1.0.0-d353eeb6c359",
+      "sourceSha256": "d353eeb6c359136bee13f23ef68f16f33c2c849ab87f983738798396e7feb5ef",
       "validated": true,
       "yaw": -1.5708
     },
@@ -681,27 +681,27 @@
       "z": 345.1
     },
     "yaw": 0.25,
-    "height": 52,
+    "height": 52.15,
     "footprint": [
-      40,
-      34
+      36,
+      25
     ],
     "modelRef": {
       "section": "landmarks/french-cathedral-berlin.lmr",
       "bounds": {
         "min": [
-          -17,
+          -22,
           0,
-          -10.5
+          -11.5
         ],
         "max": [
-          11.2,
-          51.5,
-          10.5
+          12,
+          52.15,
+          11.5
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-3bf3c939daf7",
-      "sourceSha256": "3bf3c939daf7cf80b502b510224f5fe0bd58803bcaa8239bfc4339d22a0a48bc",
+      "sourceRevision": "atlas-landmarks-v1.0.0-10e587293499",
+      "sourceSha256": "10e587293499f6462f1e192b8f9528fe71a0dbe361730346a570790d728dd382",
       "validated": true,
       "yaw": 0.25
     },
@@ -725,28 +725,28 @@
       "y": 0,
       "z": 435.8
     },
-    "yaw": -1.5707963267948966,
-    "height": 32,
+    "yaw": -1.5708,
+    "height": 31.85,
     "footprint": [
-      62,
-      54
+      72,
+      58
     ],
     "modelRef": {
       "section": "landmarks/konzerthaus-berlin.lmr",
       "bounds": {
         "min": [
-          -40.1,
+          -35.6,
           0,
-          -26
+          -28.8
         ],
         "max": [
-          40.1,
-          32.22,
-          25.5
+          35.6,
+          31.85,
+          28.8
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-d64ea0135162",
-      "sourceSha256": "d64ea01351626be9c33c6142e4631f0e05a998e2525f808f6ad795d40fe5243d",
+      "sourceRevision": "atlas-landmarks-v1.0.0-fa9dbafdaa9c",
+      "sourceSha256": "fa9dbafdaa9cb08ac17316fa08a217ba327443d70d4d72e6a932494761c98ea4",
       "validated": true,
       "yaw": -1.5708
     },
@@ -773,25 +773,25 @@
     "yaw": 0,
     "height": 44,
     "footprint": [
-      42,
-      46
+      41,
+      51
     ],
     "modelRef": {
       "section": "landmarks/st-hedwig-cathedral-berlin.lmr",
       "bounds": {
         "min": [
-          -20.575,
+          -20.4,
           0,
-          -18.2
+          -20.4
         ],
         "max": [
-          20.575,
-          44.2,
-          24.893
+          20.4,
+          44,
+          30.5
         ]
       },
-      "sourceRevision": "atlas-landmarks-v1.0.0-dd253f14f03c",
-      "sourceSha256": "dd253f14f03ca76a12316e5725044d80d17889e85c262fa34b4974571eaace62",
+      "sourceRevision": "atlas-landmarks-v1.0.0-0498acee6063",
+      "sourceSha256": "0498acee60636b90b2906d17431765386128366e34adbc5bba32f695dd8a1bac",
       "validated": true,
       "yaw": 0
     },
@@ -816,43 +816,43 @@
       "z": -407.2
     },
     "yaw": -0.6134,
-    "height": 139.5,
+    "height": 138,
     "footprint": [
-      107,
-      52.746
+      109.75,
+      64
     ],
-    "frontYaw": 5.5,
+    "frontYaw": 5.25,
     "modelRef": {
       "section": "landmarks/stephansdom.lmr",
       "bounds": {
         "min": [
-          -58,
+          -54.25,
           0,
-          -19
+          -31
         ],
         "max": [
-          49,
-          139.5,
-          33.746
+          55.5,
+          138,
+          33
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-f9b00d59c8c8",
-      "sourceSha256": "f9b00d59c8c88b6605ce9d6c5531dad97b1aad1d85d05cca0a938d7e60c873e4",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-d099627a8399",
+      "sourceSha256": "d099627a8399d2b9e8bb1daf307eacafe58100e9e7b08df3653aa3c14712145f",
       "validated": true,
       "yaw": -0.6134
     },
     "quizCamera": {
-      "preferredYaw": 5.5,
-      "yaw": 5.5,
+      "preferredYaw": 5.25,
+      "yaw": 5.25,
       "zoomIndex": 0,
       "minZoomIndex": -1,
       "maxZoomIndex": 2,
-      "targetHeight": 64.2
+      "targetHeight": 63.5
     },
     "explorerCamera": {
-      "yaw": 5.75,
+      "yaw": 5.5,
       "zoomIndex": -1,
-      "targetHeight": 64.2
+      "targetHeight": 63.5
     },
     "sourceRecord": "content/models/sources/stephansdom.json"
   },
@@ -863,43 +863,43 @@
       "z": -178
     },
     "yaw": 1.52,
-    "height": 69.9,
+    "height": 64.5,
     "footprint": [
-      86,
-      79.25999999999999
+      88,
+      72.4
     ],
-    "frontYaw": 1.2,
+    "frontYaw": 1.25,
     "modelRef": {
       "section": "landmarks/hofburg-vienna.lmr",
       "bounds": {
         "min": [
-          -43,
+          -44,
           0,
-          -30.5
+          -32
         ],
         "max": [
-          43,
-          69.9,
-          48.76
+          44,
+          64.5,
+          40.4
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-45c14f561ede",
-      "sourceSha256": "45c14f561edebba4a7c2973ee6e07e5508de60ad42b31a31a805a5f0d87ad5d9",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-6c7231d45b05",
+      "sourceSha256": "6c7231d45b059484aa8deaa8bde144c3e6a5aa049456ab309ee1e806e20a2e80",
       "validated": true,
       "yaw": 1.52
     },
     "quizCamera": {
-      "preferredYaw": 1.2,
-      "yaw": 1.2,
+      "preferredYaw": 1.25,
+      "yaw": 1.25,
       "zoomIndex": 0,
       "minZoomIndex": -1,
       "maxZoomIndex": 2,
-      "targetHeight": 32.2
+      "targetHeight": 29.7
     },
     "explorerCamera": {
-      "yaw": 1.45,
+      "yaw": 1.5,
       "zoomIndex": -1,
-      "targetHeight": 32.2
+      "targetHeight": 29.7
     },
     "sourceRecord": "content/models/sources/hofburg-vienna.json"
   },
@@ -910,28 +910,28 @@
       "z": 172.7
     },
     "yaw": 2.816,
-    "height": 46.5,
+    "height": 46.92,
     "footprint": [
-      88,
-      78
+      90,
+      119.9
     ],
     "frontYaw": 2.75,
     "modelRef": {
       "section": "landmarks/vienna-state-opera.lmr",
       "bounds": {
         "min": [
-          -44,
+          -45,
           0,
-          -39
+          -58.5
         ],
         "max": [
-          44,
-          46.5,
-          39
+          45,
+          46.92,
+          61.4
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-1f8158cd6a61",
-      "sourceSha256": "1f8158cd6a616d53aacfc723f57bbfbfe89b4ac7f59b905829c9a97b337a0446",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-4d18087ca303",
+      "sourceSha256": "4d18087ca30378ed1d9fd4e2c24da1fa42e0b22471ef005a1fb81376574ced0c",
       "validated": true,
       "yaw": 2.816
     },
@@ -941,12 +941,12 @@
       "zoomIndex": 0,
       "minZoomIndex": -1,
       "maxZoomIndex": 2,
-      "targetHeight": 21.4
+      "targetHeight": 21.6
     },
     "explorerCamera": {
       "yaw": 3,
       "zoomIndex": -1,
-      "targetHeight": 21.4
+      "targetHeight": 21.6
     },
     "sourceRecord": "content/models/sources/vienna-state-opera.json"
   },
@@ -957,43 +957,43 @@
       "z": -516.1
     },
     "yaw": -0.8948,
-    "height": 55.8,
+    "height": 57.8,
     "footprint": [
-      28.8,
-      54
+      30.4,
+      48.06
     ],
-    "frontYaw": -0.7,
+    "frontYaw": -0.75,
     "modelRef": {
       "section": "landmarks/peterskirche-vienna.lmr",
       "bounds": {
         "min": [
-          -14.4,
+          -15.2,
           0,
-          -22
+          -22.761
         ],
         "max": [
-          14.4,
-          55.8,
-          32
+          15.2,
+          57.8,
+          25.3
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-c97363496407",
-      "sourceSha256": "c9736349640736d821cbb0acc64f5f7309480a3bc91aafea5d8e4e34b7da4e19",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-7e79e36b8674",
+      "sourceSha256": "7e79e36b867426ea441e29879dc1882258d3f703404d072a2c661582173a7ceb",
       "validated": true,
       "yaw": -0.8948
     },
     "quizCamera": {
-      "preferredYaw": -0.7,
-      "yaw": -0.7,
-      "zoomIndex": 3,
-      "minZoomIndex": 2,
-      "maxZoomIndex": 5,
-      "targetHeight": 25.7
+      "preferredYaw": -0.75,
+      "yaw": -0.75,
+      "zoomIndex": 2,
+      "minZoomIndex": 1,
+      "maxZoomIndex": 4,
+      "targetHeight": 26.6
     },
     "explorerCamera": {
-      "yaw": -0.45,
-      "zoomIndex": 2,
-      "targetHeight": 25.7
+      "yaw": -0.5,
+      "zoomIndex": 1,
+      "targetHeight": 26.6
     },
     "sourceRecord": "content/models/sources/peterskirche-vienna.json"
   },
@@ -1004,43 +1004,43 @@
       "z": 725.7
     },
     "yaw": 0.4614,
-    "height": 67.7,
+    "height": 72.7,
     "footprint": [
       61,
-      55
+      62.3
     ],
-    "frontYaw": 0.65,
+    "frontYaw": 3.6,
     "modelRef": {
       "section": "landmarks/karlskirche-vienna.lmr",
       "bounds": {
         "min": [
           -30.5,
           0,
-          -23
+          -39.1
         ],
         "max": [
           30.5,
-          67.7,
-          32
+          72.7,
+          23.2
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-1bf0d5a4d208",
-      "sourceSha256": "1bf0d5a4d20801fdf8d0fe7cbf361586eef4f0ff592149d56519b7b0446b5190",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-cdc85d48ad18",
+      "sourceSha256": "cdc85d48ad18a8f9c8616b6e0db8b4f4fa1795c3ec54c6d72a07954b3491ca68",
       "validated": true,
       "yaw": 0.4614
     },
     "quizCamera": {
-      "preferredYaw": 0.65,
-      "yaw": 0.65,
+      "preferredYaw": 3.6,
+      "yaw": 3.6,
       "zoomIndex": 1,
       "minZoomIndex": 0,
       "maxZoomIndex": 3,
-      "targetHeight": 31.1
+      "targetHeight": 33.4
     },
     "explorerCamera": {
-      "yaw": 0.9,
+      "yaw": 3.85,
       "zoomIndex": 0,
-      "targetHeight": 31.1
+      "targetHeight": 33.4
     },
     "sourceRecord": "content/models/sources/karlskirche-vienna.json"
   },
@@ -1051,43 +1051,43 @@
       "z": 102.5
     },
     "yaw": 0.73,
-    "height": 59.4,
+    "height": 62.08,
     "footprint": [
-      80,
-      64
+      171.6,
+      81.5
     ],
-    "frontYaw": 0.5,
+    "frontYaw": 4,
     "modelRef": {
       "section": "landmarks/kunsthistorisches-museum.lmr",
       "bounds": {
         "min": [
-          -40,
+          -85.8,
           0,
-          -32
+          -21.25
         ],
         "max": [
-          40,
-          59.4,
-          32
+          85.8,
+          62.08,
+          60.25
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-7baf3d75e344",
-      "sourceSha256": "7baf3d75e344eaec0f02441c0d39b0c6b0d82f4d4ada22658c8af57d7271fad6",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-db2d52063b5e",
+      "sourceSha256": "db2d52063b5e096c37c73632d590da1262493086a87fce4e54cb25fe0b74656a",
       "validated": true,
       "yaw": 0.73
     },
     "quizCamera": {
-      "preferredYaw": 0.5,
-      "yaw": 0.5,
-      "zoomIndex": 1,
-      "minZoomIndex": 0,
-      "maxZoomIndex": 3,
-      "targetHeight": 27.3
+      "preferredYaw": 4,
+      "yaw": 4,
+      "zoomIndex": -1,
+      "minZoomIndex": -2,
+      "maxZoomIndex": 1,
+      "targetHeight": 28.6
     },
     "explorerCamera": {
-      "yaw": 0.75,
-      "zoomIndex": 0,
-      "targetHeight": 27.3
+      "yaw": 4.25,
+      "zoomIndex": -2,
+      "targetHeight": 28.6
     },
     "sourceRecord": "content/models/sources/kunsthistorisches-museum.json"
   },
@@ -1098,43 +1098,43 @@
       "z": 438
     },
     "yaw": 0.89994,
-    "height": 76,
+    "height": 89.1,
     "footprint": [
-      45.8,
-      120.129
+      61.93,
+      114.73
     ],
-    "frontYaw": 0.4,
+    "frontYaw": 3.62,
     "modelRef": {
       "section": "landmarks/notre-dame-paris.lmr",
       "bounds": {
         "min": [
-          -23.944,
+          -24.531,
           0,
-          -41.962
+          -43.424
         ],
         "max": [
-          21.856,
-          76,
-          78.167
+          37.4,
+          89.1,
+          71.307
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-ad1639e38db5",
-      "sourceSha256": "ad1639e38db53b8d00493504f64e3d7b462d2d6f25d384b1c72f05b79efd7492",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-aeeab1c9ab96",
+      "sourceSha256": "aeeab1c9ab96c36e25312946f6fbb81f02801fa62681882f190f6b9616f84040",
       "validated": true,
       "yaw": 0.89994
     },
     "quizCamera": {
-      "preferredYaw": 0.4,
-      "yaw": 2.9,
+      "preferredYaw": 3.62,
+      "yaw": 3.48,
       "zoomIndex": 0,
       "minZoomIndex": -1,
       "maxZoomIndex": 2,
-      "targetHeight": 35
+      "targetHeight": 41
     },
     "explorerCamera": {
-      "yaw": 3.15,
+      "yaw": 3.73,
       "zoomIndex": -1,
-      "targetHeight": 35
+      "targetHeight": 41
     },
     "sourceRecord": "content/models/sources/notre-dame-paris.json"
   },
@@ -1145,43 +1145,43 @@
       "z": 178.3
     },
     "yaw": 0,
-    "height": 75.8,
+    "height": 71.6,
     "footprint": [
-      24,
-      48.5
+      44.19,
+      36.18
     ],
-    "frontYaw": 0.2,
+    "frontYaw": -2.28,
     "modelRef": {
       "section": "landmarks/sainte-chapelle.lmr",
       "bounds": {
         "min": [
-          -12,
+          -16.782,
           0,
-          -28.5
+          -14.775
         ],
         "max": [
-          12,
-          75.8,
-          20
+          27.409,
+          71.6,
+          21.406
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-7036766864e7",
-      "sourceSha256": "7036766864e73d205ecb6144fc9e9518cf6a7f5aa58a7a7ee2a4d7bfedbc9577",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-a2d8134afebb",
+      "sourceSha256": "a2d8134afebb1ae72890340dff3bba265b6a5822a10d55934fb965ee0095749d",
       "validated": true,
       "yaw": 0
     },
     "quizCamera": {
-      "preferredYaw": 0.2,
-      "yaw": 0.2,
-      "zoomIndex": 1,
-      "minZoomIndex": 0,
-      "maxZoomIndex": 3,
-      "targetHeight": 34.9
+      "preferredYaw": -2.28,
+      "yaw": -2.42,
+      "zoomIndex": 2,
+      "minZoomIndex": 1,
+      "maxZoomIndex": 4,
+      "targetHeight": 32.9
     },
     "explorerCamera": {
-      "yaw": 0.45,
-      "zoomIndex": 0,
-      "targetHeight": 34.9
+      "yaw": -2.17,
+      "zoomIndex": 1,
+      "targetHeight": 32.9
     },
     "sourceRecord": "content/models/sources/sainte-chapelle.json"
   },
@@ -1192,43 +1192,43 @@
       "z": 102
     },
     "yaw": 0.56,
-    "height": 47,
+    "height": 49.7,
     "footprint": [
-      67.65,
-      49.604
+      66.58,
+      44.8
     ],
-    "frontYaw": 0.7,
+    "frontYaw": 0.56,
     "modelRef": {
       "section": "landmarks/conciergerie.lmr",
       "bounds": {
         "min": [
-          -31,
+          -32,
           0,
           -19
         ],
         "max": [
-          36.65,
-          47,
-          30.604
+          34.58,
+          49.7,
+          25.8
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-88f8f425c898",
-      "sourceSha256": "88f8f425c8986f377cab19649a40a799d895fe091e022f4c039f22c9a3e94b12",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-c65101809b80",
+      "sourceSha256": "c65101809b80b6ba82c99862a83d5e93afb68c7f3ff4c9ec3cc08a73eda2a25b",
       "validated": true,
       "yaw": 0.56
     },
     "quizCamera": {
-      "preferredYaw": 0.7,
-      "yaw": 0.7,
-      "zoomIndex": 1,
-      "minZoomIndex": 0,
-      "maxZoomIndex": 3,
-      "targetHeight": 21.6
+      "preferredYaw": 0.56,
+      "yaw": 0.38,
+      "zoomIndex": 2,
+      "minZoomIndex": 1,
+      "maxZoomIndex": 4,
+      "targetHeight": 22.9
     },
     "explorerCamera": {
-      "yaw": 0.95,
-      "zoomIndex": 0,
-      "targetHeight": 21.6
+      "yaw": 0.63,
+      "zoomIndex": 1,
+      "targetHeight": 22.9
     },
     "sourceRecord": "content/models/sources/conciergerie.json"
   },
@@ -1239,43 +1239,43 @@
       "z": -446.1
     },
     "yaw": -0.3638,
-    "height": 21.38,
+    "height": 21.74,
     "footprint": [
-      57.884,
-      52.942
+      58,
+      58
     ],
     "frontYaw": 3,
     "modelRef": {
       "section": "landmarks/louvre-pyramid.lmr",
       "bounds": {
         "min": [
-          -28.942,
-          -0.092,
-          -26
+          -29,
+          0,
+          -29
         ],
         "max": [
-          28.942,
-          21.292,
-          26.942
+          29,
+          21.742,
+          29
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-4e6d565c5c9e",
-      "sourceSha256": "4e6d565c5c9eaba9895e0ef1faa7c926b9a7782c67c4cc40a4f2b8e0893e6f34",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-b66b7df79d3a",
+      "sourceSha256": "b66b7df79d3a0a48c4932b3a46bf846d4347750c7d9ba31b7de56ca9941b01c1",
       "validated": true,
       "yaw": -0.3638
     },
     "quizCamera": {
       "preferredYaw": 3,
       "yaw": 3,
-      "zoomIndex": 2,
-      "minZoomIndex": 1,
-      "maxZoomIndex": 4,
-      "targetHeight": 9.8
+      "zoomIndex": 1,
+      "minZoomIndex": 0,
+      "maxZoomIndex": 3,
+      "targetHeight": 10
     },
     "explorerCamera": {
       "yaw": 3.25,
-      "zoomIndex": 1,
-      "targetHeight": 9.8
+      "zoomIndex": 0,
+      "targetHeight": 10
     },
     "sourceRecord": "content/models/sources/louvre-pyramid.json"
   },
@@ -1288,39 +1288,39 @@
     "yaw": -1.9143,
     "height": 40.8,
     "footprint": [
-      62,
-      44.8
+      64,
+      45.41
     ],
-    "frontYaw": 3,
+    "frontYaw": -1.91,
     "modelRef": {
       "section": "landmarks/centre-pompidou.lmr",
       "bounds": {
         "min": [
-          -31,
+          -32,
           0,
-          -21
+          -22
         ],
         "max": [
-          31,
+          32,
           40.8,
-          23.8
+          23.41
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-e826982d8933",
-      "sourceSha256": "e826982d8933b46578fa57ff3c09510f1dc55770d1f4a0d3f7bc8b1f26a58bce",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-0dd4587540b5",
+      "sourceSha256": "0dd4587540b506746455394c4885496b085777402e1c0d47281c7831b8d6924d",
       "validated": true,
       "yaw": -1.9143
     },
     "quizCamera": {
-      "preferredYaw": 3,
-      "yaw": 3,
+      "preferredYaw": -1.91,
+      "yaw": -1.7,
       "zoomIndex": 2,
       "minZoomIndex": 1,
       "maxZoomIndex": 4,
       "targetHeight": 18.8
     },
     "explorerCamera": {
-      "yaw": 3.25,
+      "yaw": -1.45,
       "zoomIndex": 1,
       "targetHeight": 18.8
     },
@@ -1335,39 +1335,39 @@
     "yaw": 1.57,
     "height": 61,
     "footprint": [
-      82,
-      41
+      82.66,
+      39.4
     ],
-    "frontYaw": 1.65,
+    "frontYaw": 1.57,
     "modelRef": {
       "section": "landmarks/hotel-de-ville-paris.lmr",
       "bounds": {
         "min": [
-          -41,
+          -41.33,
           0,
-          -20
+          -18.75
         ],
         "max": [
-          41,
+          41.33,
           61,
-          21
+          20.65
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-c954692d3f03",
-      "sourceSha256": "c954692d3f03c8e7d6876f00a691e916502c221bfe4d656778eeb088ecab6904",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-65e5ca8886df",
+      "sourceSha256": "65e5ca8886df646a5758235ebbe2ff141656a58a5317302fff3c322989cd3727",
       "validated": true,
       "yaw": 1.57
     },
     "quizCamera": {
-      "preferredYaw": 1.65,
-      "yaw": 1.65,
+      "preferredYaw": 1.57,
+      "yaw": 1.4,
       "zoomIndex": 1,
       "minZoomIndex": 0,
       "maxZoomIndex": 3,
       "targetHeight": 28.1
     },
     "explorerCamera": {
-      "yaw": 1.9,
+      "yaw": 1.65,
       "zoomIndex": 0,
       "targetHeight": 28.1
     },
@@ -1380,43 +1380,43 @@
       "z": -41.3
     },
     "yaw": 1.57,
-    "height": 46.8,
+    "height": 47,
     "footprint": [
-      58,
-      54
+      78,
+      65.5
     ],
     "frontYaw": 1.5,
     "modelRef": {
       "section": "landmarks/royal-palace-amsterdam.lmr",
       "bounds": {
         "min": [
-          -29,
+          -39,
           0,
-          -27
+          -32.75
         ],
         "max": [
-          29,
-          46.8,
-          27
+          39,
+          47,
+          32.75
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-cbb3ab785da8",
-      "sourceSha256": "cbb3ab785da8298f545ed76c012844de25a3fcce1c57af9d6b8ee7c1a9c57ec7",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-9b4cef0da99c",
+      "sourceSha256": "9b4cef0da99ccd946c66246d01dd921bdfbe9c44d71a8112c5859a8624665f3a",
       "validated": true,
       "yaw": 1.57
     },
     "quizCamera": {
       "preferredYaw": 1.5,
       "yaw": 1.5,
-      "zoomIndex": 2,
-      "minZoomIndex": 1,
-      "maxZoomIndex": 4,
-      "targetHeight": 21.5
+      "zoomIndex": 1,
+      "minZoomIndex": 0,
+      "maxZoomIndex": 3,
+      "targetHeight": 21.6
     },
     "explorerCamera": {
       "yaw": 1.75,
-      "zoomIndex": 1,
-      "targetHeight": 21.5
+      "zoomIndex": 0,
+      "targetHeight": 21.6
     },
     "sourceRecord": "content/models/sources/royal-palace-amsterdam.json"
   },
@@ -1427,43 +1427,43 @@
       "z": -128.73
     },
     "yaw": -0.96,
-    "height": 42,
+    "height": 46.1,
     "footprint": [
-      73.5,
-      47
+      58.95,
+      67.51
     ],
-    "frontYaw": 2.8,
+    "frontYaw": 0.72,
     "modelRef": {
       "section": "landmarks/nieuwe-kerk-amsterdam.lmr",
       "bounds": {
         "min": [
-          -42,
+          -29.25,
           0,
-          -23.5
+          -27.757
         ],
         "max": [
-          31.5,
-          42,
-          23.5
+          29.7,
+          46.1,
+          39.757
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-538a0ab98d13",
-      "sourceSha256": "538a0ab98d132442cebf1f906eaffd7f39e01ebe4f49b4271e2649b9e31dc574",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-a0ed104e67a0",
+      "sourceSha256": "a0ed104e67a05733f430a650482d6bb30ce4ce6c92621b67d6b7fccfef59719d",
       "validated": true,
       "yaw": -0.96
     },
     "quizCamera": {
-      "preferredYaw": 2.8,
-      "yaw": 2.8,
+      "preferredYaw": 0.72,
+      "yaw": 0.72,
       "zoomIndex": 1,
       "minZoomIndex": 0,
       "maxZoomIndex": 3,
-      "targetHeight": 19.3
+      "targetHeight": 21.2
     },
     "explorerCamera": {
-      "yaw": 3.05,
+      "yaw": 0.97,
       "zoomIndex": 0,
-      "targetHeight": 19.3
+      "targetHeight": 21.2
     },
     "sourceRecord": "content/models/sources/nieuwe-kerk-amsterdam.json"
   },
@@ -1474,43 +1474,43 @@
       "z": -176.16
     },
     "yaw": -3.08,
-    "height": 67.2,
+    "height": 68,
     "footprint": [
-      73.523,
-      28
+      73.4,
+      56.4
     ],
-    "frontYaw": 5.8,
+    "frontYaw": 5.75,
     "modelRef": {
       "section": "landmarks/oude-kerk-amsterdam.lmr",
       "bounds": {
         "min": [
-          -31.5,
+          -31.35,
           0,
-          -14
+          -27.95
         ],
         "max": [
-          42.023,
-          67.2,
-          14
+          42.053,
+          68,
+          28.45
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-e37fe5090727",
-      "sourceSha256": "e37fe5090727e877c914fd16d8012e388b4ff7bbde3eb9e220ae4db5f79a7100",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-5e45fcc99a20",
+      "sourceSha256": "5e45fcc99a20d48ae4880e06aa61036bdaf6a5ff197e811bf964e4f76bd98a80",
       "validated": true,
       "yaw": -3.08
     },
     "quizCamera": {
-      "preferredYaw": 5.8,
-      "yaw": 5.8,
-      "zoomIndex": 2,
-      "minZoomIndex": 1,
-      "maxZoomIndex": 4,
-      "targetHeight": 30.9
+      "preferredYaw": 5.75,
+      "yaw": 5.75,
+      "zoomIndex": 1,
+      "minZoomIndex": 0,
+      "maxZoomIndex": 3,
+      "targetHeight": 31.3
     },
     "explorerCamera": {
-      "yaw": 6.05,
-      "zoomIndex": 1,
-      "targetHeight": 30.9
+      "yaw": 6,
+      "zoomIndex": 0,
+      "targetHeight": 31.3
     },
     "sourceRecord": "content/models/sources/oude-kerk-amsterdam.json"
   },
@@ -1521,43 +1521,43 @@
       "z": -617.75
     },
     "yaw": -0.53907,
-    "height": 58.8,
+    "height": 56.8,
     "footprint": [
-      68,
-      58.4
+      157,
+      92.6
     ],
-    "frontYaw": 2.6,
+    "frontYaw": -0.45,
     "modelRef": {
       "section": "landmarks/amsterdam-centraal.lmr",
       "bounds": {
         "min": [
-          -34,
+          -78.5,
           0,
-          -12
+          -86.55
         ],
         "max": [
-          34,
-          58.8,
-          46.4
+          78.5,
+          56.8,
+          6.05
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-fec95c67182d",
-      "sourceSha256": "fec95c67182d7d76437cb91bfd9c921a4961514298febe88edea945b431dd4ee",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-246694014642",
+      "sourceSha256": "246694014642092660d7a7adf1cdaf51e23871fcf6e614c3266c67eaebb26eb4",
       "validated": true,
       "yaw": -0.53907
     },
     "quizCamera": {
-      "preferredYaw": 2.6,
-      "yaw": 2.5,
-      "zoomIndex": 1,
-      "minZoomIndex": 0,
-      "maxZoomIndex": 3,
-      "targetHeight": 27
+      "preferredYaw": -0.45,
+      "yaw": -0.45,
+      "zoomIndex": -1,
+      "minZoomIndex": -2,
+      "maxZoomIndex": 1,
+      "targetHeight": 26.1
     },
     "explorerCamera": {
-      "yaw": 2.75,
-      "zoomIndex": 0,
-      "targetHeight": 27
+      "yaw": -0.2,
+      "zoomIndex": -2,
+      "targetHeight": 26.1
     },
     "sourceRecord": "content/models/sources/amsterdam-centraal.json"
   },
@@ -1570,39 +1570,39 @@
     "yaw": 1.52,
     "height": 86.6,
     "footprint": [
-      58,
-      54.93
+      29.83,
+      62.26
     ],
-    "frontYaw": 1.3,
+    "frontYaw": -0.15,
     "modelRef": {
       "section": "landmarks/westerkerk-amsterdam.lmr",
       "bounds": {
         "min": [
-          -25,
+          -19.715,
           0,
-          -31.93
+          -31.58
         ],
         "max": [
-          33,
+          10.115,
           86.6,
-          23
+          30.679
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-4067b80147a3",
-      "sourceSha256": "4067b80147a336ed30d71ff471e3aa793044be4fa5d10e0479f63e6acbe06b94",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-7478386922ff",
+      "sourceSha256": "7478386922ff4b5ba48f46053a0d809f201517e3f2167d6fc67117f77b380e41",
       "validated": true,
       "yaw": 1.52
     },
     "quizCamera": {
-      "preferredYaw": 1.3,
-      "yaw": 1.3,
+      "preferredYaw": -0.15,
+      "yaw": -0.15,
       "zoomIndex": 1,
       "minZoomIndex": 0,
       "maxZoomIndex": 3,
       "targetHeight": 39.8
     },
     "explorerCamera": {
-      "yaw": 1.55,
+      "yaw": 0.1,
       "zoomIndex": 0,
       "targetHeight": 39.8
     },
@@ -1615,28 +1615,28 @@
       "z": 648.2
     },
     "yaw": 0.2,
-    "height": 45,
+    "height": 46.5,
     "footprint": [
-      13,
-      13
+      20.2,
+      20.2
     ],
     "frontYaw": 0.5,
     "modelRef": {
       "section": "landmarks/munttoren-amsterdam.lmr",
       "bounds": {
         "min": [
-          -6.5,
-          0,
-          -6.5
+          -10.1,
+          -1.5,
+          -10.1
         ],
         "max": [
-          6.5,
+          10.1,
           45,
-          6.5
+          10.1
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-021dff9b220b",
-      "sourceSha256": "021dff9b220ba8a0a538938f4916c51ccdfb75e8718ff348e0dc86368e549ac5",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-ecd5ea6cfa38",
+      "sourceSha256": "ecd5ea6cfa3835e8748deed935a356bbbe523f54b2541af0083918d1209b1885",
       "validated": true,
       "yaw": 0.2
     },
@@ -1646,12 +1646,12 @@
       "zoomIndex": 3,
       "minZoomIndex": 2,
       "maxZoomIndex": 5,
-      "targetHeight": 20.7
+      "targetHeight": 21.4
     },
     "explorerCamera": {
       "yaw": 0.75,
       "zoomIndex": 2,
-      "targetHeight": 20.7
+      "targetHeight": 21.4
     },
     "sourceRecord": "content/models/sources/munttoren-amsterdam.json"
   },
@@ -1662,43 +1662,43 @@
       "z": -250
     },
     "yaw": 2.3831,
-    "height": 83.2,
+    "height": 75.3,
     "footprint": [
-      90.519,
-      46.482
+      96.88,
+      47.48
     ],
-    "frontYaw": 4.9,
+    "frontYaw": 4.06,
     "modelRef": {
       "section": "landmarks/barcelona-cathedral.lmr",
       "bounds": {
         "min": [
-          -50,
+          -51.076,
           0,
-          -17
+          -2.73
         ],
         "max": [
-          40.519,
-          83.2,
-          29.482
+          45.8,
+          75.3,
+          44.75
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-922a3c0ecafd",
-      "sourceSha256": "922a3c0ecafda9dbe567e9f5c8ef5e19c4dff5de7f51b80a703557f02fbe2ef0",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-71aabc8e6d48",
+      "sourceSha256": "71aabc8e6d484dd529da237395f5114492e9aca407289235daf1e70a31ebcd61",
       "validated": true,
       "yaw": 2.3831
     },
     "quizCamera": {
-      "preferredYaw": 4.9,
-      "yaw": 4.9,
+      "preferredYaw": 4.06,
+      "yaw": 4.48,
       "zoomIndex": 1,
       "minZoomIndex": 0,
       "maxZoomIndex": 3,
-      "targetHeight": 38.3
+      "targetHeight": 34.6
     },
     "explorerCamera": {
-      "yaw": 5.15,
+      "yaw": 4.73,
       "zoomIndex": 0,
-      "targetHeight": 38.3
+      "targetHeight": 34.6
     },
     "sourceRecord": "content/models/sources/barcelona-cathedral.json"
   },
@@ -1709,43 +1709,43 @@
       "z": -247.8
     },
     "yaw": 2.6223,
-    "height": 45.6,
+    "height": 45.5,
     "footprint": [
-      34.4,
-      72.6
+      39.76,
+      79.03
     ],
-    "frontYaw": 2.2,
+    "frontYaw": 5.45,
     "modelRef": {
       "section": "landmarks/santa-maria-del-mar.lmr",
       "bounds": {
         "min": [
-          -17.2,
+          -19.882,
           0,
-          -34
+          -40.882
         ],
         "max": [
-          17.2,
-          45.6,
-          38.6
+          19.882,
+          45.5,
+          38.15
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-a4d5aa6add73",
-      "sourceSha256": "a4d5aa6add73a6c9d5ed5dff4d87e9af8a85c73f7768b83431ab9d4464cbf0a5",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-151d4511900d",
+      "sourceSha256": "151d4511900d12097dbb348735e066ad3d45bbc13219c0fd96a1bfac1635bcd2",
       "validated": true,
       "yaw": 2.6223
     },
     "quizCamera": {
-      "preferredYaw": 2.2,
-      "yaw": 2.2,
-      "zoomIndex": 2,
-      "minZoomIndex": 1,
-      "maxZoomIndex": 4,
-      "targetHeight": 21
+      "preferredYaw": 5.45,
+      "yaw": 5.2,
+      "zoomIndex": 1,
+      "minZoomIndex": 0,
+      "maxZoomIndex": 3,
+      "targetHeight": 20.9
     },
     "explorerCamera": {
-      "yaw": 2.45,
-      "zoomIndex": 1,
-      "targetHeight": 21
+      "yaw": 5.45,
+      "zoomIndex": 0,
+      "targetHeight": 20.9
     },
     "sourceRecord": "content/models/sources/santa-maria-del-mar.json"
   },
@@ -1756,43 +1756,43 @@
       "z": -145.8
     },
     "yaw": 0.844,
-    "height": 37.5,
+    "height": 37.2,
     "footprint": [
-      35,
-      31
+      35.2,
+      33.04
     ],
-    "frontYaw": 0.85,
+    "frontYaw": 0.844,
     "modelRef": {
       "section": "landmarks/palau-generalitat-barcelona.lmr",
       "bounds": {
         "min": [
-          -17.5,
+          -17.6,
           0,
-          -15.5
+          -15.6
         ],
         "max": [
-          17.5,
-          37.5,
-          15.5
+          17.6,
+          37.2,
+          17.44
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-5ac42639e4e2",
-      "sourceSha256": "5ac42639e4e299586493d2e224c6527d92e865343da52b9210283501e8e412fe",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-addb7d542b13",
+      "sourceSha256": "addb7d542b139e7e80a301108e02f0e8acfcd4d04a3262aa71cea1cf9844dfd1",
       "validated": true,
       "yaw": 0.844
     },
     "quizCamera": {
-      "preferredYaw": 0.85,
-      "yaw": 0.85,
+      "preferredYaw": 0.844,
+      "yaw": 0.62,
       "zoomIndex": 3,
       "minZoomIndex": 2,
       "maxZoomIndex": 5,
-      "targetHeight": 17.3
+      "targetHeight": 17.1
     },
     "explorerCamera": {
-      "yaw": 1.1,
+      "yaw": 0.87,
       "zoomIndex": 2,
-      "targetHeight": 17.3
+      "targetHeight": 17.1
     },
     "sourceRecord": "content/models/sources/palau-generalitat-barcelona.json"
   },
@@ -1803,43 +1803,43 @@
       "z": 309.89
     },
     "yaw": -0.6507,
-    "height": 38,
+    "height": 36.84,
     "footprint": [
-      23,
-      23.4
+      24.58,
+      23.6
     ],
-    "frontYaw": 0.2,
+    "frontYaw": -2.18,
     "modelRef": {
       "section": "landmarks/palau-guell.lmr",
       "bounds": {
         "min": [
-          -11.5,
-          0,
-          -11.5
+          -12.68,
+          -0.043,
+          -11.8
         ],
         "max": [
-          11.5,
-          38,
-          11.9
+          11.9,
+          36.8,
+          11.8
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-60211cb3cb81",
-      "sourceSha256": "60211cb3cb81f87974fe82c644b46d7d68a942fa38192b9ff39ab2ff280d39c3",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-a08110571f3d",
+      "sourceSha256": "a08110571f3d2e677591c97851915c04227d3d9fd6364aae7f4aba351f190f8f",
       "validated": true,
       "yaw": -0.6507
     },
     "quizCamera": {
-      "preferredYaw": 0.2,
-      "yaw": 0.2,
+      "preferredYaw": -2.18,
+      "yaw": -1.98,
       "zoomIndex": 3,
       "minZoomIndex": 2,
       "maxZoomIndex": 5,
-      "targetHeight": 17.5
+      "targetHeight": 16.9
     },
     "explorerCamera": {
-      "yaw": 0.45,
+      "yaw": -1.73,
       "zoomIndex": 2,
-      "targetHeight": 17.5
+      "targetHeight": 16.9
     },
     "sourceRecord": "content/models/sources/palau-guell.json"
   },
@@ -1850,7 +1850,7 @@
       "z": 644.76
     },
     "yaw": 0,
-    "height": 59.96,
+    "height": 59.75,
     "footprint": [
       22,
       22
@@ -1866,12 +1866,12 @@
         ],
         "max": [
           11,
-          59.96,
+          59.75,
           11
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-120312eefa8a",
-      "sourceSha256": "120312eefa8a91e4113f7c4e38176185ef2db54f30783c617e66471ede4a0253",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-637a294dfb0f",
+      "sourceSha256": "637a294dfb0fcf42f01557e1f98e4c1f27f8c591b9d025a30b90695a994e3ad1",
       "validated": true,
       "yaw": 0
     },
@@ -1881,12 +1881,12 @@
       "zoomIndex": 2,
       "minZoomIndex": 1,
       "maxZoomIndex": 4,
-      "targetHeight": 27.6
+      "targetHeight": 27.5
     },
     "explorerCamera": {
       "yaw": 0.774,
       "zoomIndex": 1,
-      "targetHeight": 27.6
+      "targetHeight": 27.5
     },
     "sourceRecord": "content/models/sources/columbus-monument-barcelona.json"
   },
@@ -1897,43 +1897,43 @@
       "z": -666.7
     },
     "yaw": 2.313,
-    "height": 36.5,
+    "height": 36.8,
     "footprint": [
-      36,
-      33.6
+      37.05,
+      30.13
     ],
-    "frontYaw": 2.4,
+    "frontYaw": 2.313,
     "modelRef": {
       "section": "landmarks/palau-de-la-musica.lmr",
       "bounds": {
         "min": [
-          -18,
+          -18.525,
           0,
           -15
         ],
         "max": [
-          18,
-          36.5,
-          18.6
+          18.525,
+          36.8,
+          15.125
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-f456e0ecad22",
-      "sourceSha256": "f456e0ecad223f96c39dcd0fde89784b2e1b28dd8495fef06da791d60c817ffb",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-b6ed518b1c5a",
+      "sourceSha256": "b6ed518b1c5a18736be23a796da263199cb16a3422882dc62135093515983807",
       "validated": true,
       "yaw": 2.313
     },
     "quizCamera": {
-      "preferredYaw": 2.4,
-      "yaw": 2.4,
+      "preferredYaw": 2.313,
+      "yaw": 2.08,
       "zoomIndex": 3,
       "minZoomIndex": 2,
       "maxZoomIndex": 5,
-      "targetHeight": 16.8
+      "targetHeight": 16.9
     },
     "explorerCamera": {
-      "yaw": 2.65,
+      "yaw": 2.33,
       "zoomIndex": 2,
-      "targetHeight": 16.8
+      "targetHeight": 16.9
     },
     "sourceRecord": "content/models/sources/palau-de-la-musica.json"
   },
@@ -1944,28 +1944,28 @@
       "z": -362.7
     },
     "yaw": 0,
-    "height": 42.1,
+    "height": 41.8,
     "footprint": [
-      19,
-      36
+      20.2,
+      37.95
     ],
     "frontYaw": 5.4,
     "modelRef": {
       "section": "landmarks/round-tower-copenhagen.lmr",
       "bounds": {
         "min": [
-          -9.5,
+          -10.1,
           0,
-          -9
+          -9.15
         ],
         "max": [
-          9.5,
-          42.1,
-          27
+          10.1,
+          41.8,
+          28.8
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-c1b9f1c5c423",
-      "sourceSha256": "c1b9f1c5c4237976f9f401bcd1e2fbe5e37896c82f4cd3d721416b1d028a229e",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-173594a1a7e3",
+      "sourceSha256": "173594a1a7e3d50cd8a6b99b20d5968279afc59ca87bb2febc06f2fcc6cd5f9e",
       "validated": true,
       "yaw": 0
     },
@@ -1975,12 +1975,12 @@
       "zoomIndex": 3,
       "minZoomIndex": 2,
       "maxZoomIndex": 5,
-      "targetHeight": 19.4
+      "targetHeight": 19.2
     },
     "explorerCamera": {
       "yaw": 5.65,
       "zoomIndex": 2,
-      "targetHeight": 19.4
+      "targetHeight": 19.2
     },
     "sourceRecord": "content/models/sources/round-tower-copenhagen.json"
   },
@@ -1991,28 +1991,28 @@
       "z": 287.2
     },
     "yaw": -0.3939,
-    "height": 56.63,
+    "height": 56,
     "footprint": [
-      124,
-      24
+      125,
+      24.4
     ],
     "frontYaw": 2.75,
     "modelRef": {
       "section": "landmarks/borsen-copenhagen.lmr",
       "bounds": {
         "min": [
-          -62,
+          -62.5,
           0,
-          -12
+          -12.2
         ],
         "max": [
-          62,
-          56.626,
-          12
+          62.5,
+          56,
+          12.2
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-5ada4c1b27fc",
-      "sourceSha256": "5ada4c1b27fc910265565824977ff57426bbaa84355b3a619f1a9b4fed0daa50",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-c7d3b58b612a",
+      "sourceSha256": "c7d3b58b612a289d87ffe4f7c6c7ecf0a1d3da2fdddf426d90b430fb80bd4dd8",
       "validated": true,
       "yaw": -0.3939
     },
@@ -2022,12 +2022,12 @@
       "zoomIndex": 0,
       "minZoomIndex": -1,
       "maxZoomIndex": 2,
-      "targetHeight": 26
+      "targetHeight": 25.8
     },
     "explorerCamera": {
       "yaw": 3,
       "zoomIndex": -1,
-      "targetHeight": 26
+      "targetHeight": 25.8
     },
     "sourceRecord": "content/models/sources/borsen-copenhagen.json"
   },
@@ -2038,28 +2038,28 @@
       "z": 225
     },
     "yaw": 0.574,
-    "height": 102.4,
+    "height": 106.05,
     "footprint": [
-      86,
-      54
+      89.8,
+      85.8
     ],
     "frontYaw": 1,
     "modelRef": {
       "section": "landmarks/christiansborg-palace.lmr",
       "bounds": {
         "min": [
-          -43,
+          -44.9,
           0,
-          -27
+          -42.9
         ],
         "max": [
-          43,
-          102.4,
-          27
+          44.9,
+          106.05,
+          42.9
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-996c12e7fb1c",
-      "sourceSha256": "996c12e7fb1c970206987878b95e3e5a53e5ad68fe5cb3f0e73564f3868e274f",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-4a1235a2880a",
+      "sourceSha256": "4a1235a2880a721dccdc5aa1e17bbea913af0fa701b6f2c094c57e7d94075805",
       "validated": true,
       "yaw": 0.574
     },
@@ -2069,12 +2069,12 @@
       "zoomIndex": 0,
       "minZoomIndex": -1,
       "maxZoomIndex": 2,
-      "targetHeight": 47.1
+      "targetHeight": 48.8
     },
     "explorerCamera": {
       "yaw": 1.25,
       "zoomIndex": -1,
-      "targetHeight": 47.1
+      "targetHeight": 48.8
     },
     "sourceRecord": "content/models/sources/christiansborg-palace.json"
   },
@@ -2085,28 +2085,28 @@
       "z": 577.3
     },
     "yaw": 0.0388,
-    "height": 92,
+    "height": 91.65,
     "footprint": [
-      43.461,
-      40.563
+      46.51,
+      43.61
     ],
     "frontYaw": 0.6,
     "modelRef": {
       "section": "landmarks/church-of-our-saviour-copenhagen.lmr",
       "bounds": {
         "min": [
-          -19.961,
+          -20.011,
           0,
-          -20.5
+          -23.5
         ],
         "max": [
-          23.5,
-          92,
-          20.063
+          26.5,
+          91.65,
+          20.113
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-3d435b9a3c25",
-      "sourceSha256": "3d435b9a3c25cbc7b7c45d82d4edeb336f7e7a9930e0b4f52d5ced0872fb0d9e",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-3d7c49868758",
+      "sourceSha256": "3d7c498687588194d713134748bfadbac485d15d4b5b990f08cc0ef2f06bce97",
       "validated": true,
       "yaw": 0.0388
     },
@@ -2116,12 +2116,12 @@
       "zoomIndex": 1,
       "minZoomIndex": 0,
       "maxZoomIndex": 3,
-      "targetHeight": 42.3
+      "targetHeight": 42.2
     },
     "explorerCamera": {
       "yaw": 0.85,
       "zoomIndex": 0,
-      "targetHeight": 42.3
+      "targetHeight": 42.2
     },
     "sourceRecord": "content/models/sources/church-of-our-saviour-copenhagen.json"
   },
@@ -2132,28 +2132,28 @@
       "z": -764.1
     },
     "yaw": 1.1305,
-    "height": 73.5,
+    "height": 72.7,
     "footprint": [
-      46,
-      49.174
+      56,
+      59.9
     ],
     "frontYaw": 1,
     "modelRef": {
       "section": "landmarks/marble-church-copenhagen.lmr",
       "bounds": {
         "min": [
-          -23,
+          -28,
           0,
-          -23
+          -28
         ],
         "max": [
-          23,
-          73.5,
-          26.174
+          28,
+          72.7,
+          31.9
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-78b1d9d89946",
-      "sourceSha256": "78b1d9d89946c9b77848a5930eda61f094d12035d0d0e37b49cfbdcda3909983",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-b44f72fa1306",
+      "sourceSha256": "b44f72fa13068f0c5473365010662f62db79481c7c00ce6ac96e4d9ee898a0cc",
       "validated": true,
       "yaw": 1.1305
     },
@@ -2163,12 +2163,12 @@
       "zoomIndex": 1,
       "minZoomIndex": 0,
       "maxZoomIndex": 3,
-      "targetHeight": 33.8
+      "targetHeight": 33.4
     },
     "explorerCamera": {
       "yaw": 1.25,
       "zoomIndex": 0,
-      "targetHeight": 33.8
+      "targetHeight": 33.4
     },
     "sourceRecord": "content/models/sources/marble-church-copenhagen.json"
   },
@@ -2179,28 +2179,28 @@
       "z": 314.2
     },
     "yaw": 0.8463,
-    "height": 106.1,
+    "height": 106.15,
     "footprint": [
-      74.44800000000001,
-      50
+      81.65,
+      99.8
     ],
     "frontYaw": 1.2,
     "modelRef": {
       "section": "landmarks/copenhagen-city-hall.lmr",
       "bounds": {
         "min": [
-          -34,
+          -41.05,
           0,
-          -25
+          -49.9
         ],
         "max": [
-          40.448,
-          106.1,
-          25
+          40.598,
+          106.15,
+          49.9
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-aedb7d397530",
-      "sourceSha256": "aedb7d39753021fcaef3d65ec57eeb54723b54c5995a3a7b6141c25d77a310d8",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-0a52b609474c",
+      "sourceSha256": "0a52b609474ce40ed72e0eac27d7a1280eb7782b913f1438622ef7935c2f4733",
       "validated": true,
       "yaw": 0.8463
     },
@@ -2226,43 +2226,43 @@
       "z": 350.14
     },
     "yaw": -0.1109,
-    "height": 96.4,
+    "height": 96.6,
     "footprint": [
-      13.7,
-      13.7
+      14.4,
+      14.4
     ],
-    "frontYaw": 1.8,
+    "frontYaw": 0.51,
     "modelRef": {
       "section": "landmarks/big-ben-elizabeth-tower.lmr",
       "bounds": {
         "min": [
-          -6.85,
+          -7.2,
           0,
-          -6.85
+          -7.2
         ],
         "max": [
-          6.85,
-          96.4,
-          6.85
+          7.2,
+          96.6,
+          7.2
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-44f6f58b6e5b",
-      "sourceSha256": "44f6f58b6e5b0c06b0f1a0d08ec41c1ce830acf27c40d19a7a38a6fba9407d54",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-f7cd1c7fca46",
+      "sourceSha256": "f7cd1c7fca46111d458c28c606f7b7d492c94c5280ad12b75edb5c33ac39f83e",
       "validated": true,
       "yaw": -0.1109
     },
     "quizCamera": {
-      "preferredYaw": 1.8,
-      "yaw": 1.8,
+      "preferredYaw": 0.51,
+      "yaw": 0.51,
       "zoomIndex": 1,
       "minZoomIndex": 0,
       "maxZoomIndex": 3,
-      "targetHeight": 44.3
+      "targetHeight": 44.4
     },
     "explorerCamera": {
-      "yaw": 2.05,
+      "yaw": 0.76,
       "zoomIndex": 0,
-      "targetHeight": 44.3
+      "targetHeight": 44.4
     },
     "sourceRecord": "content/models/sources/big-ben-elizabeth-tower.json"
   },
@@ -2273,43 +2273,43 @@
       "z": 477.2
     },
     "yaw": -1.77386,
-    "height": 89.5,
+    "height": 98.8,
     "footprint": [
-      270.842,
-      59.305
+      269.3,
+      82.9
     ],
-    "frontYaw": 0.9,
+    "frontYaw": 0.85,
     "modelRef": {
       "section": "landmarks/palace-of-westminster.lmr",
       "bounds": {
         "min": [
-          -123.715,
-          0,
-          -37.305
+          -121,
+          -1,
+          -54.9
         ],
         "max": [
-          147.127,
-          89.5,
-          22
+          148.3,
+          97.8,
+          28
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-90334c258c66",
-      "sourceSha256": "90334c258c66eb8ee31c51ff896be43b3b6f1f4d7875c16990cea7630b1ebc6d",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-931dcf68c089",
+      "sourceSha256": "931dcf68c0898aeba869d9b8f73c8df6480d678f0958afa60aba17246e6247eb",
       "validated": true,
       "yaw": -1.77386
     },
     "quizCamera": {
-      "preferredYaw": 0.9,
-      "yaw": 0.9,
+      "preferredYaw": 0.85,
+      "yaw": 0.85,
       "zoomIndex": -2,
       "minZoomIndex": -3,
       "maxZoomIndex": 0,
-      "targetHeight": 41.2
+      "targetHeight": 45.4
     },
     "explorerCamera": {
-      "yaw": 1.15,
+      "yaw": 1.1,
       "zoomIndex": -2,
-      "targetHeight": 41.2
+      "targetHeight": 45.4
     },
     "sourceRecord": "content/models/sources/palace-of-westminster.json"
   },
@@ -2320,43 +2320,43 @@
       "z": 494.55
     },
     "yaw": 3.05,
-    "height": 68.9,
+    "height": 68,
     "footprint": [
-      127.731,
-      33.989000000000004
+      145.19,
+      70.1
     ],
-    "frontYaw": 3.4,
+    "frontYaw": 4.08,
     "modelRef": {
       "section": "landmarks/westminster-abbey.lmr",
       "bounds": {
         "min": [
-          -49.5,
+          -67.087,
           0,
-          -16.715
+          -35.05
         ],
         "max": [
-          78.231,
-          68.9,
-          17.274
+          78.1,
+          68,
+          35.05
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-e7bad92704c7",
-      "sourceSha256": "e7bad92704c7f51deca00cf4513195ba10248a393f17a765aadc62629292c12e",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-c7ac98068b5d",
+      "sourceSha256": "c7ac98068b5d747b148ce8bdc704dc2ea0410bf482ef8c6e8f59015215b4036b",
       "validated": true,
       "yaw": 3.05
     },
     "quizCamera": {
-      "preferredYaw": 3.4,
-      "yaw": 3.4,
+      "preferredYaw": 4.08,
+      "yaw": 4.08,
       "zoomIndex": 0,
       "minZoomIndex": -1,
       "maxZoomIndex": 2,
-      "targetHeight": 31.7
+      "targetHeight": 31.3
     },
     "explorerCamera": {
-      "yaw": 3.65,
+      "yaw": 4.33,
       "zoomIndex": -1,
-      "targetHeight": 31.7
+      "targetHeight": 31.3
     },
     "sourceRecord": "content/models/sources/westminster-abbey.json"
   },
@@ -2367,43 +2367,43 @@
       "z": 56.5
     },
     "yaw": 1.4435,
-    "height": 134.34,
+    "height": 135.83,
     "footprint": [
-      123.3,
-      22.25
+      126.1,
+      62
     ],
-    "frontYaw": 1.4435,
+    "frontYaw": 1.88,
     "modelRef": {
       "section": "landmarks/london-eye.lmr",
       "bounds": {
         "min": [
-          -61.65,
-          -0.338,
-          -12.25
+          -63.052,
+          -2,
+          -20
         ],
         "max": [
-          61.65,
-          134,
-          10
+          63.052,
+          133.827,
+          42
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-c64d853dc5b3",
-      "sourceSha256": "c64d853dc5b34536a38ec1767dd0550b2772cbcebe6ee9ce262681e1498105b1",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-404d4438988a",
+      "sourceSha256": "404d4438988acdd5c2ceb316a3334153e85e233daf33262eba0d6aec4ec7f3d3",
       "validated": true,
       "yaw": 1.4435
     },
     "quizCamera": {
-      "preferredYaw": 1.4435,
-      "yaw": 1.62,
+      "preferredYaw": 1.88,
+      "yaw": 1.88,
       "zoomIndex": 0,
       "minZoomIndex": -1,
       "maxZoomIndex": 2,
-      "targetHeight": 61.8
+      "targetHeight": 62.5
     },
     "explorerCamera": {
-      "yaw": 1.87,
+      "yaw": 2.13,
       "zoomIndex": -1,
-      "targetHeight": 61.8
+      "targetHeight": 62.5
     },
     "sourceRecord": "content/models/sources/london-eye.json"
   },
@@ -2414,43 +2414,43 @@
       "z": -434.4
     },
     "yaw": 0.3,
-    "height": 51.64,
+    "height": 51.58,
     "footprint": [
-      17,
-      17
+      20,
+      20
     ],
-    "frontYaw": 2.8,
+    "frontYaw": 0.85,
     "modelRef": {
       "section": "landmarks/nelsons-column.lmr",
       "bounds": {
         "min": [
-          -8.5,
+          -10,
           0,
-          -8.5
+          -10
         ],
         "max": [
-          8.5,
-          51.64,
-          8.5
+          10,
+          51.58,
+          10
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-a9ff40f46700",
-      "sourceSha256": "a9ff40f46700a7530fd64e40673dbcc1ec026954e41df88ce2c349a69d284002",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-e4b599a7d865",
+      "sourceSha256": "e4b599a7d865ed4fc48cf01044027a9b90bb441de186d566e6d0684086839809",
       "validated": true,
       "yaw": 0.3
     },
     "quizCamera": {
-      "preferredYaw": 2.8,
-      "yaw": 2.8,
+      "preferredYaw": 0.85,
+      "yaw": 0.85,
       "zoomIndex": 3,
       "minZoomIndex": 2,
       "maxZoomIndex": 5,
-      "targetHeight": 23.8
+      "targetHeight": 23.7
     },
     "explorerCamera": {
-      "yaw": 3.05,
+      "yaw": 1.1,
       "zoomIndex": 2,
-      "targetHeight": 23.8
+      "targetHeight": 23.7
     },
     "sourceRecord": "content/models/sources/nelsons-column.json"
   },
@@ -2461,43 +2461,43 @@
       "z": -580
     },
     "yaw": -1.57,
-    "height": 41.5,
+    "height": 42.9,
     "footprint": [
-      120,
-      71
+      60.1,
+      114.6
     ],
-    "frontYaw": 0.9,
+    "frontYaw": 0.36,
     "modelRef": {
       "section": "landmarks/national-gallery-london.lmr",
       "bounds": {
         "min": [
-          -60,
+          -22.3,
           0,
-          -34
+          -57.3
         ],
         "max": [
-          60,
-          41.5,
-          37
+          37.8,
+          42.9,
+          57.3
         ]
       },
-      "sourceRevision": "atlas-m7-landmarks-v1.0.0-f79fac22efdf",
-      "sourceSha256": "f79fac22efdfd5e67edd0a39eeabf41828da18c6b011f4c7d010c0d7b89d7d4e",
+      "sourceRevision": "atlas-m7-landmarks-v1.0.0-4bbcf3f96c06",
+      "sourceSha256": "4bbcf3f96c06c79e1de5a918c67cb5bb21dbe9a53e7223a61b994697b25946eb",
       "validated": true,
       "yaw": -1.57
     },
     "quizCamera": {
-      "preferredYaw": 0.9,
-      "yaw": 0.9,
+      "preferredYaw": 0.36,
+      "yaw": 0.36,
       "zoomIndex": 0,
       "minZoomIndex": -1,
       "maxZoomIndex": 2,
-      "targetHeight": 19.1
+      "targetHeight": 19.7
     },
     "explorerCamera": {
-      "yaw": 1.15,
+      "yaw": 0.61,
       "zoomIndex": -1,
-      "targetHeight": 19.1
+      "targetHeight": 19.7
     },
     "sourceRecord": "content/models/sources/national-gallery-london.json"
   }

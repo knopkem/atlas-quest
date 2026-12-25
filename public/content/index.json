@@ -19,8 +19,8 @@
         "maxZ": 1056
       },
       "previewPath": "previews/berlin-mitte.png",
-      "sha256": "9f1cdcf9571f1cfedcea5e8617c10a31101b7bdba1de525fb4e4f9008db8b0ba",
-      "byteLength": 39742021
+      "sha256": "6551635ac385a84e9ba3305862bca15140164393600b07d8034b1b4d5fc32ae2",
+      "byteLength": 41088941
     },
     {
       "id": "vienna-innere-stadt",
@@ -39,8 +39,8 @@
         "maxZ": 873
       },
       "previewPath": "previews/vienna-innere-stadt.png",
-      "sha256": "64d9b0d8bb62bca967544ad8b324d074378f68b648a9bfce43e5a96374e82f7f",
-      "byteLength": 19448070
+      "sha256": "b9f87c1843ae617ab5ca1bb224561362c395734e51658805ce260d3ec8d0a0c4",
+      "byteLength": 24022645
     },
     {
       "id": "paris-ile-louvre",
@@ -59,8 +59,8 @@
         "maxZ": 606
       },
       "previewPath": "previews/paris-ile-louvre.png",
-      "sha256": "4aa851573a66e92dbb3748624e187803e0b589c6d41cd8f0ab4653c02f4c04c2",
-      "byteLength": 16635232
+      "sha256": "7411fa728113d6b1871c4eceadc2834321b8ee8a1a9b475de701132ed3289efd",
+      "byteLength": 18606592
     },
     {
       "id": "amsterdam-centrum",
@@ -79,8 +79,8 @@
         "maxZ": 864.5
       },
       "previewPath": "previews/amsterdam-centrum.png",
-      "sha256": "90b2cd680d521d916ff45ec7e216f8954a58cd50c5422299bd50c24376b41d82",
-      "byteLength": 25754298
+      "sha256": "3833fd8a33f9dc8badb7fdf471f1b2097e0d1587ffce5d97814d6533188aacf1",
+      "byteLength": 28663659
     },
     {
       "id": "barcelona-gotic",
@@ -99,8 +99,8 @@
         "maxZ": 806
       },
       "previewPath": "previews/barcelona-gotic.png",
-      "sha256": "5143d1f7d30905dd5060cb3119fd8624dd3f30c2f382edfabbe4a23109ba9aeb",
-      "byteLength": 24938187
+      "sha256": "376876effecbbfd497afcf6b5243d7b617f3db30e3b8e83f018b49ed89769e29",
+      "byteLength": 26946220
     },
     {
       "id": "copenhagen-indre-by",
@@ -119,8 +119,8 @@
         "maxZ": 906
       },
       "previewPath": "previews/copenhagen-indre-by.png",
-      "sha256": "596a5b2d1324da49f6f99259d71b6ffe427de0f31522c7ddb4c4066e595f136d",
-      "byteLength": 29781532
+      "sha256": "92d865142cabd93c210e08af04b318c48b330d59fa984b33515d514a5a34c360",
+      "byteLength": 31803045
     },
     {
       "id": "prague-old-town",
@@ -139,8 +139,8 @@
         "maxZ": 503
       },
       "previewPath": "previews/prague-old-town.png",
-      "sha256": "e86f6b38c433e1e8e0c038ad8bca8cdd4dd9a8184801f0932a09edd257a27cd8",
-      "byteLength": 20031212
+      "sha256": "5cc791e57036b52743eda502f2a78d9d3f2ab49a83e47bdfa4304187208d4bf5",
+      "byteLength": 22975093
     },
     {
       "id": "london-westminster",
@@ -159,8 +159,8 @@
         "maxZ": 722.5
       },
       "previewPath": "previews/london-westminster.png",
-      "sha256": "4d069fc7dd2fb8e968e88d6eff36474185f559a7239e3c584a55e6d65dca5185",
-      "byteLength": 12501675
+      "sha256": "005c9f469d9f25c7716f5f107c16fe5d74eac38eb38ace2a6943cdd7a5accbfc",
+      "byteLength": 15786301
     },
     {
       "id": "leipzig-center",
@@ -179,8 +179,8 @@
         "maxZ": 512
       },
       "previewPath": "previews/leipzig-center.png",
-      "sha256": "fc210a7c4617883d6157343cbb45360a2995b6e1a06edf716ed8e89a7f4379f3",
-      "byteLength": 17833184
+      "sha256": "cd04ac19f8211ca5f0ed78685073398cedd38c6b5b1d87eb3c7a905f133739a5",
+      "byteLength": 20948417
     }
   ],
   "landmarks": [
@@ -411,50 +411,57 @@
       },
       "labelAnchor": {
         "x": 543.9,
-        "y": 62.8,
+        "y": 60.8,
         "z": -617.75
       },
-      "footprintRadius": 34,
+      "footprintRadius": 78.5,
       "model": {
         "section": "landmarks/amsterdam-centraal.lmr",
         "bounds": {
           "min": [
-            -34,
+            -78.5,
             0,
-            -12
+            -86.55
           ],
           "max": [
-            34,
-            58.8,
-            46.4
+            78.5,
+            56.8,
+            6.05
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-fec95c67182d",
-        "sourceSha256": "fec95c67182d7d76437cb91bfd9c921a4961514298febe88edea945b431dd4ee",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-246694014642",
+        "sourceSha256": "246694014642092660d7a7adf1cdaf51e23871fcf6e614c3266c67eaebb26eb4",
         "validated": true,
         "yaw": -0.53907
+      },
+      "image": {
+        "section": "images/amsterdam-centraal.webp",
+        "alt": "Photograph of Amsterdam Centraal station in amsterdam-centrum showing the landmark's real architecture",
+        "author": "Slaunger",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_Centraal_2016-09-13.jpg"
       },
       "quizCamera": {
         "target": [
           543.9,
-          27,
+          26.1,
           -617.75
         ],
-        "yaw": 2.6,
-        "zoomIndex": 1,
+        "yaw": -0.45,
+        "zoomIndex": -1,
         "orbitSeconds": 20,
-        "minZoomIndex": 0,
-        "maxZoomIndex": 3,
+        "minZoomIndex": -2,
+        "maxZoomIndex": 1,
         "validated": true
       },
       "explorerCamera": {
         "target": [
           543.9,
-          27,
+          26.1,
           -617.75
         ],
-        "yaw": 2.75,
-        "zoomIndex": 0
+        "yaw": -0.2,
+        "zoomIndex": -2
       },
       "summary": "Amsterdam Centraal is Amsterdam’s largest railway station and a major international hub in North Holland. Its Gothic and Renaissance Revival red-brick station building, with tower accents and a cast-iron platform roof spanning about 40 metres, faces the city side. Used by around 192,000 passengers a day, it is the second busiest station in the Netherlands after Utrecht Centraal and the country’s most visited Rijksmonument. Its long platform sheds extend behind the facade, including one of the longest railway platforms in the country at 695 metres.",
       "fact": "It serves about 192,000 passengers daily and is the most visited Rijksmonument in the Netherlands.",
@@ -510,36 +517,43 @@
       },
       "labelAnchor": {
         "x": -79.7,
-        "y": 87.2,
+        "y": 79.3,
         "z": -250
       },
-      "footprintRadius": 45.3,
+      "footprintRadius": 48.4,
       "model": {
         "section": "landmarks/barcelona-cathedral.lmr",
         "bounds": {
           "min": [
-            -50,
+            -51.076,
             0,
-            -17
+            -2.73
           ],
           "max": [
-            40.519,
-            83.2,
-            29.482
+            45.8,
+            75.3,
+            44.75
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-922a3c0ecafd",
-        "sourceSha256": "922a3c0ecafda9dbe567e9f5c8ef5e19c4dff5de7f51b80a703557f02fbe2ef0",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-71aabc8e6d48",
+        "sourceSha256": "71aabc8e6d484dd529da237395f5114492e9aca407289235daf1e70a31ebcd61",
         "validated": true,
         "yaw": 2.3831
+      },
+      "image": {
+        "section": "images/barcelona-cathedral.webp",
+        "alt": "Photograph of Barcelona Cathedral in barcelona-gotic showing the landmark's real architecture",
+        "author": "Fernando",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barcelona_Cathedral_Saint_Eulalia.jpg"
       },
       "quizCamera": {
         "target": [
           -79.7,
-          38.3,
+          34.6,
           -250
         ],
-        "yaw": 5.1618,
+        "yaw": 4.5836,
         "zoomIndex": 1,
         "orbitSeconds": 20,
         "minZoomIndex": 0,
@@ -549,10 +563,10 @@
       "explorerCamera": {
         "target": [
           -79.7,
-          38.3,
+          34.6,
           -250
         ],
-        "yaw": 5.15,
+        "yaw": 4.73,
         "zoomIndex": 0
       },
       "summary": "Barcelona Cathedral — the Cathedral of the Holy Cross and Saint Eulalia — is the seat of the Archbishop of Barcelona. Constructed from the thirteenth to the fifteenth centuries, with the principal work done in the fourteenth century, it is vaulted over five aisles as a pseudo-basilica. Its cloister, enclosing the Well of the Geese, was completed in 1448. In the late nineteenth century a neo-Gothic facade was built over the plainer exterior typical of Catalan churches, giving the cathedral its ornate spired west front.",
@@ -609,7 +623,7 @@
       },
       "labelAnchor": {
         "x": 748,
-        "y": 106,
+        "y": 105.7,
         "z": -178
       },
       "explorerCamera": {
@@ -648,25 +662,32 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 47,
+      "footprintRadius": 45,
       "model": {
         "section": "landmarks/berlin-cathedral.lmr",
         "bounds": {
           "min": [
-            -42,
+            -45,
             0,
-            -42
+            -43
           ],
           "max": [
-            42,
-            102.2,
-            45.22
+            45,
+            101.65,
+            43
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-30545acea78a",
-        "sourceSha256": "30545acea78a4b19d23ba17d25da4f81450f83c3b22a019b023d709c56364f6d",
+        "sourceRevision": "atlas-landmarks-v1.0.0-d353eeb6c359",
+        "sourceSha256": "d353eeb6c359136bee13f23ef68f16f33c2c849ab87f983738798396e7feb5ef",
         "validated": true,
         "yaw": -1.5708
+      },
+      "image": {
+        "section": "images/berlin-cathedral.webp",
+        "alt": "Photograph of Berlin Cathedral in berlin-mitte showing the landmark's real architecture",
+        "author": "Ansgar Koreng",
+        "license": "CC BY 3.0 de",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:141227_Berliner_Dom.jpg"
       },
       "quizCamera": {
         "target": [
@@ -674,7 +695,7 @@
           30,
           -178
         ],
-        "yaw": -1.9036,
+        "yaw": -1.38,
         "zoomIndex": 1,
         "orbitSeconds": 20,
         "minZoomIndex": 0,
@@ -708,36 +729,43 @@
       },
       "labelAnchor": {
         "x": -25.82,
-        "y": 100.4,
+        "y": 100.6,
         "z": 350.14
       },
-      "footprintRadius": 6.8,
+      "footprintRadius": 7.2,
       "model": {
         "section": "landmarks/big-ben-elizabeth-tower.lmr",
         "bounds": {
           "min": [
-            -6.85,
+            -7.2,
             0,
-            -6.85
+            -7.2
           ],
           "max": [
-            6.85,
-            96.4,
-            6.85
+            7.2,
+            96.6,
+            7.2
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-44f6f58b6e5b",
-        "sourceSha256": "44f6f58b6e5b0c06b0f1a0d08ec41c1ce830acf27c40d19a7a38a6fba9407d54",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-f7cd1c7fca46",
+        "sourceSha256": "f7cd1c7fca46111d458c28c606f7b7d492c94c5280ad12b75edb5c33ac39f83e",
         "validated": true,
         "yaw": -0.1109
+      },
+      "image": {
+        "section": "images/big-ben-elizabeth-tower.webp",
+        "alt": "Photograph of Big Ben in london-westminster showing the landmark's real architecture",
+        "author": "Christian David",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg"
       },
       "quizCamera": {
         "target": [
           -25.82,
-          44.3,
+          44.4,
           350.14
         ],
-        "yaw": 1.8,
+        "yaw": 0.51,
         "zoomIndex": 1,
         "orbitSeconds": 20,
         "minZoomIndex": 0,
@@ -747,10 +775,10 @@
       "explorerCamera": {
         "target": [
           -25.82,
-          44.3,
+          44.4,
           350.14
         ],
-        "yaw": 2.05,
+        "yaw": 0.76,
         "zoomIndex": 0
       },
       "summary": "Big Ben is the nickname for the Great Bell of the Great Clock of Westminster and, by extension, the clock tower at the north end of London’s Palace of Westminster. Designed by Augustus Pugin and Sir Charles Barry in the Perpendicular Gothic style and completed in 1859, it was renamed the Elizabeth Tower in 2012 for Queen Elizabeth II’s Diamond Jubilee. Rising 96 metres on a 12-metre square base with four 6.9-metre clock dials, it is a defining symbol of London.",
@@ -807,33 +835,40 @@
       },
       "labelAnchor": {
         "x": 192.8,
-        "y": 60.6,
+        "y": 60,
         "z": 287.2
       },
-      "footprintRadius": 62,
+      "footprintRadius": 62.5,
       "model": {
         "section": "landmarks/borsen-copenhagen.lmr",
         "bounds": {
           "min": [
-            -62,
+            -62.5,
             0,
-            -12
+            -12.2
           ],
           "max": [
-            62,
-            56.626,
-            12
+            62.5,
+            56,
+            12.2
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-5ada4c1b27fc",
-        "sourceSha256": "5ada4c1b27fc910265565824977ff57426bbaa84355b3a619f1a9b4fed0daa50",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-c7d3b58b612a",
+        "sourceSha256": "c7d3b58b612a289d87ffe4f7c6c7ecf0a1d3da2fdddf426d90b430fb80bd4dd8",
         "validated": true,
         "yaw": -0.3939
+      },
+      "image": {
+        "section": "images/borsen-copenhagen.webp",
+        "alt": "Photograph of Børsen in copenhagen-indre-by showing the landmark's real architecture",
+        "author": "Jorge Láscar from Melbourne, Australia",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%B8rsen_-_The_Stock_Exchange_(34621560292).jpg"
       },
       "quizCamera": {
         "target": [
           192.8,
-          26,
+          25.8,
           287.2
         ],
         "yaw": 2.75,
@@ -846,7 +881,7 @@
       "explorerCamera": {
         "target": [
           192.8,
-          26,
+          25.8,
           287.2
         ],
         "yaw": 3,
@@ -945,25 +980,32 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 37,
+      "footprintRadius": 35,
       "model": {
         "section": "landmarks/brandenburg-gate.lmr",
         "bounds": {
           "min": [
-            -45.6,
+            -35.4,
             0,
-            -8.9
+            -8.6
           ],
           "max": [
-            45.6,
-            26.1,
-            6.9
+            35.4,
+            25.99,
+            8.6
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-0f6520fc6bc0",
-        "sourceSha256": "0f6520fc6bc0ca7e8d3ef0bd504134338de087b447be769fef4ac3525b7ed29c",
+        "sourceRevision": "atlas-landmarks-v1.0.0-528bb4f049e0",
+        "sourceSha256": "528bb4f049e03fdfe5945e945c1a425a5a1094f7b8fddd21f85a8d69efafa850",
         "validated": true,
         "yaw": 1.5708
+      },
+      "image": {
+        "section": "images/brandenburg-gate.webp",
+        "alt": "Photograph of Brandenburg Gate in berlin-mitte showing the landmark's real architecture",
+        "author": "Thomas Wolf , www.foto-tw.de",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg"
       },
       "quizCamera": {
         "target": [
@@ -1008,25 +1050,32 @@
         "y": 44.8,
         "z": -393.4
       },
-      "footprintRadius": 31,
+      "footprintRadius": 32,
       "model": {
         "section": "landmarks/centre-pompidou.lmr",
         "bounds": {
           "min": [
-            -31,
+            -32,
             0,
-            -21
+            -22
           ],
           "max": [
-            31,
+            32,
             40.8,
-            23.8
+            23.41
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-e826982d8933",
-        "sourceSha256": "e826982d8933b46578fa57ff3c09510f1dc55770d1f4a0d3f7bc8b1f26a58bce",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-0dd4587540b5",
+        "sourceSha256": "0dd4587540b506746455394c4885496b085777402e1c0d47281c7831b8d6924d",
         "validated": true,
         "yaw": -1.9143
+      },
+      "image": {
+        "section": "images/centre-pompidou.webp",
+        "alt": "Photograph of Centre Pompidou in paris-ile-louvre showing the landmark's real architecture",
+        "author": "Leland",
+        "license": "Cc-by-sa-3.0",
+        "sourceUrl": "https://en.wikipedia.org/wiki/File:Pompidou_center.jpg"
       },
       "quizCamera": {
         "target": [
@@ -1034,7 +1083,7 @@
           18.8,
           -393.4
         ],
-        "yaw": 3,
+        "yaw": -1.91,
         "zoomIndex": 2,
         "orbitSeconds": 20,
         "minZoomIndex": 1,
@@ -1047,7 +1096,7 @@
           18.8,
           -393.4
         ],
-        "yaw": 3.25,
+        "yaw": -1.45,
         "zoomIndex": 1
       },
       "summary": "The Centre Pompidou — officially the Centre national d’art et de culture Georges-Pompidou and nicknamed Beaubourg — is a cultural complex in Paris named after President Georges Pompidou, who served from 1969 to 1974 and commissioned it. Designed in high-tech architecture by Richard Rogers, Su Rogers, Renzo Piano and Gianfranco Franchini, its structural frame, services and circulation are expressed on the outside in colour-coded pipes and escalators. It was officially opened on 31 January 1977.",
@@ -1104,33 +1153,40 @@
       },
       "labelAnchor": {
         "x": -60,
-        "y": 106.4,
+        "y": 110,
         "z": 225
       },
-      "footprintRadius": 43,
+      "footprintRadius": 44.9,
       "model": {
         "section": "landmarks/christiansborg-palace.lmr",
         "bounds": {
           "min": [
-            -43,
+            -44.9,
             0,
-            -27
+            -42.9
           ],
           "max": [
-            43,
-            102.4,
-            27
+            44.9,
+            106.05,
+            42.9
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-996c12e7fb1c",
-        "sourceSha256": "996c12e7fb1c970206987878b95e3e5a53e5ad68fe5cb3f0e73564f3868e274f",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-4a1235a2880a",
+        "sourceSha256": "4a1235a2880a721dccdc5aa1e17bbea913af0fa701b6f2c094c57e7d94075805",
         "validated": true,
         "yaw": 0.574
+      },
+      "image": {
+        "section": "images/christiansborg-palace.webp",
+        "alt": "Photograph of Christiansborg Palace in copenhagen-indre-by showing the landmark's real architecture",
+        "author": "Julian Herzog ( Website )",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christiansborg_Slot_Copenhagen_2014_01.jpg"
       },
       "quizCamera": {
         "target": [
           -60,
-          47.1,
+          48.8,
           225
         ],
         "yaw": 1,
@@ -1143,7 +1199,7 @@
       "explorerCamera": {
         "target": [
           -60,
-          47.1,
+          48.8,
           225
         ],
         "yaw": 1.25,
@@ -1242,25 +1298,32 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 29,
+      "footprintRadius": 28,
       "model": {
         "section": "landmarks/church-of-our-lady-before-tyn.lmr",
         "bounds": {
           "min": [
-            -15.75,
+            -15.58,
             0,
-            -27
+            -29.4
           ],
           "max": [
-            15.75,
-            81.3,
-            27
+            15.58,
+            80,
+            26.35
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-e6d7203c28c3",
-        "sourceSha256": "e6d7203c28c38062714e41a47aa882f75ab8aaf3149df1291a6175e34e9d8c80",
+        "sourceRevision": "atlas-landmarks-v1.0.0-75e44e845bff",
+        "sourceSha256": "75e44e845bff1ee8478dde10216c23770c0ace68ead3f700465855103e0a0c4a",
         "validated": true,
         "yaw": -1.244
+      },
+      "image": {
+        "section": "images/church-of-our-lady-before-tyn.webp",
+        "alt": "Photograph of Church of Our Lady before Týn in prague-old-town showing the landmark's real architecture",
+        "author": "A.Savin",
+        "license": "FAL",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Old_Town_Hall_Tower_img2.jpg"
       },
       "quizCamera": {
         "target": [
@@ -1302,33 +1365,40 @@
       },
       "labelAnchor": {
         "x": 833.9,
-        "y": 96,
+        "y": 95.7,
         "z": 577.3
       },
-      "footprintRadius": 21.7,
+      "footprintRadius": 23.3,
       "model": {
         "section": "landmarks/church-of-our-saviour-copenhagen.lmr",
         "bounds": {
           "min": [
-            -19.961,
+            -20.011,
             0,
-            -20.5
+            -23.5
           ],
           "max": [
-            23.5,
-            92,
-            20.063
+            26.5,
+            91.65,
+            20.113
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-3d435b9a3c25",
-        "sourceSha256": "3d435b9a3c25cbc7b7c45d82d4edeb336f7e7a9930e0b4f52d5ced0872fb0d9e",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-3d7c49868758",
+        "sourceSha256": "3d7c498687588194d713134748bfadbac485d15d4b5b990f08cc0ef2f06bce97",
         "validated": true,
         "yaw": 0.0388
+      },
+      "image": {
+        "section": "images/church-of-our-saviour-copenhagen.webp",
+        "alt": "Photograph of Church of Our Saviour in copenhagen-indre-by showing the landmark's real architecture",
+        "author": "Avda",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copenhagen_-_Church_of_Our_Saviour_-_2013.jpg"
       },
       "quizCamera": {
         "target": [
           833.9,
-          42.3,
+          42.2,
           577.3
         ],
         "yaw": 0.6,
@@ -1341,7 +1411,7 @@
       "explorerCamera": {
         "target": [
           833.9,
-          42.3,
+          42.2,
           577.3
         ],
         "yaw": 0.85,
@@ -1440,25 +1510,32 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 20,
+      "footprintRadius": 18,
       "model": {
         "section": "landmarks/city-hochhaus-leipzig.lmr",
         "bounds": {
           "min": [
-            -18.102,
+            -17.62,
             0,
-            -14.567
+            -13.12
           ],
           "max": [
-            18.102,
+            17.62,
             142.5,
-            11.954
+            13.12
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-93d40c9218a5",
-        "sourceSha256": "93d40c9218a5f00977a7e4620f3b80c334052031fc1ff0fcdf7eaac1e2c2f0f8",
+        "sourceRevision": "atlas-landmarks-v1.0.0-1ebd2c124aeb",
+        "sourceSha256": "1ebd2c124aeba9f2465030352190dd4687c811599dcf2d830d70ae7e3d3b3af3",
         "validated": true,
         "yaw": 0.18
+      },
+      "image": {
+        "section": "images/city-hochhaus-leipzig.webp",
+        "alt": "Photograph of City-Hochhaus Leipzig in leipzig-center showing the landmark's real architecture",
+        "author": "Frank Vincentz",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leipzig_-_Augustusplatz_%2B_City-Hochhaus_03_ies.jpg"
       },
       "quizCamera": {
         "target": [
@@ -1500,7 +1577,7 @@
       },
       "labelAnchor": {
         "x": 35.34,
-        "y": 64,
+        "y": 63.8,
         "z": 644.76
       },
       "footprintRadius": 11,
@@ -1514,19 +1591,26 @@
           ],
           "max": [
             11,
-            59.96,
+            59.75,
             11
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-120312eefa8a",
-        "sourceSha256": "120312eefa8a91e4113f7c4e38176185ef2db54f30783c617e66471ede4a0253",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-637a294dfb0f",
+        "sourceSha256": "637a294dfb0fcf42f01557e1f98e4c1f27f8c591b9d025a30b90695a994e3ad1",
         "validated": true,
         "yaw": 0
+      },
+      "image": {
+        "section": "images/columbus-monument-barcelona.webp",
+        "alt": "Photograph of Columbus Monument, Barcelona in barcelona-gotic showing the landmark's real architecture",
+        "author": "RayAdvait",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photo_of_Colombus_Monument_taken_with_iPhone_13_Pro.jpg"
       },
       "quizCamera": {
         "target": [
           35.34,
-          27.6,
+          27.5,
           644.76
         ],
         "yaw": 0.524,
@@ -1539,7 +1623,7 @@
       "explorerCamera": {
         "target": [
           35.34,
-          27.6,
+          27.5,
           644.76
         ],
         "yaw": 0.774,
@@ -1599,50 +1683,57 @@
       },
       "labelAnchor": {
         "x": -72,
-        "y": 51,
+        "y": 53.7,
         "z": 102
       },
-      "footprintRadius": 33.8,
+      "footprintRadius": 33.3,
       "model": {
         "section": "landmarks/conciergerie.lmr",
         "bounds": {
           "min": [
-            -31,
+            -32,
             0,
             -19
           ],
           "max": [
-            36.65,
-            47,
-            30.604
+            34.58,
+            49.7,
+            25.8
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-88f8f425c898",
-        "sourceSha256": "88f8f425c8986f377cab19649a40a799d895fe091e022f4c039f22c9a3e94b12",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-c65101809b80",
+        "sourceSha256": "c65101809b80b6ba82c99862a83d5e93afb68c7f3ff4c9ec3cc08a73eda2a25b",
         "validated": true,
         "yaw": 0.56
+      },
+      "image": {
+        "section": "images/conciergerie.webp",
+        "alt": "Photograph of Conciergerie in paris-ile-louvre showing the landmark's real architecture",
+        "author": "xandru",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paris_Conciergerie_265.jpg"
       },
       "quizCamera": {
         "target": [
           -72,
-          21.6,
+          22.9,
           102
         ],
-        "yaw": 0.7,
-        "zoomIndex": 1,
+        "yaw": 0.56,
+        "zoomIndex": 2,
         "orbitSeconds": 20,
-        "minZoomIndex": 0,
-        "maxZoomIndex": 3,
+        "minZoomIndex": 1,
+        "maxZoomIndex": 4,
         "validated": true
       },
       "explorerCamera": {
         "target": [
           -72,
-          21.6,
+          22.9,
           102
         ],
-        "yaw": 0.95,
-        "zoomIndex": 0
+        "yaw": 0.63,
+        "zoomIndex": 1
       },
       "summary": "The Conciergerie is a former courthouse and prison on the west side of the Île de la Cité in Paris, below the Palais de Justice. Originally part of the royal Palais de la Cité, which also included the Sainte-Chapelle, two large medieval halls of the palace survive within it. During the French Revolution, 2,781 prisoners — including Marie Antoinette — were imprisoned, tried and sentenced here before being sent to execution. Its medieval stone river facade and conical-roofed round towers reflect its fortified royal origins.",
       "fact": "During the French Revolution, 2,781 prisoners, including Marie Antoinette, were imprisoned, tried and sentenced at the Conciergerie.",
@@ -1698,28 +1789,35 @@
       },
       "labelAnchor": {
         "x": -666.2,
-        "y": 110.1,
+        "y": 110.2,
         "z": 314.2
       },
-      "footprintRadius": 37.2,
+      "footprintRadius": 49.9,
       "model": {
         "section": "landmarks/copenhagen-city-hall.lmr",
         "bounds": {
           "min": [
-            -34,
+            -41.05,
             0,
-            -25
+            -49.9
           ],
           "max": [
-            40.448,
-            106.1,
-            25
+            40.598,
+            106.15,
+            49.9
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-aedb7d397530",
-        "sourceSha256": "aedb7d39753021fcaef3d65ec57eeb54723b54c5995a3a7b6141c25d77a310d8",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-0a52b609474c",
+        "sourceSha256": "0a52b609474ce40ed72e0eac27d7a1280eb7782b913f1438622ef7935c2f4733",
         "validated": true,
         "yaw": 0.8463
+      },
+      "image": {
+        "section": "images/copenhagen-city-hall.webp",
+        "alt": "Photograph of Copenhagen City Hall in copenhagen-indre-by showing the landmark's real architecture",
+        "author": "Scythian",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copenhagen_City_Hall.jpg"
       },
       "quizCamera": {
         "target": [
@@ -1727,7 +1825,7 @@
           48.8,
           314.2
         ],
-        "yaw": 1.5708,
+        "yaw": 1.2,
         "zoomIndex": 0,
         "orbitSeconds": 20,
         "minZoomIndex": -1,
@@ -1797,7 +1895,7 @@
       },
       "labelAnchor": {
         "x": 203,
-        "y": 33,
+        "y": 32.8,
         "z": 204.5
       },
       "explorerCamera": {
@@ -1836,25 +1934,32 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 26,
+      "footprintRadius": 24,
       "model": {
         "section": "landmarks/estates-theatre.lmr",
         "bounds": {
           "min": [
-            -20.75,
+            -20.945,
             0,
-            -28
+            -25.1
           ],
           "max": [
-            20.75,
-            28.84,
-            21.59
+            20.945,
+            28.75,
+            23.48
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-bb294d18899f",
-        "sourceSha256": "bb294d18899f61b2ced7b861be347e63ee86476d8456d8e6da3c11e8d88dd925",
+        "sourceRevision": "atlas-landmarks-v1.0.0-972d42a66031",
+        "sourceSha256": "972d42a660319cf063be3640897718e0b3ca29ee063168f6a483126c4b46362e",
         "validated": true,
         "yaw": -1.5708
+      },
+      "image": {
+        "section": "images/estates-theatre.webp",
+        "alt": "Photograph of Estates Theatre in prague-old-town showing the landmark's real architecture",
+        "author": "VitVit",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stavovsk%C3%A9_divadlo_vstup_2.jpg"
       },
       "quizCamera": {
         "target": [
@@ -1862,7 +1967,7 @@
           12,
           204.5
         ],
-        "yaw": -1.36,
+        "yaw": 4.7124,
         "zoomIndex": 3,
         "orbitSeconds": 20,
         "minZoomIndex": 1,
@@ -1896,7 +2001,7 @@
       },
       "labelAnchor": {
         "x": 159.9,
-        "y": 56,
+        "y": 56.1,
         "z": 345.1
       },
       "explorerCamera": {
@@ -1935,25 +2040,32 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 20,
+      "footprintRadius": 18,
       "model": {
         "section": "landmarks/french-cathedral-berlin.lmr",
         "bounds": {
           "min": [
-            -17,
+            -22,
             0,
-            -10.5
+            -11.5
           ],
           "max": [
-            11.2,
-            51.5,
-            10.5
+            12,
+            52.15,
+            11.5
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-3bf3c939daf7",
-        "sourceSha256": "3bf3c939daf7cf80b502b510224f5fe0bd58803bcaa8239bfc4339d22a0a48bc",
+        "sourceRevision": "atlas-landmarks-v1.0.0-10e587293499",
+        "sourceSha256": "10e587293499f6462f1e192b8f9528fe71a0dbe361730346a570790d728dd382",
         "validated": true,
         "yaw": 0.25
+      },
+      "image": {
+        "section": "images/french-cathedral-berlin.webp",
+        "alt": "Photograph of French Cathedral in berlin-mitte showing the landmark's real architecture",
+        "author": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin,_Franz%C3%B6sischer_Dom_--_2013_--_4581.jpg"
       },
       "quizCamera": {
         "target": [
@@ -1995,36 +2107,43 @@
       },
       "labelAnchor": {
         "x": -102,
-        "y": 73.9,
+        "y": 68.5,
         "z": -178
       },
-      "footprintRadius": 43,
+      "footprintRadius": 44,
       "model": {
         "section": "landmarks/hofburg-vienna.lmr",
         "bounds": {
           "min": [
-            -43,
+            -44,
             0,
-            -30.5
+            -32
           ],
           "max": [
-            43,
-            69.9,
-            48.76
+            44,
+            64.5,
+            40.4
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-45c14f561ede",
-        "sourceSha256": "45c14f561edebba4a7c2973ee6e07e5508de60ad42b31a31a805a5f0d87ad5d9",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-6c7231d45b05",
+        "sourceSha256": "6c7231d45b059484aa8deaa8bde144c3e6a5aa049456ab309ee1e806e20a2e80",
         "validated": true,
         "yaw": 1.52
+      },
+      "image": {
+        "section": "images/hofburg-vienna.webp",
+        "alt": "Photograph of Hofburg Palace in vienna-innere-stadt showing the landmark's real architecture",
+        "author": "C.Stadler/Bwag",
+        "license": "CC BY-SA 3.0 at",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wien_-_Neue_Hofburg.JPG"
       },
       "quizCamera": {
         "target": [
           -102,
-          32.2,
+          29.7,
           -178
         ],
-        "yaw": 1.2,
+        "yaw": 0.9882,
         "zoomIndex": 0,
         "orbitSeconds": 20,
         "minZoomIndex": -1,
@@ -2034,10 +2153,10 @@
       "explorerCamera": {
         "target": [
           -102,
-          32.2,
+          29.7,
           -178
         ],
-        "yaw": 1.45,
+        "yaw": 1.5,
         "zoomIndex": -1
       },
       "summary": "The Hofburg is the former principal imperial palace of the Habsburg dynasty in central Vienna. Begun in the thirteenth century by Ottokar II of Bohemia and repeatedly expanded over many centuries, it served as the Habsburg winter residence while Schönbrunn Palace was their summer home. Its sprawling complex mixes medieval, Renaissance and Baroque wings around courtyards and squares; our model shows its Michaeler-style palace wing with colonnaded entrance and green copper dome. Since 1946 the Hofburg has been the official residence and workplace of Austria's president.",
@@ -2097,25 +2216,32 @@
         "y": 65,
         "z": 63.8
       },
-      "footprintRadius": 41,
+      "footprintRadius": 41.3,
       "model": {
         "section": "landmarks/hotel-de-ville-paris.lmr",
         "bounds": {
           "min": [
-            -41,
+            -41.33,
             0,
-            -20
+            -18.75
           ],
           "max": [
-            41,
+            41.33,
             61,
-            21
+            20.65
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-c954692d3f03",
-        "sourceSha256": "c954692d3f03c8e7d6876f00a691e916502c221bfe4d656778eeb088ecab6904",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-65e5ca8886df",
+        "sourceSha256": "65e5ca8886df646a5758235ebbe2ff141656a58a5317302fff3c322989cd3727",
         "validated": true,
         "yaw": 1.57
+      },
+      "image": {
+        "section": "images/hotel-de-ville-paris.webp",
+        "alt": "Photograph of Hôtel de Ville, Paris in paris-ile-louvre showing the landmark's real architecture",
+        "author": "Chabe01",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_fa%C3%A7ade_principale_Paris_11.jpg"
       },
       "quizCamera": {
         "target": [
@@ -2123,7 +2249,7 @@
           28.1,
           63.8
         ],
-        "yaw": 1.65,
+        "yaw": 1.57,
         "zoomIndex": 1,
         "orbitSeconds": 20,
         "minZoomIndex": 0,
@@ -2136,7 +2262,7 @@
           28.1,
           63.8
         ],
-        "yaw": 1.9,
+        "yaw": 1.65,
         "zoomIndex": 0
       },
       "summary": "The Hôtel de Ville is the city hall of Paris, standing on Place de l’Hôtel-de-Ville – Esplanade de la Libération in the 4th arrondissement. Its south wing was begun under Francis I in 1535 until 1551, and its north wing built under Henry IV and Louis XIII between 1605 and 1628. Burned together with the city archives during the Paris Commune in May 1871, its exterior was rebuilt between 1874 and 1882 following the original Renaissance design but larger. Steep slate roofs and pavilion towers crown its ornate facade.",
@@ -2193,36 +2319,43 @@
       },
       "labelAnchor": {
         "x": 383.9,
-        "y": 71.7,
+        "y": 76.7,
         "z": 725.7
       },
-      "footprintRadius": 30.5,
+      "footprintRadius": 31.1,
       "model": {
         "section": "landmarks/karlskirche-vienna.lmr",
         "bounds": {
           "min": [
             -30.5,
             0,
-            -23
+            -39.1
           ],
           "max": [
             30.5,
-            67.7,
-            32
+            72.7,
+            23.2
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-1bf0d5a4d208",
-        "sourceSha256": "1bf0d5a4d20801fdf8d0fe7cbf361586eef4f0ff592149d56519b7b0446b5190",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-cdc85d48ad18",
+        "sourceSha256": "cdc85d48ad18a8f9c8616b6e0db8b4f4fa1795c3ec54c6d72a07954b3491ca68",
         "validated": true,
         "yaw": 0.4614
+      },
+      "image": {
+        "section": "images/karlskirche-vienna.webp",
+        "alt": "Photograph of Karlskirche in vienna-innere-stadt showing the landmark's real architecture",
+        "author": "Thomas Ledl",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karlskirche_Abendsonne_1.jpg"
       },
       "quizCamera": {
         "target": [
           383.9,
-          31.1,
+          33.4,
           725.7
         ],
-        "yaw": 0.65,
+        "yaw": 3.6,
         "zoomIndex": 1,
         "orbitSeconds": 20,
         "minZoomIndex": 0,
@@ -2232,10 +2365,10 @@
       "explorerCamera": {
         "target": [
           383.9,
-          31.1,
+          33.4,
           725.7
         ],
-        "yaw": 0.9,
+        "yaw": 3.85,
         "zoomIndex": 0
       },
       "summary": "The Karlskirche is a Baroque church on Karlsplatz in Vienna dedicated to Saint Charles Borromeo, a Counter-Reformation saint honoured as a healer of plague sufferers. Emperor Charles VI pledged to build it in 1713 after a major plague epidemic. Won in competition by Johann Bernhard Fischer von Erlach and completed by his son Joseph Emanuel in 1737, its facade boldly unites a Greek temple portico, side tower pavilions and a broad Baroque dome on a high drum, flanked by two monumental columns inspired by Trajan’s Column in Rome.",
@@ -2292,7 +2425,7 @@
       },
       "labelAnchor": {
         "x": 125.5,
-        "y": 36,
+        "y": 35.9,
         "z": 435.8
       },
       "explorerCamera": {
@@ -2331,25 +2464,32 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 31,
+      "footprintRadius": 36,
       "model": {
         "section": "landmarks/konzerthaus-berlin.lmr",
         "bounds": {
           "min": [
-            -40.1,
+            -35.6,
             0,
-            -26
+            -28.8
           ],
           "max": [
-            40.1,
-            32.22,
-            25.5
+            35.6,
+            31.85,
+            28.8
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-d64ea0135162",
-        "sourceSha256": "d64ea01351626be9c33c6142e4631f0e05a998e2525f808f6ad795d40fe5243d",
+        "sourceRevision": "atlas-landmarks-v1.0.0-fa9dbafdaa9c",
+        "sourceSha256": "fa9dbafdaa9cb08ac17316fa08a217ba327443d70d4d72e6a932494761c98ea4",
         "validated": true,
         "yaw": -1.5708
+      },
+      "image": {
+        "section": "images/konzerthaus-berlin.webp",
+        "alt": "Photograph of Konzerthaus Berlin in berlin-mitte showing the landmark's real architecture",
+        "author": "Ansgar Koreng",
+        "license": "CC BY 3.0 de",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:150418_Konzerthaus_Berlin.jpg"
       },
       "quizCamera": {
         "target": [
@@ -2391,7 +2531,7 @@
       },
       "labelAnchor": {
         "x": 234.8,
-        "y": 55.3,
+        "y": 55.9,
         "z": -14.1
       },
       "explorerCamera": {
@@ -2430,25 +2570,32 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 11,
+      "footprintRadius": 11.5,
       "model": {
         "section": "landmarks/krochhochhaus-leipzig.lmr",
         "bounds": {
           "min": [
-            -11.7,
+            -11.8,
             0,
-            -8.7
+            -8.8
           ],
           "max": [
-            11.7,
-            43.1,
-            8.7
+            11.8,
+            43.6,
+            8.8
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-8547613e18cc",
-        "sourceSha256": "8547613e18ccb2950a400ccb11fe6a988fb9204c8a107f973a8d857ba264881a",
+        "sourceRevision": "atlas-landmarks-v1.0.0-c781d03ad1e5",
+        "sourceSha256": "c781d03ad1e5c2fdd20a11550202e861935ecfbb1551426c14638efac28180a3",
         "validated": true,
         "yaw": -1.5708
+      },
+      "image": {
+        "section": "images/krochhochhaus-leipzig.webp",
+        "alt": "Photograph of Kroch High-rise in leipzig-center showing the landmark's real architecture",
+        "author": "Appaloosa",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kroch-Hochhaus_Leipzig_2011.jpg"
       },
       "quizCamera": {
         "target": [
@@ -2490,50 +2637,57 @@
       },
       "labelAnchor": {
         "x": -377.7,
-        "y": 63.4,
+        "y": 66.1,
         "z": 102.5
       },
-      "footprintRadius": 40,
+      "footprintRadius": 85.8,
       "model": {
         "section": "landmarks/kunsthistorisches-museum.lmr",
         "bounds": {
           "min": [
-            -40,
+            -85.8,
             0,
-            -32
+            -21.25
           ],
           "max": [
-            40,
-            59.4,
-            32
+            85.8,
+            62.08,
+            60.25
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-7baf3d75e344",
-        "sourceSha256": "7baf3d75e344eaec0f02441c0d39b0c6b0d82f4d4ada22658c8af57d7271fad6",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-db2d52063b5e",
+        "sourceSha256": "db2d52063b5e096c37c73632d590da1262493086a87fce4e54cb25fe0b74656a",
         "validated": true,
         "yaw": 0.73
+      },
+      "image": {
+        "section": "images/kunsthistorisches-museum.webp",
+        "alt": "Photograph of Kunsthistorisches Museum in vienna-innere-stadt showing the landmark's real architecture",
+        "author": "Andrzej Otrębski",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wien_Kunsthistorisches_Museum.jpg"
       },
       "quizCamera": {
         "target": [
           -377.7,
-          27.3,
+          28.6,
           102.5
         ],
-        "yaw": 0.5,
-        "zoomIndex": 1,
+        "yaw": 4,
+        "zoomIndex": -1,
         "orbitSeconds": 20,
-        "minZoomIndex": 0,
-        "maxZoomIndex": 3,
+        "minZoomIndex": -2,
+        "maxZoomIndex": 1,
         "validated": true
       },
       "explorerCamera": {
         "target": [
           -377.7,
-          27.3,
+          28.6,
           102.5
         ],
-        "yaw": 0.75,
-        "zoomIndex": 0
+        "yaw": 4.25,
+        "zoomIndex": -2
       },
       "summary": "The Kunsthistorisches Museum Wien is Austria’s largest art museum, housed in a palatial sandstone building on the Vienna Ring Road. Opened by Emperor Franz Joseph I around 1891 at the same time as the Natural History Museum directly across Maria-Theresien-Platz, it was designed as its architectural twin. Its symmetrical Renaissance Revival facades are lined with large arched windows and crowned by octagonal domes 60 metres high. Both the museum institution and its main building share the name Kunsthistorisches Museum.",
       "fact": "Its octagonal domes stand 60 metres high, and its twin Natural History Museum sits directly across Maria-Theresien-Platz.",
@@ -2589,36 +2743,43 @@
       },
       "labelAnchor": {
         "x": 313.1,
-        "y": 138.3,
+        "y": 139.8,
         "z": 56.5
       },
-      "footprintRadius": 61.6,
+      "footprintRadius": 63,
       "model": {
         "section": "landmarks/london-eye.lmr",
         "bounds": {
           "min": [
-            -61.65,
-            -0.338,
-            -12.25
+            -63.052,
+            -2,
+            -20
           ],
           "max": [
-            61.65,
-            134,
-            10
+            63.052,
+            133.827,
+            42
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-c64d853dc5b3",
-        "sourceSha256": "c64d853dc5b34536a38ec1767dd0550b2772cbcebe6ee9ce262681e1498105b1",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-404d4438988a",
+        "sourceSha256": "404d4438988acdd5c2ceb316a3334153e85e233daf33262eba0d6aec4ec7f3d3",
         "validated": true,
         "yaw": 1.4435
+      },
+      "image": {
+        "section": "images/london-eye.webp",
+        "alt": "Photograph of London Eye in london-westminster showing the landmark's real architecture",
+        "author": "Khamtran",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:London-Eye-2009.JPG"
       },
       "quizCamera": {
         "target": [
           313.1,
-          61.8,
+          62.5,
           56.5
         ],
-        "yaw": 1.4435,
+        "yaw": 1.88,
         "zoomIndex": 0,
         "orbitSeconds": 20,
         "minZoomIndex": -1,
@@ -2628,10 +2789,10 @@
       "explorerCamera": {
         "target": [
           313.1,
-          61.8,
+          62.5,
           56.5
         ],
-        "yaw": 1.87,
+        "yaw": 2.13,
         "zoomIndex": -1
       },
       "summary": "The London Eye, originally named the Millennium Wheel, is a cantilevered observation wheel on London’s South Bank along the River Thames. Standing 135 metres tall with a wheel diameter of 120 metres, it is the world’s tallest cantilevered observation wheel and attracts more than three million visitors a year. When it opened to the public in 2000 it was the world’s tallest Ferris wheel, holding that title until China’s 160-metre Star of Nanchang surpassed it in 2006.",
@@ -2688,50 +2849,57 @@
       },
       "labelAnchor": {
         "x": -669.3,
-        "y": 25.4,
+        "y": 25.7,
         "z": -446.1
       },
-      "footprintRadius": 28.9,
+      "footprintRadius": 29,
       "model": {
         "section": "landmarks/louvre-pyramid.lmr",
         "bounds": {
           "min": [
-            -28.942,
-            -0.092,
-            -26
+            -29,
+            0,
+            -29
           ],
           "max": [
-            28.942,
-            21.292,
-            26.942
+            29,
+            21.742,
+            29
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-4e6d565c5c9e",
-        "sourceSha256": "4e6d565c5c9eaba9895e0ef1faa7c926b9a7782c67c4cc40a4f2b8e0893e6f34",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-b66b7df79d3a",
+        "sourceSha256": "b66b7df79d3a0a48c4932b3a46bf846d4347750c7d9ba31b7de56ca9941b01c1",
         "validated": true,
         "yaw": -0.3638
+      },
+      "image": {
+        "section": "images/louvre-pyramid.webp",
+        "alt": "Photograph of Louvre Pyramid in paris-ile-louvre showing the landmark's real architecture",
+        "author": "Hteink.min",
+        "license": "CC-BY-SA-3.0",
+        "sourceUrl": "https://en.wikipedia.org/wiki/File:Louvre_Pyramid.jpg"
       },
       "quizCamera": {
         "target": [
           -669.3,
-          9.8,
+          10,
           -446.1
         ],
         "yaw": 3,
-        "zoomIndex": 2,
+        "zoomIndex": 1,
         "orbitSeconds": 20,
-        "minZoomIndex": 1,
-        "maxZoomIndex": 4,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 3,
         "validated": true
       },
       "explorerCamera": {
         "target": [
           -669.3,
-          9.8,
+          10,
           -446.1
         ],
         "yaw": 3.25,
-        "zoomIndex": 1
+        "zoomIndex": 0
       },
       "summary": "The Louvre Pyramid is a large glass-and-metal entrance way and skylight in the Cour Napoléon, the main courtyard of the Louvre Palace in Paris. Designed by Chinese-American architect I. M. Pei, it serves as the principal entrance to the Louvre Museum, allowing daylight into the underground visitors’ hall below while opening sight lines to the surrounding classical palace architecture. It is accompanied in the courtyard by three smaller pyramids of the same style, and an Inverted Pyramid brings light to underground passageways.",
       "fact": "The main Louvre Pyramid is surrounded by three smaller pyramids of the same style in Cour Napoléon.",
@@ -2787,33 +2955,40 @@
       },
       "labelAnchor": {
         "x": 539.2,
-        "y": 77.5,
+        "y": 76.7,
         "z": -764.1
       },
-      "footprintRadius": 24.6,
+      "footprintRadius": 29.9,
       "model": {
         "section": "landmarks/marble-church-copenhagen.lmr",
         "bounds": {
           "min": [
-            -23,
+            -28,
             0,
-            -23
+            -28
           ],
           "max": [
-            23,
-            73.5,
-            26.174
+            28,
+            72.7,
+            31.9
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-78b1d9d89946",
-        "sourceSha256": "78b1d9d89946c9b77848a5930eda61f094d12035d0d0e37b49cfbdcda3909983",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-b44f72fa1306",
+        "sourceSha256": "b44f72fa13068f0c5473365010662f62db79481c7c00ce6ac96e4d9ee898a0cc",
         "validated": true,
         "yaw": 1.1305
+      },
+      "image": {
+        "section": "images/marble-church-copenhagen.webp",
+        "alt": "Photograph of Marble Church in copenhagen-indre-by showing the landmark's real architecture",
+        "author": "Jebulon",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marble_church_facade_Copenhagen.jpg"
       },
       "quizCamera": {
         "target": [
           539.2,
-          33.8,
+          33.4,
           -764.1
         ],
         "yaw": 1,
@@ -2826,7 +3001,7 @@
       "explorerCamera": {
         "target": [
           539.2,
-          33.8,
+          33.4,
           -764.1
         ],
         "yaw": 1.25,
@@ -2886,33 +3061,40 @@
       },
       "labelAnchor": {
         "x": 87.1,
-        "y": 49,
+        "y": 50.5,
         "z": 648.2
       },
-      "footprintRadius": 6.5,
+      "footprintRadius": 10.1,
       "model": {
         "section": "landmarks/munttoren-amsterdam.lmr",
         "bounds": {
           "min": [
-            -6.5,
-            0,
-            -6.5
+            -10.1,
+            -1.5,
+            -10.1
           ],
           "max": [
-            6.5,
+            10.1,
             45,
-            6.5
+            10.1
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-021dff9b220b",
-        "sourceSha256": "021dff9b220ba8a0a538938f4916c51ccdfb75e8718ff348e0dc86368e549ac5",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-ecd5ea6cfa38",
+        "sourceSha256": "ecd5ea6cfa3835e8748deed935a356bbbe523f54b2541af0083918d1209b1885",
         "validated": true,
         "yaw": 0.2
+      },
+      "image": {
+        "section": "images/munttoren-amsterdam.webp",
+        "alt": "Photograph of Munttoren in amsterdam-centrum showing the landmark's real architecture",
+        "author": "The original uploader was P.H. Louw at Dutch Wikipedia .",
+        "license": "CC BY 2.5 nl",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Munttoren_(Amsterdam).JPG"
       },
       "quizCamera": {
         "target": [
           87.1,
-          20.7,
+          21.4,
           648.2
         ],
         "yaw": 0.5,
@@ -2925,7 +3107,7 @@
       "explorerCamera": {
         "target": [
           87.1,
-          20.7,
+          21.4,
           648.2
         ],
         "yaw": 0.75,
@@ -3052,36 +3234,43 @@
       },
       "labelAnchor": {
         "x": -312,
-        "y": 45.5,
+        "y": 46.9,
         "z": -580
       },
-      "footprintRadius": 60,
+      "footprintRadius": 57.3,
       "model": {
         "section": "landmarks/national-gallery-london.lmr",
         "bounds": {
           "min": [
-            -60,
+            -22.3,
             0,
-            -34
+            -57.3
           ],
           "max": [
-            60,
-            41.5,
-            37
+            37.8,
+            42.9,
+            57.3
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-f79fac22efdf",
-        "sourceSha256": "f79fac22efdfd5e67edd0a39eeabf41828da18c6b011f4c7d010c0d7b89d7d4e",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-4bbcf3f96c06",
+        "sourceSha256": "4bbcf3f96c06c79e1de5a918c67cb5bb21dbe9a53e7223a61b994697b25946eb",
         "validated": true,
         "yaw": -1.57
+      },
+      "image": {
+        "section": "images/national-gallery-london.webp",
+        "alt": "Photograph of National Gallery, London in london-westminster showing the landmark's real architecture",
+        "author": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galer%C3%ADa_Nacional,_Londres,_Inglaterra,_2014-08-07,_DD_036.JPG"
       },
       "quizCamera": {
         "target": [
           -312,
-          19.1,
+          19.7,
           -580
         ],
-        "yaw": 0.9,
+        "yaw": 0.36,
         "zoomIndex": 0,
         "orbitSeconds": 20,
         "minZoomIndex": -1,
@@ -3091,10 +3280,10 @@
       "explorerCamera": {
         "target": [
           -312,
-          19.1,
+          19.7,
           -580
         ],
-        "yaw": 1.15,
+        "yaw": 0.61,
         "zoomIndex": -1
       },
       "summary": "The National Gallery is an art museum on Trafalgar Square in the City of Westminster in central London. Founded in 1824, it holds more than 2,300 paintings dating from the middle of the 13th century to 1900. Its collection is held in trust on behalf of the public, and entry to the main collection is free of charge. Facing Trafalgar Square with a classical stone facade, a columned entrance portico and a central dome, it forms part of one of London’s grandest cultural settings.",
@@ -3154,33 +3343,40 @@
         "y": 55.6,
         "z": -434.4
       },
-      "footprintRadius": 8.5,
+      "footprintRadius": 10,
       "model": {
         "section": "landmarks/nelsons-column.lmr",
         "bounds": {
           "min": [
-            -8.5,
+            -10,
             0,
-            -8.5
+            -10
           ],
           "max": [
-            8.5,
-            51.64,
-            8.5
+            10,
+            51.58,
+            10
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-a9ff40f46700",
-        "sourceSha256": "a9ff40f46700a7530fd64e40673dbcc1ec026954e41df88ce2c349a69d284002",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-e4b599a7d865",
+        "sourceSha256": "e4b599a7d865ed4fc48cf01044027a9b90bb441de186d566e6d0684086839809",
         "validated": true,
         "yaw": 0.3
+      },
+      "image": {
+        "section": "images/nelsons-column.webp",
+        "alt": "Photograph of Nelson's Column in london-westminster showing the landmark's real architecture",
+        "author": "Beata May",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson%27s_Column,_Trafalgar_Square,_London.JPG"
       },
       "quizCamera": {
         "target": [
           -258.1,
-          23.8,
+          23.7,
           -434.4
         ],
-        "yaw": 2.8,
+        "yaw": 0.85,
         "zoomIndex": 3,
         "orbitSeconds": 20,
         "minZoomIndex": 2,
@@ -3190,10 +3386,10 @@
       "explorerCamera": {
         "target": [
           -258.1,
-          23.8,
+          23.7,
           -434.4
         ],
-        "yaw": 3.05,
+        "yaw": 1.1,
         "zoomIndex": 2
       },
       "summary": "Nelson’s Column stands in Trafalgar Square in central London to commemorate Vice-Admiral Horatio Nelson’s victory over the French and Spanish navies at the Battle of Trafalgar, where he was killed. Constructed from 1840 to 1843 to a design by William Railton, it is a Corinthian column of Dartmoor granite topped by a 5.2-metre statue of Nelson carved from Craigleith sandstone by Edward Hodges Baily. Four bronze lions and relief panels cast from captured French guns surround its pedestal.",
@@ -3316,36 +3512,43 @@
       },
       "labelAnchor": {
         "x": -20.75,
-        "y": 46,
+        "y": 50.1,
         "z": -128.73
       },
-      "footprintRadius": 36.8,
+      "footprintRadius": 33.8,
       "model": {
         "section": "landmarks/nieuwe-kerk-amsterdam.lmr",
         "bounds": {
           "min": [
-            -42,
+            -29.25,
             0,
-            -23.5
+            -27.757
           ],
           "max": [
-            31.5,
-            42,
-            23.5
+            29.7,
+            46.1,
+            39.757
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-538a0ab98d13",
-        "sourceSha256": "538a0ab98d132442cebf1f906eaffd7f39e01ebe4f49b4271e2649b9e31dc574",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-a0ed104e67a0",
+        "sourceSha256": "a0ed104e67a05733f430a650482d6bb30ce4ce6c92621b67d6b7fccfef59719d",
         "validated": true,
         "yaw": -0.96
+      },
+      "image": {
+        "section": "images/nieuwe-kerk-amsterdam.webp",
+        "alt": "Photograph of Nieuwe Kerk, Amsterdam in amsterdam-centrum showing the landmark's real architecture",
+        "author": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iglesia_Nueva,_%C3%81msterdam,_Pa%C3%ADses_Bajos,_2016-05-30,_DD_10-12_HDR.jpg"
       },
       "quizCamera": {
         "target": [
           -20.75,
-          19.3,
+          21.2,
           -128.73
         ],
-        "yaw": 2.8,
+        "yaw": 0.72,
         "zoomIndex": 1,
         "orbitSeconds": 20,
         "minZoomIndex": 0,
@@ -3355,10 +3558,10 @@
       "explorerCamera": {
         "target": [
           -20.75,
-          19.3,
+          21.2,
           -128.73
         ],
-        "yaw": 3.05,
+        "yaw": 0.97,
         "zoomIndex": 0
       },
       "summary": "The Nieuwe Kerk, or New Church, is a 15th-century church on Dam Square in Amsterdam, located immediately next to the Royal Palace. Originally a Catholic church, it became a Dutch Reformed church in 1578 and now belongs to the Protestant Church in the Netherlands. Despite its name, it predates the seventeenth-century Royal Palace beside it by more than a century. Its steep dark roofs, Gothic buttresses and cruciform plan — notably without a towering spire — form a historic ensemble with the palace on Dam Square.",
@@ -3415,36 +3618,43 @@
       },
       "labelAnchor": {
         "x": 332.5,
-        "y": 80,
+        "y": 93.1,
         "z": 438
       },
-      "footprintRadius": 60.1,
+      "footprintRadius": 57.4,
       "model": {
         "section": "landmarks/notre-dame-paris.lmr",
         "bounds": {
           "min": [
-            -23.944,
+            -24.531,
             0,
-            -41.962
+            -43.424
           ],
           "max": [
-            21.856,
-            76,
-            78.167
+            37.4,
+            89.1,
+            71.307
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-ad1639e38db5",
-        "sourceSha256": "ad1639e38db53b8d00493504f64e3d7b462d2d6f25d384b1c72f05b79efd7492",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-aeeab1c9ab96",
+        "sourceSha256": "aeeab1c9ab96c36e25312946f6fbb81f02801fa62681882f190f6b9616f84040",
         "validated": true,
         "yaw": 0.89994
+      },
+      "image": {
+        "section": "images/notre-dame-paris.webp",
+        "alt": "Photograph of Notre-Dame Cathedral in paris-ile-louvre showing the landmark's real architecture",
+        "author": "Ali Sabbagh",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg"
       },
       "quizCamera": {
         "target": [
           332.5,
-          35,
+          41,
           438
         ],
-        "yaw": 0.4,
+        "yaw": 3.62,
         "zoomIndex": 0,
         "orbitSeconds": 20,
         "minZoomIndex": -1,
@@ -3454,10 +3664,10 @@
       "explorerCamera": {
         "target": [
           332.5,
-          35,
+          41,
           438
         ],
-        "yaw": 3.15,
+        "yaw": 3.73,
         "zoomIndex": -1
       },
       "summary": "Notre-Dame Cathedral stands on the Île de la Cité, an island in the River Seine in Paris, and is the cathedral church of the Roman Catholic Archdiocese of Paris. Dedicated to the Virgin Mary, it is considered one of the finest examples of French Gothic architecture. Its celebrated west front is defined by three deeply recessed portals, a great rose window and two square, flat-topped bell towers rising 69 metres, while flying buttresses and a slender crossing spire animate the nave and choir behind.",
@@ -3558,20 +3768,27 @@
         "section": "landmarks/old-town-hall-leipzig.lmr",
         "bounds": {
           "min": [
-            -47.1,
+            -47.32,
             0,
             -10.9
           ],
           "max": [
-            47.1,
-            42.7,
-            12.64
+            47.32,
+            44,
+            13.52
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-0edc68c41c60",
-        "sourceSha256": "0edc68c41c60e312cb7277c0ab073f20ee33388ca51460adc4bdbca5cadfc60e",
+        "sourceRevision": "atlas-landmarks-v1.0.0-57ebf3a653af",
+        "sourceSha256": "57ebf3a653af86b2f799804c8a137b63cf7819eb1006f9c689c0453c4513f1cc",
         "validated": true,
         "yaw": -1.6
+      },
+      "image": {
+        "section": "images/old-town-hall-leipzig.webp",
+        "alt": "Photograph of Old Town Hall in leipzig-center showing the landmark's real architecture",
+        "author": "Jean-Christophe BENOIST",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leipzig_-_Ancien_Hotel_de_Ville.jpg"
       },
       "quizCamera": {
         "target": [
@@ -3613,7 +3830,7 @@
       },
       "labelAnchor": {
         "x": -9.3,
-        "y": 74,
+        "y": 74.5,
         "z": 83.8
       },
       "explorerCamera": {
@@ -3652,25 +3869,32 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 10,
+      "footprintRadius": 7.5,
       "model": {
         "section": "landmarks/old-town-hall-tower.lmr",
         "bounds": {
           "min": [
-            -7.2,
+            -7.3,
             0,
-            -7.2
+            -7.3
           ],
           "max": [
-            7.2,
-            70.7,
-            7.2
+            7.3,
+            70.5,
+            7.3
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-43e434e7b947",
-        "sourceSha256": "43e434e7b947ed7f3984f179b1b6963413ea4b104bb2d9e877c92e63766b806c",
+        "sourceRevision": "atlas-landmarks-v1.0.0-94790265e0c6",
+        "sourceSha256": "94790265e0c667d6976631685c2960dcda7bdc8220908a70869ddea283b35cef",
         "validated": true,
         "yaw": 0
+      },
+      "image": {
+        "section": "images/old-town-hall-tower.webp",
+        "alt": "Photograph of Old Town Hall Tower in prague-old-town showing the landmark's real architecture",
+        "author": "Hans Peter Schaefer, http://www.reserv-a-rt.de",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prag_Altstaedter_Ring_rathaus.jpg"
       },
       "quizCamera": {
         "target": [
@@ -3712,50 +3936,57 @@
       },
       "labelAnchor": {
         "x": 408.8,
-        "y": 71.2,
+        "y": 72,
         "z": -176.16
       },
-      "footprintRadius": 36.8,
+      "footprintRadius": 36.7,
       "model": {
         "section": "landmarks/oude-kerk-amsterdam.lmr",
         "bounds": {
           "min": [
-            -31.5,
+            -31.35,
             0,
-            -14
+            -27.95
           ],
           "max": [
-            42.023,
-            67.2,
-            14
+            42.053,
+            68,
+            28.45
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-e37fe5090727",
-        "sourceSha256": "e37fe5090727e877c914fd16d8012e388b4ff7bbde3eb9e220ae4db5f79a7100",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-5e45fcc99a20",
+        "sourceSha256": "5e45fcc99a20d48ae4880e06aa61036bdaf6a5ff197e811bf964e4f76bd98a80",
         "validated": true,
         "yaw": -3.08
+      },
+      "image": {
+        "section": "images/oude-kerk-amsterdam.webp",
+        "alt": "Photograph of Oude Kerk, Amsterdam in amsterdam-centrum showing the landmark's real architecture",
+        "author": "Gerd Eichmann",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam-508-Oude_Kerk-2010-gje.jpg"
       },
       "quizCamera": {
         "target": [
           408.8,
-          30.9,
+          31.3,
           -176.16
         ],
-        "yaw": 0.0404,
-        "zoomIndex": 2,
+        "yaw": 5.75,
+        "zoomIndex": 1,
         "orbitSeconds": 20,
-        "minZoomIndex": 1,
-        "maxZoomIndex": 4,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 3,
         "validated": true
       },
       "explorerCamera": {
         "target": [
           408.8,
-          30.9,
+          31.3,
           -176.16
         ],
-        "yaw": 6.05,
-        "zoomIndex": 1
+        "yaw": 6,
+        "zoomIndex": 0
       },
       "summary": "The Oude Kerk, meaning Old Church, is a Reformed church in Amsterdam’s De Wallen quarter and the city’s oldest parish church. It is also the oldest building in Amsterdam: founded around 1213 and consecrated in 1306 as a Roman Catholic church under Saint Nicholas. After the Reformation in 1578 it became a Reformed Calvinist church, a role it retains today. Since 2012 it has also hosted contemporary art exhibitions, while its slender brick tower rises above Oudekerksplein.",
       "fact": "Founded around 1213 and consecrated in 1306, it is both Amsterdam’s oldest parish church and its oldest building.",
@@ -3811,36 +4042,43 @@
       },
       "labelAnchor": {
         "x": -77.5,
-        "y": 93.5,
+        "y": 102.8,
         "z": 477.2
       },
-      "footprintRadius": 135.4,
+      "footprintRadius": 134.7,
       "model": {
         "section": "landmarks/palace-of-westminster.lmr",
         "bounds": {
           "min": [
-            -123.715,
-            0,
-            -37.305
+            -121,
+            -1,
+            -54.9
           ],
           "max": [
-            147.127,
-            89.5,
-            22
+            148.3,
+            97.8,
+            28
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-90334c258c66",
-        "sourceSha256": "90334c258c66eb8ee31c51ff896be43b3b6f1f4d7875c16990cea7630b1ebc6d",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-931dcf68c089",
+        "sourceSha256": "931dcf68c0898aeba869d9b8f73c8df6480d678f0958afa60aba17246e6247eb",
         "validated": true,
         "yaw": -1.77386
+      },
+      "image": {
+        "section": "images/palace-of-westminster.webp",
+        "alt": "Photograph of Palace of Westminster in london-westminster showing the landmark's real architecture",
+        "author": "ThatsTheBoss",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg"
       },
       "quizCamera": {
         "target": [
           -77.5,
-          41.2,
+          45.4,
           477.2
         ],
-        "yaw": 0.9,
+        "yaw": 0.85,
         "zoomIndex": -2,
         "orbitSeconds": 20,
         "minZoomIndex": -3,
@@ -3850,10 +4088,10 @@
       "explorerCamera": {
         "target": [
           -77.5,
-          41.2,
+          45.4,
           477.2
         ],
-        "yaw": 1.15,
+        "yaw": 1.1,
         "zoomIndex": -2
       },
       "summary": "The Palace of Westminster in London is the meeting place of the Parliament of the United Kingdom and is colloquially known as the Houses of Parliament after the House of Commons and House of Lords that occupy it. Stretching along the River Thames with Gothic Revival stonework, pinnacles and towers, it is one of the centres of political life in the United Kingdom and gives its name to the Westminster model of parliamentary government. Its Elizabeth Tower houses the bell nicknamed Big Ben.",
@@ -3910,36 +4148,43 @@
       },
       "labelAnchor": {
         "x": -178.38,
-        "y": 40.5,
+        "y": 40.8,
         "z": -666.7
       },
-      "footprintRadius": 18,
+      "footprintRadius": 18.5,
       "model": {
         "section": "landmarks/palau-de-la-musica.lmr",
         "bounds": {
           "min": [
-            -18,
+            -18.525,
             0,
             -15
           ],
           "max": [
-            18,
-            36.5,
-            18.6
+            18.525,
+            36.8,
+            15.125
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-f456e0ecad22",
-        "sourceSha256": "f456e0ecad223f96c39dcd0fde89784b2e1b28dd8495fef06da791d60c817ffb",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-b6ed518b1c5a",
+        "sourceSha256": "b6ed518b1c5a18736be23a796da263199cb16a3422882dc62135093515983807",
         "validated": true,
         "yaw": 2.313
+      },
+      "image": {
+        "section": "images/palau-de-la-musica.webp",
+        "alt": "Photograph of Palau de la Música Catalana in barcelona-gotic showing the landmark's real architecture",
+        "author": "Doomuu",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palau_m%C3%BAsica_catalana_exterior.jpg"
       },
       "quizCamera": {
         "target": [
           -178.38,
-          16.8,
+          16.9,
           -666.7
         ],
-        "yaw": 2.4,
+        "yaw": 2.313,
         "zoomIndex": 3,
         "orbitSeconds": 20,
         "minZoomIndex": 2,
@@ -3949,10 +4194,10 @@
       "explorerCamera": {
         "target": [
           -178.38,
-          16.8,
+          16.9,
           -666.7
         ],
-        "yaw": 2.65,
+        "yaw": 2.33,
         "zoomIndex": 2
       },
       "summary": "The Palau de la Música Catalana — Palace of Catalan Music — is a concert hall in Barcelona designed in the Catalan modernista style by architect Lluís Domènech i Montaner. Built between 1905 and 1908 for the choral society Orfeó Català, founded in 1891 during the cultural movement known as the Renaixença, it was inaugurated on 9 February 1908. Its warm brick facade is animated by sculptural detail, tall arched mosaic-glass windows and a projecting glazed bay, crowned by a decorative lantern above its tiled roof.",
@@ -4009,36 +4254,43 @@
       },
       "labelAnchor": {
         "x": -59.9,
-        "y": 41.5,
+        "y": 41.2,
         "z": -145.8
       },
-      "footprintRadius": 17.5,
+      "footprintRadius": 17.6,
       "model": {
         "section": "landmarks/palau-generalitat-barcelona.lmr",
         "bounds": {
           "min": [
-            -17.5,
+            -17.6,
             0,
-            -15.5
+            -15.6
           ],
           "max": [
-            17.5,
-            37.5,
-            15.5
+            17.6,
+            37.2,
+            17.44
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-5ac42639e4e2",
-        "sourceSha256": "5ac42639e4e299586493d2e224c6527d92e865343da52b9210283501e8e412fe",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-addb7d542b13",
+        "sourceSha256": "addb7d542b139e7e80a301108e02f0e8acfcd4d04a3262aa71cea1cf9844dfd1",
         "validated": true,
         "yaw": 0.844
+      },
+      "image": {
+        "section": "images/palau-generalitat-barcelona.webp",
+        "alt": "Photograph of Palau de la Generalitat de Catalunya in barcelona-gotic showing the landmark's real architecture",
+        "author": "AndriySadivskyy",
+        "license": "CC BY-SA 3.0 es",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palau_de_la_Generalitat_de_Catalunya_1.jpg"
       },
       "quizCamera": {
         "target": [
           -59.9,
-          17.3,
+          17.1,
           -145.8
         ],
-        "yaw": 0.85,
+        "yaw": 0.844,
         "zoomIndex": 3,
         "orbitSeconds": 20,
         "minZoomIndex": 2,
@@ -4048,10 +4300,10 @@
       "explorerCamera": {
         "target": [
           -59.9,
-          17.3,
+          17.1,
           -145.8
         ],
-        "yaw": 1.1,
+        "yaw": 0.87,
         "zoomIndex": 2
       },
       "summary": "The Palace of the Generalitat of Catalonia — Palau de la Generalitat de Catalunya — is a historic palace in Barcelona’s Ciutat Vella district that houses the offices of the Presidency of the Generalitat of Catalonia. It stands in the dense medieval street fabric near Plaça Sant Jaume alongside other civic landmarks. Its significance goes beyond its stone facades and arched galleries: it is one of the few buildings of medieval origin in Europe that still functions as a seat of government for the very institution that originally built it.",
@@ -4108,36 +4360,43 @@
       },
       "labelAnchor": {
         "x": -260.45,
-        "y": 42,
+        "y": 40.8,
         "z": 309.89
       },
-      "footprintRadius": 11.7,
+      "footprintRadius": 12.3,
       "model": {
         "section": "landmarks/palau-guell.lmr",
         "bounds": {
           "min": [
-            -11.5,
-            0,
-            -11.5
+            -12.68,
+            -0.043,
+            -11.8
           ],
           "max": [
-            11.5,
-            38,
-            11.9
+            11.9,
+            36.8,
+            11.8
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-60211cb3cb81",
-        "sourceSha256": "60211cb3cb81f87974fe82c644b46d7d68a942fa38192b9ff39ab2ff280d39c3",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-a08110571f3d",
+        "sourceSha256": "a08110571f3d2e677591c97851915c04227d3d9fd6364aae7f4aba351f190f8f",
         "validated": true,
         "yaw": -0.6507
+      },
+      "image": {
+        "section": "images/palau-guell.webp",
+        "alt": "Photograph of Palau Güell in barcelona-gotic showing the landmark's real architecture",
+        "author": "Thomas Ledl",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palau_G%C3%BCell,_Antoni_Gaudi,_Barcelona_2.jpg"
       },
       "quizCamera": {
         "target": [
           -260.45,
-          17.5,
+          16.9,
           309.89
         ],
-        "yaw": 0.4618,
+        "yaw": -3.489,
         "zoomIndex": 3,
         "orbitSeconds": 20,
         "minZoomIndex": 2,
@@ -4147,10 +4406,10 @@
       "explorerCamera": {
         "target": [
           -260.45,
-          17.5,
+          16.9,
           309.89
         ],
-        "yaw": 0.45,
+        "yaw": -1.73,
         "zoomIndex": 2
       },
       "summary": "The Palau Güell is a mansion in Barcelona’s El Raval neighbourhood designed by Antoni Gaudí for industrial patron Eusebi Güell and built between 1886 and 1888. It forms part of the UNESCO World Heritage Site “Works of Antoni Gaudí”. The house is centred around its main room for entertaining high-society guests; arriving visitors entered through front iron gates beneath a parabolic arch with intricate forged-iron patterns. Its restrained masonry facade contrasts with a whimsical rooftop of sculptural chimneys and a lantern dome.",
@@ -4246,25 +4505,32 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 27,
+      "footprintRadius": 22.5,
       "model": {
         "section": "landmarks/paulinum-leipzig.lmr",
         "bounds": {
           "min": [
-            -21,
+            -20.82,
             0,
-            -12.5
+            -24.08
           ],
           "max": [
-            21.57,
+            21.37,
             55,
-            21
+            20
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-721d31caeedf",
-        "sourceSha256": "721d31caeedfd37bb336a0dad3632e7f21d49a577d9cb0b91429a00f3e48abf5",
+        "sourceRevision": "atlas-landmarks-v1.0.0-745eb69509f6",
+        "sourceSha256": "745eb69509f63db079a2b7401d7b27d15c6887da46f4b772dc49578397a52d8a",
         "validated": true,
         "yaw": -0.23
+      },
+      "image": {
+        "section": "images/paulinum-leipzig.webp",
+        "alt": "Photograph of Paulinum in leipzig-center showing the landmark's real architecture",
+        "author": "Concord",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:PaulinumAugusteum72012.JPG"
       },
       "quizCamera": {
         "target": [
@@ -4305,50 +4571,57 @@
       },
       "labelAnchor": {
         "x": 244.1,
-        "y": 59.8,
+        "y": 61.8,
         "z": -516.1
       },
-      "footprintRadius": 27,
+      "footprintRadius": 24,
       "model": {
         "section": "landmarks/peterskirche-vienna.lmr",
         "bounds": {
           "min": [
-            -14.4,
+            -15.2,
             0,
-            -22
+            -22.761
           ],
           "max": [
-            14.4,
-            55.8,
-            32
+            15.2,
+            57.8,
+            25.3
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-c97363496407",
-        "sourceSha256": "c9736349640736d821cbb0acc64f5f7309480a3bc91aafea5d8e4e34b7da4e19",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-7e79e36b8674",
+        "sourceSha256": "7e79e36b867426ea441e29879dc1882258d3f703404d072a2c661582173a7ceb",
         "validated": true,
         "yaw": -0.8948
+      },
+      "image": {
+        "section": "images/peterskirche-vienna.webp",
+        "alt": "Photograph of St. Peter's Church, Vienna in vienna-innere-stadt showing the landmark's real architecture",
+        "author": "C.Stadler/Bwag",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wien_-_Peterskirche_(1).JPG"
       },
       "quizCamera": {
         "target": [
           244.1,
-          25.7,
+          26.6,
           -516.1
         ],
-        "yaw": -0.7,
-        "zoomIndex": 3,
+        "yaw": 5.4978,
+        "zoomIndex": 2,
         "orbitSeconds": 20,
-        "minZoomIndex": 2,
-        "maxZoomIndex": 5,
+        "minZoomIndex": 1,
+        "maxZoomIndex": 4,
         "validated": true
       },
       "explorerCamera": {
         "target": [
           244.1,
-          25.7,
+          26.6,
           -516.1
         ],
-        "yaw": -0.45,
-        "zoomIndex": 2
+        "yaw": -0.5,
+        "zoomIndex": 1
       },
       "summary": "St. Peter's Church, known in German as the Peterskirche, is a Baroque Roman Catholic parish church tucked into the dense streets of Vienna's historic centre. A church dedicated to Saint Peter in Vienna is first mentioned in written sources in 1137, on a site already associated with earlier Romanesque worship. The old medieval church burned down in 1661, prompting the decision to build a new church. Since 1970 the parish has been cared for by priests of Opus Dei, to whom Archbishop Franz Cardinal König transferred it.",
       "fact": "A church of Saint Peter in Vienna is first mentioned in 1137, and the medieval predecessor burned down in 1661.",
@@ -4404,7 +4677,7 @@
       },
       "labelAnchor": {
         "x": -940.2,
-        "y": 51.5,
+        "y": 51.4,
         "z": -121.7
       },
       "explorerCamera": {
@@ -4443,25 +4716,32 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 56,
+      "footprintRadius": 64,
       "model": {
         "section": "landmarks/reichstag-berlin.lmr",
         "bounds": {
           "min": [
-            -56.5,
+            -64.8,
             0,
-            -60.5
+            -45
           ],
           "max": [
-            56.5,
-            48,
-            60.5
+            64.8,
+            47.35,
+            51
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-f9612d46af5d",
-        "sourceSha256": "f9612d46af5d29731551cd93842e2a895d6ebe6daf5fc491e94d15bd27ce9d18",
+        "sourceRevision": "atlas-landmarks-v1.0.0-e636baf8fc14",
+        "sourceSha256": "e636baf8fc14dc98c370847e0cc6fbba14e0711674f47abe3ff161dc0bd6435e",
         "validated": true,
         "yaw": -1.5708
+      },
+      "image": {
+        "section": "images/reichstag-berlin.webp",
+        "alt": "Photograph of Reichstag Building in berlin-mitte showing the landmark's real architecture",
+        "author": "Mfield , Matthew Field, http://www.photography.mattfield.com ; edit by Waugsberg (rotation 0,4°)",
+        "license": "GFDL 1.2",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin_reichstag_west_panorama_2.jpg"
       },
       "quizCamera": {
         "target": [
@@ -4469,7 +4749,7 @@
           8,
           -121.7
         ],
-        "yaw": -1.46,
+        "yaw": 4.7124,
         "zoomIndex": 1,
         "orbitSeconds": 20,
         "minZoomIndex": 0,
@@ -4503,33 +4783,40 @@
       },
       "labelAnchor": {
         "x": -323.3,
-        "y": 46.1,
+        "y": 45.8,
         "z": -362.7
       },
-      "footprintRadius": 18,
+      "footprintRadius": 19,
       "model": {
         "section": "landmarks/round-tower-copenhagen.lmr",
         "bounds": {
           "min": [
-            -9.5,
+            -10.1,
             0,
-            -9
+            -9.15
           ],
           "max": [
-            9.5,
-            42.1,
-            27
+            10.1,
+            41.8,
+            28.8
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-c1b9f1c5c423",
-        "sourceSha256": "c1b9f1c5c4237976f9f401bcd1e2fbe5e37896c82f4cd3d721416b1d028a229e",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-173594a1a7e3",
+        "sourceSha256": "173594a1a7e3d50cd8a6b99b20d5968279afc59ca87bb2febc06f2fcc6cd5f9e",
         "validated": true,
         "yaw": 0
+      },
+      "image": {
+        "section": "images/round-tower-copenhagen.webp",
+        "alt": "Photograph of Round Tower in copenhagen-indre-by showing the landmark's real architecture",
+        "author": "Avda",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copenhagen_-_Rundet%C3%A5rn_-_2013.jpg"
       },
       "quizCamera": {
         "target": [
           -323.3,
-          19.4,
+          19.2,
           -362.7
         ],
         "yaw": 5.4,
@@ -4542,7 +4829,7 @@
       "explorerCamera": {
         "target": [
           -323.3,
-          19.4,
+          19.2,
           -362.7
         ],
         "yaw": 5.65,
@@ -4602,50 +4889,57 @@
       },
       "labelAnchor": {
         "x": -48.5,
-        "y": 50.8,
+        "y": 51,
         "z": -41.3
       },
-      "footprintRadius": 29,
+      "footprintRadius": 39,
       "model": {
         "section": "landmarks/royal-palace-amsterdam.lmr",
         "bounds": {
           "min": [
-            -29,
+            -39,
             0,
-            -27
+            -32.75
           ],
           "max": [
-            29,
-            46.8,
-            27
+            39,
+            47,
+            32.75
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-cbb3ab785da8",
-        "sourceSha256": "cbb3ab785da8298f545ed76c012844de25a3fcce1c57af9d6b8ee7c1a9c57ec7",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-9b4cef0da99c",
+        "sourceSha256": "9b4cef0da99ccd946c66246d01dd921bdfbe9c44d71a8112c5859a8624665f3a",
         "validated": true,
         "yaw": 1.57
+      },
+      "image": {
+        "section": "images/royal-palace-amsterdam.webp",
+        "alt": "Photograph of Royal Palace of Amsterdam in amsterdam-centrum showing the landmark's real architecture",
+        "author": "Deerpeter – Stadsfotos.nl",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paleis_op_de_Dam_2026.jpg"
       },
       "quizCamera": {
         "target": [
           -48.5,
-          21.5,
+          21.6,
           -41.3
         ],
-        "yaw": 1.1,
-        "zoomIndex": 2,
+        "yaw": 1.5,
+        "zoomIndex": 1,
         "orbitSeconds": 20,
-        "minZoomIndex": 1,
-        "maxZoomIndex": 4,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 3,
         "validated": true
       },
       "explorerCamera": {
         "target": [
           -48.5,
-          21.5,
+          21.6,
           -41.3
         ],
         "yaw": 1.75,
-        "zoomIndex": 1
+        "zoomIndex": 0
       },
       "summary": "The Royal Palace of Amsterdam stands on the west side of Dam Square, opposite the War Memorial and next to the Nieuwe Kerk. Built in the mid-seventeenth century as the city’s new town hall, it is one of three palaces in the Netherlands placed at the monarch’s disposal by Act of Parliament. It became a royal palace only in 1808, during Napoleon’s empire. Its classical stone facade is crowned by a pediment and a small domed cupola.",
       "fact": "Built in the seventeenth century as Amsterdam’s town hall, it became a royal palace only in 1808.",
@@ -4768,50 +5062,57 @@
       },
       "labelAnchor": {
         "x": 1,
-        "y": 79.8,
+        "y": 75.6,
         "z": 178.3
       },
-      "footprintRadius": 24.3,
+      "footprintRadius": 22.1,
       "model": {
         "section": "landmarks/sainte-chapelle.lmr",
         "bounds": {
           "min": [
-            -12,
+            -16.782,
             0,
-            -28.5
+            -14.775
           ],
           "max": [
-            12,
-            75.8,
-            20
+            27.409,
+            71.6,
+            21.406
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-7036766864e7",
-        "sourceSha256": "7036766864e73d205ecb6144fc9e9518cf6a7f5aa58a7a7ee2a4d7bfedbc9577",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-a2d8134afebb",
+        "sourceSha256": "a2d8134afebb1ae72890340dff3bba265b6a5822a10d55934fb965ee0095749d",
         "validated": true,
         "yaw": 0
+      },
+      "image": {
+        "section": "images/sainte-chapelle.webp",
+        "alt": "Photograph of Sainte-Chapelle in paris-ile-louvre showing the landmark's real architecture",
+        "author": "Didier B ( Sam67fr )",
+        "license": "CC BY-SA 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sainte_Chapelle_-_Upper_level_1.jpg"
       },
       "quizCamera": {
         "target": [
           1,
-          34.9,
+          32.9,
           178.3
         ],
-        "yaw": 0.2,
-        "zoomIndex": 1,
+        "yaw": -2.28,
+        "zoomIndex": 2,
         "orbitSeconds": 20,
-        "minZoomIndex": 0,
-        "maxZoomIndex": 3,
+        "minZoomIndex": 1,
+        "maxZoomIndex": 4,
         "validated": true
       },
       "explorerCamera": {
         "target": [
           1,
-          34.9,
+          32.9,
           178.3
         ],
-        "yaw": 0.45,
-        "zoomIndex": 0
+        "yaw": -2.17,
+        "zoomIndex": 1
       },
       "summary": "The Sainte-Chapelle, or Holy Chapel, is a royal chapel on the Île de la Cité in the Seine in Paris. It belonged to the medieval Palais de la Cité, the Kings of France’s main residence until the fourteenth century. Built between 1238 and 1248, King Louis IX commissioned it to house his Passion relics, including the Crown of Thorns, one of medieval Christendom’s most important relics. Its jewel-like upper chapel combines soaring lancet stained-glass windows with a steep roof and slender spire.",
       "fact": "King Louis IX commissioned it between 1238 and 1248 to house his Passion relics, including the Crown of Thorns.",
@@ -4867,50 +5168,57 @@
       },
       "labelAnchor": {
         "x": 391.8,
-        "y": 49.6,
+        "y": 49.5,
         "z": -247.8
       },
-      "footprintRadius": 36.3,
+      "footprintRadius": 39.5,
       "model": {
         "section": "landmarks/santa-maria-del-mar.lmr",
         "bounds": {
           "min": [
-            -17.2,
+            -19.882,
             0,
-            -34
+            -40.882
           ],
           "max": [
-            17.2,
-            45.6,
-            38.6
+            19.882,
+            45.5,
+            38.15
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-a4d5aa6add73",
-        "sourceSha256": "a4d5aa6add73a6c9d5ed5dff4d87e9af8a85c73f7768b83431ab9d4464cbf0a5",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-151d4511900d",
+        "sourceSha256": "151d4511900d12097dbb348735e066ad3d45bbc13219c0fd96a1bfac1635bcd2",
         "validated": true,
         "yaw": 2.6223
+      },
+      "image": {
+        "section": "images/santa-maria-del-mar.webp",
+        "alt": "Photograph of Basílica de Santa Maria del Mar in barcelona-gotic showing the landmark's real architecture",
+        "author": "Original photograph: Urga Derivative work: Hendrik Manuels Stoops Lugo (2026-12-19)",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Mar,_Barcelona_%E2%80%93_Main_fa%C3%A7ade_(perspective_corrected).png"
       },
       "quizCamera": {
         "target": [
           391.8,
-          21,
+          20.9,
           -247.8
         ],
-        "yaw": 2.2,
-        "zoomIndex": 2,
+        "yaw": 5.45,
+        "zoomIndex": 1,
         "orbitSeconds": 20,
-        "minZoomIndex": 1,
-        "maxZoomIndex": 4,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 3,
         "validated": true
       },
       "explorerCamera": {
         "target": [
           391.8,
-          21,
+          20.9,
           -247.8
         ],
-        "yaw": 2.45,
-        "zoomIndex": 1
+        "yaw": 5.45,
+        "zoomIndex": 0
       },
       "summary": "Santa Maria del Mar, meaning Saint Mary of the Sea, is a church in Barcelona’s Ribera district built between 1329 and 1383 at the height of the Principality of Catalonia’s maritime and mercantile preeminence. It is an outstanding example of Catalan Gothic architecture, noted for a purity and unity of style unusual among large medieval buildings. Its broad rectangular nave, regular buttresses, large rose window and twin flat-topped towers create a calm, fortress-like silhouette in the old town.",
       "fact": "It was built between 1329 and 1383, at the height of Catalonia’s medieval maritime power.",
@@ -4966,7 +5274,7 @@
       },
       "labelAnchor": {
         "x": 1.4,
-        "y": 39,
+        "y": 39.4,
         "z": -285.9
       },
       "explorerCamera": {
@@ -5005,25 +5313,32 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 14.5,
+      "footprintRadius": 14,
       "model": {
         "section": "landmarks/spanish-synagogue-prague.lmr",
         "bounds": {
           "min": [
-            -14.3,
+            -14.4,
             0,
-            -13.325
+            -13.5
           ],
           "max": [
-            14.3,
-            36.6,
-            22.2
+            14.4,
+            35.4,
+            14.4
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-f576c0b1031e",
-        "sourceSha256": "f576c0b1031e227d852ff06838e4f2aef0ebd2f7d4b6899bbecb17c5a10e2208",
+        "sourceRevision": "atlas-landmarks-v1.0.0-a9a403c23463",
+        "sourceSha256": "a9a403c23463e89fc2d88e38bd9badb6aec301546f89cb6d3e2b1b6adda9d6cb",
         "validated": true,
         "yaw": 0
+      },
+      "image": {
+        "section": "images/spanish-synagogue-prague.webp",
+        "alt": "Photograph of Spanish Synagogue in prague-old-town showing the landmark's real architecture",
+        "author": "Chmee2",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spanish_Synagogue.jpg"
       },
       "quizCamera": {
         "target": [
@@ -5104,25 +5419,32 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 23,
+      "footprintRadius": 25.5,
       "model": {
         "section": "landmarks/st-hedwig-cathedral-berlin.lmr",
         "bounds": {
           "min": [
-            -20.575,
+            -20.4,
             0,
-            -18.2
+            -20.4
           ],
           "max": [
-            20.575,
-            44.2,
-            24.893
+            20.4,
+            44,
+            30.5
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-dd253f14f03c",
-        "sourceSha256": "dd253f14f03ca76a12316e5725044d80d17889e85c262fa34b4974571eaace62",
+        "sourceRevision": "atlas-landmarks-v1.0.0-0498acee6063",
+        "sourceSha256": "0498acee60636b90b2906d17431765386128366e34adbc5bba32f695dd8a1bac",
         "validated": true,
         "yaw": 0
+      },
+      "image": {
+        "section": "images/st-hedwig-cathedral-berlin.webp",
+        "alt": "Photograph of St. Hedwig's Cathedral in berlin-mitte showing the landmark's real architecture",
+        "author": "A.Savin",
+        "license": "FAL",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Bebelplatz_asv2018-05_img1.jpg"
       },
       "quizCamera": {
         "target": [
@@ -5164,7 +5486,7 @@
       },
       "labelAnchor": {
         "x": 307.7,
-        "y": 78,
+        "y": 78.5,
         "z": -60.5
       },
       "explorerCamera": {
@@ -5203,25 +5525,32 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 36,
+      "footprintRadius": 39,
       "model": {
         "section": "landmarks/st-james-church-prague.lmr",
         "bounds": {
           "min": [
-            -35.1,
+            -39.45,
             0,
-            -12
+            -10.75
           ],
           "max": [
-            35,
-            75.3,
-            12
+            38.406,
+            74.5,
+            15.65
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-0d3de4454732",
-        "sourceSha256": "0d3de445473201389b589504296ab68a05d0b50f68758922f21028663c24ed05",
+        "sourceRevision": "atlas-landmarks-v1.0.0-89191dac524f",
+        "sourceSha256": "89191dac524f9fd57e851bf9fa24e95101ec65b3d142aed9789d838ce015931a",
         "validated": true,
         "yaw": 0.0937
+      },
+      "image": {
+        "section": "images/st-james-church-prague.webp",
+        "alt": "Photograph of Church of Saint James the Greater in prague-old-town showing the landmark's real architecture",
+        "author": "Anton Fedorenko",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kostel_sv._Jakuba_od_jihozapadu.jpg"
       },
       "quizCamera": {
         "target": [
@@ -5229,7 +5558,7 @@
           35,
           -60.5
         ],
-        "yaw": 0.9964,
+        "yaw": 1.2582,
         "zoomIndex": 1,
         "orbitSeconds": 20,
         "minZoomIndex": 0,
@@ -5302,25 +5631,32 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 29,
+      "footprintRadius": 26,
       "model": {
         "section": "landmarks/st-nicholas-church-leipzig.lmr",
         "bounds": {
           "min": [
-            -20.2,
+            -20.53,
             0,
-            -14.25
+            -16.35
           ],
           "max": [
-            30.5,
-            78.3,
-            14.25
+            30.897,
+            78,
+            10.55
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-2b4efe9db121",
-        "sourceSha256": "2b4efe9db1212935bb2a97ad22b279fb9081007898243ddf670eecf89921659b",
+        "sourceRevision": "atlas-landmarks-v1.0.0-8f65547b6138",
+        "sourceSha256": "8f65547b6138d54c920b432ba5a974a008c77781c6755dd9bf4833748b7f5cd9",
         "validated": true,
         "yaw": 0.12
+      },
+      "image": {
+        "section": "images/st-nicholas-church-leipzig.webp",
+        "alt": "Photograph of St. Nicholas Church in leipzig-center showing the landmark's real architecture",
+        "author": "JesterWr",
+        "license": "CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolaikirche_Leipzig.jpg"
       },
       "quizCamera": {
         "target": [
@@ -5362,7 +5698,7 @@
       },
       "labelAnchor": {
         "x": -62,
-        "y": 49,
+        "y": 49.5,
         "z": -10
       },
       "explorerCamera": {
@@ -5401,25 +5737,32 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 20,
+      "footprintRadius": 18.5,
       "model": {
         "section": "landmarks/st-nicholas-church-old-town.lmr",
         "bounds": {
           "min": [
-            -18.6,
+            -17.9,
             0,
-            -12.5
+            -13.3
           ],
           "max": [
-            18.6,
-            46.1,
-            19.1
+            17.9,
+            45.55,
+            12.7
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-663b4be9f396",
-        "sourceSha256": "663b4be9f3966dd2562bc92002b39dcc96cd200efda9f09773326477a80e8fc8",
+        "sourceRevision": "atlas-landmarks-v1.0.0-af03aa093a0b",
+        "sourceSha256": "af03aa093a0b974a6272737f1cb78f0ccc486cddd61dc9de767653607a61dcea",
         "validated": true,
         "yaw": 0.19
+      },
+      "image": {
+        "section": "images/st-nicholas-church-old-town.webp",
+        "alt": "Photograph of Church of St. Nicholas, Old Town in prague-old-town showing the landmark's real architecture",
+        "author": "A.Savin",
+        "license": "FAL",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_Old_Town_Square_img1.jpg"
       },
       "quizCamera": {
         "target": [
@@ -5500,25 +5843,32 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 38,
+      "footprintRadius": 41,
       "model": {
         "section": "landmarks/st-thomas-church-leipzig.lmr",
         "bounds": {
           "min": [
-            -33.6,
+            -37.2,
             0,
-            -13.25
+            -12.95
           ],
           "max": [
-            49,
-            68.3,
-            13.25
+            46.05,
+            68,
+            12.95
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-f0c85b0cf151",
-        "sourceSha256": "f0c85b0cf1517e8ab08029624140387d2d86f9dc7b3fc2f4d3e489e5b4ee7455",
+        "sourceRevision": "atlas-landmarks-v1.0.0-e1a11ff846b9",
+        "sourceSha256": "e1a11ff846b953e95db9a2cc4462ff8a648cd9172a1c2158a077db0caed66bc2",
         "validated": true,
         "yaw": 0.12
+      },
+      "image": {
+        "section": "images/st-thomas-church-leipzig.webp",
+        "alt": "Photograph of St. Thomas Church in leipzig-center showing the landmark's real architecture",
+        "author": "Dirk Goldhahn",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leipzig_Thomaskirche.jpg"
       },
       "quizCamera": {
         "target": [
@@ -5560,36 +5910,43 @@
       },
       "labelAnchor": {
         "x": 481.1,
-        "y": 143.5,
+        "y": 142,
         "z": -407.2
       },
-      "footprintRadius": 53.5,
+      "footprintRadius": 54.9,
       "model": {
         "section": "landmarks/stephansdom.lmr",
         "bounds": {
           "min": [
-            -58,
+            -54.25,
             0,
-            -19
+            -31
           ],
           "max": [
-            49,
-            139.5,
-            33.746
+            55.5,
+            138,
+            33
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-f9b00d59c8c8",
-        "sourceSha256": "f9b00d59c8c88b6605ce9d6c5531dad97b1aad1d85d05cca0a938d7e60c873e4",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-d099627a8399",
+        "sourceSha256": "d099627a8399d2b9e8bb1daf307eacafe58100e9e7b08df3653aa3c14712145f",
         "validated": true,
         "yaw": -0.6134
+      },
+      "image": {
+        "section": "images/stephansdom.webp",
+        "alt": "Photograph of St. Stephen's Cathedral in vienna-innere-stadt showing the landmark's real architecture",
+        "author": "C.Stadler/Bwag",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wien_-_Stephansdom_(1).JPG"
       },
       "quizCamera": {
         "target": [
           481.1,
-          64.2,
+          63.5,
           -407.2
         ],
-        "yaw": 5.5,
+        "yaw": 5.25,
         "zoomIndex": 0,
         "orbitSeconds": 20,
         "minZoomIndex": -1,
@@ -5599,10 +5956,10 @@
       "explorerCamera": {
         "target": [
           481.1,
-          64.2,
+          63.5,
           -407.2
         ],
-        "yaw": 5.75,
+        "yaw": 5.5,
         "zoomIndex": -1
       },
       "summary": "St. Stephen's Cathedral is the Roman Catholic mother church of the Archdiocese of Vienna, rising above Stephansplatz in the city centre. Its present Romanesque and Gothic structure was largely initiated by Duke Rudolf IV, who reigned from 1339 to 1365, on the site of two earlier churches whose first parish predecessor was consecrated in 1147. Its long Gothic body is topped by a distinctive multi-coloured tile roof, and its asymmetrical towers — dominated by a soaring south spire — form Vienna's most famous skyline silhouette.",
@@ -5659,33 +6016,40 @@
       },
       "labelAnchor": {
         "x": 178.3,
-        "y": 50.5,
+        "y": 50.9,
         "z": 172.7
       },
-      "footprintRadius": 44,
+      "footprintRadius": 60,
       "model": {
         "section": "landmarks/vienna-state-opera.lmr",
         "bounds": {
           "min": [
-            -44,
+            -45,
             0,
-            -39
+            -58.5
           ],
           "max": [
-            44,
-            46.5,
-            39
+            45,
+            46.92,
+            61.4
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-1f8158cd6a61",
-        "sourceSha256": "1f8158cd6a616d53aacfc723f57bbfbfe89b4ac7f59b905829c9a97b337a0446",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-4d18087ca303",
+        "sourceSha256": "4d18087ca30378ed1d9fd4e2c24da1fa42e0b22471ef005a1fb81376574ced0c",
         "validated": true,
         "yaw": 2.816
+      },
+      "image": {
+        "section": "images/vienna-state-opera.webp",
+        "alt": "Photograph of Vienna State Opera in vienna-innere-stadt showing the landmark's real architecture",
+        "author": "Wiener Staatsoper GmbH",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wiener_Staatsoper_Front.jpg"
       },
       "quizCamera": {
         "target": [
           178.3,
-          21.4,
+          21.6,
           172.7
         ],
         "yaw": 2.75,
@@ -5698,7 +6062,7 @@
       "explorerCamera": {
         "target": [
           178.3,
-          21.4,
+          21.6,
           172.7
         ],
         "yaw": 3,
@@ -5761,25 +6125,32 @@
         "y": 90.6,
         "z": -198.98
       },
-      "footprintRadius": 29,
+      "footprintRadius": 31.1,
       "model": {
         "section": "landmarks/westerkerk-amsterdam.lmr",
         "bounds": {
           "min": [
-            -25,
+            -19.715,
             0,
-            -31.93
+            -31.58
           ],
           "max": [
-            33,
+            10.115,
             86.6,
-            23
+            30.679
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-4067b80147a3",
-        "sourceSha256": "4067b80147a336ed30d71ff471e3aa793044be4fa5d10e0479f63e6acbe06b94",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-7478386922ff",
+        "sourceSha256": "7478386922ff4b5ba48f46053a0d809f201517e3f2167d6fc67117f77b380e41",
         "validated": true,
         "yaw": 1.52
+      },
+      "image": {
+        "section": "images/westerkerk-amsterdam.webp",
+        "alt": "Photograph of Westerkerk in amsterdam-centrum showing the landmark's real architecture",
+        "author": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Westerkerk_--_2015_--_7186.jpg"
       },
       "quizCamera": {
         "target": [
@@ -5787,7 +6158,7 @@
           39.8,
           -198.98
         ],
-        "yaw": 0.7854,
+        "yaw": -0.15,
         "zoomIndex": 1,
         "orbitSeconds": 20,
         "minZoomIndex": 0,
@@ -5800,7 +6171,7 @@
           39.8,
           -198.98
         ],
-        "yaw": 1.55,
+        "yaw": 0.1,
         "zoomIndex": 0
       },
       "summary": "The Westerkerk, or Western Church, is a Reformed Protestant church in central Amsterdam’s Grachtengordel, near the Jordaan between Prinsengracht and Keizersgracht. Built from 1620 to 1631 to designs by Hendrick de Keyser in Renaissance style, it was among the first purpose-built Protestant churches and remains the largest church in the Netherlands built for Protestants. Its cruciform plan, formed from two linked Greek crosses, measures 58 by 29 metres. The Westertoren tower, 87 metres tall, is Amsterdam’s highest church tower.",
@@ -5856,36 +6227,43 @@
       },
       "labelAnchor": {
         "x": -220.67,
-        "y": 72.9,
+        "y": 72,
         "z": 494.55
       },
-      "footprintRadius": 63.9,
+      "footprintRadius": 72.6,
       "model": {
         "section": "landmarks/westminster-abbey.lmr",
         "bounds": {
           "min": [
-            -49.5,
+            -67.087,
             0,
-            -16.715
+            -35.05
           ],
           "max": [
-            78.231,
-            68.9,
-            17.274
+            78.1,
+            68,
+            35.05
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-e7bad92704c7",
-        "sourceSha256": "e7bad92704c7f51deca00cf4513195ba10248a393f17a765aadc62629292c12e",
+        "sourceRevision": "atlas-m7-landmarks-v1.0.0-c7ac98068b5d",
+        "sourceSha256": "c7ac98068b5d747b148ce8bdc704dc2ea0410bf482ef8c6e8f59015215b4036b",
         "validated": true,
         "yaw": 3.05
+      },
+      "image": {
+        "section": "images/westminster-abbey.webp",
+        "alt": "Photograph of Westminster Abbey in london-westminster showing the landmark's real architecture",
+        "author": "Antiquary",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Westminster_Abbey,_Westminster.jpg"
       },
       "quizCamera": {
         "target": [
           -220.67,
-          31.7,
+          31.3,
           494.55
         ],
-        "yaw": 3.4,
+        "yaw": 4.08,
         "zoomIndex": 0,
         "orbitSeconds": 20,
         "minZoomIndex": -1,
@@ -5895,10 +6273,10 @@
       "explorerCamera": {
         "target": [
           -220.67,
-          31.7,
+          31.3,
           494.55
         ],
-        "yaw": 3.65,
+        "yaw": 4.33,
         "zoomIndex": -1
       },
       "summary": "Westminster Abbey — formally the Collegiate Church of Saint Peter at Westminster — is an Anglican Gothic church in the City of Westminster, London. Since 1066 it has witnessed the coronations of 40 English and British monarchs and serves as a burial place for 18 monarchs from England, Scotland and Britain. At least 16 royal weddings have taken place here since 1100. Its soaring nave, flying buttresses and twin western towers give London one of its most iconic medieval silhouettes.",

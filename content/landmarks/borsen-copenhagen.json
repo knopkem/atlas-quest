@@ -24,33 +24,40 @@
   },
   "labelAnchor": {
     "x": 192.8,
-    "y": 60.6,
+    "y": 60,
     "z": 287.2
   },
-  "footprintRadius": 62,
+  "footprintRadius": 62.5,
   "model": {
     "section": "landmarks/borsen-copenhagen.lmr",
     "bounds": {
       "min": [
-        -62,
+        -62.5,
         0,
-        -12
+        -12.2
       ],
       "max": [
-        62,
-        56.626,
-        12
+        62.5,
+        56,
+        12.2
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-5ada4c1b27fc",
-    "sourceSha256": "5ada4c1b27fc910265565824977ff57426bbaa84355b3a619f1a9b4fed0daa50",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-c7d3b58b612a",
+    "sourceSha256": "c7d3b58b612a289d87ffe4f7c6c7ecf0a1d3da2fdddf426d90b430fb80bd4dd8",
     "validated": true,
     "yaw": -0.3939
+  },
+  "image": {
+    "section": "images/borsen-copenhagen.webp",
+    "alt": "Photograph of Børsen in copenhagen-indre-by showing the landmark's real architecture",
+    "author": "Jorge Láscar from Melbourne, Australia",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:B%C3%B8rsen_-_The_Stock_Exchange_(34621560292).jpg"
   },
   "quizCamera": {
     "target": [
       192.8,
-      26,
+      25.8,
       287.2
     ],
     "yaw": 2.75,
@@ -63,7 +70,7 @@
   "explorerCamera": {
     "target": [
       192.8,
-      26,
+      25.8,
       287.2
     ],
     "yaw": 3,

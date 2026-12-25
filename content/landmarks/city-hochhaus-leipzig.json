@@ -63,25 +63,32 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 20,
+  "footprintRadius": 18,
   "model": {
     "section": "landmarks/city-hochhaus-leipzig.lmr",
     "bounds": {
       "min": [
-        -18.102,
+        -17.62,
         0,
-        -14.567
+        -13.12
       ],
       "max": [
-        18.102,
+        17.62,
         142.5,
-        11.954
+        13.12
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-93d40c9218a5",
-    "sourceSha256": "93d40c9218a5f00977a7e4620f3b80c334052031fc1ff0fcdf7eaac1e2c2f0f8",
+    "sourceRevision": "atlas-landmarks-v1.0.0-1ebd2c124aeb",
+    "sourceSha256": "1ebd2c124aeba9f2465030352190dd4687c811599dcf2d830d70ae7e3d3b3af3",
     "validated": true,
     "yaw": 0.18
+  },
+  "image": {
+    "section": "images/city-hochhaus-leipzig.webp",
+    "alt": "Photograph of City-Hochhaus Leipzig in leipzig-center showing the landmark's real architecture",
+    "author": "Frank Vincentz",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leipzig_-_Augustusplatz_%2B_City-Hochhaus_03_ies.jpg"
   },
   "quizCamera": {
     "target": [

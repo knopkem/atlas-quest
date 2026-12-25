@@ -3,7 +3,7 @@
   "cityId": "barcelona-gotic",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": -178.38,
     "z": -666.7
   },
-  "scaleNote": "Catalan modernista concert hall (~36×30 m core block) with brick-and-mosaic arched windows, glazed bay projection and decorative roof lantern.",
-  "triangleCount": 1098,
+  "scaleNote": "Catalan modernista concert hall (~36×30 m core block) with brick-and-mosaic arched windows, twin corner turrets and broad colourful skylight dome (~36.5 m).",
+  "triangleCount": 8220,
   "boundsLocal": {
     "min": [
-      -18,
+      -18.525,
       0,
       -15
     ],
     "max": [
-      18,
-      36.5,
-      18.6
+      18.525,
+      36.8,
+      15.125
     ]
   },
   "references": [

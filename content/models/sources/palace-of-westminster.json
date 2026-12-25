@@ -3,7 +3,7 @@
   "cityId": "london-westminster",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -15,17 +15,17 @@
     "z": 477.2
   },
   "scaleNote": "Gothic Revival riverfront palace (~260 m length along measured axis from Big Ben to Victoria Tower) with Victoria Tower at measured position (-80.2, 614.3).",
-  "triangleCount": 2450,
+  "triangleCount": 36476,
   "boundsLocal": {
     "min": [
-      -123.715,
-      0,
-      -37.305
+      -121,
+      -1,
+      -54.9
     ],
     "max": [
-      147.127,
-      89.5,
-      22
+      148.3,
+      97.8,
+      28
     ]
   },
   "references": [

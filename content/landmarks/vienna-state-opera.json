@@ -24,33 +24,40 @@
   },
   "labelAnchor": {
     "x": 178.3,
-    "y": 50.5,
+    "y": 50.9,
     "z": 172.7
   },
-  "footprintRadius": 44,
+  "footprintRadius": 60,
   "model": {
     "section": "landmarks/vienna-state-opera.lmr",
     "bounds": {
       "min": [
-        -44,
+        -45,
         0,
-        -39
+        -58.5
       ],
       "max": [
-        44,
-        46.5,
-        39
+        45,
+        46.92,
+        61.4
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-1f8158cd6a61",
-    "sourceSha256": "1f8158cd6a616d53aacfc723f57bbfbfe89b4ac7f59b905829c9a97b337a0446",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-4d18087ca303",
+    "sourceSha256": "4d18087ca30378ed1d9fd4e2c24da1fa42e0b22471ef005a1fb81376574ced0c",
     "validated": true,
     "yaw": 2.816
+  },
+  "image": {
+    "section": "images/vienna-state-opera.webp",
+    "alt": "Photograph of Vienna State Opera in vienna-innere-stadt showing the landmark's real architecture",
+    "author": "Wiener Staatsoper GmbH",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wiener_Staatsoper_Front.jpg"
   },
   "quizCamera": {
     "target": [
       178.3,
-      21.4,
+      21.6,
       172.7
     ],
     "yaw": 2.75,
@@ -63,7 +70,7 @@
   "explorerCamera": {
     "target": [
       178.3,
-      21.4,
+      21.6,
       172.7
     ],
     "yaw": 3,

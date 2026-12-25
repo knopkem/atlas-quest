@@ -3,7 +3,7 @@
   "cityId": "berlin-mitte",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-landmarks-v1.0.0",
-  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,11 +14,19 @@
     "x": 159.9,
     "z": 345.1
   },
-  "scaleNote": "Huguenot church hall with prominent colonnaded cylindrical cupola tower to ~57 m.",
-  "triangleCount": 1702,
+  "scaleNote": "Huguenot church hall with multi-stage domed bell tower on Gendarmenmarkt to ~52 m.",
+  "triangleCount": 3542,
   "boundsLocal": {
-    "min": [-17, 0, -10.5],
-    "max": [11.2, 51.5, 10.5]
+    "min": [
+      -22,
+      0,
+      -11.5
+    ],
+    "max": [
+      12,
+      52.15,
+      11.5
+    ]
   },
   "references": [
     {

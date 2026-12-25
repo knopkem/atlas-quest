@@ -3,7 +3,7 @@
   "cityId": "amsterdam-centrum",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": -48.5,
     "z": -41.3
   },
-  "scaleNote": "Classical Dam-square palace (~56×32 m core block) with triangular pediment and central domed clock cupola.",
-  "triangleCount": 1218,
+  "scaleNote": "Classical Dam-square palace (~78×64 m block) with front and rear triangular pediments and central clock cupola with dark patina dome and golden weathervane to ~47 m.",
+  "triangleCount": 16240,
   "boundsLocal": {
     "min": [
-      -29,
+      -39,
       0,
-      -27
+      -32.75
     ],
     "max": [
-      29,
-      46.8,
-      27
+      39,
+      47,
+      32.75
     ]
   },
   "references": [

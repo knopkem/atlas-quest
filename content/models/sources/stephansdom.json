@@ -3,7 +3,7 @@
   "cityId": "vienna-innere-stadt",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -15,17 +15,17 @@
     "z": -407.2
   },
   "scaleNote": "Gothic cathedral 109 m long with patterned tile roof; asymmetric south tower 138 m (OSM height tag 138 m) and shorter north tower ~67 m (OSM tag 66.3 m); tower offsets from OSM parts.",
-  "triangleCount": 1462,
+  "triangleCount": 20238,
   "boundsLocal": {
     "min": [
-      -58,
+      -54.25,
       0,
-      -19
+      -31
     ],
     "max": [
-      49,
-      139.5,
-      33.746
+      55.5,
+      138,
+      33
     ]
   },
   "references": [

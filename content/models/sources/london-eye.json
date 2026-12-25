@@ -3,7 +3,7 @@
   "cityId": "london-westminster",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -15,17 +15,17 @@
     "z": 56.5
   },
   "scaleNote": "Cantilevered observation wheel 135 m structure height with 120 m wheel diameter (both verified Wikipedia figures).",
-  "triangleCount": 3366,
+  "triangleCount": 4922,
   "boundsLocal": {
     "min": [
-      -61.65,
-      -0.338,
-      -12.25
+      -63.052,
+      -2,
+      -20
     ],
     "max": [
-      61.65,
-      134,
-      10
+      63.052,
+      133.827,
+      42
     ]
   },
   "references": [

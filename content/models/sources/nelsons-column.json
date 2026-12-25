@@ -3,7 +3,7 @@
   "cityId": "london-westminster",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -15,17 +15,17 @@
     "z": -434.4
   },
   "scaleNote": "Monument to 51.59 m (verified 2006 survey in Wikipedia), 5.2 m Nelson statue on Corinthian Dartmoor granite column and square pedestal.",
-  "triangleCount": 348,
+  "triangleCount": 1652,
   "boundsLocal": {
     "min": [
-      -8.5,
+      -10,
       0,
-      -8.5
+      -10
     ],
     "max": [
-      8.5,
-      51.64,
-      8.5
+      10,
+      51.58,
+      10
     ]
   },
   "references": [

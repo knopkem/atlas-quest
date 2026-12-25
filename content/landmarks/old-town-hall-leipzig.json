@@ -68,20 +68,27 @@
     "section": "landmarks/old-town-hall-leipzig.lmr",
     "bounds": {
       "min": [
-        -47.1,
+        -47.32,
         0,
         -10.9
       ],
       "max": [
-        47.1,
-        42.7,
-        12.64
+        47.32,
+        44,
+        13.52
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-0edc68c41c60",
-    "sourceSha256": "0edc68c41c60e312cb7277c0ab073f20ee33388ca51460adc4bdbca5cadfc60e",
+    "sourceRevision": "atlas-landmarks-v1.0.0-57ebf3a653af",
+    "sourceSha256": "57ebf3a653af86b2f799804c8a137b63cf7819eb1006f9c689c0453c4513f1cc",
     "validated": true,
     "yaw": -1.6
+  },
+  "image": {
+    "section": "images/old-town-hall-leipzig.webp",
+    "alt": "Photograph of Old Town Hall in leipzig-center showing the landmark's real architecture",
+    "author": "Jean-Christophe BENOIST",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leipzig_-_Ancien_Hotel_de_Ville.jpg"
   },
   "quizCamera": {
     "target": [

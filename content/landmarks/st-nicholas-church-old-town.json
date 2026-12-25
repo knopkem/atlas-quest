@@ -24,7 +24,7 @@
   },
   "labelAnchor": {
     "x": -62,
-    "y": 49,
+    "y": 49.5,
     "z": -10
   },
   "explorerCamera": {
@@ -63,25 +63,32 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 20,
+  "footprintRadius": 18.5,
   "model": {
     "section": "landmarks/st-nicholas-church-old-town.lmr",
     "bounds": {
       "min": [
-        -18.6,
+        -17.9,
         0,
-        -12.5
+        -13.3
       ],
       "max": [
-        18.6,
-        46.1,
-        19.1
+        17.9,
+        45.55,
+        12.7
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-663b4be9f396",
-    "sourceSha256": "663b4be9f3966dd2562bc92002b39dcc96cd200efda9f09773326477a80e8fc8",
+    "sourceRevision": "atlas-landmarks-v1.0.0-af03aa093a0b",
+    "sourceSha256": "af03aa093a0b974a6272737f1cb78f0ccc486cddd61dc9de767653607a61dcea",
     "validated": true,
     "yaw": 0.19
+  },
+  "image": {
+    "section": "images/st-nicholas-church-old-town.webp",
+    "alt": "Photograph of Church of St. Nicholas, Old Town in prague-old-town showing the landmark's real architecture",
+    "author": "A.Savin",
+    "license": "FAL",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_Old_Town_Square_img1.jpg"
   },
   "quizCamera": {
     "target": [

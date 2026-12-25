@@ -24,50 +24,57 @@
   },
   "labelAnchor": {
     "x": -377.7,
-    "y": 63.4,
+    "y": 66.1,
     "z": 102.5
   },
-  "footprintRadius": 40,
+  "footprintRadius": 85.8,
   "model": {
     "section": "landmarks/kunsthistorisches-museum.lmr",
     "bounds": {
       "min": [
-        -40,
+        -85.8,
         0,
-        -32
+        -21.25
       ],
       "max": [
-        40,
-        59.4,
-        32
+        85.8,
+        62.08,
+        60.25
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-7baf3d75e344",
-    "sourceSha256": "7baf3d75e344eaec0f02441c0d39b0c6b0d82f4d4ada22658c8af57d7271fad6",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-db2d52063b5e",
+    "sourceSha256": "db2d52063b5e096c37c73632d590da1262493086a87fce4e54cb25fe0b74656a",
     "validated": true,
     "yaw": 0.73
+  },
+  "image": {
+    "section": "images/kunsthistorisches-museum.webp",
+    "alt": "Photograph of Kunsthistorisches Museum in vienna-innere-stadt showing the landmark's real architecture",
+    "author": "Andrzej Otrębski",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wien_Kunsthistorisches_Museum.jpg"
   },
   "quizCamera": {
     "target": [
       -377.7,
-      27.3,
+      28.6,
       102.5
     ],
-    "yaw": 0.5,
-    "zoomIndex": 1,
+    "yaw": 4,
+    "zoomIndex": -1,
     "orbitSeconds": 20,
-    "minZoomIndex": 0,
-    "maxZoomIndex": 3,
+    "minZoomIndex": -2,
+    "maxZoomIndex": 1,
     "validated": true
   },
   "explorerCamera": {
     "target": [
       -377.7,
-      27.3,
+      28.6,
       102.5
     ],
-    "yaw": 0.75,
-    "zoomIndex": 0
+    "yaw": 4.25,
+    "zoomIndex": -2
   },
   "summary": "The Kunsthistorisches Museum Wien is Austria’s largest art museum, housed in a palatial sandstone building on the Vienna Ring Road. Opened by Emperor Franz Joseph I around 1891 at the same time as the Natural History Museum directly across Maria-Theresien-Platz, it was designed as its architectural twin. Its symmetrical Renaissance Revival facades are lined with large arched windows and crowned by octagonal domes 60 metres high. Both the museum institution and its main building share the name Kunsthistorisches Museum.",
   "fact": "Its octagonal domes stand 60 metres high, and its twin Natural History Museum sits directly across Maria-Theresien-Platz.",

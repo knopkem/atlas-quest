@@ -3,7 +3,7 @@
   "cityId": "berlin-mitte",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-landmarks-v1.0.0",
-  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,11 +14,19 @@
     "x": 748,
     "z": -178
   },
-  "scaleNote": "Monumental domed block (~90×90 m core) with large ribbed copper main dome (~114 m to cross) and four corner cupolas.",
-  "triangleCount": 4788,
+  "scaleNote": "Monumental neo-Renaissance sandstone cathedral (~76×76 m core, ~94 m incl. portals) with dark verdigris main dome and 4 corner cupolas to ~102 m.",
+  "triangleCount": 15404,
   "boundsLocal": {
-    "min": [-42, 0, -42],
-    "max": [42, 102.2, 45.22]
+    "min": [
+      -45,
+      0,
+      -43
+    ],
+    "max": [
+      45,
+      101.65,
+      43
+    ]
   },
   "references": [
     {

@@ -24,36 +24,43 @@
   },
   "labelAnchor": {
     "x": -260.45,
-    "y": 42,
+    "y": 40.8,
     "z": 309.89
   },
-  "footprintRadius": 11.7,
+  "footprintRadius": 12.3,
   "model": {
     "section": "landmarks/palau-guell.lmr",
     "bounds": {
       "min": [
-        -11.5,
-        0,
-        -11.5
+        -12.68,
+        -0.043,
+        -11.8
       ],
       "max": [
-        11.5,
-        38,
-        11.9
+        11.9,
+        36.8,
+        11.8
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-60211cb3cb81",
-    "sourceSha256": "60211cb3cb81f87974fe82c644b46d7d68a942fa38192b9ff39ab2ff280d39c3",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-a08110571f3d",
+    "sourceSha256": "a08110571f3d2e677591c97851915c04227d3d9fd6364aae7f4aba351f190f8f",
     "validated": true,
     "yaw": -0.6507
+  },
+  "image": {
+    "section": "images/palau-guell.webp",
+    "alt": "Photograph of Palau Güell in barcelona-gotic showing the landmark's real architecture",
+    "author": "Thomas Ledl",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palau_G%C3%BCell,_Antoni_Gaudi,_Barcelona_2.jpg"
   },
   "quizCamera": {
     "target": [
       -260.45,
-      17.5,
+      16.9,
       309.89
     ],
-    "yaw": 0.4618,
+    "yaw": -3.489,
     "zoomIndex": 3,
     "orbitSeconds": 20,
     "minZoomIndex": 2,
@@ -63,10 +70,10 @@
   "explorerCamera": {
     "target": [
       -260.45,
-      17.5,
+      16.9,
       309.89
     ],
-    "yaw": 0.45,
+    "yaw": -1.73,
     "zoomIndex": 2
   },
   "summary": "The Palau Güell is a mansion in Barcelona’s El Raval neighbourhood designed by Antoni Gaudí for industrial patron Eusebi Güell and built between 1886 and 1888. It forms part of the UNESCO World Heritage Site “Works of Antoni Gaudí”. The house is centred around its main room for entertaining high-society guests; arriving visitors entered through front iron gates beneath a parabolic arch with intricate forged-iron patterns. Its restrained masonry facade contrasts with a whimsical rooftop of sculptural chimneys and a lantern dome.",

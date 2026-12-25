@@ -24,36 +24,43 @@
   },
   "labelAnchor": {
     "x": -25.82,
-    "y": 100.4,
+    "y": 100.6,
     "z": 350.14
   },
-  "footprintRadius": 6.8,
+  "footprintRadius": 7.2,
   "model": {
     "section": "landmarks/big-ben-elizabeth-tower.lmr",
     "bounds": {
       "min": [
-        -6.85,
+        -7.2,
         0,
-        -6.85
+        -7.2
       ],
       "max": [
-        6.85,
-        96.4,
-        6.85
+        7.2,
+        96.6,
+        7.2
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-44f6f58b6e5b",
-    "sourceSha256": "44f6f58b6e5b0c06b0f1a0d08ec41c1ce830acf27c40d19a7a38a6fba9407d54",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-f7cd1c7fca46",
+    "sourceSha256": "f7cd1c7fca46111d458c28c606f7b7d492c94c5280ad12b75edb5c33ac39f83e",
     "validated": true,
     "yaw": -0.1109
+  },
+  "image": {
+    "section": "images/big-ben-elizabeth-tower.webp",
+    "alt": "Photograph of Big Ben in london-westminster showing the landmark's real architecture",
+    "author": "Christian David",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg"
   },
   "quizCamera": {
     "target": [
       -25.82,
-      44.3,
+      44.4,
       350.14
     ],
-    "yaw": 1.8,
+    "yaw": 0.51,
     "zoomIndex": 1,
     "orbitSeconds": 20,
     "minZoomIndex": 0,
@@ -63,10 +70,10 @@
   "explorerCamera": {
     "target": [
       -25.82,
-      44.3,
+      44.4,
       350.14
     ],
-    "yaw": 2.05,
+    "yaw": 0.76,
     "zoomIndex": 0
   },
   "summary": "Big Ben is the nickname for the Great Bell of the Great Clock of Westminster and, by extension, the clock tower at the north end of London’s Palace of Westminster. Designed by Augustus Pugin and Sir Charles Barry in the Perpendicular Gothic style and completed in 1859, it was renamed the Elizabeth Tower in 2012 for Queen Elizabeth II’s Diamond Jubilee. Rising 96 metres on a 12-metre square base with four 6.9-metre clock dials, it is a defining symbol of London.",

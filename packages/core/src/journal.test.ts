@@ -21,6 +21,7 @@ describe('journal', () => {
       labelsEnabled: true,
       localNamesEnabled: false,
       minimapEnabled: true,
+      photoBlendEnabled: true,
     });
     const journal = createDefaultJournal('2.3', false);
     expect(journal.version).toBe(JOURNAL_VERSION);
@@ -141,6 +142,7 @@ describe('journal', () => {
       labelsEnabled: true,
       localNamesEnabled: false,
       minimapEnabled: true,
+      photoBlendEnabled: true,
     });
 
     // Future / invalid versions never throw and cap arrays.

@@ -24,50 +24,57 @@
   },
   "labelAnchor": {
     "x": -48.5,
-    "y": 50.8,
+    "y": 51,
     "z": -41.3
   },
-  "footprintRadius": 29,
+  "footprintRadius": 39,
   "model": {
     "section": "landmarks/royal-palace-amsterdam.lmr",
     "bounds": {
       "min": [
-        -29,
+        -39,
         0,
-        -27
+        -32.75
       ],
       "max": [
-        29,
-        46.8,
-        27
+        39,
+        47,
+        32.75
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-cbb3ab785da8",
-    "sourceSha256": "cbb3ab785da8298f545ed76c012844de25a3fcce1c57af9d6b8ee7c1a9c57ec7",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-9b4cef0da99c",
+    "sourceSha256": "9b4cef0da99ccd946c66246d01dd921bdfbe9c44d71a8112c5859a8624665f3a",
     "validated": true,
     "yaw": 1.57
+  },
+  "image": {
+    "section": "images/royal-palace-amsterdam.webp",
+    "alt": "Photograph of Royal Palace of Amsterdam in amsterdam-centrum showing the landmark's real architecture",
+    "author": "Deerpeter – Stadsfotos.nl",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paleis_op_de_Dam_2026.jpg"
   },
   "quizCamera": {
     "target": [
       -48.5,
-      21.5,
+      21.6,
       -41.3
     ],
-    "yaw": 1.1,
-    "zoomIndex": 2,
+    "yaw": 1.5,
+    "zoomIndex": 1,
     "orbitSeconds": 20,
-    "minZoomIndex": 1,
-    "maxZoomIndex": 4,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
     "validated": true
   },
   "explorerCamera": {
     "target": [
       -48.5,
-      21.5,
+      21.6,
       -41.3
     ],
     "yaw": 1.75,
-    "zoomIndex": 1
+    "zoomIndex": 0
   },
   "summary": "The Royal Palace of Amsterdam stands on the west side of Dam Square, opposite the War Memorial and next to the Nieuwe Kerk. Built in the mid-seventeenth century as the city’s new town hall, it is one of three palaces in the Netherlands placed at the monarch’s disposal by Act of Parliament. It became a royal palace only in 1808, during Napoleon’s empire. Its classical stone facade is crowned by a pediment and a small domed cupola.",
   "fact": "Built in the seventeenth century as Amsterdam’s town hall, it became a royal palace only in 1808.",

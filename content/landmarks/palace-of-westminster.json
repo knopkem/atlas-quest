@@ -24,36 +24,43 @@
   },
   "labelAnchor": {
     "x": -77.5,
-    "y": 93.5,
+    "y": 102.8,
     "z": 477.2
   },
-  "footprintRadius": 135.4,
+  "footprintRadius": 134.7,
   "model": {
     "section": "landmarks/palace-of-westminster.lmr",
     "bounds": {
       "min": [
-        -123.715,
-        0,
-        -37.305
+        -121,
+        -1,
+        -54.9
       ],
       "max": [
-        147.127,
-        89.5,
-        22
+        148.3,
+        97.8,
+        28
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-90334c258c66",
-    "sourceSha256": "90334c258c66eb8ee31c51ff896be43b3b6f1f4d7875c16990cea7630b1ebc6d",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-931dcf68c089",
+    "sourceSha256": "931dcf68c0898aeba869d9b8f73c8df6480d678f0958afa60aba17246e6247eb",
     "validated": true,
     "yaw": -1.77386
+  },
+  "image": {
+    "section": "images/palace-of-westminster.webp",
+    "alt": "Photograph of Palace of Westminster in london-westminster showing the landmark's real architecture",
+    "author": "ThatsTheBoss",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg"
   },
   "quizCamera": {
     "target": [
       -77.5,
-      41.2,
+      45.4,
       477.2
     ],
-    "yaw": 0.9,
+    "yaw": 0.85,
     "zoomIndex": -2,
     "orbitSeconds": 20,
     "minZoomIndex": -3,
@@ -63,10 +70,10 @@
   "explorerCamera": {
     "target": [
       -77.5,
-      41.2,
+      45.4,
       477.2
     ],
-    "yaw": 1.15,
+    "yaw": 1.1,
     "zoomIndex": -2
   },
   "summary": "The Palace of Westminster in London is the meeting place of the Parliament of the United Kingdom and is colloquially known as the Houses of Parliament after the House of Commons and House of Lords that occupy it. Stretching along the River Thames with Gothic Revival stonework, pinnacles and towers, it is one of the centres of political life in the United Kingdom and gives its name to the Westminster model of parliamentary government. Its Elizabeth Tower houses the bell nicknamed Big Ben.",

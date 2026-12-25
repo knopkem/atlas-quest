@@ -3,7 +3,7 @@
   "cityId": "berlin-mitte",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-landmarks-v1.0.0",
-  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,11 +14,19 @@
     "x": -940.2,
     "z": -121.7
   },
-  "scaleNote": "Parliament block ~110×80 m oriented N–S, west portico facing Platz der Republik (local +z), glass dome to ~47 m.",
-  "triangleCount": 2624,
+  "scaleNote": "Parliament block ~128×92 m oriented N–S (local x long N–S axis), west portico facing Platz der Republik (local +z), glass cupola to ~47.5 m.",
+  "triangleCount": 8416,
   "boundsLocal": {
-    "min": [-56.5, 0, -60.5],
-    "max": [56.5, 48, 60.5]
+    "min": [
+      -64.8,
+      0,
+      -45
+    ],
+    "max": [
+      64.8,
+      47.35,
+      51
+    ]
   },
   "references": [
     {

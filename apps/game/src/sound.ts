@@ -1,4 +1,4 @@
-/** Small non-combat WebAudio chimes for educational feedback. Click-to-play unlocked and mutable. */
+/** WebAudio chimes for educational feedback. Click-to-play unlocked and mutable. */
 export type SoundCue = 'correct' | 'wrong' | 'reveal' | 'hint' | 'postcard' | 'click';
 
 export class SoundEngine {

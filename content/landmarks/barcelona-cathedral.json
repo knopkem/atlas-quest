@@ -24,36 +24,43 @@
   },
   "labelAnchor": {
     "x": -79.7,
-    "y": 87.2,
+    "y": 79.3,
     "z": -250
   },
-  "footprintRadius": 45.3,
+  "footprintRadius": 48.4,
   "model": {
     "section": "landmarks/barcelona-cathedral.lmr",
     "bounds": {
       "min": [
-        -50,
+        -51.076,
         0,
-        -17
+        -2.73
       ],
       "max": [
-        40.519,
-        83.2,
-        29.482
+        45.8,
+        75.3,
+        44.75
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-922a3c0ecafd",
-    "sourceSha256": "922a3c0ecafda9dbe567e9f5c8ef5e19c4dff5de7f51b80a703557f02fbe2ef0",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-71aabc8e6d48",
+    "sourceSha256": "71aabc8e6d484dd529da237395f5114492e9aca407289235daf1e70a31ebcd61",
     "validated": true,
     "yaw": 2.3831
+  },
+  "image": {
+    "section": "images/barcelona-cathedral.webp",
+    "alt": "Photograph of Barcelona Cathedral in barcelona-gotic showing the landmark's real architecture",
+    "author": "Fernando",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barcelona_Cathedral_Saint_Eulalia.jpg"
   },
   "quizCamera": {
     "target": [
       -79.7,
-      38.3,
+      34.6,
       -250
     ],
-    "yaw": 5.1618,
+    "yaw": 4.5836,
     "zoomIndex": 1,
     "orbitSeconds": 20,
     "minZoomIndex": 0,
@@ -63,10 +70,10 @@
   "explorerCamera": {
     "target": [
       -79.7,
-      38.3,
+      34.6,
       -250
     ],
-    "yaw": 5.15,
+    "yaw": 4.73,
     "zoomIndex": 0
   },
   "summary": "Barcelona Cathedral — the Cathedral of the Holy Cross and Saint Eulalia — is the seat of the Archbishop of Barcelona. Constructed from the thirteenth to the fifteenth centuries, with the principal work done in the fourteenth century, it is vaulted over five aisles as a pseudo-basilica. Its cloister, enclosing the Well of the Geese, was completed in 1448. In the late nineteenth century a neo-Gothic facade was built over the plainer exterior typical of Catalan churches, giving the cathedral its ornate spired west front.",

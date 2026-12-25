@@ -3,7 +3,7 @@
   "cityId": "vienna-innere-stadt",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": 383.9,
     "z": 725.7
   },
-  "scaleNote": "Baroque domed church (~68 m) with Greek temple portico, flanking Trajan-inspired columns and two side pavilions (matches verified architectural description and OSM heights).",
-  "triangleCount": 3400,
+  "scaleNote": "Baroque domed church (~73 m dome and lantern cross) with Greek temple portico on local -z, flanking spiral relief columns and two side pavilions (matches OSM height parts 70–76 m).",
+  "triangleCount": 12408,
   "boundsLocal": {
     "min": [
       -30.5,
       0,
-      -23
+      -39.1
     ],
     "max": [
       30.5,
-      67.7,
-      32
+      72.7,
+      23.2
     ]
   },
   "references": [

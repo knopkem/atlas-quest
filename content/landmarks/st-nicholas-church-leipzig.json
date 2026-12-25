@@ -63,25 +63,32 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 29,
+  "footprintRadius": 26,
   "model": {
     "section": "landmarks/st-nicholas-church-leipzig.lmr",
     "bounds": {
       "min": [
-        -20.2,
+        -20.53,
         0,
-        -14.25
+        -16.35
       ],
       "max": [
-        30.5,
-        78.3,
-        14.25
+        30.897,
+        78,
+        10.55
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-2b4efe9db121",
-    "sourceSha256": "2b4efe9db1212935bb2a97ad22b279fb9081007898243ddf670eecf89921659b",
+    "sourceRevision": "atlas-landmarks-v1.0.0-8f65547b6138",
+    "sourceSha256": "8f65547b6138d54c920b432ba5a974a008c77781c6755dd9bf4833748b7f5cd9",
     "validated": true,
     "yaw": 0.12
+  },
+  "image": {
+    "section": "images/st-nicholas-church-leipzig.webp",
+    "alt": "Photograph of St. Nicholas Church in leipzig-center showing the landmark's real architecture",
+    "author": "JesterWr",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nicolaikirche_Leipzig.jpg"
   },
   "quizCamera": {
     "target": [

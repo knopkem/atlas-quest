@@ -24,36 +24,43 @@
   },
   "labelAnchor": {
     "x": 481.1,
-    "y": 143.5,
+    "y": 142,
     "z": -407.2
   },
-  "footprintRadius": 53.5,
+  "footprintRadius": 54.9,
   "model": {
     "section": "landmarks/stephansdom.lmr",
     "bounds": {
       "min": [
-        -58,
+        -54.25,
         0,
-        -19
+        -31
       ],
       "max": [
-        49,
-        139.5,
-        33.746
+        55.5,
+        138,
+        33
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-f9b00d59c8c8",
-    "sourceSha256": "f9b00d59c8c88b6605ce9d6c5531dad97b1aad1d85d05cca0a938d7e60c873e4",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-d099627a8399",
+    "sourceSha256": "d099627a8399d2b9e8bb1daf307eacafe58100e9e7b08df3653aa3c14712145f",
     "validated": true,
     "yaw": -0.6134
+  },
+  "image": {
+    "section": "images/stephansdom.webp",
+    "alt": "Photograph of St. Stephen's Cathedral in vienna-innere-stadt showing the landmark's real architecture",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wien_-_Stephansdom_(1).JPG"
   },
   "quizCamera": {
     "target": [
       481.1,
-      64.2,
+      63.5,
       -407.2
     ],
-    "yaw": 5.5,
+    "yaw": 5.25,
     "zoomIndex": 0,
     "orbitSeconds": 20,
     "minZoomIndex": -1,
@@ -63,10 +70,10 @@
   "explorerCamera": {
     "target": [
       481.1,
-      64.2,
+      63.5,
       -407.2
     ],
-    "yaw": 5.75,
+    "yaw": 5.5,
     "zoomIndex": -1
   },
   "summary": "St. Stephen's Cathedral is the Roman Catholic mother church of the Archdiocese of Vienna, rising above Stephansplatz in the city centre. Its present Romanesque and Gothic structure was largely initiated by Duke Rudolf IV, who reigned from 1339 to 1365, on the site of two earlier churches whose first parish predecessor was consecrated in 1147. Its long Gothic body is topped by a distinctive multi-coloured tile roof, and its asymmetrical towers — dominated by a soaring south spire — form Vienna's most famous skyline silhouette.",

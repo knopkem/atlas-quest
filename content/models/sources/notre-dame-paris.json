@@ -3,7 +3,7 @@
   "cityId": "paris-ile-louvre",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -15,17 +15,17 @@
     "z": 438
   },
   "scaleNote": "French Gothic cathedral ~120 m nave with twin flat-topped square west towers to 69 m (OSM height tag 69 m) placed at measured OSM tower positions.",
-  "triangleCount": 732,
+  "triangleCount": 9758,
   "boundsLocal": {
     "min": [
-      -23.944,
+      -24.531,
       0,
-      -41.962
+      -43.424
     ],
     "max": [
-      21.856,
-      76,
-      78.167
+      37.4,
+      89.1,
+      71.307
     ]
   },
   "references": [

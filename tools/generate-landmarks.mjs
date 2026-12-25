@@ -36,6 +36,19 @@ const accessDate = '2026-12-25';
 import { existsSync } from 'node:fs';
 const cameraOverridesPath = join(repoRoot, 'content', 'camera-presets.json');
 const cameraOverrides = existsSync(cameraOverridesPath) ? readJson(cameraOverridesPath) : {};
+const imagesManifestPath = join(repoRoot, 'content', 'images-manifest.json');
+const imagesManifest = existsSync(imagesManifestPath) ? readJson(imagesManifestPath) : {};
+function imageFor(id) {
+  const entry = imagesManifest[id];
+  if (!entry) return undefined;
+  return {
+    section: entry.section,
+    alt: entry.alt,
+    author: entry.author,
+    license: entry.license,
+    sourceUrl: entry.sourceUrl,
+  };
+}
 
 // Sample terrain height from TRN1 chunk sections in the map pack directory.
 const citySource = readJson(join(repoRoot, 'content', 'cities.source.json')).cities;
@@ -382,6 +395,8 @@ for (const q of queries) {
     const [fx, fz] = modelMeta.footprint;
     record.footprintRadius = Number((Math.max(fx, fz) / 2).toFixed(1));
     record.model = modelMeta.modelRef;
+    const img = imageFor(q.id);
+    if (img) record.image = img;
     const override = cameraOverrides[q.id];
     const chosenZoom = override?.zoomIndex ?? modelMeta.quizCamera.zoomIndex;
     record.quizCamera = {

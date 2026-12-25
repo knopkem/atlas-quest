@@ -3,7 +3,7 @@
   "cityId": "prague-old-town",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-landmarks-v1.0.0",
-  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,11 +14,19 @@
     "x": -9.3,
     "z": 83.8
   },
-  "scaleNote": "70 m Gothic tower height; OSM tower footprint 12×12 m centred on tower shaft; local origin at tower base.",
-  "triangleCount": 2478,
+  "scaleNote": "70.5 m Gothic tower height; stone shaft with corner buttresses, astronomical clock on south face, arcaded top gallery and steep roof.",
+  "triangleCount": 5568,
   "boundsLocal": {
-    "min": [-7.2, 0, -7.2],
-    "max": [7.2, 70.7, 7.2]
+    "min": [
+      -7.3,
+      0,
+      -7.3
+    ],
+    "max": [
+      7.3,
+      70.5,
+      7.3
+    ]
   },
   "references": [
     {

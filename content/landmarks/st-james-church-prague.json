@@ -24,7 +24,7 @@
   },
   "labelAnchor": {
     "x": 307.7,
-    "y": 78,
+    "y": 78.5,
     "z": -60.5
   },
   "explorerCamera": {
@@ -63,25 +63,32 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 36,
+  "footprintRadius": 39,
   "model": {
     "section": "landmarks/st-james-church-prague.lmr",
     "bounds": {
       "min": [
-        -35.1,
+        -39.45,
         0,
-        -12
+        -10.75
       ],
       "max": [
-        35,
-        75.3,
-        12
+        38.406,
+        74.5,
+        15.65
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-0d3de4454732",
-    "sourceSha256": "0d3de445473201389b589504296ab68a05d0b50f68758922f21028663c24ed05",
+    "sourceRevision": "atlas-landmarks-v1.0.0-89191dac524f",
+    "sourceSha256": "89191dac524f9fd57e851bf9fa24e95101ec65b3d142aed9789d838ce015931a",
     "validated": true,
     "yaw": 0.0937
+  },
+  "image": {
+    "section": "images/st-james-church-prague.webp",
+    "alt": "Photograph of Church of Saint James the Greater in prague-old-town showing the landmark's real architecture",
+    "author": "Anton Fedorenko",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kostel_sv._Jakuba_od_jihozapadu.jpg"
   },
   "quizCamera": {
     "target": [
@@ -89,7 +96,7 @@
       35,
       -60.5
     ],
-    "yaw": 0.9964,
+    "yaw": 1.2582,
     "zoomIndex": 1,
     "orbitSeconds": 20,
     "minZoomIndex": 0,

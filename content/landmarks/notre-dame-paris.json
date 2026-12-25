@@ -24,36 +24,43 @@
   },
   "labelAnchor": {
     "x": 332.5,
-    "y": 80,
+    "y": 93.1,
     "z": 438
   },
-  "footprintRadius": 60.1,
+  "footprintRadius": 57.4,
   "model": {
     "section": "landmarks/notre-dame-paris.lmr",
     "bounds": {
       "min": [
-        -23.944,
+        -24.531,
         0,
-        -41.962
+        -43.424
       ],
       "max": [
-        21.856,
-        76,
-        78.167
+        37.4,
+        89.1,
+        71.307
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-ad1639e38db5",
-    "sourceSha256": "ad1639e38db53b8d00493504f64e3d7b462d2d6f25d384b1c72f05b79efd7492",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-aeeab1c9ab96",
+    "sourceSha256": "aeeab1c9ab96c36e25312946f6fbb81f02801fa62681882f190f6b9616f84040",
     "validated": true,
     "yaw": 0.89994
+  },
+  "image": {
+    "section": "images/notre-dame-paris.webp",
+    "alt": "Photograph of Notre-Dame Cathedral in paris-ile-louvre showing the landmark's real architecture",
+    "author": "Ali Sabbagh",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg"
   },
   "quizCamera": {
     "target": [
       332.5,
-      35,
+      41,
       438
     ],
-    "yaw": 0.4,
+    "yaw": 3.62,
     "zoomIndex": 0,
     "orbitSeconds": 20,
     "minZoomIndex": -1,
@@ -63,10 +70,10 @@
   "explorerCamera": {
     "target": [
       332.5,
-      35,
+      41,
       438
     ],
-    "yaw": 3.15,
+    "yaw": 3.73,
     "zoomIndex": -1
   },
   "summary": "Notre-Dame Cathedral stands on the Île de la Cité, an island in the River Seine in Paris, and is the cathedral church of the Roman Catholic Archdiocese of Paris. Dedicated to the Virgin Mary, it is considered one of the finest examples of French Gothic architecture. Its celebrated west front is defined by three deeply recessed portals, a great rose window and two square, flat-topped bell towers rising 69 metres, while flying buttresses and a slender crossing spire animate the nave and choir behind.",

@@ -27,25 +27,32 @@
     "y": 65,
     "z": 63.8
   },
-  "footprintRadius": 41,
+  "footprintRadius": 41.3,
   "model": {
     "section": "landmarks/hotel-de-ville-paris.lmr",
     "bounds": {
       "min": [
-        -41,
+        -41.33,
         0,
-        -20
+        -18.75
       ],
       "max": [
-        41,
+        41.33,
         61,
-        21
+        20.65
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-c954692d3f03",
-    "sourceSha256": "c954692d3f03c8e7d6876f00a691e916502c221bfe4d656778eeb088ecab6904",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-65e5ca8886df",
+    "sourceSha256": "65e5ca8886df646a5758235ebbe2ff141656a58a5317302fff3c322989cd3727",
     "validated": true,
     "yaw": 1.57
+  },
+  "image": {
+    "section": "images/hotel-de-ville-paris.webp",
+    "alt": "Photograph of Hôtel de Ville, Paris in paris-ile-louvre showing the landmark's real architecture",
+    "author": "Chabe01",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_fa%C3%A7ade_principale_Paris_11.jpg"
   },
   "quizCamera": {
     "target": [
@@ -53,7 +60,7 @@
       28.1,
       63.8
     ],
-    "yaw": 1.65,
+    "yaw": 1.57,
     "zoomIndex": 1,
     "orbitSeconds": 20,
     "minZoomIndex": 0,
@@ -66,7 +73,7 @@
       28.1,
       63.8
     ],
-    "yaw": 1.9,
+    "yaw": 1.65,
     "zoomIndex": 0
   },
   "summary": "The Hôtel de Ville is the city hall of Paris, standing on Place de l’Hôtel-de-Ville – Esplanade de la Libération in the 4th arrondissement. Its south wing was begun under Francis I in 1535 until 1551, and its north wing built under Henry IV and Louis XIII between 1605 and 1628. Burned together with the city archives during the Paris Commune in May 1871, its exterior was rebuilt between 1874 and 1882 following the original Renaissance design but larger. Steep slate roofs and pavilion towers crown its ornate facade.",

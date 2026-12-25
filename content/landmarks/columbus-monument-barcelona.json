@@ -24,7 +24,7 @@
   },
   "labelAnchor": {
     "x": 35.34,
-    "y": 64,
+    "y": 63.8,
     "z": 644.76
   },
   "footprintRadius": 11,
@@ -38,19 +38,26 @@
       ],
       "max": [
         11,
-        59.96,
+        59.75,
         11
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-120312eefa8a",
-    "sourceSha256": "120312eefa8a91e4113f7c4e38176185ef2db54f30783c617e66471ede4a0253",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-637a294dfb0f",
+    "sourceSha256": "637a294dfb0fcf42f01557e1f98e4c1f27f8c591b9d025a30b90695a994e3ad1",
     "validated": true,
     "yaw": 0
+  },
+  "image": {
+    "section": "images/columbus-monument-barcelona.webp",
+    "alt": "Photograph of Columbus Monument, Barcelona in barcelona-gotic showing the landmark's real architecture",
+    "author": "RayAdvait",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Photo_of_Colombus_Monument_taken_with_iPhone_13_Pro.jpg"
   },
   "quizCamera": {
     "target": [
       35.34,
-      27.6,
+      27.5,
       644.76
     ],
     "yaw": 0.524,
@@ -63,7 +70,7 @@
   "explorerCamera": {
     "target": [
       35.34,
-      27.6,
+      27.5,
       644.76
     ],
     "yaw": 0.774,

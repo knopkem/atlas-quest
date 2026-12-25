@@ -27,25 +27,32 @@
     "y": 90.6,
     "z": -198.98
   },
-  "footprintRadius": 29,
+  "footprintRadius": 31.1,
   "model": {
     "section": "landmarks/westerkerk-amsterdam.lmr",
     "bounds": {
       "min": [
-        -25,
+        -19.715,
         0,
-        -31.93
+        -31.58
       ],
       "max": [
-        33,
+        10.115,
         86.6,
-        23
+        30.679
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-4067b80147a3",
-    "sourceSha256": "4067b80147a336ed30d71ff471e3aa793044be4fa5d10e0479f63e6acbe06b94",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-7478386922ff",
+    "sourceSha256": "7478386922ff4b5ba48f46053a0d809f201517e3f2167d6fc67117f77b380e41",
     "validated": true,
     "yaw": 1.52
+  },
+  "image": {
+    "section": "images/westerkerk-amsterdam.webp",
+    "alt": "Photograph of Westerkerk in amsterdam-centrum showing the landmark's real architecture",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_(NL),_Westerkerk_--_2015_--_7186.jpg"
   },
   "quizCamera": {
     "target": [
@@ -53,7 +60,7 @@
       39.8,
       -198.98
     ],
-    "yaw": 0.7854,
+    "yaw": -0.15,
     "zoomIndex": 1,
     "orbitSeconds": 20,
     "minZoomIndex": 0,
@@ -66,7 +73,7 @@
       39.8,
       -198.98
     ],
-    "yaw": 1.55,
+    "yaw": 0.1,
     "zoomIndex": 0
   },
   "summary": "The Westerkerk, or Western Church, is a Reformed Protestant church in central Amsterdam’s Grachtengordel, near the Jordaan between Prinsengracht and Keizersgracht. Built from 1620 to 1631 to designs by Hendrick de Keyser in Renaissance style, it was among the first purpose-built Protestant churches and remains the largest church in the Netherlands built for Protestants. Its cruciform plan, formed from two linked Greek crosses, measures 58 by 29 metres. The Westertoren tower, 87 metres tall, is Amsterdam’s highest church tower.",

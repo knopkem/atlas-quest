@@ -24,28 +24,35 @@
   },
   "labelAnchor": {
     "x": -666.2,
-    "y": 110.1,
+    "y": 110.2,
     "z": 314.2
   },
-  "footprintRadius": 37.2,
+  "footprintRadius": 49.9,
   "model": {
     "section": "landmarks/copenhagen-city-hall.lmr",
     "bounds": {
       "min": [
-        -34,
+        -41.05,
         0,
-        -25
+        -49.9
       ],
       "max": [
-        40.448,
-        106.1,
-        25
+        40.598,
+        106.15,
+        49.9
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-aedb7d397530",
-    "sourceSha256": "aedb7d39753021fcaef3d65ec57eeb54723b54c5995a3a7b6141c25d77a310d8",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-0a52b609474c",
+    "sourceSha256": "0a52b609474ce40ed72e0eac27d7a1280eb7782b913f1438622ef7935c2f4733",
     "validated": true,
     "yaw": 0.8463
+  },
+  "image": {
+    "section": "images/copenhagen-city-hall.webp",
+    "alt": "Photograph of Copenhagen City Hall in copenhagen-indre-by showing the landmark's real architecture",
+    "author": "Scythian",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copenhagen_City_Hall.jpg"
   },
   "quizCamera": {
     "target": [
@@ -53,7 +60,7 @@
       48.8,
       314.2
     ],
-    "yaw": 1.5708,
+    "yaw": 1.2,
     "zoomIndex": 0,
     "orbitSeconds": 20,
     "minZoomIndex": -1,

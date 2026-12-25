@@ -26,7 +26,7 @@ function loadPraguePack(): LoadedMapPack {
 }
 
 describe('static CityWorld', () => {
-  it('builds static city geometry without voxels, damage or combat arrays', () => {
+  it('builds static city geometry with terrain and buildings', () => {
     const pack = loadPraguePack();
     const world = new CityWorld(pack);
     expect(world.buildings).toHaveLength(1331);

@@ -313,6 +313,78 @@ select {
 .top-bar .btn {
   margin-left: auto;
 }
+.top-bar .photo-toggle-btn {
+  margin-left: auto;
+}
+.top-bar .photo-toggle-btn + .btn {
+  margin-left: 0;
+}
+
+.quiz-photo-overlay {
+  position: fixed;
+  top: 64px;
+  right: 16px;
+  width: min(370px, 34vw);
+  z-index: 4;
+  pointer-events: none;
+  will-change: opacity;
+}
+.quiz-photo-frame {
+  background: #121118;
+  border: 2px solid rgba(255, 211, 90, 0.65);
+  border-radius: 12px 12px 0 0;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.42);
+}
+.quiz-photo-frame img {
+  display: block;
+  width: 100%;
+  height: min(33vh, 280px);
+  object-fit: contain;
+  background: #121118;
+}
+.quiz-photo-progress {
+  height: 4px;
+  background: rgba(220, 217, 204, 0.16);
+}
+.quiz-photo-progress span {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: #ffd35a;
+}
+.quiz-photo-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 6px 10px 7px;
+  background: rgba(13, 12, 18, 0.9);
+  border: 2px solid rgba(255, 211, 90, 0.65);
+  border-top: 0;
+  border-radius: 0 0 12px 12px;
+  font-size: 11px;
+  line-height: 1.3;
+}
+.quiz-photo-label {
+  font-weight: 700;
+  color: #ffd35a;
+}
+.quiz-photo-credit {
+  color: #dcd9cc;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+@media (max-width: 700px) {
+  .quiz-photo-overlay {
+    top: 60px;
+    right: 10px;
+    width: min(270px, 62vw);
+  }
+  .quiz-photo-frame img {
+    height: 150px;
+  }
+}
 
 .pill {
   display: inline-flex;
@@ -568,6 +640,27 @@ select {
   font-size: 1.7rem;
   margin-bottom: 4px;
   padding-right: 44px;
+}
+
+/* Non-modal right-docked fact card for City Explorer so the landmark stays visible and interactive. */
+.fact-card.docked-right {
+  left: auto;
+  right: 18px;
+  top: 16px;
+  transform: none;
+  width: min(410px, calc(100vw - 36px));
+  max-height: calc(100vh - 240px);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.55);
+  border-color: rgba(255, 211, 90, 0.6);
+}
+
+@media (max-width: 900px) {
+  .fact-card.docked-right {
+    right: 10px;
+    top: 10px;
+    width: min(370px, calc(100vw - 20px));
+    max-height: calc(100vh - 224px);
+  }
 }
 
 .local-name {

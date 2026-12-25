@@ -24,33 +24,40 @@
   },
   "labelAnchor": {
     "x": -60,
-    "y": 106.4,
+    "y": 110,
     "z": 225
   },
-  "footprintRadius": 43,
+  "footprintRadius": 44.9,
   "model": {
     "section": "landmarks/christiansborg-palace.lmr",
     "bounds": {
       "min": [
-        -43,
+        -44.9,
         0,
-        -27
+        -42.9
       ],
       "max": [
-        43,
-        102.4,
-        27
+        44.9,
+        106.05,
+        42.9
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-996c12e7fb1c",
-    "sourceSha256": "996c12e7fb1c970206987878b95e3e5a53e5ad68fe5cb3f0e73564f3868e274f",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-4a1235a2880a",
+    "sourceSha256": "4a1235a2880a721dccdc5aa1e17bbea913af0fa701b6f2c094c57e7d94075805",
     "validated": true,
     "yaw": 0.574
+  },
+  "image": {
+    "section": "images/christiansborg-palace.webp",
+    "alt": "Photograph of Christiansborg Palace in copenhagen-indre-by showing the landmark's real architecture",
+    "author": "Julian Herzog ( Website )",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christiansborg_Slot_Copenhagen_2014_01.jpg"
   },
   "quizCamera": {
     "target": [
       -60,
-      47.1,
+      48.8,
       225
     ],
     "yaw": 1,
@@ -63,7 +70,7 @@
   "explorerCamera": {
     "target": [
       -60,
-      47.1,
+      48.8,
       225
     ],
     "yaw": 1.25,

@@ -3,7 +3,7 @@
   "cityId": "prague-old-town",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-landmarks-v1.0.0",
-  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,11 +14,19 @@
     "x": 307.7,
     "z": -60.5
   },
-  "scaleNote": "Long basilica body ~72 m with prominent west-front bell tower reaching ~74 m overall.",
-  "triangleCount": 830,
+  "scaleNote": "Long Gothic basilica ~76 m along local x with Baroque west facade and ~74.5 m bell tower aligned to OSM tower part.",
+  "triangleCount": 8264,
   "boundsLocal": {
-    "min": [-35.1, 0, -12],
-    "max": [35, 75.3, 12]
+    "min": [
+      -39.45,
+      0,
+      -10.75
+    ],
+    "max": [
+      38.406,
+      74.5,
+      15.65
+    ]
   },
   "references": [
     {
@@ -26,7 +34,7 @@
       "url": "https://en.wikipedia.org/wiki/Church_of_St._James_the_Greater_(Prague)"
     },
     {
-      "title": "OSM way footprint (centre 307.7, -60.5; ~75 m long axis)",
+      "title": "OSM way footprint and SW bell-tower part at local (-33.9, 10.1)",
       "url": "https://www.openstreetmap.org/"
     }
   ],

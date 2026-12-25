@@ -3,7 +3,7 @@
   "cityId": "copenhagen-indre-by",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": -666.2,
     "z": 314.2
   },
-  "scaleNote": "National Romantic red-brick city hall wings (~68×52 m) with tall clock tower to 105.6 m (OSM Rådhustårnet height tag 105.6 m) at measured offset.",
-  "triangleCount": 1486,
+  "scaleNote": "National Romantic red-brick city hall courtyard wings (~78×98 m outer) with steep red-tile roofs, stepped brick gables and 105.6 m clock tower at measured OSM offset.",
+  "triangleCount": 13640,
   "boundsLocal": {
     "min": [
-      -34,
+      -41.05,
       0,
-      -25
+      -49.9
     ],
     "max": [
-      40.448,
-      106.1,
-      25
+      40.598,
+      106.15,
+      49.9
     ]
   },
   "references": [

@@ -63,25 +63,32 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 27,
+  "footprintRadius": 22.5,
   "model": {
     "section": "landmarks/paulinum-leipzig.lmr",
     "bounds": {
       "min": [
-        -21,
+        -20.82,
         0,
-        -12.5
+        -24.08
       ],
       "max": [
-        21.57,
+        21.37,
         55,
-        21
+        20
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-721d31caeedf",
-    "sourceSha256": "721d31caeedfd37bb336a0dad3632e7f21d49a577d9cb0b91429a00f3e48abf5",
+    "sourceRevision": "atlas-landmarks-v1.0.0-745eb69509f6",
+    "sourceSha256": "745eb69509f63db079a2b7401d7b27d15c6887da46f4b772dc49578397a52d8a",
     "validated": true,
     "yaw": -0.23
+  },
+  "image": {
+    "section": "images/paulinum-leipzig.webp",
+    "alt": "Photograph of Paulinum in leipzig-center showing the landmark's real architecture",
+    "author": "Concord",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PaulinumAugusteum72012.JPG"
   },
   "quizCamera": {
     "target": [

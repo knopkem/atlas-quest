@@ -17,6 +17,7 @@ describe('production content integration (ATP1 bundles + root index)', () => {
 
   it('passes schema, source/licence and vertical-slice validation with model sections present in bundles', () => {
     const availableModelSections: Record<string, ReadonlySet<string>> = {};
+    const availableImageSections: Record<string, ReadonlySet<string>> = {};
     for (const city of index.cities) {
       const packPath = join(root, 'public', city.bundlePath);
       expect(existsSync(packPath)).toBe(true);
@@ -29,8 +30,15 @@ describe('production content integration (ATP1 bundles + root index)', () => {
       availableModelSections[city.id] = new Set(
         bundle.listPaths('landmarks/').filter((p) => p.endsWith('.lmr')),
       );
+      availableImageSections[city.id] = new Set(
+        bundle.listPaths('images/').filter((p) => p.endsWith('.webp')),
+      );
     }
-    const result = validateContentIndex(index, { profile: 'vertical-slice', availableModelSections });
+    const result = validateContentIndex(index, {
+      profile: 'vertical-slice',
+      availableModelSections,
+      availableImageSections,
+    });
     expect(result.errors).toEqual([]);
     expect(result.warnings).toEqual([]);
   });
@@ -45,6 +53,15 @@ describe('production content integration (ATP1 bundles + root index)', () => {
         bundleCache.set(packPath, parseAtp1(new Uint8Array(readFileSync(packPath))));
       }
       const bundle = bundleCache.get(packPath)!;
+      // Pre-downloaded reference photo embedded offline with licence attribution.
+      expect(lm.image, `${lm.id} reference image metadata`).toBeTruthy();
+      const imgBytes = bundle.section(lm.image!.section);
+      expect(String.fromCharCode(...imgBytes.subarray(0, 4))).toBe('RIFF');
+      expect(String.fromCharCode(...imgBytes.subarray(8, 12))).toBe('WEBP');
+      expect(imgBytes.byteLength).toBeLessThan(400 * 1024);
+      expect(lm.image!.author.trim().length).toBeGreaterThan(0);
+      expect(lm.image!.license.trim().length).toBeGreaterThan(0);
+
       const sectionBytes = bundle.section(lm.model!.section);
       totalModelBytes += sectionBytes.byteLength;
       // Target budget 0.5–2 MB compressed; authored models are well under the upper limit uncompressed too.

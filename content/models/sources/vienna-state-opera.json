@@ -3,7 +3,7 @@
   "cityId": "vienna-innere-stadt",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": 178.3,
     "z": 172.7
   },
-  "scaleNote": "Renaissance Revival opera house (~86×74 m core block) with arched front loggia, side pavilions and copper-grey pitched roof.",
-  "triangleCount": 1748,
+  "scaleNote": "Neo-Renaissance opera house (~90×118 m footprint) with five-arch front loggia, side arcades and warm grey-brown pitched auditorium roof to ~47 m.",
+  "triangleCount": 12364,
   "boundsLocal": {
     "min": [
-      -44,
+      -45,
       0,
-      -39
+      -58.5
     ],
     "max": [
-      44,
-      46.5,
-      39
+      45,
+      46.92,
+      61.4
     ]
   },
   "references": [

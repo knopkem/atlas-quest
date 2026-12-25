@@ -3,7 +3,7 @@
   "cityId": "paris-ile-louvre",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -15,17 +15,17 @@
     "z": -446.1
   },
   "scaleNote": "Main glass-and-metal Louvre Pyramid (35.4 m base, 21.65 m height per OSM tags) with three smaller companion pyramids.",
-  "triangleCount": 1620,
+  "triangleCount": 1710,
   "boundsLocal": {
     "min": [
-      -28.942,
-      -0.092,
-      -26
+      -29,
+      0,
+      -29
     ],
     "max": [
-      28.942,
-      21.292,
-      26.942
+      29,
+      21.742,
+      29
     ]
   },
   "references": [

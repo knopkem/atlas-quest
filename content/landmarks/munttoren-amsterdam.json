@@ -24,33 +24,40 @@
   },
   "labelAnchor": {
     "x": 87.1,
-    "y": 49,
+    "y": 50.5,
     "z": 648.2
   },
-  "footprintRadius": 6.5,
+  "footprintRadius": 10.1,
   "model": {
     "section": "landmarks/munttoren-amsterdam.lmr",
     "bounds": {
       "min": [
-        -6.5,
-        0,
-        -6.5
+        -10.1,
+        -1.5,
+        -10.1
       ],
       "max": [
-        6.5,
+        10.1,
         45,
-        6.5
+        10.1
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-021dff9b220b",
-    "sourceSha256": "021dff9b220ba8a0a538938f4916c51ccdfb75e8718ff348e0dc86368e549ac5",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-ecd5ea6cfa38",
+    "sourceSha256": "ecd5ea6cfa3835e8748deed935a356bbbe523f54b2541af0083918d1209b1885",
     "validated": true,
     "yaw": 0.2
+  },
+  "image": {
+    "section": "images/munttoren-amsterdam.webp",
+    "alt": "Photograph of Munttoren in amsterdam-centrum showing the landmark's real architecture",
+    "author": "The original uploader was P.H. Louw at Dutch Wikipedia .",
+    "license": "CC BY 2.5 nl",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Munttoren_(Amsterdam).JPG"
   },
   "quizCamera": {
     "target": [
       87.1,
-      20.7,
+      21.4,
       648.2
     ],
     "yaw": 0.5,
@@ -63,7 +70,7 @@
   "explorerCamera": {
     "target": [
       87.1,
-      20.7,
+      21.4,
       648.2
     ],
     "yaw": 0.75,

@@ -3,7 +3,7 @@
   "cityId": "prague-old-town",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-landmarks-v1.0.0",
-  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,11 +14,19 @@
     "x": 135.75,
     "z": 9.11
   },
-  "scaleNote": "Twin 80 m spires separated by 20.3 m matching measured OSM tower footprints; local origin on nave axis.",
-  "triangleCount": 1518,
+  "scaleNote": "Twin 80 m Gothic spires separated by 20.2 m matching measured OSM tower footprints; local origin on nave axis.",
+  "triangleCount": 8808,
   "boundsLocal": {
-    "min": [-15.75, 0, -27],
-    "max": [15.75, 81.3, 27]
+    "min": [
+      -15.58,
+      0,
+      -29.4
+    ],
+    "max": [
+      15.58,
+      80,
+      26.35
+    ]
   },
   "references": [
     {
@@ -26,7 +34,7 @@
       "url": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_before_T%C3%BDn"
     },
     {
-      "title": "OSM building:part tower footprints at (112.7, 6.2) and (119.2, 25.4) local metres",
+      "title": "OSM building:part tower footprints at (-10.1, 20.9) and (10.1, 21.0) local metres",
       "url": "https://www.openstreetmap.org/"
     }
   ],

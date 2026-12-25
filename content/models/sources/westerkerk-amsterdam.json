@@ -3,7 +3,7 @@
   "cityId": "amsterdam-centrum",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": -552.5,
     "z": -198.98
   },
-  "scaleNote": "Renaissance cruciform church (58×29 m verified dimensions) with Westertoren to 87 m (verified Wikipedia height) placed at OSM tower offset.",
-  "triangleCount": 872,
+  "scaleNote": "Renaissance cruciform church (58×29 m verified dimensions) with Westertoren to ~87 m (verified Wikipedia height 87 m) topped by blue-and-gold imperial crown at OSM tower offset.",
+  "triangleCount": 9016,
   "boundsLocal": {
     "min": [
-      -25,
+      -19.715,
       0,
-      -31.93
+      -31.58
     ],
     "max": [
-      33,
+      10.115,
       86.6,
-      23
+      30.679
     ]
   },
   "references": [

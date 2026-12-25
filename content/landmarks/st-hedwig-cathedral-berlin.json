@@ -63,25 +63,32 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 23,
+  "footprintRadius": 25.5,
   "model": {
     "section": "landmarks/st-hedwig-cathedral-berlin.lmr",
     "bounds": {
       "min": [
-        -20.575,
+        -20.4,
         0,
-        -18.2
+        -20.4
       ],
       "max": [
-        20.575,
-        44.2,
-        24.893
+        20.4,
+        44,
+        30.5
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-dd253f14f03c",
-    "sourceSha256": "dd253f14f03ca76a12316e5725044d80d17889e85c262fa34b4974571eaace62",
+    "sourceRevision": "atlas-landmarks-v1.0.0-0498acee6063",
+    "sourceSha256": "0498acee60636b90b2906d17431765386128366e34adbc5bba32f695dd8a1bac",
     "validated": true,
     "yaw": 0
+  },
+  "image": {
+    "section": "images/st-hedwig-cathedral-berlin.webp",
+    "alt": "Photograph of St. Hedwig's Cathedral in berlin-mitte showing the landmark's real architecture",
+    "author": "A.Savin",
+    "license": "FAL",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Bebelplatz_asv2018-05_img1.jpg"
   },
   "quizCamera": {
     "target": [

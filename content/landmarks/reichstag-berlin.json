@@ -24,7 +24,7 @@
   },
   "labelAnchor": {
     "x": -940.2,
-    "y": 51.5,
+    "y": 51.4,
     "z": -121.7
   },
   "explorerCamera": {
@@ -63,25 +63,32 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 56,
+  "footprintRadius": 64,
   "model": {
     "section": "landmarks/reichstag-berlin.lmr",
     "bounds": {
       "min": [
-        -56.5,
+        -64.8,
         0,
-        -60.5
+        -45
       ],
       "max": [
-        56.5,
-        48,
-        60.5
+        64.8,
+        47.35,
+        51
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-f9612d46af5d",
-    "sourceSha256": "f9612d46af5d29731551cd93842e2a895d6ebe6daf5fc491e94d15bd27ce9d18",
+    "sourceRevision": "atlas-landmarks-v1.0.0-e636baf8fc14",
+    "sourceSha256": "e636baf8fc14dc98c370847e0cc6fbba14e0711674f47abe3ff161dc0bd6435e",
     "validated": true,
     "yaw": -1.5708
+  },
+  "image": {
+    "section": "images/reichstag-berlin.webp",
+    "alt": "Photograph of Reichstag Building in berlin-mitte showing the landmark's real architecture",
+    "author": "Mfield , Matthew Field, http://www.photography.mattfield.com ; edit by Waugsberg (rotation 0,4°)",
+    "license": "GFDL 1.2",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin_reichstag_west_panorama_2.jpg"
   },
   "quizCamera": {
     "target": [
@@ -89,7 +96,7 @@
       8,
       -121.7
     ],
-    "yaw": -1.46,
+    "yaw": 4.7124,
     "zoomIndex": 1,
     "orbitSeconds": 20,
     "minZoomIndex": 0,

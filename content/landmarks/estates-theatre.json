@@ -24,7 +24,7 @@
   },
   "labelAnchor": {
     "x": 203,
-    "y": 33,
+    "y": 32.8,
     "z": 204.5
   },
   "explorerCamera": {
@@ -63,25 +63,32 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 26,
+  "footprintRadius": 24,
   "model": {
     "section": "landmarks/estates-theatre.lmr",
     "bounds": {
       "min": [
-        -20.75,
+        -20.945,
         0,
-        -28
+        -25.1
       ],
       "max": [
-        20.75,
-        28.84,
-        21.59
+        20.945,
+        28.75,
+        23.48
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-bb294d18899f",
-    "sourceSha256": "bb294d18899f61b2ced7b861be347e63ee86476d8456d8e6da3c11e8d88dd925",
+    "sourceRevision": "atlas-landmarks-v1.0.0-972d42a66031",
+    "sourceSha256": "972d42a660319cf063be3640897718e0b3ca29ee063168f6a483126c4b46362e",
     "validated": true,
     "yaw": -1.5708
+  },
+  "image": {
+    "section": "images/estates-theatre.webp",
+    "alt": "Photograph of Estates Theatre in prague-old-town showing the landmark's real architecture",
+    "author": "VitVit",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stavovsk%C3%A9_divadlo_vstup_2.jpg"
   },
   "quizCamera": {
     "target": [
@@ -89,7 +96,7 @@
       12,
       204.5
     ],
-    "yaw": -1.36,
+    "yaw": 4.7124,
     "zoomIndex": 3,
     "orbitSeconds": 20,
     "minZoomIndex": 1,

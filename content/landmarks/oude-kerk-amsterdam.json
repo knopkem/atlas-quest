@@ -24,50 +24,57 @@
   },
   "labelAnchor": {
     "x": 408.8,
-    "y": 71.2,
+    "y": 72,
     "z": -176.16
   },
-  "footprintRadius": 36.8,
+  "footprintRadius": 36.7,
   "model": {
     "section": "landmarks/oude-kerk-amsterdam.lmr",
     "bounds": {
       "min": [
-        -31.5,
+        -31.35,
         0,
-        -14
+        -27.95
       ],
       "max": [
-        42.023,
-        67.2,
-        14
+        42.053,
+        68,
+        28.45
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-e37fe5090727",
-    "sourceSha256": "e37fe5090727e877c914fd16d8012e388b4ff7bbde3eb9e220ae4db5f79a7100",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-5e45fcc99a20",
+    "sourceSha256": "5e45fcc99a20d48ae4880e06aa61036bdaf6a5ff197e811bf964e4f76bd98a80",
     "validated": true,
     "yaw": -3.08
+  },
+  "image": {
+    "section": "images/oude-kerk-amsterdam.webp",
+    "alt": "Photograph of Oude Kerk, Amsterdam in amsterdam-centrum showing the landmark's real architecture",
+    "author": "Gerd Eichmann",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam-508-Oude_Kerk-2010-gje.jpg"
   },
   "quizCamera": {
     "target": [
       408.8,
-      30.9,
+      31.3,
       -176.16
     ],
-    "yaw": 0.0404,
-    "zoomIndex": 2,
+    "yaw": 5.75,
+    "zoomIndex": 1,
     "orbitSeconds": 20,
-    "minZoomIndex": 1,
-    "maxZoomIndex": 4,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
     "validated": true
   },
   "explorerCamera": {
     "target": [
       408.8,
-      30.9,
+      31.3,
       -176.16
     ],
-    "yaw": 6.05,
-    "zoomIndex": 1
+    "yaw": 6,
+    "zoomIndex": 0
   },
   "summary": "The Oude Kerk, meaning Old Church, is a Reformed church in Amsterdam’s De Wallen quarter and the city’s oldest parish church. It is also the oldest building in Amsterdam: founded around 1213 and consecrated in 1306 as a Roman Catholic church under Saint Nicholas. After the Reformation in 1578 it became a Reformed Calvinist church, a role it retains today. Since 2012 it has also hosted contemporary art exhibitions, while its slender brick tower rises above Oudekerksplein.",
   "fact": "Founded around 1213 and consecrated in 1306, it is both Amsterdam’s oldest parish church and its oldest building.",

@@ -23,50 +23,57 @@
   },
   "labelAnchor": {
     "x": 244.1,
-    "y": 59.8,
+    "y": 61.8,
     "z": -516.1
   },
-  "footprintRadius": 27,
+  "footprintRadius": 24,
   "model": {
     "section": "landmarks/peterskirche-vienna.lmr",
     "bounds": {
       "min": [
-        -14.4,
+        -15.2,
         0,
-        -22
+        -22.761
       ],
       "max": [
-        14.4,
-        55.8,
-        32
+        15.2,
+        57.8,
+        25.3
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-c97363496407",
-    "sourceSha256": "c9736349640736d821cbb0acc64f5f7309480a3bc91aafea5d8e4e34b7da4e19",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-7e79e36b8674",
+    "sourceSha256": "7e79e36b867426ea441e29879dc1882258d3f703404d072a2c661582173a7ceb",
     "validated": true,
     "yaw": -0.8948
+  },
+  "image": {
+    "section": "images/peterskirche-vienna.webp",
+    "alt": "Photograph of St. Peter's Church, Vienna in vienna-innere-stadt showing the landmark's real architecture",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wien_-_Peterskirche_(1).JPG"
   },
   "quizCamera": {
     "target": [
       244.1,
-      25.7,
+      26.6,
       -516.1
     ],
-    "yaw": -0.7,
-    "zoomIndex": 3,
+    "yaw": 5.4978,
+    "zoomIndex": 2,
     "orbitSeconds": 20,
-    "minZoomIndex": 2,
-    "maxZoomIndex": 5,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 4,
     "validated": true
   },
   "explorerCamera": {
     "target": [
       244.1,
-      25.7,
+      26.6,
       -516.1
     ],
-    "yaw": -0.45,
-    "zoomIndex": 2
+    "yaw": -0.5,
+    "zoomIndex": 1
   },
   "summary": "St. Peter's Church, known in German as the Peterskirche, is a Baroque Roman Catholic parish church tucked into the dense streets of Vienna's historic centre. A church dedicated to Saint Peter in Vienna is first mentioned in written sources in 1137, on a site already associated with earlier Romanesque worship. The old medieval church burned down in 1661, prompting the decision to build a new church. Since 1970 the parish has been cared for by priests of Opus Dei, to whom Archbishop Franz Cardinal König transferred it.",
   "fact": "A church of Saint Peter in Vienna is first mentioned in 1137, and the medieval predecessor burned down in 1661.",

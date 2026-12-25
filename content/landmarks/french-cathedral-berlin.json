@@ -24,7 +24,7 @@
   },
   "labelAnchor": {
     "x": 159.9,
-    "y": 56,
+    "y": 56.1,
     "z": 345.1
   },
   "explorerCamera": {
@@ -63,25 +63,32 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 20,
+  "footprintRadius": 18,
   "model": {
     "section": "landmarks/french-cathedral-berlin.lmr",
     "bounds": {
       "min": [
-        -17,
+        -22,
         0,
-        -10.5
+        -11.5
       ],
       "max": [
-        11.2,
-        51.5,
-        10.5
+        12,
+        52.15,
+        11.5
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-3bf3c939daf7",
-    "sourceSha256": "3bf3c939daf7cf80b502b510224f5fe0bd58803bcaa8239bfc4339d22a0a48bc",
+    "sourceRevision": "atlas-landmarks-v1.0.0-10e587293499",
+    "sourceSha256": "10e587293499f6462f1e192b8f9528fe71a0dbe361730346a570790d728dd382",
     "validated": true,
     "yaw": 0.25
+  },
+  "image": {
+    "section": "images/french-cathedral-berlin.webp",
+    "alt": "Photograph of French Cathedral in berlin-mitte showing the landmark's real architecture",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Berlin,_Franz%C3%B6sischer_Dom_--_2013_--_4581.jpg"
   },
   "quizCamera": {
     "target": [

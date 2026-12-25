@@ -647,16 +647,47 @@ pub fn compile_glb(
         }
     }
 
+    // Deduplicate identical (position, quantized normal, material) vertices in deterministic
+    // first-occurrence order. ModelBuilder emits unindexed per-triangle corners, so deduplication
+    // cuts vertex payload and GPU upload size substantially without changing geometry or format.
+    let mut seen: HashMap<([u32; 3], [u8; 3], u16), u32> = HashMap::new();
+    let mut remap: Vec<u32> = Vec::with_capacity(positions.len());
+    let mut out_positions: Vec<[f32; 3]> = Vec::new();
+    let mut out_norm_bytes: Vec<[u8; 3]> = Vec::new();
+    let mut out_mat: Vec<u16> = Vec::new();
+    for i in 0..positions.len() {
+        let n = normals[i];
+        let nb = [
+            (n[0].clamp(-1.0, 1.0) * 127.0).round() as i8 as u8,
+            (n[1].clamp(-1.0, 1.0) * 127.0).round() as i8 as u8,
+            (n[2].clamp(-1.0, 1.0) * 127.0).round() as i8 as u8,
+        ];
+        let key = (
+            [positions[i][0].to_bits(), positions[i][1].to_bits(), positions[i][2].to_bits()],
+            nb,
+            vertex_mat[i],
+        );
+        let next_id = out_positions.len() as u32;
+        let mapped = *seen.entry(key).or_insert_with(|| {
+            out_positions.push(positions[i]);
+            out_norm_bytes.push(nb);
+            out_mat.push(vertex_mat[i]);
+            next_id
+        });
+        remap.push(mapped);
+    }
+    let out_indices: Vec<u32> = indices.iter().map(|&idx| remap[idx as usize]).collect();
+
     let mut out = Vec::with_capacity(
         LMR1_HEADER_BYTES
             + palette.len() * 4
-            + positions.len() * LMR1_VERTEX_BYTES
-            + indices.len() * 4,
+            + out_positions.len() * LMR1_VERTEX_BYTES
+            + out_indices.len() * 4,
     );
     out.extend_from_slice(LMR1_MAGIC);
     out.extend_from_slice(&LMR1_VERSION.to_le_bytes());
-    out.extend_from_slice(&(positions.len() as u32).to_le_bytes());
-    out.extend_from_slice(&(indices.len() as u32).to_le_bytes());
+    out.extend_from_slice(&(out_positions.len() as u32).to_le_bytes());
+    out.extend_from_slice(&(out_indices.len() as u32).to_le_bytes());
     out.extend_from_slice(&(palette.len() as u32).to_le_bytes());
     out.extend_from_slice(&0u32.to_le_bytes());
     for v in min.iter().chain(max.iter()) {
@@ -665,19 +696,19 @@ pub fn compile_glb(
     for mat in &palette {
         out.extend_from_slice(mat);
     }
-    for i in 0..positions.len() {
-        for v in positions[i] {
+    for i in 0..out_positions.len() {
+        for v in out_positions[i] {
             out.extend_from_slice(&v.to_le_bytes());
         }
-        let n = normals[i];
-        out.push((n[0].clamp(-1.0, 1.0) * 127.0).round() as i8 as u8);
-        out.push((n[1].clamp(-1.0, 1.0) * 127.0).round() as i8 as u8);
-        out.push((n[2].clamp(-1.0, 1.0) * 127.0).round() as i8 as u8);
+        let nb = out_norm_bytes[i];
+        out.push(nb[0]);
+        out.push(nb[1]);
+        out.push(nb[2]);
         out.push(0);
-        out.extend_from_slice(&vertex_mat[i].to_le_bytes());
+        out.extend_from_slice(&out_mat[i].to_le_bytes());
         out.extend_from_slice(&0u16.to_le_bytes());
     }
-    for idx in &indices {
+    for idx in &out_indices {
         out.extend_from_slice(&idx.to_le_bytes());
     }
 
@@ -691,7 +722,7 @@ pub fn compile_glb(
         source_glb: input.to_string_lossy().into_owned(),
         source_sha256: format!("{:x}", Sha256::digest(&source)),
         output_lmr: output.to_string_lossy().into_owned(),
-        vertex_count: positions.len(),
+        vertex_count: out_positions.len(),
         triangle_count: indices.len() / 3,
         material_count: palette.len(),
         byte_length: out.len(),

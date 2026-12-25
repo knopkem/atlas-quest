@@ -3,7 +3,7 @@
   "cityId": "barcelona-gotic",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": -79.7,
     "z": -250
   },
-  "scaleNote": "Catalan Gothic cathedral (~85×50 m nave core) with ornate neo-Gothic front gable, rose window and central bell tower (~85 m) at measured tower part offset.",
-  "triangleCount": 1346,
+  "scaleNote": "Catalan Gothic cathedral (~96×40 m) with neo-Gothic west rose facade toward Pla de la Seu, two 53 m OSM bell towers at measured positions and octagonal cimborio lantern (~74 m with cross).",
+  "triangleCount": 8834,
   "boundsLocal": {
     "min": [
-      -50,
+      -51.076,
       0,
-      -17
+      -2.73
     ],
     "max": [
-      40.519,
-      83.2,
-      29.482
+      45.8,
+      75.3,
+      44.75
     ]
   },
   "references": [

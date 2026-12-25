@@ -3,7 +3,7 @@
   "cityId": "london-westminster",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -15,17 +15,17 @@
     "z": 494.55
   },
   "scaleNote": "Gothic abbey (~125 m nave core) with twin western towers (~69 m) at measured OSM tower positions (-292.6, 497.8) and (-290.7, 477.7).",
-  "triangleCount": 1830,
+  "triangleCount": 14258,
   "boundsLocal": {
     "min": [
-      -49.5,
+      -67.087,
       0,
-      -16.715
+      -35.05
     ],
     "max": [
-      78.231,
-      68.9,
-      17.274
+      78.1,
+      68,
+      35.05
     ]
   },
   "references": [

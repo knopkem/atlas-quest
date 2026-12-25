@@ -5,8 +5,8 @@ import { GroundKind, Terrain } from './terrain';
 import { suppressOverlappingBuildings, type LandmarkFootprint } from './landmarks';
 
 /**
- * Static non-combat city world: terrain heightfield, OSM building envelopes, static props and
- * explicit landmark footprints. No damage, voxels, craters, wrecks or AI state exist here.
+ * Static city world: terrain heightfield, OSM building envelopes, static props and
+ * explicit landmark footprints.
  */
 export class CityWorld {
   readonly terrain: Terrain;

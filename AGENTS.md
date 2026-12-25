@@ -17,7 +17,7 @@ Use the root `dev`/`build` scripts, not a generic Vite invocation: `apps/game/vi
 
 ```sh
 pnpm exec vitest run packages/world/src/world.test.ts
-pnpm exec vitest run packages/world/src/world.test.ts -t 'produces identical damage'
+pnpm exec vitest run packages/world/src/world.test.ts -t 'suppresses generic envelopes'
 cargo test -p mapforge --test integration xml_bake_is_deterministic_and_has_expected_binary_records
 pnpm exec playwright install chromium  # once per machine; verify:all does not install it
 pnpm exec playwright test tests/browser.spec.ts
@@ -30,7 +30,7 @@ pnpm exec playwright test tests/browser.spec.ts
 
 ## Architecture and invariants
 
-Atlas Quest replaces the Atlas Duel tank game. Combat is not part of the product and must not be kept as a hidden mode. Read `PLAN.md` and `docs/migration-inventory.md` for the migration boundaries.
+Atlas Quest is a custom TypeScript/WebGL2 European landmark quiz and city exploration game. See `PLAN.md` for product scope and `docs/architecture.md` for runtime ownership.
 
 - `crates/mapforge` is a separate static-asset producer (OSM bake, reference import, GLB->LMR1 landmark compiler, ATP1 bundle writer). The browser has no Rust, OSM-library, backend, or runtime-Overpass/Wikipedia dependency.
 - App flow: `apps/game/src/main.ts` -> UI screens and `CityView` session -> `CityWorld` (static geometry + landmark meshes) + `AtlasRenderer`, with `packages/quiz` (Grand Tour), `packages/exploration` (camera, labels, picking), and `packages/core` (journal persistence and LRU cache).
@@ -42,6 +42,8 @@ Atlas Quest replaces the Atlas Duel tank game. Combat is not part of the product
 ## Map packs and format changes
 
 `public/maps/` contains committed map pack fixtures used by unit tests (`prague-old-town`, `leipzig-center`). Avoid routine rebakes or hand-editing those chunks. Production runtime loads consolidated `ATP1` bundles in `public/cities/` plus `public/content/index.json` (committed so `pnpm verify`, `pnpm test:browser` and `pnpm release:zip` work offline without `.cache`). Regenerate those bundles with `pnpm bake:cities` (OSM maps into `.cache/maps`), `pnpm models:build` and `pnpm contact-sheets` for previews, then commit updated `.pack` files and `public/content/index.json` together.
+
+Landmark geometry specs live in `tools/models/<city>.mjs` (shared architectural helpers in `tools/models/common.mjs` and primitives in `tools/model-primitives.mjs`, compiled by `tools/model-lib.mjs` via `author-models.mjs` / `author-m7-models.mjs`). Never change a spec's `position` or `yaw` without re-checking OSM alignment and camera presets. For geometry-only iteration use `pnpm models:preview -- --city <slug>` (writes only to `.cache/model-preview/`, never touches `content/` or `public/`).
 
 The versioned map format is a cross-language contract. When changing it, update the Rust writer (`crates/mapforge/src/pack.rs`), TypeScript manifest/binary readers (`packages/map-format/`), `docs/map-format.md`, tests, and affected packs together. Preserve length/digest validation and version checks.
 

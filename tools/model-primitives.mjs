@@ -16,10 +16,10 @@ export const C = {
   stoneLight: '#bcb9b0',
   cream: '#dcd9cc',
   white: '#f7f4ea',
-  patinaDark: '#485f28',
-  patina: '#5f782f',
-  patinaLight: '#7b913a',
-  bronzeDark: '#344722',
+  patinaDark: '#2d5c50',
+  patina: '#438978',
+  patinaLight: '#67b3a0',
+  bronzeDark: '#2f5247',
   brownDark: '#2e2823',
   brown: '#4a4138',
   tanDark: '#6b5f50',
@@ -55,6 +55,23 @@ const colorCache = new Map();
 function linearColor(hex) {
   if (!colorCache.has(hex)) colorCache.set(hex, hexToLinear(hex));
   return colorCache.get(hex);
+}
+
+/** Exact top surface height above base of ModelBuilder.hipRoof(w, h, d) at local (x, z). */
+export function hipRoofSurfaceY(w, h, d, x, z) {
+  const halfW = w / 2,
+    halfD = d / 2;
+  if (halfD <= 0) return h;
+  const inset = Math.min(w * 0.22, d * 0.42);
+  const rx = Math.max(0.5, halfW - inset);
+  const hipTerm = halfW > rx ? Math.max(0, (Math.abs(x) - rx) / (halfW - rx)) : 0;
+  const sideTerm = Math.abs(z) / halfD;
+  return Math.max(0, h * (1 - Math.max(sideTerm, hipTerm)));
+}
+
+/** Exact top surface height above base of ModelBuilder.hipRoofZ(w, h, d) at local (x, z). */
+export function hipRoofSurfaceYZ(w, h, d, x, z) {
+  return hipRoofSurfaceY(d, h, w, z, x);
 }
 
 function mIdentity() {
@@ -232,6 +249,54 @@ export class ModelBuilder {
     this.quad([x, 0, -z], [-x, 0, -z], [-rx, h, 0], [rx, h, 0], colorHex);
     this.tri([x, 0, z], [x, 0, -z], [rx, h, 0], colorHex);
     this.tri([-x, 0, -z], [-x, 0, z], [-rx, h, 0], colorHex);
+    // Ridge cap beam at the top ridge for a crisp roof line.
+    if (rx > 0.6) this.translate(0, h - 0.05, 0, () => this.box(rx * 2 + 0.2, 0.4, 0.5, colorHex));
+  }
+
+  /** Hip roof whose ridge runs along local z (for narrow deep blocks). Base at y=0. */
+  hipRoofZ(w, h, d, colorHex) {
+    this.rotateY(Math.PI / 2, () => this.hipRoof(d, h, w, colorHex));
+  }
+
+  /** Mansard roof: steep lower skirt up to h*0.68 then a shallow hip top. Base at y=0. */
+  mansardRoof(w, h, d, colorHex) {
+    const lowerH = h * 0.68;
+    const insetX = Math.min(w * 0.12, 4.5);
+    const insetZ = Math.min(d * 0.2, 4.5);
+    const x0 = w / 2,
+      z0 = d / 2,
+      x1 = x0 - insetX,
+      z1 = z0 - insetZ;
+    this.quad([-x0, 0, z0], [x0, 0, z0], [x1, lowerH, z1], [-x1, lowerH, z1], colorHex);
+    this.quad([x0, 0, -z0], [-x0, 0, -z0], [-x1, lowerH, -z1], [x1, lowerH, -z1], colorHex);
+    this.quad([x0, 0, z0], [x0, 0, -z0], [x1, lowerH, -z1], [x1, lowerH, z1], colorHex);
+    this.quad([-x0, 0, -z0], [-x0, 0, z0], [-x1, lowerH, z1], [-x1, lowerH, -z1], colorHex);
+    this.translate(0, lowerH, 0, () => this.hipRoof(x1 * 2, h - lowerH, z1 * 2, colorHex));
+  }
+
+  /** Parapet walls around a rectangle (outer width w along x, depth d along z), base at y=0. */
+  parapet(w, d, height, thickness, colorHex, { merlons = false } = {}) {
+    const hw = w / 2 - thickness / 2;
+    const hd = d / 2 - thickness / 2;
+    this.translate(0, 0, hd, () => this.box(w, height, thickness, colorHex));
+    this.translate(0, 0, -hd, () => this.box(w, height, thickness, colorHex));
+    this.translate(hw, 0, 0, () => this.box(thickness, height, d - thickness * 2, colorHex));
+    this.translate(-hw, 0, 0, () => this.box(thickness, height, d - thickness * 2, colorHex));
+    if (merlons) {
+      const step = Math.max(1.8, height * 1.6);
+      for (let x = -w / 2 + thickness; x <= w / 2 - thickness; x += step) {
+        for (const z of [-hd, hd])
+          this.translate(x, height, z, () =>
+            this.box(thickness * 1.05, height * 0.8, thickness * 1.05, colorHex),
+          );
+      }
+      for (let z = -d / 2 + thickness + step * 0.5; z <= d / 2 - thickness - step * 0.3; z += step) {
+        for (const x of [-hw, hw])
+          this.translate(x, height, z, () =>
+            this.box(thickness * 1.05, height * 0.8, thickness * 1.05, colorHex),
+          );
+      }
+    }
   }
 
   lathe(
@@ -386,9 +451,12 @@ export class ModelBuilder {
     void yArch;
   }
 
+  /** Classical pediment whose triangular gable faces local +z and -z (front width w along x, projection d along z). */
   pediment(w, h, d, colorHex, { trimColor = C.stoneLight } = {}) {
     this.box(w + 0.8, 0.7, d + 0.4, trimColor);
-    this.translate(0, 0.7, 0, () => this.prismGable(w, h - 0.7, d, colorHex, { axis: 'x' }));
+    this.translate(0, 0.7, 0, () =>
+      this.prismGable(d, h - 0.7, w, colorHex, { axis: 'z', gableColor: colorHex }),
+    );
   }
 
   column(r, h, colorHex, { segments = 10, baseColor = C.stoneLight } = {}) {

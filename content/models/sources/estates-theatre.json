@@ -3,7 +3,7 @@
   "cityId": "prague-old-town",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-landmarks-v1.0.0",
-  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,11 +14,19 @@
     "x": 203,
     "z": 204.5
   },
-  "scaleNote": "Neoclassical west-front theatre ~40 m wide with 3-arched portico and pediment to 26 m plus rooftop sculpture.",
-  "triangleCount": 1330,
+  "scaleNote": "Neoclassical Estates Theatre ~40 m front width with rusticated arcades on all sides, hexastyle upper portico, balustrades and hipped roof to 28.75 m.",
+  "triangleCount": 7502,
   "boundsLocal": {
-    "min": [-20.75, 0, -28],
-    "max": [20.75, 28.84, 21.59]
+    "min": [
+      -20.945,
+      0,
+      -25.1
+    ],
+    "max": [
+      20.945,
+      28.75,
+      23.48
+    ]
   },
   "references": [
     {

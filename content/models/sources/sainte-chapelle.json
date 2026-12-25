@@ -3,7 +3,7 @@
   "cityId": "paris-ile-louvre",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": 1,
     "z": 178.3
   },
-  "scaleNote": "Two-storey Rayonnant Gothic royal chapel (~20×40 m upper chapel, steep slate roof to ~52 m) with tall stained-glass lancets and slender central flèche spire to ~72 m.",
-  "triangleCount": 542,
+  "scaleNote": "Two-storey Rayonnant Gothic royal chapel (~20×40 m upper chapel, steep slate roof to ~56 m) with tall stained-glass lancets and slender central flèche spire to ~72 m.",
+  "triangleCount": 6800,
   "boundsLocal": {
     "min": [
-      -12,
+      -16.782,
       0,
-      -28.5
+      -14.775
     ],
     "max": [
-      12,
-      75.8,
-      20
+      27.409,
+      71.6,
+      21.406
     ]
   },
   "references": [

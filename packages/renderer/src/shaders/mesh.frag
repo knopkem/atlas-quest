@@ -77,7 +77,7 @@ vec3 applyLight(vec3 base, vec3 position, vec3 normal, float highlight) {
   float visibility = 1.0;
   if (diffuse > 0.0) {
     vec3 projected = (uLightSpace * vec4(position + normal * 0.1, 1.0)).xyz * 0.5 + 0.5;
-    if (all(greaterThan(projected, vec3(0.0))) && all(lessThan(projected, vec3(1.0)))) visibility = texture(uShadowMap, vec3(projected.xy, projected.z - 0.0006));
+    if (all(greaterThan(projected, vec3(0.0))) && all(lessThan(projected, vec3(1.0)))) visibility = texture(uShadowMap, vec3(projected.xy, projected.z - 0.00025));
   }
   return base * (uSunLight * diffuse * visibility + uAmbient + highlight + nightLights(position, normal));
 }

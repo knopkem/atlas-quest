@@ -18,7 +18,7 @@
     <!-- Home -->
     <section id="screen-home" class="screen home-screen" aria-labelledby="home-title">
       <div class="card home-card">
-        <p class="eyebrow">Offline geography · no combat · no timers</p>
+        <p class="eyebrow">Offline European geography · Explore and play at your own pace</p>
         <h1 id="home-title">Atlas Quest</h1>
         <p class="lede">
           Read rooftops, rivers and skylines. Explore low-poly European city dioramas, identify famous
@@ -83,7 +83,25 @@
       <div class="top-bar">
         <span id="quiz-round" class="pill">Round 1 / 10</span>
         <span id="quiz-score" class="pill">Score 0</span>
+        <button
+          id="btn-quiz-photo-toggle"
+          type="button"
+          class="btn small photo-toggle-btn"
+          aria-pressed="true"
+        >
+          Photo blend: on
+        </button>
         <button id="btn-pause-quiz" type="button" class="btn small">Menu</button>
+      </div>
+      <div id="quiz-photo-overlay" class="quiz-photo-overlay" aria-live="off" data-phase="idle" hidden>
+        <div class="quiz-photo-frame">
+          <img id="quiz-photo-image" alt="Reference photograph of the landmark for comparison" />
+          <div class="quiz-photo-progress"><span id="quiz-photo-progress-bar"></span></div>
+        </div>
+        <div class="quiz-photo-meta">
+          <span class="quiz-photo-label">Reference photo</span>
+          <span id="quiz-photo-credit" class="quiz-photo-credit"></span>
+        </div>
       </div>
       <div class="quiz-panel card">
         <p id="quiz-kicker" class="eyebrow">Look at the architecture, streets and water</p>
@@ -129,8 +147,8 @@
           <button id="btn-alt-down" type="button" class="btn small">Altitude −</button>
         </div>
         <p class="help-text">
-          WASD / arrows move · Drag orbits · Space / Ctrl altitude · Tap a label or landmark to open its fact
-          card.
+          WASD / arrows move · Drag orbits · Space / Ctrl altitude · Click or drag the minimap to move · Tap a
+          label or landmark to open its fact card.
         </p>
         <h3 class="list-heading">Landmarks in this city</h3>
         <div id="explorer-landmark-list" class="explorer-landmark-list" role="list"></div>
@@ -249,6 +267,9 @@
         animation)</label
       >
       <label class="check-label"><input id="setting-sound" type="checkbox" /> Sound effects</label>
+      <label class="check-label"
+        ><input id="setting-photo-blend" type="checkbox" /> Blend reference photos into quiz views</label
+      >
       <label class="field-label" for="setting-text-scale">Text size</label>
       <select id="setting-text-scale">
         <option value="normal">Normal</option>
@@ -318,7 +339,9 @@
       <p class="help-text">
         Tab / Shift+Tab move focus, Enter or Space activates buttons, 1–5 select choices, H uses a hint,
         Escape closes panels or pauses. Explorer: WASD/arrows move, Space/Ctrl change altitude, touch drag
-        orbits and pinch zooms (plus on-screen altitude buttons).
+        orbits and pinch zooms (plus on-screen altitude buttons). Click or drag on the Explorer minimap to
+        move quickly to that part of the city. Fact cards open on the right so you can keep looking at the
+        landmark and exploring without closing them.
       </p>
       <h3 class="list-heading">Attribution &amp; licences</h3>
       <p id="about-attribution" class="help-text">

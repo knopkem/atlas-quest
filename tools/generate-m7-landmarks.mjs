@@ -15,6 +15,19 @@ const entities = readJson(join(repoRoot, '.cache', 'wiki', 'm7-entities.json')).
 const accessDate = '2026-12-25';
 const cameraOverridesPath = join(repoRoot, 'content', 'camera-presets.json');
 const cameraOverrides = existsSync(cameraOverridesPath) ? readJson(cameraOverridesPath) : {};
+const imagesManifestPath = join(repoRoot, 'content', 'images-manifest.json');
+const imagesManifest = existsSync(imagesManifestPath) ? readJson(imagesManifestPath) : {};
+function imageFor(id) {
+  const entry = imagesManifest[id];
+  if (!entry) return undefined;
+  return {
+    section: entry.section,
+    alt: entry.alt,
+    author: entry.author,
+    license: entry.license,
+    sourceUrl: entry.sourceUrl,
+  };
+}
 
 const citySource = readJson(join(repoRoot, 'content', 'cities.source.json')).cities;
 function groundHeight(cityId, x, z) {
@@ -350,6 +363,7 @@ for (const q of queries) {
     },
     footprintRadius: Number((Math.max(compiledLm.footprint[0], compiledLm.footprint[1]) / 2).toFixed(1)),
     model: compiledLm.modelRef,
+    ...(imageFor(q.id) ? { image: imageFor(q.id) } : {}),
     quizCamera: (() => {
       const override = cameraOverrides[q.id];
       const chosenZoom = override?.zoomIndex ?? compiledLm.quizCamera.zoomIndex;

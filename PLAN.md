@@ -5,7 +5,7 @@
 **Product:** Atlas Quest, an offline-capable European city and landmark learning game.
 
 **Target release:** static HTML5 game hosted on itch.io, with desktop and touch support.
-**Supersedes:** the Atlas Duel combat-game plan. The renderer, map compiler, city packs and visual-fidelity work are reusable; combat is not part of the new product.
+**Scope:** offline European city and landmark exploration, quiz tours and verified cultural facts.
 
 ---
 
@@ -16,7 +16,7 @@ Atlas Quest teaches players to recognize European cities and landmarks by lettin
 The product combines two complementary experiences:
 
 1. **Grand Tour:** a structured quiz journey through landmarks and cities.
-2. **City Explorer:** free, non-combat exploration with clickable landmark labels and fact cards.
+2. **City Explorer:** free exploration with clickable landmark labels, an interactive minimap and fact cards.
 
 Additional question types and exploration challenges build on the same content without requiring new maps.
 

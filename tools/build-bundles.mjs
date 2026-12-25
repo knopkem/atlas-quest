@@ -47,6 +47,8 @@ for (const city of baseCities) {
       jsonPath,
       '--models-dir',
       join(repoRoot, '.cache', 'lmr', city.id),
+      '--images-dir',
+      join(repoRoot, 'content', 'images'),
       '--city-id',
       city.id,
       '--name',

@@ -24,7 +24,7 @@
   },
   "labelAnchor": {
     "x": 748,
-    "y": 106,
+    "y": 105.7,
     "z": -178
   },
   "explorerCamera": {
@@ -63,25 +63,32 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 47,
+  "footprintRadius": 45,
   "model": {
     "section": "landmarks/berlin-cathedral.lmr",
     "bounds": {
       "min": [
-        -42,
+        -45,
         0,
-        -42
+        -43
       ],
       "max": [
-        42,
-        102.2,
-        45.22
+        45,
+        101.65,
+        43
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-30545acea78a",
-    "sourceSha256": "30545acea78a4b19d23ba17d25da4f81450f83c3b22a019b023d709c56364f6d",
+    "sourceRevision": "atlas-landmarks-v1.0.0-d353eeb6c359",
+    "sourceSha256": "d353eeb6c359136bee13f23ef68f16f33c2c849ab87f983738798396e7feb5ef",
     "validated": true,
     "yaw": -1.5708
+  },
+  "image": {
+    "section": "images/berlin-cathedral.webp",
+    "alt": "Photograph of Berlin Cathedral in berlin-mitte showing the landmark's real architecture",
+    "author": "Ansgar Koreng",
+    "license": "CC BY 3.0 de",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:141227_Berliner_Dom.jpg"
   },
   "quizCamera": {
     "target": [
@@ -89,7 +96,7 @@
       30,
       -178
     ],
-    "yaw": -1.9036,
+    "yaw": -1.38,
     "zoomIndex": 1,
     "orbitSeconds": 20,
     "minZoomIndex": 0,

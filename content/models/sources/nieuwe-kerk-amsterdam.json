@@ -3,7 +3,7 @@
   "cityId": "amsterdam-centrum",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": -20.75,
     "z": -128.73
   },
-  "scaleNote": "Towerless 15th-century Gothic cruciform basilica (Nieuwe Kerk has no tall tower) with steep dark slate roof and Gothic buttresses.",
-  "triangleCount": 620,
+  "scaleNote": "Towerless 15th-century Gothic cruciform basilica (Nieuwe Kerk has no tall tower) with steep dark slate roofs to 34 m ridge, stone buttresses and small ridge flèche to ~46 m.",
+  "triangleCount": 10526,
   "boundsLocal": {
     "min": [
-      -42,
+      -29.25,
       0,
-      -23.5
+      -27.758
     ],
     "max": [
-      31.5,
-      42,
-      23.5
+      29.7,
+      46.1,
+      39.758
     ]
   },
   "references": [

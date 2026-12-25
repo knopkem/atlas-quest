@@ -24,7 +24,7 @@
   },
   "labelAnchor": {
     "x": 125.5,
-    "y": 36,
+    "y": 35.9,
     "z": 435.8
   },
   "explorerCamera": {
@@ -63,25 +63,32 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 31,
+  "footprintRadius": 36,
   "model": {
     "section": "landmarks/konzerthaus-berlin.lmr",
     "bounds": {
       "min": [
-        -40.1,
+        -35.6,
         0,
-        -26
+        -28.8
       ],
       "max": [
-        40.1,
-        32.22,
-        25.5
+        35.6,
+        31.85,
+        28.8
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-d64ea0135162",
-    "sourceSha256": "d64ea01351626be9c33c6142e4631f0e05a998e2525f808f6ad795d40fe5243d",
+    "sourceRevision": "atlas-landmarks-v1.0.0-fa9dbafdaa9c",
+    "sourceSha256": "fa9dbafdaa9cb08ac17316fa08a217ba327443d70d4d72e6a932494761c98ea4",
     "validated": true,
     "yaw": -1.5708
+  },
+  "image": {
+    "section": "images/konzerthaus-berlin.webp",
+    "alt": "Photograph of Konzerthaus Berlin in berlin-mitte showing the landmark's real architecture",
+    "author": "Ansgar Koreng",
+    "license": "CC BY 3.0 de",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:150418_Konzerthaus_Berlin.jpg"
   },
   "quizCamera": {
     "target": [

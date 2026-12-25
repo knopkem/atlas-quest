@@ -27,25 +27,32 @@
     "y": 44.8,
     "z": -393.4
   },
-  "footprintRadius": 31,
+  "footprintRadius": 32,
   "model": {
     "section": "landmarks/centre-pompidou.lmr",
     "bounds": {
       "min": [
-        -31,
+        -32,
         0,
-        -21
+        -22
       ],
       "max": [
-        31,
+        32,
         40.8,
-        23.8
+        23.41
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-e826982d8933",
-    "sourceSha256": "e826982d8933b46578fa57ff3c09510f1dc55770d1f4a0d3f7bc8b1f26a58bce",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-0dd4587540b5",
+    "sourceSha256": "0dd4587540b506746455394c4885496b085777402e1c0d47281c7831b8d6924d",
     "validated": true,
     "yaw": -1.9143
+  },
+  "image": {
+    "section": "images/centre-pompidou.webp",
+    "alt": "Photograph of Centre Pompidou in paris-ile-louvre showing the landmark's real architecture",
+    "author": "Leland",
+    "license": "Cc-by-sa-3.0",
+    "sourceUrl": "https://en.wikipedia.org/wiki/File:Pompidou_center.jpg"
   },
   "quizCamera": {
     "target": [
@@ -53,7 +60,7 @@
       18.8,
       -393.4
     ],
-    "yaw": 3,
+    "yaw": -1.91,
     "zoomIndex": 2,
     "orbitSeconds": 20,
     "minZoomIndex": 1,
@@ -66,7 +73,7 @@
       18.8,
       -393.4
     ],
-    "yaw": 3.25,
+    "yaw": -1.45,
     "zoomIndex": 1
   },
   "summary": "The Centre Pompidou — officially the Centre national d’art et de culture Georges-Pompidou and nicknamed Beaubourg — is a cultural complex in Paris named after President Georges Pompidou, who served from 1969 to 1974 and commissioned it. Designed in high-tech architecture by Richard Rogers, Su Rogers, Renzo Piano and Gianfranco Franchini, its structural frame, services and circulation are expressed on the outside in colour-coded pipes and escalators. It was officially opened on 31 January 1977.",

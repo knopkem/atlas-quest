@@ -27,33 +27,40 @@
     "y": 55.6,
     "z": -434.4
   },
-  "footprintRadius": 8.5,
+  "footprintRadius": 10,
   "model": {
     "section": "landmarks/nelsons-column.lmr",
     "bounds": {
       "min": [
-        -8.5,
+        -10,
         0,
-        -8.5
+        -10
       ],
       "max": [
-        8.5,
-        51.64,
-        8.5
+        10,
+        51.58,
+        10
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-a9ff40f46700",
-    "sourceSha256": "a9ff40f46700a7530fd64e40673dbcc1ec026954e41df88ce2c349a69d284002",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-e4b599a7d865",
+    "sourceSha256": "e4b599a7d865ed4fc48cf01044027a9b90bb441de186d566e6d0684086839809",
     "validated": true,
     "yaw": 0.3
+  },
+  "image": {
+    "section": "images/nelsons-column.webp",
+    "alt": "Photograph of Nelson's Column in london-westminster showing the landmark's real architecture",
+    "author": "Beata May",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nelson%27s_Column,_Trafalgar_Square,_London.JPG"
   },
   "quizCamera": {
     "target": [
       -258.1,
-      23.8,
+      23.7,
       -434.4
     ],
-    "yaw": 2.8,
+    "yaw": 0.85,
     "zoomIndex": 3,
     "orbitSeconds": 20,
     "minZoomIndex": 2,
@@ -63,10 +70,10 @@
   "explorerCamera": {
     "target": [
       -258.1,
-      23.8,
+      23.7,
       -434.4
     ],
-    "yaw": 3.05,
+    "yaw": 1.1,
     "zoomIndex": 2
   },
   "summary": "Nelson’s Column stands in Trafalgar Square in central London to commemorate Vice-Admiral Horatio Nelson’s victory over the French and Spanish navies at the Battle of Trafalgar, where he was killed. Constructed from 1840 to 1843 to a design by William Railton, it is a Corinthian column of Dartmoor granite topped by a 5.2-metre statue of Nelson carved from Craigleith sandstone by Edward Hodges Baily. Four bronze lions and relief panels cast from captured French guns surround its pedestal.",

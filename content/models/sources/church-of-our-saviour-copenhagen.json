@@ -3,7 +3,7 @@
   "cityId": "copenhagen-indre-by",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": 833.9,
     "z": 577.3
   },
-  "scaleNote": "Baroque church (~42×40 m nave) with 90 m tower and external spiral staircase (OSM spire parts to 90 m, verified external staircase description).",
-  "triangleCount": 2822,
+  "scaleNote": "Baroque ochre/red-brick church nave (~44×40 m) with dark copper pitched roof and 91 m tower with external spiral staircase on octagonal spire (tower at OSM offset).",
+  "triangleCount": 4680,
   "boundsLocal": {
     "min": [
-      -19.961,
+      -20.011,
       0,
-      -20.5
+      -23.5
     ],
     "max": [
-      23.5,
-      92,
-      20.063
+      26.5,
+      91.65,
+      20.113
     ]
   },
   "references": [

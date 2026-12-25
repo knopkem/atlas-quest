@@ -24,7 +24,7 @@
   },
   "labelAnchor": {
     "x": 234.8,
-    "y": 55.3,
+    "y": 55.9,
     "z": -14.1
   },
   "explorerCamera": {
@@ -63,25 +63,32 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 11,
+  "footprintRadius": 11.5,
   "model": {
     "section": "landmarks/krochhochhaus-leipzig.lmr",
     "bounds": {
       "min": [
-        -11.7,
+        -11.8,
         0,
-        -8.7
+        -8.8
       ],
       "max": [
-        11.7,
-        43.1,
-        8.7
+        11.8,
+        43.6,
+        8.8
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-8547613e18cc",
-    "sourceSha256": "8547613e18ccb2950a400ccb11fe6a988fb9204c8a107f973a8d857ba264881a",
+    "sourceRevision": "atlas-landmarks-v1.0.0-c781d03ad1e5",
+    "sourceSha256": "c781d03ad1e5c2fdd20a11550202e861935ecfbb1551426c14638efac28180a3",
     "validated": true,
     "yaw": -1.5708
+  },
+  "image": {
+    "section": "images/krochhochhaus-leipzig.webp",
+    "alt": "Photograph of Kroch High-rise in leipzig-center showing the landmark's real architecture",
+    "author": "Appaloosa",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kroch-Hochhaus_Leipzig_2011.jpg"
   },
   "quizCamera": {
     "target": [

@@ -24,36 +24,43 @@
   },
   "labelAnchor": {
     "x": -312,
-    "y": 45.5,
+    "y": 46.9,
     "z": -580
   },
-  "footprintRadius": 60,
+  "footprintRadius": 57.3,
   "model": {
     "section": "landmarks/national-gallery-london.lmr",
     "bounds": {
       "min": [
-        -60,
+        -22.3,
         0,
-        -34
+        -57.3
       ],
       "max": [
-        60,
-        41.5,
-        37
+        37.8,
+        42.9,
+        57.3
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-f79fac22efdf",
-    "sourceSha256": "f79fac22efdfd5e67edd0a39eeabf41828da18c6b011f4c7d010c0d7b89d7d4e",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-4bbcf3f96c06",
+    "sourceSha256": "4bbcf3f96c06c79e1de5a918c67cb5bb21dbe9a53e7223a61b994697b25946eb",
     "validated": true,
     "yaw": -1.57
+  },
+  "image": {
+    "section": "images/national-gallery-london.webp",
+    "alt": "Photograph of National Gallery, London in london-westminster showing the landmark's real architecture",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Galer%C3%ADa_Nacional,_Londres,_Inglaterra,_2014-08-07,_DD_036.JPG"
   },
   "quizCamera": {
     "target": [
       -312,
-      19.1,
+      19.7,
       -580
     ],
-    "yaw": 0.9,
+    "yaw": 0.36,
     "zoomIndex": 0,
     "orbitSeconds": 20,
     "minZoomIndex": -1,
@@ -63,10 +70,10 @@
   "explorerCamera": {
     "target": [
       -312,
-      19.1,
+      19.7,
       -580
     ],
-    "yaw": 1.15,
+    "yaw": 0.61,
     "zoomIndex": -1
   },
   "summary": "The National Gallery is an art museum on Trafalgar Square in the City of Westminster in central London. Founded in 1824, it holds more than 2,300 paintings dating from the middle of the 13th century to 1900. Its collection is held in trust on behalf of the public, and entry to the main collection is free of charge. Facing Trafalgar Square with a classical stone facade, a columned entrance portico and a central dome, it forms part of one of London’s grandest cultural settings.",

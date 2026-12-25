@@ -1,17 +1,17 @@
 {
   "berlin-cathedral": {
-    "yaw": -1.9036,
+    "yaw": -1.38,
     "zoomIndex": 1,
-    "inFrameFraction": 0.892,
-    "visibleInFrameFraction": 0.892,
-    "score": 0.8784
+    "inFrameFraction": 0.932,
+    "visibleInFrameFraction": 0.932,
+    "score": 0.9318
   },
   "brandenburg-gate": {
     "yaw": 1.44,
     "zoomIndex": 2,
     "inFrameFraction": 1,
-    "visibleInFrameFraction": 0.992,
-    "score": 0.9952
+    "visibleInFrameFraction": 0.983,
+    "score": 0.9903
   },
   "french-cathedral-berlin": {
     "yaw": -1.02,
@@ -28,53 +28,53 @@
     "score": 1
   },
   "reichstag-berlin": {
-    "yaw": -1.46,
+    "yaw": 4.7124,
     "zoomIndex": 1,
-    "inFrameFraction": 0.978,
-    "visibleInFrameFraction": 0.978,
-    "score": 0.9777
+    "inFrameFraction": 0.986,
+    "visibleInFrameFraction": 0.986,
+    "score": 0.9831
   },
   "st-hedwig-cathedral-berlin": {
     "yaw": 0.35,
     "zoomIndex": 2,
-    "inFrameFraction": 1,
-    "visibleInFrameFraction": 1,
-    "score": 1
+    "inFrameFraction": 0.997,
+    "visibleInFrameFraction": 0.997,
+    "score": 0.9972
   },
   "hofburg-vienna": {
-    "yaw": 1.2,
+    "yaw": 0.9882,
     "zoomIndex": 0,
     "inFrameFraction": 1,
-    "visibleInFrameFraction": 1,
-    "score": 1
+    "visibleInFrameFraction": 0.997,
+    "score": 0.9917
   },
   "karlskirche-vienna": {
-    "yaw": 0.65,
-    "zoomIndex": 1,
-    "inFrameFraction": 1,
-    "visibleInFrameFraction": 1,
-    "score": 1
-  },
-  "kunsthistorisches-museum": {
-    "yaw": 0.5,
+    "yaw": 3.6,
     "zoomIndex": 1,
     "inFrameFraction": 0.997,
     "visibleInFrameFraction": 0.997,
     "score": 0.9972
   },
+  "kunsthistorisches-museum": {
+    "yaw": 4,
+    "zoomIndex": -1,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
   "peterskirche-vienna": {
-    "yaw": -0.7,
-    "zoomIndex": 3,
-    "inFrameFraction": 0.984,
-    "visibleInFrameFraction": 0.984,
-    "score": 0.984
+    "yaw": 5.4978,
+    "zoomIndex": 2,
+    "inFrameFraction": 0.994,
+    "visibleInFrameFraction": 0.935,
+    "score": 0.9592
   },
   "stephansdom": {
-    "yaw": 5.5,
+    "yaw": 5.25,
     "zoomIndex": 0,
     "inFrameFraction": 0.997,
     "visibleInFrameFraction": 0.997,
-    "score": 0.9973
+    "score": 0.9972
   },
   "vienna-state-opera": {
     "yaw": 2.75,
@@ -84,21 +84,21 @@
     "score": 1
   },
   "centre-pompidou": {
-    "yaw": 3,
+    "yaw": -1.91,
     "zoomIndex": 2,
-    "inFrameFraction": 0.99,
-    "visibleInFrameFraction": 0.99,
-    "score": 0.9898
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
   },
   "conciergerie": {
-    "yaw": 0.7,
-    "zoomIndex": 1,
+    "yaw": 0.56,
+    "zoomIndex": 2,
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,
     "score": 1
   },
   "hotel-de-ville-paris": {
-    "yaw": 1.65,
+    "yaw": 1.57,
     "zoomIndex": 1,
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,
@@ -106,28 +106,28 @@
   },
   "louvre-pyramid": {
     "yaw": 3,
-    "zoomIndex": 2,
+    "zoomIndex": 1,
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,
     "score": 1
   },
   "notre-dame-paris": {
-    "yaw": 0.4,
+    "yaw": 3.62,
     "zoomIndex": 0,
-    "inFrameFraction": 0.995,
-    "visibleInFrameFraction": 0.995,
-    "score": 0.9945
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
   },
   "sainte-chapelle": {
-    "yaw": 0.2,
-    "zoomIndex": 1,
+    "yaw": -2.28,
+    "zoomIndex": 2,
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,
     "score": 1
   },
   "amsterdam-centraal": {
-    "yaw": 2.6,
-    "zoomIndex": 1,
+    "yaw": -0.45,
+    "zoomIndex": -1,
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,
     "score": 1
@@ -140,39 +140,39 @@
     "score": 1
   },
   "nieuwe-kerk-amsterdam": {
-    "yaw": 2.8,
+    "yaw": 0.72,
+    "zoomIndex": 1,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 0.997,
+    "score": 0.9983
+  },
+  "oude-kerk-amsterdam": {
+    "yaw": 5.75,
     "zoomIndex": 1,
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,
     "score": 1
   },
-  "oude-kerk-amsterdam": {
-    "yaw": 0.0404,
-    "zoomIndex": 2,
-    "inFrameFraction": 1,
-    "visibleInFrameFraction": 0.994,
-    "score": 0.9835
-  },
   "royal-palace-amsterdam": {
-    "yaw": 1.1,
-    "zoomIndex": 2,
+    "yaw": 1.5,
+    "zoomIndex": 1,
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,
-    "score": 0.9982
+    "score": 1
   },
   "westerkerk-amsterdam": {
-    "yaw": 0.7854,
+    "yaw": -0.15,
     "zoomIndex": 1,
-    "inFrameFraction": 0.997,
-    "visibleInFrameFraction": 0.997,
-    "score": 0.9842
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
   },
   "barcelona-cathedral": {
-    "yaw": 5.1618,
+    "yaw": 4.5836,
     "zoomIndex": 1,
-    "inFrameFraction": 0.995,
-    "visibleInFrameFraction": 0.989,
-    "score": 0.9847
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 0.9867
   },
   "columbus-monument-barcelona": {
     "yaw": 0.524,
@@ -182,32 +182,32 @@
     "score": 1
   },
   "palau-de-la-musica": {
-    "yaw": 2.4,
+    "yaw": 2.313,
     "zoomIndex": 3,
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,
     "score": 1
   },
   "palau-generalitat-barcelona": {
-    "yaw": 0.85,
+    "yaw": 0.844,
     "zoomIndex": 3,
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,
     "score": 1
   },
   "palau-guell": {
-    "yaw": 0.4618,
+    "yaw": -3.489,
     "zoomIndex": 3,
     "inFrameFraction": 1,
-    "visibleInFrameFraction": 0.986,
-    "score": 0.9851
+    "visibleInFrameFraction": 0.958,
+    "score": 0.942
   },
   "santa-maria-del-mar": {
-    "yaw": 2.2,
-    "zoomIndex": 2,
-    "inFrameFraction": 0.959,
-    "visibleInFrameFraction": 0.954,
-    "score": 0.956
+    "yaw": 5.45,
+    "zoomIndex": 1,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
   },
   "borsen-copenhagen": {
     "yaw": 2.75,
@@ -231,25 +231,25 @@
     "score": 1
   },
   "copenhagen-city-hall": {
-    "yaw": 1.5708,
+    "yaw": 1.2,
     "zoomIndex": 0,
-    "inFrameFraction": 1,
-    "visibleInFrameFraction": 0.995,
-    "score": 0.9874
-  },
-  "marble-church-copenhagen": {
-    "yaw": 1,
-    "zoomIndex": 1,
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,
     "score": 1
   },
+  "marble-church-copenhagen": {
+    "yaw": 1,
+    "zoomIndex": 1,
+    "inFrameFraction": 0.997,
+    "visibleInFrameFraction": 0.997,
+    "score": 0.9972
+  },
   "round-tower-copenhagen": {
     "yaw": 5.4,
     "zoomIndex": 3,
-    "inFrameFraction": 0.998,
-    "visibleInFrameFraction": 0.998,
-    "score": 0.9975
+    "inFrameFraction": 0.992,
+    "visibleInFrameFraction": 0.992,
+    "score": 0.9921
   },
   "church-of-our-lady-before-tyn": {
     "yaw": -1.1,
@@ -259,11 +259,11 @@
     "score": 1
   },
   "estates-theatre": {
-    "yaw": -1.36,
+    "yaw": 4.7124,
     "zoomIndex": 3,
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,
-    "score": 1
+    "score": 0.9946
   },
   "old-town-hall-tower": {
     "yaw": 0.82,
@@ -280,11 +280,11 @@
     "score": 1
   },
   "st-james-church-prague": {
-    "yaw": 0.9964,
+    "yaw": 1.2582,
     "zoomIndex": 1,
-    "inFrameFraction": 1,
-    "visibleInFrameFraction": 1,
-    "score": 0.9867
+    "inFrameFraction": 0.997,
+    "visibleInFrameFraction": 0.997,
+    "score": 0.9905
   },
   "st-nicholas-church-old-town": {
     "yaw": 0.62,
@@ -294,46 +294,46 @@
     "score": 1
   },
   "big-ben-elizabeth-tower": {
-    "yaw": 1.8,
+    "yaw": 0.51,
     "zoomIndex": 1,
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,
     "score": 1
   },
   "london-eye": {
-    "yaw": 1.4435,
+    "yaw": 1.88,
     "zoomIndex": 0,
-    "inFrameFraction": 1,
-    "visibleInFrameFraction": 1,
-    "score": 1
+    "inFrameFraction": 0.992,
+    "visibleInFrameFraction": 0.989,
+    "score": 0.9901
   },
   "national-gallery-london": {
-    "yaw": 0.9,
+    "yaw": 0.36,
     "zoomIndex": 0,
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,
     "score": 1
   },
   "nelsons-column": {
-    "yaw": 2.8,
+    "yaw": 0.85,
     "zoomIndex": 3,
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,
     "score": 1
   },
   "palace-of-westminster": {
-    "yaw": 0.9,
+    "yaw": 0.85,
     "zoomIndex": -2,
     "inFrameFraction": 1,
-    "visibleInFrameFraction": 1,
-    "score": 1
+    "visibleInFrameFraction": 0.977,
+    "score": 0.9868
   },
   "westminster-abbey": {
-    "yaw": 3.4,
+    "yaw": 4.08,
     "zoomIndex": 0,
-    "inFrameFraction": 1,
-    "visibleInFrameFraction": 0.975,
-    "score": 0.9857
+    "inFrameFraction": 0.997,
+    "visibleInFrameFraction": 0.997,
+    "score": 0.9972
   },
   "city-hochhaus-leipzig": {
     "yaw": 0.72,
@@ -346,8 +346,8 @@
     "yaw": -1.35,
     "zoomIndex": 2,
     "inFrameFraction": 1,
-    "visibleInFrameFraction": 1,
-    "score": 1
+    "visibleInFrameFraction": 0.997,
+    "score": 0.9984
   },
   "old-town-hall-leipzig": {
     "yaw": -1.52,

@@ -3,7 +3,7 @@
   "cityId": "prague-old-town",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-landmarks-v1.0.0",
-  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,11 +14,19 @@
     "x": -62,
     "z": -10
   },
-  "scaleNote": "Baroque dome-and-tower silhouette ~45 m tall on measured 40×28 m church footprint.",
-  "triangleCount": 1546,
+  "scaleNote": "Dientzenhofer Baroque church with oval-drum green patina dome (~45.5 m) and adjacent bell tower at OSM offset.",
+  "triangleCount": 9584,
   "boundsLocal": {
-    "min": [-18.6, 0, -12.5],
-    "max": [18.6, 46.1, 19.1]
+    "min": [
+      -17.9,
+      0,
+      -13.3
+    ],
+    "max": [
+      17.9,
+      45.55,
+      12.7
+    ]
   },
   "references": [
     {
@@ -26,7 +34,7 @@
       "url": "https://en.wikipedia.org/wiki/St._Nicholas_Church_(Star%C3%A9_M%C4%9Bsto)"
     },
     {
-      "title": "OSM building parts: dome drum near (-66.4, -12.3), bell tower near (-52.8, -6.2)",
+      "title": "OSM building parts: dome drum near (-3.9, -3.1) and bell tower near (8.3, 5.5) local metres",
       "url": "https://www.openstreetmap.org/"
     }
   ],

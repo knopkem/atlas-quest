@@ -3,7 +3,7 @@
   "cityId": "berlin-mitte",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-landmarks-v1.0.0",
-  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,11 +14,19 @@
     "x": -832.1,
     "z": 136.2
   },
-  "scaleNote": "65 m neoclassical gate row oriented N–S (local +x north, local +z east), 26 m high to quadriga.",
-  "triangleCount": 1948,
+  "scaleNote": "Neoclassical Doric gate ~70 m wide incl. flanking guardhouses (local +x N–S length, local +z east toward Pariser Platz), 26 m to quadriga eagle.",
+  "triangleCount": 3620,
   "boundsLocal": {
-    "min": [-45.6, 0, -8.9],
-    "max": [45.6, 26.1, 6.9]
+    "min": [
+      -35.4,
+      0,
+      -8.6
+    ],
+    "max": [
+      35.4,
+      25.99,
+      8.6
+    ]
   },
   "references": [
     {

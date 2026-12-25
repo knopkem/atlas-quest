@@ -67,9 +67,7 @@ async function correctChoiceId(page: Page): Promise<string> {
   return page.evaluate(() => window.__atlasSession!.activeTour!.round!.correctChoiceId);
 }
 
-test('release ZIP works under nested relative path offline with no combat UI or external requests', async ({
-  page,
-}) => {
+test('release ZIP works under nested relative path offline with zero external requests', async ({ page }) => {
   const { external, errors } = await trackOfflineAndErrors(page);
   await openHome(page);
 
@@ -234,6 +232,67 @@ test('completes a full 10-round tour via hints, retry, reveal and keyboard paths
   expect(errors).toEqual([]);
 });
 
+test('quiz reference photo crossfades in, resolves for ~3 seconds and fades out offline', async ({
+  page,
+}) => {
+  test.setTimeout(120_000);
+  const { external, errors } = await trackOfflineAndErrors(page);
+  await openHome(page);
+  await startSeededTour(page, 'photo-blend-e2e');
+
+  await expect(page.locator('#btn-quiz-photo-toggle')).toHaveAttribute('aria-pressed', 'true');
+  expect(await page.evaluate(() => window.__atlasSession!.snapshot().settings.photoBlendEnabled)).toBe(true);
+
+  // Wait until the photo overlay reaches its full-resolution hold window.
+  await expect
+    .poll(
+      () =>
+        page.evaluate(() => {
+          const pb = window.__atlasSession!.snapshot().photoBlend;
+          return Boolean(pb && pb.visible && pb.phase === 'resolve' && pb.opacity > 0.99);
+        }),
+      { timeout: 30_000, intervals: [100, 200, 250] },
+    )
+    .toBe(true);
+
+  const atResolve = await page.evaluate(() => {
+    const img = document.getElementById('quiz-photo-image') as HTMLImageElement;
+    const overlay = document.getElementById('quiz-photo-overlay')!;
+    return {
+      remaining: window.__atlasSession!.snapshot().photoBlend!.remainingSeconds,
+      naturalWidth: img.naturalWidth,
+      src: img.src,
+      credit: document.getElementById('quiz-photo-credit')!.textContent,
+      pointerEvents: getComputedStyle(overlay).pointerEvents,
+    };
+  });
+  expect(atResolve.remaining).toBeGreaterThan(1.2);
+  expect(atResolve.remaining).toBeLessThanOrEqual(3.0);
+  expect(atResolve.naturalWidth).toBeGreaterThan(100);
+  expect(atResolve.src.startsWith('blob:')).toBe(true);
+  expect(atResolve.credit.length).toBeGreaterThan(3);
+  expect(atResolve.pointerEvents).toBe('none');
+
+  // 2 s later either still resolved or just beginning fade-out after the ~3 s hold.
+  await page.waitForTimeout(2000);
+  const stillResolved = await page.evaluate(() => {
+    const pb = window.__atlasSession!.snapshot().photoBlend!;
+    return { phase: pb.phase, opacity: pb.opacity };
+  });
+  expect(['resolve', 'fade-out']).toContain(stillResolved.phase);
+  if (stillResolved.phase === 'resolve') expect(stillResolved.opacity).toBeGreaterThan(0.99);
+
+  await page.screenshot({ path: 'test-results/quiz-photo-blend.png' });
+
+  // Toggle button switches auto photo blend off and hides the overlay immediately.
+  await page.click('#btn-quiz-photo-toggle');
+  await expect(page.locator('#btn-quiz-photo-toggle')).toHaveAttribute('aria-pressed', 'false');
+  await expect(page.locator('#quiz-photo-overlay')).toBeHidden();
+
+  expect(external).toEqual([]);
+  expect(errors).toEqual([]);
+});
+
 test('supports 3 choices, reduced motion vs auto-orbit, daily seed reproducibility and reload resume', async ({
   page,
 }) => {
@@ -373,11 +432,68 @@ test('City Explorer labels, picking, toggles and repeated city switches stay lea
     .not.toEqual(namesEnglish);
   await page.click('#btn-toggle-local-names');
 
-  // Minimap toggle updates aria-pressed.
+  // Minimap toggle updates aria-pressed, and minimap click/drag moves the real camera position.
   await expect(page.locator('#btn-toggle-minimap')).toHaveAttribute('aria-pressed', 'true');
   await page.click('#btn-toggle-minimap');
   await expect(page.locator('#btn-toggle-minimap')).toHaveAttribute('aria-pressed', 'false');
   await page.click('#btn-toggle-minimap');
+
+  const mapInfo = await page.evaluate(() => {
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+    const size = Math.round(Math.max(110, Math.min(180, Math.min(width, height) * 0.2)));
+    const wb = window.__atlasSession!.view!.city.worldBounds;
+    return { x: width - size - 16, y: height - size - 16, size, wb };
+  });
+  const mapWorld = (u: number, v: number) => ({
+    x: mapInfo.wb.minX + u * (mapInfo.wb.maxX - mapInfo.wb.minX),
+    z: mapInfo.wb.minZ + v * (mapInfo.wb.maxZ - mapInfo.wb.minZ),
+  });
+  // Click on minimap at (0.30, 0.35) -> camera target approaches that world point without opening fact card.
+  const clickTarget = mapWorld(0.3, 0.35);
+  await page.mouse.click(mapInfo.x + mapInfo.size * 0.3, mapInfo.y + mapInfo.size * 0.35);
+  await expect
+    .poll(
+      () =>
+        page.evaluate(() => {
+          const t = window.__atlasSession!.view!.snapshotInfo.cameraTarget;
+          return { x: t[0], z: t[2], fact: window.__atlasSession!.snapshot().factCardOpen };
+        }),
+      { timeout: 15_000 },
+    )
+    .toEqual(expect.objectContaining({ fact: false }));
+  await expect
+    .poll(
+      async () => {
+        const t = await page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.cameraTarget);
+        return Math.hypot(t[0] - clickTarget.x, t[2] - clickTarget.z);
+      },
+      { timeout: 15_000 },
+    )
+    .toBeLessThan(4);
+
+  // Drag on minimap from (0.5, 0.5) to (0.72, 0.66) maps continuously to world position.
+  const dragTarget = mapWorld(0.72, 0.66);
+  await page.mouse.move(mapInfo.x + mapInfo.size * 0.5, mapInfo.y + mapInfo.size * 0.5);
+  await page.mouse.down();
+  for (let step = 1; step <= 8; step++) {
+    const u = 0.5 + ((0.72 - 0.5) * step) / 8;
+    const v = 0.5 + ((0.66 - 0.5) * step) / 8;
+    await page.mouse.move(mapInfo.x + mapInfo.size * u, mapInfo.y + mapInfo.size * v);
+    await page.waitForTimeout(35);
+  }
+  await page.mouse.up();
+  await expect
+    .poll(
+      async () => {
+        const t = await page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.cameraTarget);
+        return Math.hypot(t[0] - dragTarget.x, t[2] - dragTarget.z);
+      },
+      { timeout: 15_000 },
+    )
+    .toBeLessThan(4);
+  expect(await page.evaluate(() => window.__atlasSession!.snapshot().factCardOpen)).toBe(false);
+  await page.click('#btn-reset-view');
 
   // Altitude buttons raise and lower target height.
   const altBefore = await page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.cameraTarget[1]);
@@ -386,25 +502,62 @@ test('City Explorer labels, picking, toggles and repeated city switches stay lea
   const altAfter = await page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.cameraTarget[1]);
   expect(altAfter).toBeGreaterThan(altBefore);
 
-  // Open a landmark from the accessible landmark list -> fact card opens.
+  // Open a landmark from the accessible landmark list -> right-docked non-modal card opens.
   const firstListItem = page.locator('#explorer-landmark-list .explorer-landmark-item').first();
   const expectedName = await firstListItem.textContent();
   await firstListItem.click();
   await expect(page.locator('#fact-card')).toBeVisible();
+  await expect(page.locator('#fact-card')).toHaveClass(/docked-right/);
+  await expect(page.locator('#fact-card')).toHaveAttribute('aria-modal', 'false');
   expect((await page.locator('#fact-title').textContent())?.length).toBeGreaterThan(2);
+  const dockBox = await page.locator('#fact-card').boundingBox();
+  const vpWidth = page.viewportSize()!.width;
+  expect(dockBox).not.toBeNull();
+  expect(dockBox!.x).toBeGreaterThan(vpWidth * 0.5);
+  expect(dockBox!.x + dockBox!.width).toBeLessThanOrEqual(vpWidth);
+
+  // Without closing the card: orbit the 3D view and click another landmark in the list to swap the card.
+  const yawBeforeDrag = await page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.cameraYaw);
+  await page.mouse.move(Math.round(vpWidth * 0.45), 320);
+  await page.mouse.down();
+  await page.mouse.move(Math.round(vpWidth * 0.45) + 90, 320, { steps: 5 });
+  await page.mouse.up();
+  await expect
+    .poll(() => page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.cameraYaw))
+    .not.toBe(yawBeforeDrag);
+  await expect(page.locator('#fact-card')).toBeVisible();
+  const secondListItem = page.locator('#explorer-landmark-list .explorer-landmark-item').nth(1);
+  const secondText = (await secondListItem.textContent())?.replace(/^★ /, '') ?? '';
+  await secondListItem.click();
+  await expect(page.locator('#fact-title')).toHaveText(secondText);
+  await expect(page.locator('#fact-card')).toBeVisible();
+
   await page.keyboard.press('Escape');
   await expect(page.locator('#fact-card')).toBeHidden();
   await page.click('#btn-reset-view');
   void expectedName;
 
   // Click an on-canvas landmark label pill -> label picking opens its fact card.
-  await page.waitForTimeout(300);
+  await expect
+    .poll(() => page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.visibleLabels.length), {
+      timeout: 20_000,
+    })
+    .toBeGreaterThan(0);
   const targetLabel = await page.evaluate(() => {
     const app = window.__atlasSession!;
-    const id = app.view!.snapshotInfo.visibleLabels[0]!;
-    const lm = app.landmarks.get(id)!;
-    const [px, py] = app.view!.renderer.project([lm.labelAnchor.x, lm.labelAnchor.y, lm.labelAnchor.z]);
-    return { name: lm.name, px, py };
+    const byId = app.view!.snapshotInfo.visibleLabels.map((id) => ({
+      id,
+      ...(() => {
+        const lm = app.landmarks.get(id)!;
+        const [px, py] = app.view!.renderer.project([lm.labelAnchor.x, lm.labelAnchor.y, lm.labelAnchor.z]);
+        return { name: lm.name, px, py };
+      })(),
+    }));
+    return (
+      byId.find(
+        (l) => l.px > 400 && l.px < window.innerWidth - 40 && l.py > 90 && l.py < window.innerHeight - 80,
+      ) ?? byId[0]!
+    );
   });
   await page.mouse.click(targetLabel.px, targetLabel.py - 10);
   await expect(page.locator('#fact-card')).toBeVisible({ timeout: 15_000 });

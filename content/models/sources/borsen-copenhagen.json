@@ -3,7 +3,7 @@
   "cityId": "copenhagen-indre-by",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": 192.8,
     "z": 287.2
   },
-  "scaleNote": "Dutch Renaissance bourse hall (~124×26 m) with stepped-gable skyline and historic four-dragon-tail twisted spire to 56 m (depicts pre-2024-fire silhouette).",
-  "triangleCount": 2720,
+  "scaleNote": "Dutch Renaissance bourse hall (~124×25 m) with Dutch gable dormers on both roof slopes and historic four-dragon-tail twisted copper spire to 56 m at centre-east tower.",
+  "triangleCount": 8812,
   "boundsLocal": {
     "min": [
-      -62,
+      -62.5,
       0,
-      -12
+      -12.2
     ],
     "max": [
-      62,
-      56.626,
-      12
+      62.5,
+      56,
+      12.2
     ]
   },
   "references": [

@@ -24,7 +24,7 @@
   },
   "labelAnchor": {
     "x": 1.4,
-    "y": 39,
+    "y": 39.4,
     "z": -285.9
   },
   "explorerCamera": {
@@ -63,25 +63,32 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 14.5,
+  "footprintRadius": 14,
   "model": {
     "section": "landmarks/spanish-synagogue-prague.lmr",
     "bounds": {
       "min": [
-        -14.3,
+        -14.4,
         0,
-        -13.325
+        -13.5
       ],
       "max": [
-        14.3,
-        36.6,
-        22.2
+        14.4,
+        35.4,
+        14.4
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-f576c0b1031e",
-    "sourceSha256": "f576c0b1031e227d852ff06838e4f2aef0ebd2f7d4b6899bbecb17c5a10e2208",
+    "sourceRevision": "atlas-landmarks-v1.0.0-a9a403c23463",
+    "sourceSha256": "a9a403c23463e89fc2d88e38bd9badb6aec301546f89cb6d3e2b1b6adda9d6cb",
     "validated": true,
     "yaw": 0
+  },
+  "image": {
+    "section": "images/spanish-synagogue-prague.webp",
+    "alt": "Photograph of Spanish Synagogue in prague-old-town showing the landmark's real architecture",
+    "author": "Chmee2",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spanish_Synagogue.jpg"
   },
   "quizCamera": {
     "target": [

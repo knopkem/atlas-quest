@@ -24,36 +24,43 @@
   },
   "labelAnchor": {
     "x": 313.1,
-    "y": 138.3,
+    "y": 139.8,
     "z": 56.5
   },
-  "footprintRadius": 61.6,
+  "footprintRadius": 63,
   "model": {
     "section": "landmarks/london-eye.lmr",
     "bounds": {
       "min": [
-        -61.65,
-        -0.338,
-        -12.25
+        -63.052,
+        -2,
+        -20
       ],
       "max": [
-        61.65,
-        134,
-        10
+        63.052,
+        133.827,
+        42
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-c64d853dc5b3",
-    "sourceSha256": "c64d853dc5b34536a38ec1767dd0550b2772cbcebe6ee9ce262681e1498105b1",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-404d4438988a",
+    "sourceSha256": "404d4438988acdd5c2ceb316a3334153e85e233daf33262eba0d6aec4ec7f3d3",
     "validated": true,
     "yaw": 1.4435
+  },
+  "image": {
+    "section": "images/london-eye.webp",
+    "alt": "Photograph of London Eye in london-westminster showing the landmark's real architecture",
+    "author": "Khamtran",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:London-Eye-2009.JPG"
   },
   "quizCamera": {
     "target": [
       313.1,
-      61.8,
+      62.5,
       56.5
     ],
-    "yaw": 1.4435,
+    "yaw": 1.88,
     "zoomIndex": 0,
     "orbitSeconds": 20,
     "minZoomIndex": -1,
@@ -63,10 +70,10 @@
   "explorerCamera": {
     "target": [
       313.1,
-      61.8,
+      62.5,
       56.5
     ],
-    "yaw": 1.87,
+    "yaw": 2.13,
     "zoomIndex": -1
   },
   "summary": "The London Eye, originally named the Millennium Wheel, is a cantilevered observation wheel on London’s South Bank along the River Thames. Standing 135 metres tall with a wheel diameter of 120 metres, it is the world’s tallest cantilevered observation wheel and attracts more than three million visitors a year. When it opened to the public in 2000 it was the world’s tallest Ferris wheel, holding that title until China’s 160-metre Star of Nanchang surpassed it in 2006.",

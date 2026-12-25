@@ -24,50 +24,57 @@
   },
   "labelAnchor": {
     "x": 391.8,
-    "y": 49.6,
+    "y": 49.5,
     "z": -247.8
   },
-  "footprintRadius": 36.3,
+  "footprintRadius": 39.5,
   "model": {
     "section": "landmarks/santa-maria-del-mar.lmr",
     "bounds": {
       "min": [
-        -17.2,
+        -19.882,
         0,
-        -34
+        -40.882
       ],
       "max": [
-        17.2,
-        45.6,
-        38.6
+        19.882,
+        45.5,
+        38.15
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-a4d5aa6add73",
-    "sourceSha256": "a4d5aa6add73a6c9d5ed5dff4d87e9af8a85c73f7768b83431ab9d4464cbf0a5",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-151d4511900d",
+    "sourceSha256": "151d4511900d12097dbb348735e066ad3d45bbc13219c0fd96a1bfac1635bcd2",
     "validated": true,
     "yaw": 2.6223
+  },
+  "image": {
+    "section": "images/santa-maria-del-mar.webp",
+    "alt": "Photograph of Basílica de Santa Maria del Mar in barcelona-gotic showing the landmark's real architecture",
+    "author": "Original photograph: Urga Derivative work: Hendrik Manuels Stoops Lugo (2026-12-19)",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Mar,_Barcelona_%E2%80%93_Main_fa%C3%A7ade_(perspective_corrected).png"
   },
   "quizCamera": {
     "target": [
       391.8,
-      21,
+      20.9,
       -247.8
     ],
-    "yaw": 2.2,
-    "zoomIndex": 2,
+    "yaw": 5.45,
+    "zoomIndex": 1,
     "orbitSeconds": 20,
-    "minZoomIndex": 1,
-    "maxZoomIndex": 4,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
     "validated": true
   },
   "explorerCamera": {
     "target": [
       391.8,
-      21,
+      20.9,
       -247.8
     ],
-    "yaw": 2.45,
-    "zoomIndex": 1
+    "yaw": 5.45,
+    "zoomIndex": 0
   },
   "summary": "Santa Maria del Mar, meaning Saint Mary of the Sea, is a church in Barcelona’s Ribera district built between 1329 and 1383 at the height of the Principality of Catalonia’s maritime and mercantile preeminence. It is an outstanding example of Catalan Gothic architecture, noted for a purity and unity of style unusual among large medieval buildings. Its broad rectangular nave, regular buttresses, large rose window and twin flat-topped towers create a calm, fortress-like silhouette in the old town.",
   "fact": "It was built between 1329 and 1383, at the height of Catalonia’s medieval maritime power.",

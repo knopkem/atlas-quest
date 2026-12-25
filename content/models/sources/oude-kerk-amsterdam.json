@@ -3,7 +3,7 @@
   "cityId": "amsterdam-centrum",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": 408.8,
     "z": -176.16
   },
-  "scaleNote": "Red-brick medieval church with tall slender brick-and-slate tower to ~68 m at measured OSM tower offset (-36 m from church centre).",
-  "triangleCount": 1086,
+  "scaleNote": "Red-brick medieval hall church with three steep slate roofs and tall brick tower to ~68 m (clock faces, belfry louvres, octagonal lantern and spire) at measured OSM tower offset.",
+  "triangleCount": 9386,
   "boundsLocal": {
     "min": [
-      -31.5,
+      -31.35,
       0,
-      -14
+      -27.95
     ],
     "max": [
-      42.023,
-      67.2,
-      14
+      42.053,
+      68,
+      28.45
     ]
   },
   "references": [

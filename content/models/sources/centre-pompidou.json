@@ -3,7 +3,7 @@
   "cityId": "paris-ile-louvre",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -15,17 +15,17 @@
     "z": -393.4
   },
   "scaleNote": "High-tech modernist cultural centre block (~64×46 m) with external colour-coded pipework and escalator tubes on its main facade.",
-  "triangleCount": 918,
+  "triangleCount": 5136,
   "boundsLocal": {
     "min": [
-      -31,
+      -32,
       0,
-      -21
+      -22
     ],
     "max": [
-      31,
+      32,
       40.8,
-      23.8
+      23.41
     ]
   },
   "references": [

@@ -1,14 +1,18 @@
 import type { Vec3 } from '@atlas/core';
-import { clamp } from '@atlas/core';
 import { decodeLmr1, type Atp1Bundle, type CityContent, type LandmarkContent } from '@atlas/map-format';
 import {
+  computeMinimapLayout,
   computeVisibleLabels,
+  isPointInMinimap,
+  minimapPointToWorld,
   OrbitCameraController,
   pickLabelAtPoint,
   pickLandmarkAtRay,
+  worldToMinimapPoint,
   type CameraBounds,
   type LandmarkLabelItem,
   type LandmarkPickTarget,
+  type MinimapLayout,
   type ProjectedLabel,
 } from '@atlas/exploration';
 import { AtlasRenderer, type RenderFrame } from '@atlas/renderer';
@@ -54,6 +58,8 @@ export class CityView {
   private readonly keys = new Set<string>();
   private readonly pointers = new Map<number, { x: number; y: number; button: number }>();
   private lastPinchDistance: number | null = null;
+  private minimapDragging = false;
+  private minimapPointerId: number | null = null;
   private downPosition: { x: number; y: number; time: number } | null = null;
   private multiTouchUsed = false;
   private raf = 0;
@@ -67,6 +73,8 @@ export class CityView {
   private readonly landmarkSampleVertices = new Map<string, Vec3[]>();
   private lastMeasuredFps = 60;
   private lastErrorText = '';
+  /** Per-rendered-frame hook (camera yaw in radians, dt seconds) for quiz reference-photo crossfade. */
+  onFrame?: (cameraYaw: number, dt: number) => void;
 
   constructor(
     bundle: Atp1Bundle,
@@ -184,6 +192,8 @@ export class CityView {
 
   setQuizPreset(preset: LandmarkContent['quizCamera'], opts: { autoOrbit?: boolean } = {}): void {
     if (!preset) return;
+    this.renderer.debugViewMode = 'normal';
+    this.renderer.debugLandmarkId = null;
     this.cameraMode = 'quiz';
     const wb = this.city.worldBounds;
     this.camera = new OrbitCameraController(
@@ -217,6 +227,8 @@ export class CityView {
     preset: { target: [number, number, number]; yaw: number; zoomIndex: number },
     animate = false,
   ): void {
+    this.renderer.debugViewMode = 'normal';
+    this.renderer.debugLandmarkId = null;
     if (this.cameraMode !== 'explorer') {
       const wb = this.city.worldBounds;
       this.cameraMode = 'explorer';
@@ -300,8 +312,155 @@ export class CityView {
     this.camera.resetView();
   }
 
+  /** Jumps directly to a custom orthographic camera (used by model audit tooling). */
+  renderCustomCamera(opts: {
+    target: [number, number, number];
+    yaw: number;
+    pitchDeg: number;
+    zoomIndex: number;
+    viewMode?: 'normal' | 'terrain-and-landmarks' | 'single-landmark';
+    landmarkId?: string;
+  }): void {
+    this.setReducedMotion(true);
+    this.setExplorerPreset({ target: opts.target, yaw: opts.yaw, zoomIndex: 0 }, false);
+    this.renderer.debugViewMode = opts.viewMode ?? 'normal';
+    this.renderer.debugLandmarkId = opts.landmarkId ?? null;
+    this.camera.setBounds({
+      minX: -1_000_000,
+      maxX: 1_000_000,
+      minZ: -1_000_000,
+      maxZ: 1_000_000,
+      minY: -100,
+      maxY: 1000,
+      minZoomIndex: -5,
+      maxZoomIndex: 8,
+    });
+    this.camera.setPreset(
+      { target: opts.target, yaw: opts.yaw, zoomIndex: opts.zoomIndex },
+      { animate: false, minZoomIndex: -5, maxZoomIndex: 8 },
+    );
+    const currentPitchDeg = (this.camera.getRenderState().cameraPitch * 180) / Math.PI;
+    this.camera.orbitBy(0, ((opts.pitchDeg - currentPitchDeg) * Math.PI) / 180);
+    this.renderer.prewarmMeshes(120);
+    this.renderFrames(6, 0.05);
+  }
+
+  /** Counts generic buildings whose footprint overlaps a world-space rectangle (overlap diagnostics). */
+  countBuildingsInRect(minX: number, maxX: number, minZ: number, maxZ: number): number {
+    let count = 0;
+    for (const b of this.world.buildings) {
+      if (b.originX + b.boundingRadius < minX || b.originX - b.boundingRadius > maxX) continue;
+      if (b.originZ + b.boundingRadius < minZ || b.originZ - b.boundingRadius > maxZ) continue;
+      count++;
+    }
+    return count;
+  }
+
+  /** Replaces one registered landmark mesh from preview LMR bytes and updates its local bounds. */
+  installPreviewLandmarkMesh(landmarkId: string, lmrBytes: Uint8Array): void {
+    const mesh = decodeLmr1(lmrBytes);
+    const lm = this.landmarks.find((l) => l.id === landmarkId);
+    if (!lm || !lm.model) throw new Error(`No landmark model ${landmarkId} in city view`);
+    const yaw = lm.model.yaw ?? 0;
+    this.renderer.registerLandmarkMesh(landmarkId, mesh, [lm.position.x, lm.position.y, lm.position.z], yaw);
+    lm.model.bounds = {
+      min: [...mesh.bounds.min] as [number, number, number],
+      max: [...mesh.bounds.max] as [number, number, number],
+    };
+  }
+
+  /** Raw OSM building envelopes around a landmark expressed in the landmark's local model coordinates. */
+  osmContextForLandmark(landmarkId: string): unknown {
+    const lm = this.landmarks.find((l) => l.id === landmarkId);
+    if (!lm) return null;
+    const yaw = lm.model?.yaw ?? 0;
+    const c = Math.cos(yaw),
+      s = Math.sin(yaw);
+    const pos = lm.position;
+    const pack = this.bundle.loadMapPack();
+    const nearby: Array<{
+      localMinX: number;
+      localMaxX: number;
+      localMinZ: number;
+      localMaxZ: number;
+      height: number;
+      style: number;
+    }> = [];
+    for (const r of pack.buildings) {
+      const dx = r.originX - pos.x,
+        dz = r.originZ - pos.z;
+      if (Math.hypot(dx, dz) > 190) continue;
+      // Corners of oriented building footprint in world space.
+      const corners: Array<[number, number]> = [];
+      for (const u of [-r.nx / 2, r.nx / 2])
+        for (const v of [-r.nz / 2, r.nz / 2]) {
+          const wx = r.originX + u * r.cos + v * r.sin;
+          const wz = r.originZ - u * r.sin + v * r.cos;
+          corners.push([wx - pos.x, wz - pos.z]);
+        }
+      // Model local transform: lx = dx*c - dz*s, lz = dx*s + dz*c.
+      const lxs = corners.map(([x, z]) => x * c - z * s);
+      const lzs = corners.map(([x, z]) => x * s + z * c);
+      let height = 0;
+      for (let i = 0; i < r.heights.length; i++) {
+        if (r.heights[i]! > height) height = r.heights[i]!;
+      }
+      nearby.push({
+        localMinX: Number(Math.min(...lxs).toFixed(1)),
+        localMaxX: Number(Math.max(...lxs).toFixed(1)),
+        localMinZ: Number(Math.min(...lzs).toFixed(1)),
+        localMaxZ: Number(Math.max(...lzs).toFixed(1)),
+        height: Number(height.toFixed(1)),
+        style: r.style,
+      });
+    }
+    nearby.sort(
+      (a, b) =>
+        Math.hypot(Number(a.localMinX + a.localMaxX), Number(a.localMinZ + a.localMaxZ)) -
+        Math.hypot(Number(b.localMinX + b.localMaxX), Number(b.localMinZ + b.localMaxZ)),
+    );
+    const groundAt = (lx: number, lz: number): number =>
+      Number(this.world.terrain.height(pos.x + lx * c + lz * s, pos.z - lx * s + lz * c).toFixed(2));
+    return {
+      id: lm.id,
+      position: pos,
+      yaw,
+      modelBounds: lm.model?.bounds ?? null,
+      terrainHeightsInLocalCorners: {
+        minMin: groundAt(-20, -20),
+        maxMin: groundAt(20, -20),
+        minMax: groundAt(-20, 20),
+        maxMax: groundAt(20, 20),
+      },
+      nearbyOsmLocalBoxes: nearby.slice(0, 30),
+    };
+  }
+
   nudgeAltitude(delta: number): void {
     this.camera.nudgeAltitude(delta);
+  }
+
+  /** Smoothly pans the camera target so a world point projects at the given CSS pixel position. */
+  centerWorldPointAtScreen(point: Vec3, targetScreenX: number, targetScreenY: number): void {
+    const st = this.camera.getRenderState();
+    const mpp = this.renderer.getViewHeight() / Math.max(1, window.innerHeight);
+    const [px, py] = this.renderer.project(point);
+    const dx = targetScreenX - px;
+    const dy = targetScreenY - py;
+    const yaw = st.cameraYaw;
+    const rx = Math.cos(yaw),
+      rz = -Math.sin(yaw);
+    const fx = -Math.sin(yaw),
+      fz = -Math.cos(yaw);
+    const a = -dx * mpp;
+    const b = (dy * mpp) / Math.max(0.3, Math.sin(st.cameraPitch));
+    const nx = st.cameraTarget[0] + a * rx + b * fx;
+    const nz = st.cameraTarget[2] + a * rz + b * fz;
+    this.camera.focusPreset({
+      target: [nx, st.cameraTarget[1], nz],
+      yaw: st.cameraYaw,
+      zoomIndex: st.zoomIndex,
+    });
   }
 
   private buildInputFrame(dt: number): {
@@ -360,6 +519,7 @@ export class CityView {
     };
     this.renderer.render(frame);
     this.drawOverlay(cam.cameraTarget);
+    this.onFrame?.(cam.cameraYaw, dt);
   }
 
   /** Synchronously renders a number of steps (used by automated tests and contact sheets). */
@@ -446,22 +606,50 @@ export class CityView {
   }
 
   private drawMinimap(ctx: CanvasRenderingContext2D, width: number, height: number, target: Vec3): void {
-    const size = Math.round(clamp(Math.min(width, height) * 0.2, 110, 180));
-    const mx = width - size - 16;
-    const my = height - size - 16;
+    const layout = computeMinimapLayout(width, height, this.city.worldBounds);
+    const { x: mx, y: my, size } = layout;
     ctx.fillStyle = 'rgba(13, 12, 18, 0.92)';
     ctx.fillRect(mx - 4, my - 4, size + 8, size + 8);
-    ctx.strokeStyle = '#dcd9cc';
-    ctx.lineWidth = 1.5;
+    ctx.strokeStyle = this.minimapDragging ? '#ffd35a' : '#dcd9cc';
+    ctx.lineWidth = this.minimapDragging ? 2.5 : 1.5;
     ctx.strokeRect(mx - 4, my - 4, size + 8, size + 8);
     ctx.drawImage(this.minimapCanvas, mx, my, size, size);
-    const wb = this.city.worldBounds;
-    const toMap = (x: number, z: number): [number, number] => [
-      mx + ((x - wb.minX) / (wb.maxX - wb.minX)) * size,
-      my + ((z - wb.minZ) / (wb.maxZ - wb.minZ)) * size,
+
+    // Visible ground footprint quad so player sees which area the camera covers.
+    const corners: Array<[number, number]> = [
+      [0, 0],
+      [width, 0],
+      [width, height],
+      [0, height],
     ];
+    const footprint: Array<[number, number]> = [];
+    for (const [sx, sy] of corners) {
+      const ray = this.renderer.rayFromScreen(sx, sy);
+      if (Math.abs(ray.direction[1]) < 1e-4) continue;
+      const t = (target[1] - ray.origin[1]) / ray.direction[1];
+      if (t <= 0 || t > 20_000) continue;
+      footprint.push(
+        worldToMinimapPoint(
+          layout,
+          ray.origin[0] + ray.direction[0] * t,
+          ray.origin[2] + ray.direction[2] * t,
+        ),
+      );
+    }
+    if (footprint.length === 4) {
+      ctx.beginPath();
+      ctx.moveTo(footprint[0]![0], footprint[0]![1]);
+      for (let i = 1; i < 4; i++) ctx.lineTo(footprint[i]![0], footprint[i]![1]);
+      ctx.closePath();
+      ctx.fillStyle = 'rgba(247, 244, 234, 0.10)';
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(247, 244, 234, 0.55)';
+      ctx.lineWidth = 1;
+      ctx.stroke();
+    }
+
     for (const lm of this.landmarks) {
-      const [px, py] = toMap(lm.position.x, lm.position.z);
+      const [px, py] = worldToMinimapPoint(layout, lm.position.x, lm.position.z);
       ctx.beginPath();
       ctx.arc(px, py, lm.id === this.selectedLandmarkId ? 4.5 : 2.8, 0, Math.PI * 2);
       ctx.fillStyle = lm.status === 'quiz-ready' ? '#ffd35a' : '#a4bccb';
@@ -470,7 +658,15 @@ export class CityView {
       ctx.lineWidth = 1;
       ctx.stroke();
     }
-    const [cx, cy] = toMap(target[0], target[2]);
+    const [cx, cy] = worldToMinimapPoint(layout, target[0], target[2]);
+    ctx.strokeStyle = '#0d0c12';
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    ctx.moveTo(cx - 7, cy);
+    ctx.lineTo(cx + 7, cy);
+    ctx.moveTo(cx, cy - 7);
+    ctx.lineTo(cx, cy + 7);
+    ctx.stroke();
     ctx.strokeStyle = '#f7f4ea';
     ctx.lineWidth = 2;
     ctx.beginPath();
@@ -479,6 +675,7 @@ export class CityView {
     ctx.moveTo(cx, cy - 7);
     ctx.lineTo(cx, cy + 7);
     ctx.stroke();
+
     // North indicator (world -z is north, mapped to top of minimap).
     ctx.fillStyle = '#0d0c12';
     ctx.fillRect(mx + 3, my + 3, 19, 18);
@@ -487,6 +684,27 @@ export class CityView {
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
     ctx.fillText('N', mx + 12.5, my + 12.5);
+
+    // Discoverability caption above the minimap.
+    ctx.font = '600 11px system-ui, -apple-system, Segoe UI, sans-serif';
+    const hint = 'Click or drag to move';
+    const hintW = ctx.measureText(hint).width + 12;
+    ctx.fillStyle = 'rgba(13, 12, 18, 0.88)';
+    ctx.fillRect(mx + size - hintW, my - 22, hintW, 19);
+    ctx.fillStyle = '#f7f4ea';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(hint, mx + size - hintW / 2, my - 12.5);
+  }
+
+  private jumpToMinimapPoint(clientX: number, clientY: number, layout: MinimapLayout): void {
+    const pt = minimapPointToWorld(layout, clientX, clientY, true);
+    const st = this.camera.getRenderState();
+    this.camera.focusPreset({
+      target: [pt.x, st.cameraTarget[1], pt.z],
+      yaw: st.cameraYaw,
+      zoomIndex: st.zoomIndex,
+    });
   }
 
   private isInteractiveCanvasTarget(target: EventTarget | null): boolean {
@@ -504,7 +722,55 @@ export class CityView {
     canvas.addEventListener('pointercancel', this.onPointerUp);
     canvas.addEventListener('wheel', this.onWheel, { passive: false });
     canvas.addEventListener('contextmenu', this.onContextMenu);
+    window.addEventListener('pointerdown', this.onMinimapPointerDown, true);
+    window.addEventListener('pointermove', this.onMinimapPointerMove);
+    window.addEventListener('pointerup', this.onMinimapPointerUp, true);
+    window.addEventListener('pointercancel', this.onMinimapPointerUp, true);
   }
+
+  private onMinimapPointerDown = (event: PointerEvent): void => {
+    if (event.button !== 0 && event.pointerType === 'mouse') return;
+    if (this.cameraMode !== 'explorer' || !this.options.minimapEnabled) return;
+    const layout = computeMinimapLayout(window.innerWidth, window.innerHeight, this.city.worldBounds);
+    if (!isPointInMinimap(layout, event.clientX, event.clientY)) return;
+    event.preventDefault();
+    event.stopPropagation();
+    this.minimapDragging = true;
+    this.minimapPointerId = event.pointerId;
+    this.pointers.clear();
+    this.downPosition = null;
+    this.renderer.canvas.style.cursor = 'grabbing';
+    this.camera.setUserInteracting(true);
+    this.jumpToMinimapPoint(event.clientX, event.clientY, layout);
+  };
+
+  private onMinimapPointerMove = (event: PointerEvent): void => {
+    if (this.minimapDragging && event.pointerId === this.minimapPointerId) {
+      event.preventDefault();
+      const layout = computeMinimapLayout(window.innerWidth, window.innerHeight, this.city.worldBounds);
+      this.jumpToMinimapPoint(event.clientX, event.clientY, layout);
+      return;
+    }
+    if (!this.minimapDragging && event.target === this.renderer.canvas) {
+      if (this.cameraMode === 'explorer' && this.options.minimapEnabled) {
+        const layout = computeMinimapLayout(window.innerWidth, window.innerHeight, this.city.worldBounds);
+        const over = isPointInMinimap(layout, event.clientX, event.clientY);
+        this.renderer.canvas.style.cursor = over ? 'grab' : '';
+      } else if (this.renderer.canvas.style.cursor) {
+        this.renderer.canvas.style.cursor = '';
+      }
+    }
+  };
+
+  private onMinimapPointerUp = (event: PointerEvent): void => {
+    if (!this.minimapDragging) return;
+    if (event.pointerId !== this.minimapPointerId && event.type !== 'pointercancel') return;
+    this.minimapDragging = false;
+    this.minimapPointerId = null;
+    this.renderer.canvas.style.cursor = '';
+    this.camera.setUserInteracting(false);
+    event.stopPropagation();
+  };
 
   private onContextMenu = (event: Event): void => event.preventDefault();
 
@@ -651,12 +917,12 @@ export class CityView {
     const h = this.renderer.canvas.clientHeight || window.innerHeight;
     const insideCount = projected.filter((p) => p[0] >= 0 && p[0] <= w && p[1] >= 0 && p[1] <= h).length;
 
-    // Eye position consistent with renderer's orthographic camera placement.
+    // Eye position consistent with renderer's orthographic camera placement (CAMERA_DISTANCE = 2000 m).
     const st = this.camera.getRenderState();
     const eye: Vec3 = [
-      st.cameraTarget[0] + Math.sin(st.cameraYaw) * Math.cos(st.cameraPitch) * 380,
-      st.cameraTarget[1] + Math.sin(st.cameraPitch) * 380,
-      st.cameraTarget[2] + Math.cos(st.cameraYaw) * Math.cos(st.cameraPitch) * 380,
+      st.cameraTarget[0] + Math.sin(st.cameraYaw) * Math.cos(st.cameraPitch) * 2000,
+      st.cameraTarget[1] + Math.sin(st.cameraPitch) * 2000,
+      st.cameraTarget[2] + Math.cos(st.cameraYaw) * Math.cos(st.cameraPitch) * 2000,
     ];
     let sampleCount = 0;
     let clearCount = 0;
@@ -708,9 +974,9 @@ export class CityView {
 
     const st = this.camera.getRenderState();
     const eye: Vec3 = [
-      st.cameraTarget[0] + Math.sin(st.cameraYaw) * Math.cos(st.cameraPitch) * 380,
-      st.cameraTarget[1] + Math.sin(st.cameraPitch) * 380,
-      st.cameraTarget[2] + Math.cos(st.cameraYaw) * Math.cos(st.cameraPitch) * 380,
+      st.cameraTarget[0] + Math.sin(st.cameraYaw) * Math.cos(st.cameraPitch) * 2000,
+      st.cameraTarget[1] + Math.sin(st.cameraPitch) * 2000,
+      st.cameraTarget[2] + Math.cos(st.cameraYaw) * Math.cos(st.cameraPitch) * 2000,
     ];
     const w = this.renderer.canvas.clientWidth || window.innerWidth;
     const h = this.renderer.canvas.clientHeight || window.innerHeight;
@@ -768,6 +1034,11 @@ export class CityView {
     canvas.removeEventListener('pointercancel', this.onPointerUp);
     canvas.removeEventListener('wheel', this.onWheel);
     canvas.removeEventListener('contextmenu', this.onContextMenu);
+    window.removeEventListener('pointerdown', this.onMinimapPointerDown, true);
+    window.removeEventListener('pointermove', this.onMinimapPointerMove);
+    window.removeEventListener('pointerup', this.onMinimapPointerUp, true);
+    window.removeEventListener('pointercancel', this.onMinimapPointerUp, true);
+    this.renderer.canvas.style.cursor = '';
     this.renderer.clearLandmarkMeshes();
     this.renderer.dispose();
     this.keys.clear();

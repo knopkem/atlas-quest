@@ -18,6 +18,8 @@ uniform vec3 uCameraUp;
 uniform vec3 uCameraForward;
 uniform vec3 uSunDirection;
 uniform vec2 uViewSize;
+uniform float uDepthSpan;
+uniform float uDepthOffset;
 uniform ivec2 uDitherOffset;
 uniform float uClouds;
 
@@ -38,24 +40,28 @@ void main() {
   vec3 color = srgb(clamp(raw.rgb, 0.0, 1.0));
   if (raw.a > 0.5) {
     float edge = 0.0;
+    float depthMetres = 0.15;
     vec2 offsets[4] = vec2[4](vec2(1, 0), vec2(-1, 0), vec2(0, 1), vec2(0, -1));
     for (int i = 0; i < 4; i++) {
       vec4 neighbor = texture(uScene, vUv + offsets[i] * uTexel);
       float otherDepth = texture(uDepth, vUv + offsets[i] * uTexel).r;
-      if ((neighbor.a < 0.5 && depth < otherDepth - 0.0002) || abs(depth - otherDepth) > 0.003) edge = 1.0;
+      float depthStep = abs(depth - otherDepth) * uDepthSpan;
+      if ((neighbor.a < 0.5 && depth < otherDepth - depthMetres / uDepthSpan) || depthStep > 2.4) edge = 1.0;
     }
     color = mix(color, color * 0.30, edge);
   }
 
-  // Reconstruct the orthographic world position so cloud shade stays on the city, not the screen.
-  vec2 ndc = vUv * 2.0 - 1.0;
-  vec3 world = uCameraTarget + uCameraRight * ndc.x * uViewSize.x + uCameraUp * ndc.y * uViewSize.y
-    + uCameraForward * (depth * 899.0 - 399.0);
-  vec2 cloudWorld = world.xz - uSunDirection.xz / uSunDirection.y * world.y - uTime * vec2(3.4, 1.9);
-  float clouds = texture(uNoiseMap, cloudWorld / 1500.0).r * 0.75 + texture(uNoiseMap, cloudWorld / 420.0 + 0.4).r * 0.25;
-  float cloudShade = clouds > 0.66 ? 1.0 : clouds > 0.635 ? 0.55 : 0.0;
-  vec3 shadowColour = color.r > color.g ? vec3(0.27, 0.36, 0.34) : vec3(0.30);
-  color *= 1.0 - shadowColour * cloudShade * 0.7 * uClouds;
+  // Reconstruct the orthographic world position so cloud shade stays on the city, never on the backdrop.
+  if (raw.a > 0.5) {
+    vec2 ndc = vUv * 2.0 - 1.0;
+    vec3 world = uCameraTarget + uCameraRight * ndc.x * uViewSize.x + uCameraUp * ndc.y * uViewSize.y
+      + uCameraForward * (depth * uDepthSpan + uDepthOffset);
+    vec2 cloudWorld = world.xz - uSunDirection.xz / uSunDirection.y * world.y - uTime * vec2(3.4, 1.9);
+    float clouds = texture(uNoiseMap, cloudWorld / 1500.0).r * 0.75 + texture(uNoiseMap, cloudWorld / 420.0 + 0.4).r * 0.25;
+    float cloudShade = clouds > 0.66 ? 1.0 : clouds > 0.635 ? 0.55 : 0.0;
+    vec3 shadowColour = color.r > color.g ? vec3(0.27, 0.36, 0.34) : vec3(0.30);
+    color *= 1.0 - shadowColour * cloudShade * 0.7 * uClouds;
+  }
 
   ivec2 pixel = ivec2(gl_FragCoord.xy);
   if (uRain > 0.01) {

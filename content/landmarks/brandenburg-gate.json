@@ -63,25 +63,32 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 37,
+  "footprintRadius": 35,
   "model": {
     "section": "landmarks/brandenburg-gate.lmr",
     "bounds": {
       "min": [
-        -45.6,
+        -35.4,
         0,
-        -8.9
+        -8.6
       ],
       "max": [
-        45.6,
-        26.1,
-        6.9
+        35.4,
+        25.99,
+        8.6
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-0f6520fc6bc0",
-    "sourceSha256": "0f6520fc6bc0ca7e8d3ef0bd504134338de087b447be769fef4ac3525b7ed29c",
+    "sourceRevision": "atlas-landmarks-v1.0.0-528bb4f049e0",
+    "sourceSha256": "528bb4f049e03fdfe5945e945c1a425a5a1094f7b8fddd21f85a8d69efafa850",
     "validated": true,
     "yaw": 1.5708
+  },
+  "image": {
+    "section": "images/brandenburg-gate.webp",
+    "alt": "Photograph of Brandenburg Gate in berlin-mitte showing the landmark's real architecture",
+    "author": "Thomas Wolf , www.foto-tw.de",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg"
   },
   "quizCamera": {
     "target": [

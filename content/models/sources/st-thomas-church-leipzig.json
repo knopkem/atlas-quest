@@ -3,7 +3,7 @@
   "cityId": "leipzig-center",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-landmarks-v1.0.0",
-  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,11 +14,19 @@
     "x": -272,
     "z": 52.5
   },
-  "scaleNote": "Late-Gothic hall church 76 m long, nave width 25 m, 68 m west tower with pointed Baroque spire (verified heights).",
-  "triangleCount": 928,
+  "scaleNote": "Late-Gothic hall church with warm sandstone nave, buttressed lancet bays, polygonal choir and 68 m west tower with steep slate spire.",
+  "triangleCount": 6508,
   "boundsLocal": {
-    "min": [-33.6, 0, -13.25],
-    "max": [49, 68.3, 13.25]
+    "min": [
+      -37.2,
+      0,
+      -12.95
+    ],
+    "max": [
+      46.05,
+      68,
+      12.95
+    ]
   },
   "references": [
     {

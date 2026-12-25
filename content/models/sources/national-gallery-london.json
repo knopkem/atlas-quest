@@ -3,7 +3,7 @@
   "cityId": "london-westminster",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -15,17 +15,17 @@
     "z": -580
   },
   "scaleNote": "Neoclassical Trafalgar Square gallery (~116×66 m main facade) with raised columned portico, pediment and central dome flanked by smaller domes.",
-  "triangleCount": 1890,
+  "triangleCount": 8600,
   "boundsLocal": {
     "min": [
-      -60,
+      -22.3,
       0,
-      -34
+      -57.3
     ],
     "max": [
-      60,
-      41.5,
-      37
+      37.8,
+      42.9,
+      57.3
     ]
   },
   "references": [

@@ -23,36 +23,43 @@
   },
   "labelAnchor": {
     "x": -20.75,
-    "y": 46,
+    "y": 50.1,
     "z": -128.73
   },
-  "footprintRadius": 36.8,
+  "footprintRadius": 33.8,
   "model": {
     "section": "landmarks/nieuwe-kerk-amsterdam.lmr",
     "bounds": {
       "min": [
-        -42,
+        -29.25,
         0,
-        -23.5
+        -27.757
       ],
       "max": [
-        31.5,
-        42,
-        23.5
+        29.7,
+        46.1,
+        39.757
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-538a0ab98d13",
-    "sourceSha256": "538a0ab98d132442cebf1f906eaffd7f39e01ebe4f49b4271e2649b9e31dc574",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-a0ed104e67a0",
+    "sourceSha256": "a0ed104e67a05733f430a650482d6bb30ce4ce6c92621b67d6b7fccfef59719d",
     "validated": true,
     "yaw": -0.96
+  },
+  "image": {
+    "section": "images/nieuwe-kerk-amsterdam.webp",
+    "alt": "Photograph of Nieuwe Kerk, Amsterdam in amsterdam-centrum showing the landmark's real architecture",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iglesia_Nueva,_%C3%81msterdam,_Pa%C3%ADses_Bajos,_2016-05-30,_DD_10-12_HDR.jpg"
   },
   "quizCamera": {
     "target": [
       -20.75,
-      19.3,
+      21.2,
       -128.73
     ],
-    "yaw": 2.8,
+    "yaw": 0.72,
     "zoomIndex": 1,
     "orbitSeconds": 20,
     "minZoomIndex": 0,
@@ -62,10 +69,10 @@
   "explorerCamera": {
     "target": [
       -20.75,
-      19.3,
+      21.2,
       -128.73
     ],
-    "yaw": 3.05,
+    "yaw": 0.97,
     "zoomIndex": 0
   },
   "summary": "The Nieuwe Kerk, or New Church, is a 15th-century church on Dam Square in Amsterdam, located immediately next to the Royal Palace. Originally a Catholic church, it became a Dutch Reformed church in 1578 and now belongs to the Protestant Church in the Netherlands. Despite its name, it predates the seventeenth-century Royal Palace beside it by more than a century. Its steep dark roofs, Gothic buttresses and cruciform plan — notably without a towering spire — form a historic ensemble with the palace on Dam Square.",

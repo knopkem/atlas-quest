@@ -16,6 +16,7 @@ export interface GameSettings {
   labelsEnabled: boolean;
   localNamesEnabled: boolean;
   minimapEnabled: boolean;
+  photoBlendEnabled: boolean;
 }
 
 export interface LandmarkProgress {
@@ -109,6 +110,7 @@ export function createDefaultSettings(reducedMotion = false): GameSettings {
     labelsEnabled: true,
     localNamesEnabled: false,
     minimapEnabled: true,
+    photoBlendEnabled: true,
   };
 }
 
@@ -148,6 +150,7 @@ function sanitizeSettings(raw: unknown, reducedMotionFallback: boolean): GameSet
     labelsEnabled: bool(raw.labelsEnabled, defaults.labelsEnabled),
     localNamesEnabled: bool(raw.localNamesEnabled, defaults.localNamesEnabled),
     minimapEnabled: bool(raw.minimapEnabled, defaults.minimapEnabled),
+    photoBlendEnabled: bool(raw.photoBlendEnabled, defaults.photoBlendEnabled),
   };
 }
 

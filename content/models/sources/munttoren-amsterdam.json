@@ -3,7 +3,7 @@
   "cityId": "amsterdam-centrum",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": 87.1,
     "z": 648.2
   },
-  "scaleNote": "Amsterdam Mint Tower (~40 m): medieval stone gate base with rebuilt 1620 octagonal Renaissance lantern and open spire.",
-  "triangleCount": 772,
+  "scaleNote": "Amsterdam Mint Tower (~45 m spire cross above ground): medieval stone gate base with arched passages, octagonal Renaissance lantern and slender dark slate spire on stone quay plinth.",
+  "triangleCount": 2332,
   "boundsLocal": {
     "min": [
-      -6.5,
-      0,
-      -6.5
+      -10.1,
+      -1.5,
+      -10.1
     ],
     "max": [
-      6.5,
+      10.1,
       45,
-      6.5
+      10.1
     ]
   },
   "references": [

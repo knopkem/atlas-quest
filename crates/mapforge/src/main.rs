@@ -113,6 +113,8 @@ enum Command {
         #[arg(long)]
         models_dir: PathBuf,
         #[arg(long)]
+        images_dir: Option<PathBuf>,
+        #[arg(long)]
         city_id: String,
         #[arg(long)]
         name: String,
@@ -326,6 +328,7 @@ fn run(cli: Cli) -> Result<(), String> {
             map_dir,
             landmarks_json,
             models_dir,
+            images_dir,
             city_id,
             name,
             country,
@@ -365,6 +368,34 @@ fn run(cli: Cli) -> Result<(), String> {
                         path: section.to_owned(),
                         bytes,
                         content_type: Some("application/octet-stream".into()),
+                    });
+                }
+                if let Some(image) = lm.get("image").filter(|v| !v.is_null()) {
+                    let section = image
+                        .get("section")
+                        .and_then(|s| s.as_str())
+                        .ok_or("landmark image.section must be a string")?;
+                    mapforge::atp1::assert_safe_section_path(section)?;
+                    let image_root =
+                        images_dir.clone().unwrap_or_else(|| PathBuf::from("content/images"));
+                    let rel_in_images = section.strip_prefix("images/").unwrap_or(section);
+                    let path = image_root.join(rel_in_images);
+                    let bytes = fs::read(&path).map_err(|e| {
+                        format!(
+                            "missing landmark image {} (section {section}): {e}",
+                            path.display()
+                        )
+                    })?;
+                    if bytes.len() < 16 || &bytes[0..4] != b"RIFF" || &bytes[8..12] != b"WEBP" {
+                        return Err(format!(
+                            "landmark image {} is not a valid WebP payload",
+                            path.display()
+                        ));
+                    }
+                    sections.push(Atp1InputSection {
+                        path: section.to_owned(),
+                        bytes,
+                        content_type: Some("image/webp".into()),
                     });
                 }
             }

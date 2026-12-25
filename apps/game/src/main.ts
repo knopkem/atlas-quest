@@ -5,6 +5,7 @@ import {
   dailyTourSeed,
   formatCategory,
   parseTourSeed,
+  PhotoBlendCycle,
   RoundController,
   type OutcomeKind,
   type PlannedRound,
@@ -69,6 +70,19 @@ interface ContactSheetApi {
   showPreset: (landmarkId: string, kind: 'quiz' | 'explorer') => Promise<unknown>;
   evaluateQuizYaw: (landmarkId: string, yaw: number, zoomIndex?: number) => Promise<unknown>;
   showOverview: (cityId: string) => Promise<void>;
+  showModelView: (
+    landmarkId: string,
+    viewMode: 'normal' | 'terrain-and-landmarks' | 'single-landmark',
+    view: {
+      target: [number, number, number];
+      yaw: number;
+      pitchDeg: number;
+      zoomIndex: number;
+      lmrUrl?: string;
+    },
+  ) => Promise<unknown>;
+  modelAuditInfo: (landmarkId: string) => unknown;
+  osmContext: (landmarkId: string) => unknown;
   cacheKeys: () => string[];
   gpuMeshCount: () => number;
 }
@@ -174,6 +188,9 @@ export class AtlasQuestApp {
   private factContext: 'tour' | 'explorer' | 'journal' = 'tour';
   private factLandmarkId: string | null = null;
   private factObjectUrl: string | null = null;
+  private photoCycle: PhotoBlendCycle | null = null;
+  private photoObjectUrl: string | null = null;
+  private lastPhotoYaw = 0;
   private loadController: AbortController | null = null;
   private previewController: AbortController | null = null;
   private pendingRetry: (() => void) | null = null;
@@ -318,6 +335,36 @@ export class AtlasQuestApp {
         if (!lm || !this.view) return Promise.reject(new Error(`Unknown landmark ${landmarkId}`));
         return Promise.resolve(this.view.evaluateQuizYaw(lm, yaw, zoomIndex));
       },
+      showModelView: async (landmarkId, viewMode, view) => {
+        if (!this.view) throw new Error('No city loaded');
+        const lm = this.view.landmarks.find((l) => l.id === landmarkId);
+        if (!lm) throw new Error(`Landmark ${landmarkId} not in loaded city`);
+        if (view.lmrUrl) {
+          const response = await fetch(view.lmrUrl, { cache: 'no-store' });
+          if (!response.ok) throw new Error(`Preview LMR fetch failed: HTTP ${response.status}`);
+          this.view.installPreviewLandmarkMesh(landmarkId, new Uint8Array(await response.arrayBuffer()));
+        }
+        this.view.setLabelsOptions({ labels: false });
+        this.view.renderCustomCamera({ ...view, viewMode, landmarkId });
+        this.view.renderer.gl.finish();
+        return this.view.measureLandmarkView(lm);
+      },
+      osmContext: (landmarkId) => this.view?.osmContextForLandmark(landmarkId) ?? null,
+      modelAuditInfo: (landmarkId) => {
+        if (!this.view) return null;
+        const lm = this.view.landmarks.find((l) => l.id === landmarkId);
+        if (!lm) return null;
+        const terrainY = this.view.world.terrain.height(lm.position.x, lm.position.z);
+        return {
+          id: lm.id,
+          cityId: lm.cityId,
+          position: lm.position,
+          yaw: lm.model?.yaw ?? 0,
+          localBounds: lm.model?.bounds ?? null,
+          terrainY,
+          heightDelta: lm.position.y - terrainY,
+        };
+      },
       cacheKeys: () => this.bundleCache.resolvedKeys(),
       gpuMeshCount: () => this.view?.renderer.gpuMeshCount ?? 0,
     };
@@ -343,6 +390,7 @@ export class AtlasQuestApp {
       if (mid) el(mid).hidden = mid !== id;
     }
     this.activeModal = id;
+    if (id) el('quiz-photo-overlay').hidden = true;
     el(id).hidden = false;
     const target = focusSelector
       ? el(id).querySelector<HTMLElement>(focusSelector)
@@ -407,6 +455,7 @@ export class AtlasQuestApp {
 
   async showHome(previewCityId?: string): Promise<void> {
     this.closeAllModals();
+    this.clearQuizPhoto();
     this.loadController?.abort();
     this.loadController = null;
     this.previewController?.abort();
@@ -597,7 +646,7 @@ export class AtlasQuestApp {
     const s = this.journal.data.settings;
     const canvas = el<HTMLCanvasElement>('world-canvas');
     const overlay = el<HTMLCanvasElement>('overlay-canvas');
-    return new CityView(bundle, city, cityLandmarks, canvas, overlay, {
+    const view = new CityView(bundle, city, cityLandmarks, canvas, overlay, {
       reducedMotion: s.reducedMotion,
       labelsEnabled: modeHint === 'explorer' ? s.labelsEnabled : false,
       localNamesEnabled: s.localNamesEnabled,
@@ -606,6 +655,74 @@ export class AtlasQuestApp {
         if (this.screen === 'explorer') this.onExplorerLandmarkPicked(id);
       },
     });
+    view.onFrame = (yaw, dt) => this.updateQuizPhotoBlend(yaw, dt);
+    return view;
+  }
+
+  private clearQuizPhoto(): void {
+    if (this.photoObjectUrl) {
+      URL.revokeObjectURL(this.photoObjectUrl);
+      this.photoObjectUrl = null;
+    }
+    this.photoCycle = null;
+    el('quiz-photo-overlay').hidden = true;
+  }
+
+  /** Loads the current round's pre-bundled reference WebP and resets its blend cycle. */
+  private setupQuizPhotoForRound(lm: LandmarkContent): void {
+    this.clearQuizPhoto();
+    this.updatePhotoToggleUi();
+    const image = lm.image;
+    if (!image || !this.view || !this.view.bundle.has(image.section)) return;
+    try {
+      const bytes = this.view.bundle.section(image.section);
+      this.photoObjectUrl = URL.createObjectURL(new Blob([bytes as BlobPart], { type: 'image/webp' }));
+      const img = el<HTMLImageElement>('quiz-photo-image');
+      img.src = this.photoObjectUrl;
+      // Keep alt neutral so screen readers do not reveal the quiz answer.
+      img.alt = 'Reference photograph of the subject for comparison';
+      el('quiz-photo-credit').textContent = `${image.author} · ${image.license}`;
+      this.photoCycle = new PhotoBlendCycle(undefined, this.journal.data.settings.reducedMotion);
+      this.lastPhotoYaw = this.view.snapshotInfo.cameraYaw;
+    } catch {
+      this.photoCycle = null;
+    }
+  }
+
+  private updatePhotoToggleUi(): void {
+    const on = this.journal.data.settings.photoBlendEnabled;
+    const btn = el<HTMLButtonElement>('btn-quiz-photo-toggle');
+    btn.setAttribute('aria-pressed', String(on));
+    btn.textContent = on ? 'Photo blend: on' : 'Photo blend: off';
+  }
+
+  private updateQuizPhotoBlend(cameraYaw: number, dt: number): void {
+    const overlay = el('quiz-photo-overlay');
+    let yawDelta = cameraYaw - this.lastPhotoYaw;
+    while (yawDelta > Math.PI) yawDelta -= Math.PI * 2;
+    while (yawDelta < -Math.PI) yawDelta += Math.PI * 2;
+    this.lastPhotoYaw = cameraYaw;
+
+    if (
+      !this.photoCycle ||
+      !this.journal.data.settings.photoBlendEnabled ||
+      this.screen !== 'quiz' ||
+      !this.activeTour ||
+      this.activeModal
+    ) {
+      if (!overlay.hidden) overlay.hidden = true;
+      return;
+    }
+
+    const state = this.photoCycle.step(dt, yawDelta);
+    overlay.dataset.phase = state.phase;
+    if (state.opacity <= 0.004 && state.phase === 'idle') {
+      overlay.hidden = true;
+      return;
+    }
+    overlay.hidden = false;
+    overlay.style.opacity = state.opacity.toFixed(3);
+    el('quiz-photo-progress-bar').style.width = `${Math.round(state.progress * 100)}%`;
   }
 
   private async enterRound(roundIndex: number): Promise<void> {
@@ -666,6 +783,7 @@ export class AtlasQuestApp {
       this.persistTourSession(roundIndex);
       this.showScreen('quiz');
       this.renderQuizHud();
+      this.setupQuizPhotoForRound(lm);
       this.announce(
         `Round ${roundIndex + 1} of ${tour.plan.rounds.length}. ${
           planned.questionType === 'landmark' ? 'Which landmark is this?' : 'Which city are you in?'
@@ -1054,7 +1172,12 @@ export class AtlasQuestApp {
           : 'Continue to next stop →'
         : 'Close fact card';
     el('btn-fact-explore').hidden = options.context === 'explorer';
-    this.openModal('fact-card', '#btn-fact-continue');
+    const card = el('fact-card');
+    const dockRight = options.context === 'explorer';
+    card.classList.toggle('docked-right', dockRight);
+    card.setAttribute('aria-modal', dockRight ? 'false' : 'true');
+    this.openModal('fact-card', '#btn-fact-close');
+    if (dockRight) this.keepExplorerLandmarkVisible(lm, false);
     this.announce(`${lm.name}. ${lm.localName}. ${lm.summary}`);
   }
 
@@ -1179,6 +1302,42 @@ export class AtlasQuestApp {
       item.textContent = `${item.dataset.landmarkId === lm.id ? '★ ' : ''}${this.landmarks.get(item.dataset.landmarkId ?? '')?.name ?? ''}`;
     }
     this.openFactCard(lm, { context: 'explorer' });
+    if (focusCamera) this.keepExplorerLandmarkVisible(lm, true);
+  }
+
+  /**
+   * Nudges the camera target when a selected Explorer landmark would sit behind the right-docked
+   * fact card (or the left Explorer panel), placing it in the clear area between the two panels.
+   */
+  private keepExplorerLandmarkVisible(lm: LandmarkContent, forceCenterFreeArea: boolean): void {
+    if (!this.view || this.view.mode !== 'explorer') return;
+    let wx = lm.position.x;
+    let wy = lm.position.y + 12;
+    let wz = lm.position.z;
+    if (lm.model) {
+      const b = lm.model.bounds;
+      const lx = (b.min[0] + b.max[0]) * 0.5;
+      const ly = (b.min[1] + b.max[1]) * 0.45;
+      const lz = (b.min[2] + b.max[2]) * 0.5;
+      const yaw = lm.model.yaw ?? 0;
+      const c = Math.cos(yaw),
+        s = Math.sin(yaw);
+      wx = lm.position.x + lx * c + lz * s;
+      wy = lm.position.y + ly;
+      wz = lm.position.z - lx * s + lz * c;
+    }
+    const [px, py] = this.view.renderer.project([wx, wy, wz]);
+    const cardRect = el('fact-card').getBoundingClientRect();
+    const panel = el('screen-explorer').querySelector<HTMLElement>('.explorer-panel');
+    const panelRight = panel ? panel.getBoundingClientRect().right : 0;
+    const behindCard = px > cardRect.left - 24 && py < cardRect.bottom + 20;
+    const behindPanel = px < panelRight + 20;
+    if (!forceCenterFreeArea && !behindCard && !behindPanel) return;
+    const freeLeft = Math.min(panelRight + 24, window.innerWidth * 0.35);
+    const freeRight = Math.max(freeLeft + 120, cardRect.left - 24);
+    const targetX = Math.min(freeRight - 20, (freeLeft + freeRight) / 2);
+    const targetY = Math.max(120, window.innerHeight * 0.42);
+    this.view.centerWorldPointAtScreen([wx, wy, wz], targetX, targetY);
   }
 
   // ---------- Journal and settings ----------
@@ -1294,6 +1453,7 @@ export class AtlasQuestApp {
     el<HTMLSelectElement>('setting-choice-count').value = String(s.choiceCount);
     el<HTMLInputElement>('setting-reduced-motion').checked = s.reducedMotion;
     el<HTMLInputElement>('setting-sound').checked = s.soundEnabled;
+    el<HTMLInputElement>('setting-photo-blend').checked = s.photoBlendEnabled;
     el<HTMLSelectElement>('setting-text-scale').value = s.textScale;
     el<HTMLInputElement>('setting-labels').checked = s.labelsEnabled;
     el<HTMLInputElement>('setting-local-names').checked = s.localNamesEnabled;
@@ -1309,6 +1469,7 @@ export class AtlasQuestApp {
       choiceCount,
       reducedMotion: el<HTMLInputElement>('setting-reduced-motion').checked,
       soundEnabled: el<HTMLInputElement>('setting-sound').checked,
+      photoBlendEnabled: el<HTMLInputElement>('setting-photo-blend').checked,
       textScale,
       labelsEnabled: el<HTMLInputElement>('setting-labels').checked,
       localNamesEnabled: el<HTMLInputElement>('setting-local-names').checked,
@@ -1323,6 +1484,9 @@ export class AtlasQuestApp {
     document.documentElement.dataset.reducedMotion = String(s.reducedMotion);
     this.sound.setEnabled(s.soundEnabled);
     this.view?.setReducedMotion(s.reducedMotion);
+    this.photoCycle?.setReducedMotion(s.reducedMotion);
+    this.updatePhotoToggleUi();
+    if (!s.photoBlendEnabled) el('quiz-photo-overlay').hidden = true;
     this.view?.setLabelsOptions({
       labels: s.labelsEnabled,
       localNames: s.localNamesEnabled,
@@ -1391,6 +1555,13 @@ export class AtlasQuestApp {
       this.pendingRetry?.();
     });
 
+    el('btn-quiz-photo-toggle').addEventListener('click', () => {
+      this.journal.updateSettings({
+        photoBlendEnabled: !this.journal.data.settings.photoBlendEnabled,
+      });
+      this.applySettingsSideEffects();
+      if (this.journal.data.settings.photoBlendEnabled) this.photoCycle?.reset();
+    });
     el('btn-hint').addEventListener('click', () => this.useHint());
     el('btn-quiz-continue').addEventListener('click', () => this.advanceTour());
     el('btn-pause-quiz').addEventListener('click', () => this.openModal('pause-panel'));
@@ -1417,6 +1588,7 @@ export class AtlasQuestApp {
       'setting-choice-count',
       'setting-reduced-motion',
       'setting-sound',
+      'setting-photo-blend',
       'setting-text-scale',
       'setting-labels',
       'setting-local-names',
@@ -1501,7 +1673,9 @@ export class AtlasQuestApp {
         return;
       }
       if (event.key === 'Tab' && this.activeModal) {
-        this.trapFocus(event, el(this.activeModal));
+        const dockedFact =
+          this.activeModal === 'fact-card' && el('fact-card').classList.contains('docked-right');
+        if (!dockedFact) this.trapFocus(event, el(this.activeModal));
         return;
       }
       if (event.ctrlKey || event.metaKey || event.altKey) return;
@@ -1594,6 +1768,13 @@ export class AtlasQuestApp {
       view: this.view?.snapshotInfo ?? null,
       bundleCacheKeys: this.bundleCache.resolvedKeys(),
       externalRequests: [...this.externalRequests],
+      photoBlend: this.photoCycle
+        ? {
+            ...this.photoCycle.getSnapshot(),
+            visible: !el('quiz-photo-overlay').hidden,
+            enabled: this.journal.data.settings.photoBlendEnabled,
+          }
+        : null,
       settings: { ...this.journal.data.settings },
       journal: {
         postcardsUnlocked: Object.values(this.journal.data.landmarks).filter((p) => p.postcardUnlocked)

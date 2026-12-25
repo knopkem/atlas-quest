@@ -3,7 +3,7 @@
   "cityId": "leipzig-center",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-landmarks-v1.0.0",
-  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,11 +14,19 @@
     "x": -80.1,
     "z": -63.8
   },
-  "scaleNote": "93.2 m long Renaissance hall with steep dormered roof to ~31 m and left-offset clock tower to 44 m.",
-  "triangleCount": 1840,
+  "scaleNote": "93.2 m Renaissance hall with ground arcades, continuous frieze and cornices, steep dormered roof to 31 m and left-offset clock tower to 44 m.",
+  "triangleCount": 24096,
   "boundsLocal": {
-    "min": [-47.1, 0, -10.9],
-    "max": [47.1, 42.7, 12.64]
+    "min": [
+      -47.32,
+      0,
+      -10.9
+    ],
+    "max": [
+      47.32,
+      44,
+      13.52
+    ]
   },
   "references": [
     {
@@ -26,7 +34,7 @@
       "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Leipzig)"
     },
     {
-      "title": "OSM Altes Rathaus way 8031319 footprint (-80.1, -63.8)",
+      "title": "OSM Altes Rathaus way 8031319 footprint (-80.1, -63.8), tower part offset (-11.57, +7.94)",
       "url": "https://www.openstreetmap.org/way/8031319"
     }
   ],

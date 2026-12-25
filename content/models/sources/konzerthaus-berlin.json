@@ -3,7 +3,7 @@
   "cityId": "berlin-mitte",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-landmarks-v1.0.0",
-  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,11 +14,19 @@
     "x": 125.5,
     "z": 435.8
   },
-  "scaleNote": "Neoclassical concert hall ~60 m wide along facade with Ionic portico, pediment and roof sculpture group to ~31 m.",
-  "triangleCount": 1002,
+  "scaleNote": "Schinkel Greek Revival concert hall ~72 m wide incl. lateral wings along local x, Ionic portico facing local +z (west), Apollo ridge group to ~32 m.",
+  "triangleCount": 3716,
   "boundsLocal": {
-    "min": [-40.1, 0, -26],
-    "max": [40.1, 32.22, 25.5]
+    "min": [
+      -35.6,
+      0,
+      -28.8
+    ],
+    "max": [
+      35.6,
+      31.85,
+      28.8
+    ]
   },
   "references": [
     {

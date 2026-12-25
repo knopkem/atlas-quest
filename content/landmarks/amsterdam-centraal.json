@@ -24,50 +24,57 @@
   },
   "labelAnchor": {
     "x": 543.9,
-    "y": 62.8,
+    "y": 60.8,
     "z": -617.75
   },
-  "footprintRadius": 34,
+  "footprintRadius": 78.5,
   "model": {
     "section": "landmarks/amsterdam-centraal.lmr",
     "bounds": {
       "min": [
-        -34,
+        -78.5,
         0,
-        -12
+        -86.55
       ],
       "max": [
-        34,
-        58.8,
-        46.4
+        78.5,
+        56.8,
+        6.05
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-fec95c67182d",
-    "sourceSha256": "fec95c67182d7d76437cb91bfd9c921a4961514298febe88edea945b431dd4ee",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-246694014642",
+    "sourceSha256": "246694014642092660d7a7adf1cdaf51e23871fcf6e614c3266c67eaebb26eb4",
     "validated": true,
     "yaw": -0.53907
+  },
+  "image": {
+    "section": "images/amsterdam-centraal.webp",
+    "alt": "Photograph of Amsterdam Centraal station in amsterdam-centrum showing the landmark's real architecture",
+    "author": "Slaunger",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam_Centraal_2016-09-13.jpg"
   },
   "quizCamera": {
     "target": [
       543.9,
-      27,
+      26.1,
       -617.75
     ],
-    "yaw": 2.6,
-    "zoomIndex": 1,
+    "yaw": -0.45,
+    "zoomIndex": -1,
     "orbitSeconds": 20,
-    "minZoomIndex": 0,
-    "maxZoomIndex": 3,
+    "minZoomIndex": -2,
+    "maxZoomIndex": 1,
     "validated": true
   },
   "explorerCamera": {
     "target": [
       543.9,
-      27,
+      26.1,
       -617.75
     ],
-    "yaw": 2.75,
-    "zoomIndex": 0
+    "yaw": -0.2,
+    "zoomIndex": -2
   },
   "summary": "Amsterdam Centraal is Amsterdam’s largest railway station and a major international hub in North Holland. Its Gothic and Renaissance Revival red-brick station building, with tower accents and a cast-iron platform roof spanning about 40 metres, faces the city side. Used by around 192,000 passengers a day, it is the second busiest station in the Netherlands after Utrecht Centraal and the country’s most visited Rijksmonument. Its long platform sheds extend behind the facade, including one of the longest railway platforms in the country at 695 metres.",
   "fact": "It serves about 192,000 passengers daily and is the most visited Rijksmonument in the Netherlands.",

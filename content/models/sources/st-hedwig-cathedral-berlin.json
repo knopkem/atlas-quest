@@ -3,7 +3,7 @@
   "cityId": "berlin-mitte",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-landmarks-v1.0.0",
-  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,11 +14,19 @@
     "x": 328,
     "z": 191.8
   },
-  "scaleNote": "Pantheon-inspired circular domed rotunda (~36 m diameter) with curved columned portico to ~46 m.",
-  "triangleCount": 1730,
+  "scaleNote": "Pantheon-inspired circular domed rotunda (~34 m drum diameter) with straight 6-column portico on local +z and dark copper dome to ~44 m.",
+  "triangleCount": 4140,
   "boundsLocal": {
-    "min": [-20.575, 0, -18.2],
-    "max": [20.575, 44.2, 24.893]
+    "min": [
+      -20.4,
+      0,
+      -20.4
+    ],
+    "max": [
+      20.4,
+      44,
+      30.5
+    ]
   },
   "references": [
     {

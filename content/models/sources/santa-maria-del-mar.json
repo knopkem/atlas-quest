@@ -3,7 +3,7 @@
   "cityId": "barcelona-gotic",
   "modelType": "explicit-authored-low-poly",
   "specVersion": "atlas-m7-landmarks-v1.0.0",
-  "generator": "tools/author-m7-models.mjs",
+  "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
   "units": "metres",
@@ -14,18 +14,18 @@
     "x": 391.8,
     "z": -247.8
   },
-  "scaleNote": "Catalan Gothic basilica (pure rectangular 68×34 m body, wide low-pitched tile roof, twin crenellated flat-top west towers and large rose window).",
-  "triangleCount": 734,
+  "scaleNote": "Catalan Gothic basilica (stepped nave and side-aisle body ~77×35 m, twin octagonal west towers to ~43 m and large rose window, roof lantern ~45 m).",
+  "triangleCount": 6076,
   "boundsLocal": {
     "min": [
-      -17.2,
+      -19.882,
       0,
-      -34
+      -40.882
     ],
     "max": [
-      17.2,
-      45.6,
-      38.6
+      19.882,
+      45.5,
+      38.15
     ]
   },
   "references": [

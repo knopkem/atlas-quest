@@ -24,50 +24,57 @@
   },
   "labelAnchor": {
     "x": -669.3,
-    "y": 25.4,
+    "y": 25.7,
     "z": -446.1
   },
-  "footprintRadius": 28.9,
+  "footprintRadius": 29,
   "model": {
     "section": "landmarks/louvre-pyramid.lmr",
     "bounds": {
       "min": [
-        -28.942,
-        -0.092,
-        -26
+        -29,
+        0,
+        -29
       ],
       "max": [
-        28.942,
-        21.292,
-        26.942
+        29,
+        21.742,
+        29
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-4e6d565c5c9e",
-    "sourceSha256": "4e6d565c5c9eaba9895e0ef1faa7c926b9a7782c67c4cc40a4f2b8e0893e6f34",
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-b66b7df79d3a",
+    "sourceSha256": "b66b7df79d3a0a48c4932b3a46bf846d4347750c7d9ba31b7de56ca9941b01c1",
     "validated": true,
     "yaw": -0.3638
+  },
+  "image": {
+    "section": "images/louvre-pyramid.webp",
+    "alt": "Photograph of Louvre Pyramid in paris-ile-louvre showing the landmark's real architecture",
+    "author": "Hteink.min",
+    "license": "CC-BY-SA-3.0",
+    "sourceUrl": "https://en.wikipedia.org/wiki/File:Louvre_Pyramid.jpg"
   },
   "quizCamera": {
     "target": [
       -669.3,
-      9.8,
+      10,
       -446.1
     ],
     "yaw": 3,
-    "zoomIndex": 2,
+    "zoomIndex": 1,
     "orbitSeconds": 20,
-    "minZoomIndex": 1,
-    "maxZoomIndex": 4,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
     "validated": true
   },
   "explorerCamera": {
     "target": [
       -669.3,
-      9.8,
+      10,
       -446.1
     ],
     "yaw": 3.25,
-    "zoomIndex": 1
+    "zoomIndex": 0
   },
   "summary": "The Louvre Pyramid is a large glass-and-metal entrance way and skylight in the Cour Napoléon, the main courtyard of the Louvre Palace in Paris. Designed by Chinese-American architect I. M. Pei, it serves as the principal entrance to the Louvre Museum, allowing daylight into the underground visitors’ hall below while opening sight lines to the surrounding classical palace architecture. It is accompanied in the courtyard by three smaller pyramids of the same style, and an Inverted Pyramid brings light to underground passageways.",
   "fact": "The main Louvre Pyramid is surrounded by three smaller pyramids of the same style in Cour Napoléon.",

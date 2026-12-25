@@ -63,25 +63,32 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 38,
+  "footprintRadius": 41,
   "model": {
     "section": "landmarks/st-thomas-church-leipzig.lmr",
     "bounds": {
       "min": [
-        -33.6,
+        -37.2,
         0,
-        -13.25
+        -12.95
       ],
       "max": [
-        49,
-        68.3,
-        13.25
+        46.05,
+        68,
+        12.95
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-f0c85b0cf151",
-    "sourceSha256": "f0c85b0cf1517e8ab08029624140387d2d86f9dc7b3fc2f4d3e489e5b4ee7455",
+    "sourceRevision": "atlas-landmarks-v1.0.0-e1a11ff846b9",
+    "sourceSha256": "e1a11ff846b953e95db9a2cc4462ff8a648cd9172a1c2158a077db0caed66bc2",
     "validated": true,
     "yaw": 0.12
+  },
+  "image": {
+    "section": "images/st-thomas-church-leipzig.webp",
+    "alt": "Photograph of St. Thomas Church in leipzig-center showing the landmark's real architecture",
+    "author": "Dirk Goldhahn",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leipzig_Thomaskirche.jpg"
   },
   "quizCamera": {
     "target": [

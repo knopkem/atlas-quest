@@ -63,25 +63,32 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 29,
+  "footprintRadius": 28,
   "model": {
     "section": "landmarks/church-of-our-lady-before-tyn.lmr",
     "bounds": {
       "min": [
-        -15.75,
+        -15.58,
         0,
-        -27
+        -29.4
       ],
       "max": [
-        15.75,
-        81.3,
-        27
+        15.58,
+        80,
+        26.35
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-e6d7203c28c3",
-    "sourceSha256": "e6d7203c28c38062714e41a47aa882f75ab8aaf3149df1291a6175e34e9d8c80",
+    "sourceRevision": "atlas-landmarks-v1.0.0-75e44e845bff",
+    "sourceSha256": "75e44e845bff1ee8478dde10216c23770c0ace68ead3f700465855103e0a0c4a",
     "validated": true,
     "yaw": -1.244
+  },
+  "image": {
+    "section": "images/church-of-our-lady-before-tyn.webp",
+    "alt": "Photograph of Church of Our Lady before Týn in prague-old-town showing the landmark's real architecture",
+    "author": "A.Savin",
+    "license": "FAL",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Old_Town_Hall_Tower_img2.jpg"
   },
   "quizCamera": {
     "target": [
