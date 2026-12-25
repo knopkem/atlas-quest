@@ -20,11 +20,13 @@ function gothicWin(
 ) {
   b.translate(x, y, e + 0.02, () => {
     b.box(w + 0.6, h, 0.24, surround);
-    b.prismGable(0.24, head, w + 0.6, surround, { axis: 'z' });
+    b.translate(0, h, 0, () => b.prismGable(0.24, head, w + 0.6, surround, { axis: 'z' }));
   });
   b.translate(x, y + 0.25, e + 0.14, () => {
     b.box(w, h - 0.25, 0.12, glass);
-    b.prismGable(0.12, Math.max(0.4, head - 0.25), w, glass, { axis: 'z' });
+    b.translate(0, h - 0.25, 0, () =>
+      b.prismGable(0.12, Math.max(0.4, head - 0.25), w, glass, { axis: 'z' }),
+    );
   });
   b.translate(x, y - 0.28, e + 0.08, () => b.box(w + 0.95, 0.3, 0.4, cap));
   if (mullion && w >= 1.7) {
@@ -38,6 +40,32 @@ function classicalWin(b, x, y, e, w, h, { frame = C.cream, glass = C.glass, trim
   b.translate(x, y + 0.22, e + 0.13, () => b.box(w, h, 0.12, glass));
   b.translate(x, y - 0.3, e + 0.12, () => b.box(w + 1.05, 0.3, 0.5, trim));
   b.translate(x, y + h + 0.5, e + 0.1, () => b.box(w + 0.95, 0.35, 0.4, trim));
+}
+
+/** Pale blue clock glass, gilded rim and twelve applied hour markers on all four tower faces. */
+function detailedClock4(b, y, extent, radius) {
+  clock4(b, y, extent, radius, C.goldDark, C.paleBlue);
+  for (const rot of SIDES) {
+    b.rotateY(rot, () => {
+      for (let i = 0; i < 12; i++) {
+        const a = (i / 12) * Math.PI * 2;
+        b.translate(Math.sin(a) * radius * 0.79, y + Math.cos(a) * radius * 0.79, extent + 0.58, () =>
+          b.rotateZ(-a, () => b.box(0.13, radius * 0.12, 0.12, C.dark)),
+        );
+      }
+      // A second concentric dark track reads through the pale glass at diorama scale.
+      for (let i = 0; i < 24; i++) {
+        const a0 = (i / 24) * Math.PI * 2;
+        const a1 = ((i + 1) / 24) * Math.PI * 2;
+        b.beam(
+          [Math.sin(a0) * radius * 0.62, y + Math.cos(a0) * radius * 0.62, extent + 0.59],
+          [Math.sin(a1) * radius * 0.62, y + Math.cos(a1) * radius * 0.62, extent + 0.59],
+          0.09,
+          C.glassDark,
+        );
+      }
+    });
+  }
 }
 
 /** Gothic pinnacle standing on support surface at y. Tip at y + h. */
@@ -73,8 +101,8 @@ function flyingButtressStation(b, x, zIn, zOut, pierTopY, wallAttachY, col = C.s
 
 /** Custom cantilevered observation wheel with clean non-crossing A-frame legs and level glass pods. */
 function buildLondonEye(b) {
-  const hubY = 71.8;
-  const R = 61;
+  const hubY = 72.5;
+  const R = 60;
   const stone = C.stoneLight;
   const rimCol = C.stoneLight;
 
@@ -93,28 +121,32 @@ function buildLondonEye(b) {
   };
   for (const zOff of [-1.7, 1.7]) {
     for (let i = 0; i < segs; i++) {
-      b.beam(ringPt(i, R, zOff), ringPt(i + 1, R, zOff), 1.3, rimCol);
-      b.beam(ringPt(i, R - 3.2, zOff), ringPt(i + 1, R - 3.2, zOff), 0.55, C.slateLight);
+      b.beam(ringPt(i, R, zOff), ringPt(i + 1, R, zOff), 0.9, rimCol);
+      b.beam(ringPt(i, R - 3.2, zOff), ringPt(i + 1, R - 3.2, zOff), 0.45, C.slateLight);
     }
   }
   for (let i = 0; i < segs; i += 2) {
-    b.beam(ringPt(i, R, -1.7), ringPt(i, R, 1.7), 0.55, rimCol);
-    b.beam(ringPt(i, R - 3.2, -1.7), ringPt(i + 1, R, -1.7), 0.4, C.slateLight);
+    b.beam(ringPt(i, R, -1.7), ringPt(i, R, 1.7), 0.45, rimCol);
+    b.beam(ringPt(i, R - 3.2, -1.7), ringPt(i + 1, R, -1.7), 0.3, C.slateLight);
   }
 
-  // 32 glass capsules straddling and hanging just under the rim (kept upright like real pods).
+  // Thin cable spokes and 32 upright glass capsules mounted just outside the 120 m rim.
   for (let i = 0; i < 32; i++) {
     const a = (i / 32) * Math.PI * 2 + Math.PI / 64;
     const cx = Math.cos(a) * R;
     const cy = hubY + Math.sin(a) * R;
+    const podR = R + 1.7;
+    const px = Math.cos(a) * podR;
+    const py = hubY + Math.sin(a) * podR;
     for (const zOff of [-1.2, 1.2]) {
-      b.beam([0, hubY, zOff * 2.2], [cx, cy, zOff], 0.38, rimCol);
+      b.beam([0, hubY, zOff * 2.2], [cx, cy, zOff], 0.22, rimCol);
     }
-    b.translate(cx, cy, 0, () => {
-      b.translate(0, -1.1, 0, () => b.box(1.9, 2.2, 4.8, C.slateLight));
-      b.translate(0, -4.1, 0, () => b.box(4.1, 3.2, 5.2, C.paleBlue));
-      b.translate(0, -2.9, 0, () => b.box(4.25, 1.1, 5.35, C.glassLight));
-      b.translate(0, -0.95, 0, () => b.box(3.3, 0.35, 4.3, stone));
+    b.beam([cx, cy, 0], [px, py, 0], 0.42, C.slateLight);
+    b.translate(px, py, 0, () => {
+      b.translate(0, -1.2, 0, () => b.box(1.9, 2.2, 4.8, C.slateLight));
+      b.translate(0, -2.9, 0, () => b.box(4.1, 3.2, 5.2, C.paleBlue));
+      b.translate(0, -1.7, 0, () => b.box(4.25, 1.1, 5.35, C.glassLight));
+      b.translate(0, 0.25, 0, () => b.box(3.3, 0.35, 4.3, stone));
     });
   }
 
@@ -140,21 +172,12 @@ function buildLondonEye(b) {
     const f = mainFoot[k];
     const t = mainTop[k];
     b.beam(f, t, 3.0, stone);
-    // Rear leg of each A-frame for side elevation depth.
+    // The two main legs form the land-side A; much thinner rear backstays stabilize the cantilevered hub.
     const s = k === 0 ? -1 : 1;
-    b.beam([s * 12.5, deckY, 6.5], [s * 2.4, hubY - 0.5, 2.2], 2.3, stone);
-    // Concrete anchor blocks on plinth under feet.
+    b.beam([s * 18, deckY, -14], [s * 1.2, hubY - 0.8, -2.5], 0.52, C.slateLight);
+    // Concrete anchor blocks on plinth under feet and cable anchors.
     b.translate(f[0], deckY - 0.6, f[2], () => b.box(5.2, 2.4, 6.0, C.sandstone));
-    b.translate(s * 12.5, deckY - 0.6, 6.5, () => b.box(4.2, 2.0, 5.0, C.sandstone));
-  }
-  // Cross ties between the two main legs (computed along leg line so ends touch legs).
-  for (const frac of [0.38, 0.66]) {
-    const p0 = [
-      mainFoot[0][0] + (mainTop[0][0] - mainFoot[0][0]) * frac,
-      mainFoot[0][1] + (mainTop[0][1] - mainFoot[0][1]) * frac,
-      mainFoot[0][2] + (mainTop[0][2] - mainFoot[0][2]) * frac,
-    ];
-    b.beam(p0, [-p0[0], p0[1], p0[2]], 1.6, stone);
+    b.translate(s * 18, deckY - 0.6, -14, () => b.box(3.2, 1.8, 3.2, C.sandstone));
   }
 
   // Cantilevered boarding platform deck beside wheel on plinth.
@@ -210,7 +233,7 @@ export default [
     camYaw: 0.51,
     frontYaw: 0.51,
     scaleNote:
-      'Elizabeth Tower to 96 m (verified Wikipedia height), square 12 m base (verified) and 6.9 m clock dials (verified).',
+      'Elizabeth Tower to 96 m (verified Wikipedia height), square 12 m base (verified), 6.9 m pale-blue clock dials (verified), traceried belfry and grey ornate spire.',
     references: [
       {
         title:
@@ -220,8 +243,8 @@ export default [
       { title: 'OSM Elizabeth Tower way 123557148 footprint', url: 'https://www.openstreetmap.org/' },
     ],
     build(b) {
-      const honey = C.sandstoneLight;
-      const trim = C.stoneLight;
+      const honey = C.ochreLight;
+      const trim = C.sandstoneLight;
       // Stepped plinth and base on ground.
       b.box(14.2, 1.6, 14.2, C.sandstoneDark);
       b.translate(0, 1.6, 0, () => b.box(13.2, 1.4, 13.2, C.sandstone));
@@ -272,9 +295,13 @@ export default [
               }
             });
           }
-          // Four large 6.9 m clock dials (radius 3.45) centred at local y=8 on clock stage walls.
-          clock4(b, 8, 6.43, 3.45, C.gold, C.cream);
-          b.translate(0, 16, 0, () => b.box(14.2, 1.4, 14.2, trim));
+          // Four large 6.9 m pale-blue clock dials (radius 3.45) with gilded rims and applied hour tracks.
+          detailedClock4(b, 8, 6.43, 3.45);
+          b.translate(0, 16, 0, () => {
+            b.box(14.2, 1.4, 14.2, trim);
+            for (const sx of [-1, 1])
+              for (const sz of [-1, 1]) pinnacle(b, sx * 6.1, 1.4, sz * 6.1, 0.55, 6.0, C.cream);
+          });
         });
       });
 
@@ -320,7 +347,7 @@ export default [
             for (const sz of [-1, 1]) pinnacle(b, sx * 5.3, 0.8, sz * 5.3, 0.75, 4.6, C.cream);
           // Steep pyramidal slate spire from y=83.0 to y=93.8.
           b.translate(0, 0.8, 0, () => {
-            b.pyramid(11.8, 10.8, 11.8, C.slate);
+            b.pyramid(11.8, 10.8, 11.8, C.slateLight);
             // Four small dormer gables embedded in the 4 spire slopes near base.
             for (const rot of SIDES) {
               b.rotateY(rot, () => {
@@ -350,7 +377,7 @@ export default [
     camYaw: 0.85,
     frontYaw: 0.85,
     scaleNote:
-      'Gothic Revival riverfront palace (~260 m length along measured axis from Big Ben to Victoria Tower) with Victoria Tower at measured position (-80.2, 614.3).',
+      'Gothic Revival riverfront palace (~260 m length along measured axis from Big Ben to Victoria Tower) with three-tier bay rhythm, pinnacled river pavilions, Central Tower and Victoria Tower at measured position (-80.2, 614.3).',
     references: [
       {
         title: 'Palace of Westminster (meeting place of the UK Parliament)',
@@ -400,6 +427,7 @@ export default [
               wallFace(b, sideRot, 10.5, (e) => {
                 gothicWin(b, wx, 1.4, e, 2.5, 6.4, { surround: C.cream, head: 1.2 });
                 gothicWin(b, wx, 10.8, e, 2.5, 6.4, { surround: C.cream, head: 1.2 });
+                gothicWin(b, wx, 18.4, e, 1.45, 2.4, { surround: C.cream, head: 0.7, mullion: false });
               });
             }
           }
@@ -433,8 +461,22 @@ export default [
             b.box(12.4, 1.2, 12.4, trim);
             b.parapet(12, 12, 1.4, 0.7, honey, { merlons: true });
             b.translate(0, 1.2, 0, () => {
-              b.pyramid(10.5, 8.5, 10.5, C.slate);
-              b.translate(0, 8.1, 0, () => b.cylinder(0.45, 2.2, 6, C.gold, { rTop: 0.08 }));
+              b.box(10.6, 0.45, 10.6, C.slateLight);
+              // River pavilions have clusters of slender stone pinnacles rather than large defensive pyramid roofs.
+              for (const sx of [-1, 1])
+                for (const sz of [-1, 1]) pinnacle(b, sx * 4.4, 0.4, sz * 4.4, 0.72, 8.2, C.cream);
+              for (const [px, pz] of [
+                [0, -4.4],
+                [0, 4.4],
+                [-4.4, 0],
+                [4.4, 0],
+              ])
+                pinnacle(b, px, 0.4, pz, 0.48, 5.8, trim);
+              b.translate(0, 0.4, 0, () => {
+                b.cylinder(1.25, 3.0, 8, honey);
+                b.translate(0, 3.0, 0, () => b.cylinder(1.1, 4.0, 8, C.sandstone, { rTop: 0.06 }));
+                b.translate(0, 6.8, 0, () => b.cylinder(0.22, 1.4, 8, C.goldDark, { rTop: 0.04 }));
+              });
             });
           });
         });
@@ -665,10 +707,10 @@ export default [
     position: [-220.67, 494.55],
     yaw: 3.05,
     // West front is local +x; camera 3/4 shows west facade (twin towers + rose) and south flank.
-    camYaw: 4.08,
-    frontYaw: 4.08,
+    camYaw: 4.49,
+    frontYaw: 4.49,
     scaleNote:
-      'Gothic abbey (~125 m nave core) with twin western towers (~69 m) at measured OSM tower positions (-292.6, 497.8) and (-290.7, 477.7).',
+      'Pale-stone Gothic abbey (~125 m nave core) with great multi-light west window, asymmetric clock/rose tower medallions and twin western towers (~69 m) at measured OSM tower positions (-292.6, 497.8) and (-290.7, 477.7).',
     references: [
       {
         title: 'Westminster Abbey (coronation church since 1066, Gothic abbey in City of Westminster)',
@@ -680,8 +722,8 @@ export default [
       },
     ],
     build(b) {
-      const stone = C.sandstoneLight;
-      const pale = C.stoneLight;
+      const stone = C.stoneLight;
+      const pale = C.cream;
 
       // Cruciform plinths grounded at y=0..2.2.
       b.translate(10, 0, 0, () => b.box(136, 2.2, 39, C.sandstoneDark));
@@ -787,21 +829,34 @@ export default [
           b.prismGable(11.5, 10, 12.4, C.slate, { axis: 'x', gableColor: stone }),
         );
         b.translate(0, 33.2, 0, () => b.box(12, 0.7, 13, pale));
-        // West face at local x = +5.75 -> use wallFace(+PI/2).
+        // West face at local x = +5.75: a huge multi-light pointed window, not a central rose.
         wallFace(b, Math.PI / 2, 5.75, (e) => {
-          rose(b, e + 0.05, 23.2, 3.9, pale, C.glass);
+          gothicWin(b, 0, 13.2, e, 8.2, 12.8, {
+            surround: pale,
+            glass: C.glassDark,
+            head: 3.2,
+            mullion: false,
+          });
+          for (const mx of [-3.2, -1.6, 0, 1.6, 3.2])
+            b.translate(mx, 13.5, e + 0.25, () => b.box(0.22, 12.6, 0.14, pale));
+          for (const ty of [17.7, 22.1]) b.translate(0, ty, e + 0.27, () => b.box(8.1, 0.24, 0.14, pale));
+          // Dense sculpture gallery between the west portal and great window.
+          for (let i = -6; i <= 6; i++) {
+            b.translate(i * 0.67, 10.4, e + 0.2, () => {
+              b.box(0.52, 2.1, 0.25, C.sandstoneDark);
+              b.translate(0, 0.15, 0.18, () => b.figure(1.55, pale));
+            });
+          }
           // Pointed main portal using archWall + recessed dark bronze doors.
           b.translate(0, 0.2, e + 0.2, () => {
-            b.archWall(6.6, 11.5, 1.1, 4.0, 6.4, 4.4, stone, { shape: 'pointed', trimColor: pale });
-            b.translate(0, 0.05, -0.2, () => b.box(4.2, 9.5, 0.3, C.glassDark));
+            b.archWall(6.6, 9.8, 1.1, 4.0, 5.4, 3.7, stone, { shape: 'pointed', trimColor: pale });
+            b.translate(0, 0.05, -0.2, () => b.box(4.2, 8.8, 0.3, C.glassDark));
             b.translate(0, 0.05, -0.02, () => b.box(3.6, 6.4, 0.2, C.bronzeDark));
           });
           for (const wx of [-4.9, 4.9])
             gothicWin(b, wx, 2.5, e, 1.1, 7.6, { surround: pale, head: 1.0, mullion: false });
-          for (const wx of [-2.8, 0, 2.8])
-            gothicWin(b, wx, 13.2, e, 1.3, 3.4, { surround: pale, head: 0.8, mullion: false });
-          for (const wx of [-3.2, 3.2])
-            gothicWin(b, wx, 29.2, e, 1.4, 2.4, { surround: pale, head: 0.7, mullion: false });
+          for (const wx of [-4.9, 4.9])
+            gothicWin(b, wx, 15.0, e, 1.15, 8.0, { surround: pale, head: 1.2, mullion: false });
         });
         // Cross on west gable apex (y = 2.2 + 33.8 + 10 = 46).
         b.translate(5.75, 43.3, 0, () => b.cross(2.4, pale));
@@ -822,6 +877,18 @@ export default [
                 for (const ty of [5.2, 17.2, 29.2]) {
                   gothicWin(b, -2.2, ty, e, 1.6, 7.4, { surround: pale, head: 1.1, mullion: false });
                   gothicWin(b, 2.2, ty, e, 1.6, 7.4, { surround: pale, head: 1.1, mullion: false });
+                }
+              });
+            }
+            // The west towers are not identical: one carries a dark clock, the other a pale circular rose medallion.
+            for (const rot of SIDES) {
+              wallFace(b, rot, 5.8, (e) => {
+                if (tz < 0) {
+                  rose(b, e + 0.05, 41.0, 1.8, C.goldDark, C.glassDark);
+                  b.beam([0, 41.0, e + 0.64], [0, 42.1, e + 0.64], 0.12, C.gold);
+                  b.beam([0, 41.0, e + 0.66], [0.75, 40.65, e + 0.66], 0.14, C.gold);
+                } else {
+                  rose(b, e + 0.05, 41.0, 1.8, pale, C.cream);
                 }
               });
             }
@@ -851,7 +918,7 @@ export default [
                     b.box(11.8, 0.6, 11.8, C.slateLight);
                     b.parapet(13.4, 13.4, 1.8, 0.85, stone, { merlons: true });
                     for (const sx of [-1, 1])
-                      for (const sz of [-1, 1]) pinnacle(b, sx * 5.6, 0, sz * 5.6, 0.88, 5.7, stone);
+                      for (const sz of [-1, 1]) pinnacle(b, sx * 5.6, 0, sz * 5.6, 0.66, 5.7, stone);
                   });
                 });
               });
@@ -893,7 +960,7 @@ export default [
     camYaw: 1.88,
     frontYaw: 1.88,
     scaleNote:
-      'Cantilevered observation wheel 135 m structure height with 120 m wheel diameter (both verified Wikipedia figures).',
+      'Cantilevered observation wheel ~135 m structure height with exact 120 m rim diameter (verified Wikipedia figures), external upright capsules, cable spokes, A-frame legs and rear backstays.',
     references: [
       {
         title:
@@ -917,7 +984,7 @@ export default [
     camYaw: 0.85,
     frontYaw: 0.85,
     scaleNote:
-      'Monument to 51.59 m (verified 2006 survey in Wikipedia), 5.2 m Nelson statue on Corinthian Dartmoor granite column and square pedestal.',
+      'Monument to 51.59 m (verified 2006 survey in Wikipedia), 5.2 m pale-stone Nelson statue, bronze Corinthian capital, fluted Dartmoor granite column, relief-panel pedestal and four lower bronze lions.',
     references: [
       {
         title: "Nelson's Column (169 ft 3 in = 51.59 m total height, 5.2 m statue, built 1840–1843)",
@@ -933,7 +1000,7 @@ export default [
 
       // Pedestal body with bronze relief panels on all 4 faces and corner pilasters.
       b.translate(0, 3.6, 0, () => {
-        b.box(10.8, 9.0, 10.8, C.sandstoneLight);
+        b.box(10.8, 9.0, 10.8, C.stoneLight);
         for (const sx of [-1, 1])
           for (const sz of [-1, 1]) b.translate(sx * 5.1, 0, sz * 5.1, () => b.box(1.2, 9.0, 1.2, C.cream));
         for (const rot of SIDES) {
@@ -958,10 +1025,10 @@ export default [
           b.translate(0, 0.7, 0, () => b.box(13.6, 0.7, 13.6, C.sandstone));
         });
 
-        // Four large recumbent bronze lions at corners of terrace, facing diagonally outward.
+        // Four large recumbent bronze lions stand on the broad lower plinth, not on the upper cornice.
         for (const sx of [-1, 1]) {
           for (const sz of [-1, 1]) {
-            b.translate(sx * 4.05, 10.6, sz * 4.05, () =>
+            b.translate(sx * 5.9, 0.1, sz * 5.9, () =>
               b.scale(1.22, 1.22, 1.22, () =>
                 b.rotateY(Math.atan2(sx, sz), () => {
                   // Low bronze plinth pad on terrace ledge.
@@ -993,44 +1060,50 @@ export default [
         b.box(7.4, 1.0, 7.4, C.sandstoneLight);
         b.translate(0, 1.0, 0, () => b.cylinder(3.45, 0.9, 24, C.stoneLight));
         b.translate(0, 1.9, 0, () => {
-          // Tapered shaft (y=16.1..42.5 absolute) with ring moulding bands.
-          b.cylinder(2.48, 26.4, 24, C.sandstoneLight, { rTop: 2.12 });
-          for (const fy of [8.8, 17.6]) {
-            const r = 2.48 - (0.36 * fy) / 26.4 + 0.05;
-            b.translate(0, fy, 0, () => b.cylinder(r, 0.28, 24, C.sandstone));
+          // Tapered granite shaft (y=16.1..42.5 absolute) with continuous vertical flute shadows.
+          b.cylinder(2.48, 26.4, 32, C.stoneLight, { rTop: 2.12 });
+          for (let k = 0; k < 24; k++) {
+            const a = (k / 24) * Math.PI * 2;
+            b.beam(
+              [Math.cos(a) * 2.49, 0.2, Math.sin(a) * 2.49],
+              [Math.cos(a) * 2.13, 26.15, Math.sin(a) * 2.13],
+              0.14,
+              C.greyMid,
+            );
           }
           b.translate(0, 26.4, 0, () => {
-            // Capital: necking, acanthus bell, volute blocks, abacus (top at local 28.2? keep exact below).
-            b.cylinder(2.32, 0.5, 24, C.stoneLight);
+            // Dark bronze Corinthian capital: necking, acanthus bell, volutes and broad abacus.
+            b.cylinder(2.32, 0.5, 24, C.bronzeDark);
             b.translate(0, 0.5, 0, () => {
-              b.cylinder(2.2, 1.8, 16, C.sandstoneLight, { rTop: 3.05 });
+              b.cylinder(2.2, 1.8, 16, C.bronzeDark, { rTop: 3.05 });
               for (let k = 0; k < 8; k++) {
                 const a = (k / 8) * Math.PI * 2;
                 b.translate(Math.cos(a) * 2.45, 0.3, Math.sin(a) * 2.45, () =>
-                  b.box(0.85, 1.1, 0.85, C.stoneLight),
+                  b.box(0.85, 1.1, 0.85, C.patinaDark),
                 );
               }
               for (const sx of [-1, 1])
                 for (const sz of [-1, 1])
-                  b.translate(sx * 2.35, 1.55, sz * 2.35, () => b.box(1.05, 0.7, 1.05, C.stoneLight));
+                  b.translate(sx * 2.35, 1.55, sz * 2.35, () => b.box(1.05, 0.7, 1.05, C.bronzeDark));
               b.translate(0, 2.3, 0, () => {
-                b.box(6.8, 0.7, 6.8, C.stoneLight); // abacus top at 14.2+1.9+26.4+0.5+2.3+0.7 = 46.0
-                b.translate(0, 0.7, 0, () => b.box(4.4, 0.5, 4.4, C.sandstone)); // statue plinth top = 46.5
+                b.box(6.8, 0.7, 6.8, C.slateDark); // abacus top at 14.2+1.9+26.4+0.5+2.3+0.7 = 46.0
+                b.translate(0, 0.7, 0, () => b.box(4.4, 0.5, 4.4, C.stoneLight)); // statue plinth top = 46.5
               });
             });
           });
         });
       });
 
-      // Admiral Nelson statue (5.2 m tall, bicorne + tunic silhouette in bronze) on capital abacus.
+      // Admiral Nelson's pale stone statue (5.2 m, bicorne and long coat) stands above the dark bronze capital.
       b.translate(0, 46.5, 0, () => {
-        b.box(1.1, 1.6, 0.85, C.bronzeDark); // legs
-        b.translate(0, 1.35, 0, () => b.box(1.8, 2.2, 1.18, C.bronzeDark)); // long coat torso
+        const statue = C.stoneLight;
+        b.box(1.1, 1.6, 0.85, statue); // legs
+        b.translate(0, 1.35, 0, () => b.box(1.8, 2.2, 1.18, statue)); // long coat torso
         b.translate(0, 3.2, 0, () => {
-          b.box(2.2, 0.72, 1.18, C.bronzeDark); // shoulders
-          b.translate(0.85, -0.85, 0.15, () => b.box(0.45, 1.0, 0.5, C.bronzeDark)); // sword arm
-          b.translate(0, 0.72, 0, () => b.cylinder(0.42, 0.85, 8, C.bronzeDark)); // head
-          b.translate(0, 1.5, 0, () => b.box(1.45, 0.38, 0.72, C.bronzeDark)); // bicorne hat -> total top 51.58 m
+          b.box(2.2, 0.72, 1.18, statue); // shoulders
+          b.translate(0.85, -0.85, 0.15, () => b.box(0.45, 1.0, 0.5, statue)); // sword arm
+          b.translate(0, 0.72, 0, () => b.cylinder(0.42, 0.85, 8, statue)); // head
+          b.translate(0, 1.5, 0, () => b.box(1.45, 0.38, 0.72, statue)); // bicorne hat -> total top 51.58 m
         });
       });
     },
@@ -1044,7 +1117,7 @@ export default [
     camYaw: 0.36,
     frontYaw: 0.36,
     scaleNote:
-      'Neoclassical Trafalgar Square gallery (~116×66 m main facade) with raised columned portico, pediment and central dome flanked by smaller domes.',
+      'Neoclassical Trafalgar Square gallery (~116×66 m main facade) with raised columned central portico/pediment, flat-roofed flanking portico pavilions with statuary and one ribbed central dome (~43 m).',
     references: [
       {
         title: 'National Gallery (founded 1824, Trafalgar Square)',
@@ -1123,13 +1196,13 @@ export default [
         }
       };
 
-      // Central hexastyle portico on local +x front facade.
+      // Central octastyle portico on local +x front facade.
       // Platform top at y=4.2 spanning x=20..33; columns at x=29.4, y=4.2..19.0.
       b.translate(26.5, 0, 0, () => b.box(13, 4.2, 33.5, C.stoneLight));
       stepStack(33.0, 34.5, 4.2);
-      for (const cz of [-13.5, -8.1, -2.7, 2.7, 8.1, 13.5]) {
+      for (const cz of [-15.75, -11.25, -6.75, -2.25, 2.25, 6.75, 11.25, 15.75]) {
         b.translate(29.4, 4.2, cz, () =>
-          b.column(1.06, 14.8, C.cream, { segments: 12, baseColor: C.stoneLight }),
+          b.column(0.85, 14.8, C.cream, { segments: 12, baseColor: C.stoneLight }),
         );
         // Pilaster behind each column on main wall face x=21.
         b.translate(21.0, 4.2, cz - 0.75, () => b.box(0.6, 14.8, 1.5, C.cream));
@@ -1178,36 +1251,18 @@ export default [
           for (const czOff of [-7.5, -2.5, 2.5, 7.5]) {
             b.translate(27.8, 4.2, czOff, () => b.column(0.85, 14.6, C.cream, { baseColor: C.stoneLight }));
           }
-          // Entablature + cornice meeting main cornice height, then small pediment.
+          // Flat entablature and attic on the flanking porticos; the reference has no side pediments or domes.
           b.translate(23.4, 18.8, 0, () => b.box(11.2, 2.2, 23.5, wallCol));
           b.translate(23.5, 21.0, 0, () => b.box(12.4, 1.4, 24.5, C.stoneLight));
-          b.translate(23.5, 22.4, 0, () =>
-            b.rotateY(Math.PI / 2, () => b.pediment(23.0, 4.2, 10.5, wallCol)),
-          );
-          // Small dome on attic block behind pediment (centre x=16.8, supported on pavilion body).
-          b.translate(16.8, 20.2, 0, () => {
-            b.box(11, 3.4, 13, wallCol);
-            b.translate(0, 3.4, 0, () => {
-              b.cylinder(4.5, 3.4, 16, wallCol);
-              for (let k = 0; k < 8; k++) {
-                b.rotateY((k / 8) * Math.PI * 2, () =>
-                  b.translate(0, 0.7, 4.48, () => b.box(1.2, 1.8, 0.24, C.glass)),
-                );
-              }
-              for (let k = 0; k < 8; k++) {
-                const a = (k / 8) * Math.PI * 2;
-                b.translate(Math.cos(a) * 4.85, 0, Math.sin(a) * 4.85, () =>
-                  b.column(0.3, 3.4, C.cream, { baseColor: C.stoneLight }),
-                );
-              }
-              b.translate(0, 3.4, 0, () => {
-                b.cylinder(5.1, 0.7, 16, C.stoneLight);
-                b.translate(0, 0.7, 0, () => {
-                  b.dome(4.7, 3.4, 16, C.slateLight);
-                  b.translate(0, 3.1, 0, () => b.cylinder(0.5, 1.2, 8, C.stoneLight));
-                });
+          b.translate(22.0, 22.4, 0, () => {
+            b.box(10.0, 1.0, 21.0, wallCol);
+            b.parapet(11.0, 23.0, 1.0, 0.5, C.stoneLight);
+            for (const sz of [-8, 0, 8]) {
+              b.translate(3.0, 1.0, sz, () => {
+                b.box(1.8, 1.0, 1.8, C.stoneLight);
+                b.translate(0, 1.0, 0, () => b.figure(2.3, C.stoneLight));
               });
-            });
+            }
           });
         });
       }
@@ -1231,15 +1286,40 @@ export default [
           b.translate(0, 6.6, 0, () => {
             b.cylinder(10.2, 1.2, 24, C.stoneLight);
             b.translate(0, 1.2, 0, () => {
-              // Grey/slate dome (not black) to apex at y=32.3+6.0 = 38.3 absolute.
-              b.dome(9.5, 6.0, 24, C.slateLight);
+              // Single grey ribbed dome to apex at y=32.3+6.0 = 38.3 absolute.
+              b.dome(9.5, 6.0, 32, C.greyMid);
+              for (let k = 0; k < 24; k++) {
+                const a = (k / 24) * Math.PI * 2;
+                for (let j = 0; j < 7; j++) {
+                  const t0 = 0.04 + (j / 7) * 1.3;
+                  const t1 = 0.04 + ((j + 1) / 7) * 1.3;
+                  b.beam(
+                    [
+                      Math.cos(a) * 9.55 * Math.cos(t0),
+                      6.0 * Math.sin(t0),
+                      Math.sin(a) * 9.55 * Math.cos(t0),
+                    ],
+                    [
+                      Math.cos(a) * 9.55 * Math.cos(t1),
+                      6.0 * Math.sin(t1),
+                      Math.sin(a) * 9.55 * Math.cos(t1),
+                    ],
+                    0.18,
+                    C.slateDark,
+                  );
+                }
+              }
               b.translate(0, 5.6, 0, () => {
                 b.cylinder(2.3, 0.6, 12, C.stoneLight);
                 b.translate(0, 0.6, 0, () => {
                   b.cylinder(1.7, 2.1, 12, C.cream);
+                  for (let k = 0; k < 8; k++) {
+                    const a = (k / 8) * Math.PI * 2;
+                    b.rotateY(a, () => b.translate(0, 0.35, 1.68, () => b.box(0.55, 1.35, 0.2, C.glassDark)));
+                  }
                   b.translate(0, 2.1, 0, () => {
                     b.cylinder(2.2, 1.3, 12, C.slateLight, { rTop: 0.35 });
-                    b.translate(0, 1.2, 0, () => b.cross(1.1, C.stoneLight));
+                    b.translate(0, 1.2, 0, () => b.pyramid(1.0, 0.8, 1.0, C.stoneLight));
                   });
                 });
               });

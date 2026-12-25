@@ -2,7 +2,7 @@
   "landmarkId": "london-eye",
   "cityId": "london-westminster",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,17 +14,17 @@
     "x": 313.1,
     "z": 56.5
   },
-  "scaleNote": "Cantilevered observation wheel 135 m structure height with 120 m wheel diameter (both verified Wikipedia figures).",
-  "triangleCount": 4922,
+  "scaleNote": "Cantilevered observation wheel ~135 m structure height with exact 120 m rim diameter (verified Wikipedia figures), external upright capsules, cable spokes, A-frame legs and rear backstays.",
+  "triangleCount": 5162,
   "boundsLocal": {
     "min": [
-      -63.052,
+      -63.751,
       -2,
       -20
     ],
     "max": [
-      63.052,
-      133.827,
+      63.751,
+      135.126,
       42
     ]
   },
@@ -36,6 +36,13 @@
     {
       "title": "OSM London Eye footprint centre (313.1, 56.5) and wheel diameter ~135 m bbox",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:London-Eye-2009.JPG",
+      "author": "Khamtran",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/london-eye.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

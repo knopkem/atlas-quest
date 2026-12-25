@@ -24,10 +24,10 @@
   },
   "labelAnchor": {
     "x": -79.7,
-    "y": 79.3,
+    "y": 93.3,
     "z": -250
   },
-  "footprintRadius": 48.4,
+  "footprintRadius": 50.2,
   "model": {
     "section": "landmarks/barcelona-cathedral.lmr",
     "bounds": {
@@ -37,13 +37,13 @@
         -2.73
       ],
       "max": [
-        45.8,
-        75.3,
+        49.4,
+        89.3,
         44.75
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-71aabc8e6d48",
-    "sourceSha256": "71aabc8e6d484dd529da237395f5114492e9aca407289235daf1e70a31ebcd61",
+    "sourceRevision": "atlas-m7-landmarks-v1.1.0-498ec6c5d8c5",
+    "sourceSha256": "498ec6c5d8c56a7ba9668a79f51ecd6c69c83a7ef35b61c7315e1a4301df8458",
     "validated": true,
     "yaw": 2.3831
   },
@@ -57,24 +57,24 @@
   "quizCamera": {
     "target": [
       -79.7,
-      34.6,
+      41.1,
       -250
     ],
     "yaw": 4.5836,
-    "zoomIndex": 1,
+    "zoomIndex": 0,
     "orbitSeconds": 20,
-    "minZoomIndex": 0,
-    "maxZoomIndex": 3,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
     "validated": true
   },
   "explorerCamera": {
     "target": [
       -79.7,
-      34.6,
+      41.1,
       -250
     ],
     "yaw": 4.73,
-    "zoomIndex": 0
+    "zoomIndex": -1
   },
   "summary": "Barcelona Cathedral — the Cathedral of the Holy Cross and Saint Eulalia — is the seat of the Archbishop of Barcelona. Constructed from the thirteenth to the fifteenth centuries, with the principal work done in the fourteenth century, it is vaulted over five aisles as a pseudo-basilica. Its cloister, enclosing the Well of the Geese, was completed in 1448. In the late nineteenth century a neo-Gothic facade was built over the plainer exterior typical of Catalan churches, giving the cathedral its ornate spired west front.",
   "fact": "Its cloister, completed in 1448, encloses the “Well of the Geese” (Font de les Oques).",

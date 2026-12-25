@@ -2,7 +2,7 @@
   "landmarkId": "palace-of-westminster",
   "cityId": "london-westminster",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": -77.5,
     "z": 477.2
   },
-  "scaleNote": "Gothic Revival riverfront palace (~260 m length along measured axis from Big Ben to Victoria Tower) with Victoria Tower at measured position (-80.2, 614.3).",
-  "triangleCount": 36476,
+  "scaleNote": "Gothic Revival riverfront palace (~260 m length along measured axis from Big Ben to Victoria Tower) with three-tier bay rhythm, pinnacled river pavilions, Central Tower and Victoria Tower at measured position (-80.2, 614.3).",
+  "triangleCount": 41002,
   "boundsLocal": {
     "min": [
       -121,
@@ -36,6 +36,13 @@
     {
       "title": "OSM palace axis between Elizabeth Tower (-25.8, 350.1) and Victoria Tower (-80.2, 614.3)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_as_seen_from_Westminster_Bridge.jpg",
+      "author": "ThatsTheBoss",
+      "license": "CC0",
+      "localAsset": "images/palace-of-westminster.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

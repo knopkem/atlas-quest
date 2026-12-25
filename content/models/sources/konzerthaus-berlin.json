@@ -2,7 +2,7 @@
   "landmarkId": "konzerthaus-berlin",
   "cityId": "berlin-mitte",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-landmarks-v1.0.0",
+  "specVersion": "atlas-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -15,7 +15,7 @@
     "z": 435.8
   },
   "scaleNote": "Schinkel Greek Revival concert hall ~72 m wide incl. lateral wings along local x, Ionic portico facing local +z (west), Apollo ridge group to ~32 m.",
-  "triangleCount": 3716,
+  "triangleCount": 5190,
   "boundsLocal": {
     "min": [
       -35.6,
@@ -24,8 +24,8 @@
     ],
     "max": [
       35.6,
-      31.85,
-      28.8
+      32.15,
+      28.825
     ]
   },
   "references": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM Konzerthaus Berlin way 217512230 footprint centre (125.5, 435.8)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:150418_Konzerthaus_Berlin.jpg",
+      "author": "Ansgar Koreng",
+      "license": "CC BY 3.0 de",
+      "localAsset": "images/konzerthaus-berlin.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

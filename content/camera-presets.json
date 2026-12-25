@@ -1,7 +1,7 @@
 {
   "berlin-cathedral": {
     "yaw": -1.38,
-    "zoomIndex": 1,
+    "zoomIndex": 0,
     "inFrameFraction": 0.932,
     "visibleInFrameFraction": 0.932,
     "score": 0.9318
@@ -50,7 +50,7 @@
   },
   "karlskirche-vienna": {
     "yaw": 3.6,
-    "zoomIndex": 1,
+    "zoomIndex": 0,
     "inFrameFraction": 0.997,
     "visibleInFrameFraction": 0.997,
     "score": 0.9972
@@ -64,7 +64,7 @@
   },
   "peterskirche-vienna": {
     "yaw": 5.4978,
-    "zoomIndex": 2,
+    "zoomIndex": 1,
     "inFrameFraction": 0.994,
     "visibleInFrameFraction": 0.935,
     "score": 0.9592
@@ -91,7 +91,7 @@
     "score": 1
   },
   "conciergerie": {
-    "yaw": 0.56,
+    "yaw": 3.7,
     "zoomIndex": 2,
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,
@@ -169,7 +169,7 @@
   },
   "barcelona-cathedral": {
     "yaw": 4.5836,
-    "zoomIndex": 1,
+    "zoomIndex": 0,
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,
     "score": 0.9867
@@ -280,8 +280,8 @@
     "score": 1
   },
   "st-james-church-prague": {
-    "yaw": 1.2582,
-    "zoomIndex": 1,
+    "yaw": 4.6616,
+    "zoomIndex": 0,
     "inFrameFraction": 0.997,
     "visibleInFrameFraction": 0.997,
     "score": 0.9905
@@ -329,8 +329,8 @@
     "score": 0.9868
   },
   "westminster-abbey": {
-    "yaw": 4.08,
-    "zoomIndex": 0,
+    "yaw": 4.49,
+    "zoomIndex": -1,
     "inFrameFraction": 0.997,
     "visibleInFrameFraction": 0.997,
     "score": 0.9972
@@ -357,7 +357,7 @@
     "score": 1
   },
   "paulinum-leipzig": {
-    "yaw": 0.88,
+    "yaw": 0.25,
     "zoomIndex": 1,
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,

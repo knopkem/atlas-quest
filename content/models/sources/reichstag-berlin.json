@@ -2,7 +2,7 @@
   "landmarkId": "reichstag-berlin",
   "cityId": "berlin-mitte",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-landmarks-v1.0.0",
+  "specVersion": "atlas-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -15,7 +15,7 @@
     "z": -121.7
   },
   "scaleNote": "Parliament block ~128×92 m oriented N–S (local x long N–S axis), west portico facing Platz der Republik (local +z), glass cupola to ~47.5 m.",
-  "triangleCount": 8416,
+  "triangleCount": 15698,
   "boundsLocal": {
     "min": [
       -64.8,
@@ -25,7 +25,7 @@
     "max": [
       64.8,
       47.35,
-      51
+      56.075
     ]
   },
   "references": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM corner tower and dome footprint (dome centre -940.7, -121.3)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Berlin_reichstag_west_panorama_2.jpg",
+      "author": "Mfield , Matthew Field, http://www.photography.mattfield.com ; edit by Waugsberg (rotation 0,4°)",
+      "license": "GFDL 1.2",
+      "localAsset": "images/reichstag-berlin.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

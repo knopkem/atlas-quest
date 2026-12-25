@@ -2,7 +2,7 @@
   "landmarkId": "brandenburg-gate",
   "cityId": "berlin-mitte",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-landmarks-v1.0.0",
+  "specVersion": "atlas-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,18 +14,18 @@
     "x": -832.1,
     "z": 136.2
   },
-  "scaleNote": "Neoclassical Doric gate ~70 m wide incl. flanking guardhouses (local +x N–S length, local +z east toward Pariser Platz), 26 m to quadriga eagle.",
-  "triangleCount": 3620,
+  "scaleNote": "Neoclassical Doric gate ~70 m wide incl. low colonnaded side wings (local +x N–S length, local +z east toward Pariser Platz), 26 m to quadriga eagle.",
+  "triangleCount": 4176,
   "boundsLocal": {
     "min": [
       -35.4,
       0,
-      -8.6
+      -8.4
     ],
     "max": [
       35.4,
       25.99,
-      8.6
+      8.4
     ]
   },
   "references": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM Brandenburger Tor footprint centre (-832.1, 136.2)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg",
+      "author": "Thomas Wolf , www.foto-tw.de",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/brandenburg-gate.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

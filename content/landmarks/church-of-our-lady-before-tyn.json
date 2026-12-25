@@ -68,18 +68,18 @@
     "section": "landmarks/church-of-our-lady-before-tyn.lmr",
     "bounds": {
       "min": [
-        -15.58,
+        -15.62,
         0,
         -29.4
       ],
       "max": [
-        15.58,
+        15.62,
         80,
-        26.35
+        26.52
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-75e44e845bff",
-    "sourceSha256": "75e44e845bff1ee8478dde10216c23770c0ace68ead3f700465855103e0a0c4a",
+    "sourceRevision": "atlas-landmarks-v1.1.0-6304d0abd211",
+    "sourceSha256": "6304d0abd211483ec54fd1d311ad3d878befca8e24d0d117a8ea2cc0537e5d58",
     "validated": true,
     "yaw": -1.244
   },

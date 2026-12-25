@@ -2,7 +2,7 @@
   "landmarkId": "krochhochhaus-leipzig",
   "cityId": "leipzig-center",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-landmarks-v1.0.0",
+  "specVersion": "atlas-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,18 +14,18 @@
     "x": 234.8,
     "z": -14.1
   },
-  "scaleNote": "12-storey 22×16 m limestone office block with 33 m cornice, rooftop clock pavilion with clock4 and arched belfry housing three bronze bells and two bellmen (43.6 m overall).",
-  "triangleCount": 7330,
+  "scaleNote": "12-storey 22×16 m limestone slab with three-bay paired windows, a large facade clock, inscription frieze and rooftop bell with two bellmen (43.6 m overall).",
+  "triangleCount": 5108,
   "boundsLocal": {
     "min": [
-      -11.8,
+      -11.85,
       0,
-      -8.8
+      -8.85
     ],
     "max": [
-      11.8,
+      11.85,
       43.6,
-      8.8
+      8.85
     ]
   },
   "references": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM Kroch-Hochhaus way 125212973 footprint (22×16 m)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Kroch-Hochhaus_Leipzig_2011.jpg",
+      "author": "Appaloosa",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/krochhochhaus-leipzig.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

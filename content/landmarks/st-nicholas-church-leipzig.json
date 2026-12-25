@@ -70,16 +70,16 @@
       "min": [
         -20.53,
         0,
-        -16.35
+        -18.23
       ],
       "max": [
-        30.897,
+        30.4,
         78,
-        10.55
+        12.43
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-8f65547b6138",
-    "sourceSha256": "8f65547b6138d54c920b432ba5a974a008c77781c6755dd9bf4833748b7f5cd9",
+    "sourceRevision": "atlas-landmarks-v1.1.0-b92c55eabd88",
+    "sourceSha256": "b92c55eabd887f232bcc7e80bbb12083b120da3575b2481932bc8e9e60435f75",
     "validated": true,
     "yaw": 0.12
   },

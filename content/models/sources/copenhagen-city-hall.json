@@ -2,7 +2,7 @@
   "landmarkId": "copenhagen-city-hall",
   "cityId": "copenhagen-indre-by",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,16 +14,16 @@
     "x": -666.2,
     "z": 314.2
   },
-  "scaleNote": "National Romantic red-brick city hall courtyard wings (~78×98 m outer) with steep red-tile roofs, stepped brick gables and 105.6 m clock tower at measured OSM offset.",
-  "triangleCount": 13640,
+  "scaleNote": "National Romantic red-brick city hall courtyard wings (~78×98 m outer) with broad dark hip roofs, crenellated parapets, central arched entrance/oriels and 105.6 m clock tower at measured OSM offset.",
+  "triangleCount": 15612,
   "boundsLocal": {
     "min": [
-      -41.05,
+      -40.9,
       0,
       -49.9
     ],
     "max": [
-      40.598,
+      41.8,
       106.15,
       49.9
     ]
@@ -36,6 +36,13 @@
     {
       "title": "OSM Rådhustårnet part at (-654.6, 280.0) height tag 105.6 m",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Copenhagen_City_Hall.jpg",
+      "author": "Scythian",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/copenhagen-city-hall.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

@@ -2,7 +2,7 @@
   "landmarkId": "palau-guell",
   "cityId": "barcelona-gotic",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -15,10 +15,10 @@
     "z": 309.89
   },
   "scaleNote": "Gaudí mansion block (23×24 m footprint) with parabolic entrance arches and distinctive mosaic-clad rooftop chimneys/mushroom spires (~37 m).",
-  "triangleCount": 12304,
+  "triangleCount": 11896,
   "boundsLocal": {
     "min": [
-      -12.68,
+      -12.69,
       -0.043,
       -11.8
     ],
@@ -36,6 +36,13 @@
     {
       "title": "OSM Palau Güell way 166565579 footprint (24×27 m)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Palau_G%C3%BCell,_Antoni_Gaudi,_Barcelona_2.jpg",
+      "author": "Thomas Ledl",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/palau-guell.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

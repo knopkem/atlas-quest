@@ -2,7 +2,7 @@
   "landmarkId": "hofburg-vienna",
   "cityId": "vienna-innere-stadt",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,18 +14,18 @@
     "x": -102,
     "z": -178
   },
-  "scaleNote": "Michaelertrakt / Hofburg wing model (~88×60 m block) with curved columned portico and green Michaeler baroque dome and lantern to ~64.5 m.",
-  "triangleCount": 18002,
+  "scaleNote": "Neue Burg / Hofburg crescent on Heldenplatz (~99×55 m) with deep continuous arcades, colossal facade order and a projecting central triumphal-arch risalit with sculptural attic to ~42 m; uniform dark slate roofs.",
+  "triangleCount": 12538,
   "boundsLocal": {
     "min": [
-      -44,
+      -49.64,
       0,
-      -32
+      -29.5
     ],
     "max": [
-      44,
-      64.5,
-      40.4
+      49.64,
+      41.55,
+      27.492
     ]
   },
   "references": [
@@ -34,8 +34,15 @@
       "url": "https://en.wikipedia.org/wiki/Hofburg"
     },
     {
-      "title": "OSM Hofburg building parts near Michaelerplatz (-102, -185)",
+      "title": "OSM Hofburg / Neue Burg building parts on Heldenplatz (-102, -185)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Wien_-_Neue_Hofburg.JPG",
+      "author": "C.Stadler/Bwag",
+      "license": "CC BY-SA 3.0 at",
+      "localAsset": "images/hofburg-vienna.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

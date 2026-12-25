@@ -32,7 +32,7 @@
     "section": "landmarks/palau-guell.lmr",
     "bounds": {
       "min": [
-        -12.68,
+        -12.69,
         -0.043,
         -11.8
       ],
@@ -42,8 +42,8 @@
         11.8
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-a08110571f3d",
-    "sourceSha256": "a08110571f3d2e677591c97851915c04227d3d9fd6364aae7f4aba351f190f8f",
+    "sourceRevision": "atlas-m7-landmarks-v1.1.0-3565a5569a8e",
+    "sourceSha256": "3565a5569a8e0034b843a70aa7e06b541789fb3695911b861a299fb902f7bc37",
     "validated": true,
     "yaw": -0.6507
   },

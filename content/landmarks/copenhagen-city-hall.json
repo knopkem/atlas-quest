@@ -32,18 +32,18 @@
     "section": "landmarks/copenhagen-city-hall.lmr",
     "bounds": {
       "min": [
-        -41.05,
+        -40.9,
         0,
         -49.9
       ],
       "max": [
-        40.598,
+        41.8,
         106.15,
         49.9
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-0a52b609474c",
-    "sourceSha256": "0a52b609474ce40ed72e0eac27d7a1280eb7782b913f1438622ef7935c2f4733",
+    "sourceRevision": "atlas-m7-landmarks-v1.1.0-92767b87b5a7",
+    "sourceSha256": "92767b87b5a74bd9fb2797e64f6b6e0443e9eac13188f5ae95e8d96a4fd1fdb1",
     "validated": true,
     "yaw": 0.8463
   },

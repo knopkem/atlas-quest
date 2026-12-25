@@ -2,7 +2,7 @@
   "landmarkId": "st-james-church-prague",
   "cityId": "prague-old-town",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-landmarks-v1.0.0",
+  "specVersion": "atlas-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,18 +14,18 @@
     "x": 307.7,
     "z": -60.5
   },
-  "scaleNote": "Long Gothic basilica ~76 m along local x with Baroque west facade and ~74.5 m bell tower aligned to OSM tower part.",
-  "triangleCount": 8264,
+  "scaleNote": "Long basilica ~76 m along local x with round-arched side windows, Baroque west facade, plain flat-topped ~74.5 m bell tower and smaller green roof turret aligned to the reference photograph.",
+  "triangleCount": 12314,
   "boundsLocal": {
     "min": [
-      -39.45,
+      -39.5,
       0,
       -10.75
     ],
     "max": [
       38.406,
-      74.5,
-      15.65
+      74.4,
+      15.802
     ]
   },
   "references": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM way footprint and SW bell-tower part at local (-33.9, 10.1)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Kostel_sv._Jakuba_od_jihozapadu.jpg",
+      "author": "Anton Fedorenko",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/st-james-church-prague.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

@@ -2,7 +2,7 @@
   "landmarkId": "hotel-de-ville-paris",
   "cityId": "paris-ile-louvre",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,17 +14,17 @@
     "x": 550.7,
     "z": 63.8
   },
-  "scaleNote": "Renaissance Revival town hall (~80×40 m main facade) with steep slate pavilion roofs, dormers and central clock belfry (~61 m).",
-  "triangleCount": 9314,
+  "scaleNote": "Renaissance Revival town hall (~80×40 m main facade) with steep slate mansards, four tall roof pavilions, dense dormers/chimneys and a narrow dark open belfry above the central clock to ~61 m.",
+  "triangleCount": 11472,
   "boundsLocal": {
     "min": [
       -41.33,
       0,
-      -18.75
+      -18.63
     ],
     "max": [
       41.33,
-      61,
+      60.35,
       20.65
     ]
   },
@@ -36,6 +36,13 @@
     {
       "title": "OSM Hôtel de Ville footprint centre (550.7, 63.8)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_ville_fa%C3%A7ade_principale_Paris_11.jpg",
+      "author": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/hotel-de-ville-paris.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

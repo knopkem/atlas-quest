@@ -74,12 +74,12 @@
       ],
       "max": [
         17.62,
-        142.5,
-        13.12
+        142.443,
+        15.26
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-1ebd2c124aeb",
-    "sourceSha256": "1ebd2c124aeba9f2465030352190dd4687c811599dcf2d830d70ae7e3d3b3af3",
+    "sourceRevision": "atlas-landmarks-v1.1.0-3043b4388afe",
+    "sourceSha256": "3043b4388afed05657bc166917b6d0ed9aab360b1e2449f56a56596dcb078aa5",
     "validated": true,
     "yaw": 0.18
   },

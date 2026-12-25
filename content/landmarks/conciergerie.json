@@ -24,7 +24,7 @@
   },
   "labelAnchor": {
     "x": -72,
-    "y": 53.7,
+    "y": 58,
     "z": 102
   },
   "footprintRadius": 33.3,
@@ -38,12 +38,12 @@
       ],
       "max": [
         34.58,
-        49.7,
+        53.95,
         25.8
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-c65101809b80",
-    "sourceSha256": "c65101809b80b6ba82c99862a83d5e93afb68c7f3ff4c9ec3cc08a73eda2a25b",
+    "sourceRevision": "atlas-m7-landmarks-v1.1.0-813f4cab82fd",
+    "sourceSha256": "813f4cab82fd1718eca103c08545c97b38fa0340234ae5556a61edfe729698e4",
     "validated": true,
     "yaw": 0.56
   },
@@ -57,10 +57,10 @@
   "quizCamera": {
     "target": [
       -72,
-      22.9,
+      24.8,
       102
     ],
-    "yaw": 0.56,
+    "yaw": 3.7,
     "zoomIndex": 2,
     "orbitSeconds": 20,
     "minZoomIndex": 1,
@@ -70,10 +70,10 @@
   "explorerCamera": {
     "target": [
       -72,
-      22.9,
+      24.8,
       102
     ],
-    "yaw": 0.63,
+    "yaw": 3.77,
     "zoomIndex": 1
   },
   "summary": "The Conciergerie is a former courthouse and prison on the west side of the Île de la Cité in Paris, below the Palais de Justice. Originally part of the royal Palais de la Cité, which also included the Sainte-Chapelle, two large medieval halls of the palace survive within it. During the French Revolution, 2,781 prisoners — including Marie Antoinette — were imprisoned, tried and sentenced here before being sent to execution. Its medieval stone river facade and conical-roofed round towers reflect its fortified royal origins.",

@@ -2,7 +2,7 @@
   "landmarkId": "old-town-hall-tower",
   "cityId": "prague-old-town",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-landmarks-v1.0.0",
+  "specVersion": "atlas-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,18 +14,18 @@
     "x": -9.3,
     "z": 83.8
   },
-  "scaleNote": "70.5 m Gothic tower height; stone shaft with corner buttresses, astronomical clock on south face, arcaded top gallery and steep roof.",
-  "triangleCount": 5568,
+  "scaleNote": "70.5 m Gothic tower with an ashlar shaft, large plain clock dials below the arcaded gallery, truncated slate roof with dormers, corner pinnacles and paired finials; astronomical clock and chapel oriel at the base.",
+  "triangleCount": 13248,
   "boundsLocal": {
     "min": [
-      -7.3,
+      -12.27,
       0,
-      -7.3
+      -6.723
     ],
     "max": [
-      7.3,
+      6.4,
       70.5,
-      7.3
+      6.77
     ]
   },
   "references": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM Radniční věž footprint (way 391354925 / building parts, height tags 52–60 m plus roof)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Prag_Altstaedter_Ring_rathaus.jpg",
+      "author": "Hans Peter Schaefer, http://www.reserv-a-rt.de",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/old-town-hall-tower.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

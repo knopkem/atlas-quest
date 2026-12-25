@@ -2,7 +2,7 @@
   "landmarkId": "vienna-state-opera",
   "cityId": "vienna-innere-stadt",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": 178.3,
     "z": 172.7
   },
-  "scaleNote": "Neo-Renaissance opera house (~90×118 m footprint) with five-arch front loggia, side arcades and warm grey-brown pitched auditorium roof to ~47 m.",
-  "triangleCount": 12364,
+  "scaleNote": "Neo-Renaissance opera house (~90×118 m footprint) with five-arch front loggia, side arcades, restrained dark weathered-copper auditorium roof to ~47 m and sculptural front roof pavilions (no corner domes).",
+  "triangleCount": 11996,
   "boundsLocal": {
     "min": [
       -45,
@@ -36,6 +36,13 @@
     {
       "title": "OSM Wiener Staatsoper way 8097595 footprint",
       "url": "https://www.openstreetmap.org/way/8097595"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Wiener_Staatsoper_Front.jpg",
+      "author": "Wiener Staatsoper GmbH",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/vienna-state-opera.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

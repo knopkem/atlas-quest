@@ -2,7 +2,7 @@
   "landmarkId": "church-of-our-saviour-copenhagen",
   "cityId": "copenhagen-indre-by",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": 833.9,
     "z": 577.3
   },
-  "scaleNote": "Baroque ochre/red-brick church nave (~44×40 m) with dark copper pitched roof and 91 m tower with external spiral staircase on octagonal spire (tower at OSM offset).",
-  "triangleCount": 4680,
+  "scaleNote": "Baroque red-brick church nave (~44×40 m) with dark pitched roof and 91 m brick tower; high clock faces and gold-trimmed staged octagonal spire with external spiral staircase (tower at OSM offset).",
+  "triangleCount": 9068,
   "boundsLocal": {
     "min": [
       -20.011,
@@ -24,7 +24,7 @@
     ],
     "max": [
       26.5,
-      91.65,
+      91.45,
       20.113
     ]
   },
@@ -36,6 +36,13 @@
     {
       "title": "OSM tower part at (821.6, 590.7) with height tags up to 90 m",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Copenhagen_-_Church_of_Our_Saviour_-_2013.jpg",
+      "author": "Avda",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/church-of-our-saviour-copenhagen.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

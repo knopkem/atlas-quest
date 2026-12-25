@@ -2,7 +2,7 @@
   "landmarkId": "st-thomas-church-leipzig",
   "cityId": "leipzig-center",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-landmarks-v1.0.0",
+  "specVersion": "atlas-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": -272,
     "z": 52.5
   },
-  "scaleNote": "Late-Gothic hall church with warm sandstone nave, buttressed lancet bays, polygonal choir and 68 m west tower with steep slate spire.",
-  "triangleCount": 6508,
+  "scaleNote": "Late-Gothic hall church with pale plastered nave, stone buttresses, polygonal choir and 68 m west tower with copper Baroque cupola and open lantern.",
+  "triangleCount": 6870,
   "boundsLocal": {
     "min": [
       -37.2,
@@ -36,6 +36,13 @@
     {
       "title": "OSM Thomaskirche way 41803555 footprint",
       "url": "https://www.openstreetmap.org/way/41803555"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Leipzig_Thomaskirche.jpg",
+      "author": "Dirk Goldhahn",
+      "license": "Public domain",
+      "localAsset": "images/st-thomas-church-leipzig.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

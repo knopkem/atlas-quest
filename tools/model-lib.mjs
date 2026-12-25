@@ -9,6 +9,29 @@ import { repoRoot } from './content-lib.mjs';
 
 const sha256File = (path) => createHash('sha256').update(readFileSync(path)).digest('hex');
 
+function sourceReferences(spec) {
+  const references = [...spec.references];
+  const imagesPath = join(repoRoot, 'content', 'images-manifest.json');
+  if (!existsSync(imagesPath)) return references;
+  const image = JSON.parse(readFileSync(imagesPath, 'utf8'))[spec.id];
+  if (!image) return references;
+  const existing = references.find((reference) => reference.url === image.sourceUrl);
+  if (existing) {
+    existing.author ??= image.author;
+    existing.license ??= image.license;
+    existing.localAsset = image.section;
+    return references;
+  }
+  references.push({
+    title: 'Bundled architectural reference photograph used for silhouette and facade review',
+    url: image.sourceUrl,
+    author: image.author,
+    license: image.license,
+    localAsset: image.section,
+  });
+  return references;
+}
+
 function mapforgeRunner() {
   const bin = join(repoRoot, 'target', 'release', 'mapforge');
   if (existsSync(bin)) return { cmd: bin, prefix: [] };
@@ -142,7 +165,7 @@ export function authorGroup({ specs, legacy, specVersion, generator, cleanCityId
           scaleNote: spec.scaleNote,
           triangleCount: compiled.info.triangles,
           boundsLocal: compiled.info.bounds,
-          references: spec.references,
+          references: sourceReferences(spec),
           rightsNote:
             'Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution.',
         },

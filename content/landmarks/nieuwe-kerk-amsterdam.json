@@ -36,13 +36,13 @@
         -27.757
       ],
       "max": [
-        29.7,
+        30.091,
         46.1,
         39.757
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-a0ed104e67a0",
-    "sourceSha256": "a0ed104e67a05733f430a650482d6bb30ce4ce6c92621b67d6b7fccfef59719d",
+    "sourceRevision": "atlas-m7-landmarks-v1.1.0-b2464f7ec6a7",
+    "sourceSha256": "b2464f7ec6a762b249a7eeb69993757a6b5f7f113d4bf85f0f48a18b6f859859",
     "validated": true,
     "yaw": -0.96
   },

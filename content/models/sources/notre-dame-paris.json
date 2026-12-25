@@ -2,7 +2,7 @@
   "landmarkId": "notre-dame-paris",
   "cityId": "paris-ile-louvre",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -36,6 +36,13 @@
     {
       "title": "OSM Notre-Dame tower parts at (301.4, 432.3) and (314.0, 407.0), height 69 m",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Notre-Dame_de_Paris,_4_October_2017.jpg",
+      "author": "Ali Sabbagh",
+      "license": "CC0",
+      "localAsset": "images/notre-dame-paris.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

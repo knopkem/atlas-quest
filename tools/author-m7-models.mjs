@@ -11,7 +11,7 @@ import barcelona from './models/barcelona.mjs';
 import copenhagen from './models/copenhagen.mjs';
 import london from './models/london.mjs';
 
-const SPEC_VERSION = 'atlas-m7-landmarks-v1.0.0';
+const SPEC_VERSION = 'atlas-m7-landmarks-v1.1.0';
 const specs = [...vienna, ...paris, ...amsterdam, ...barcelona, ...copenhagen, ...london];
 
 authorGroup({

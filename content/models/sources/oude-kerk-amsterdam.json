@@ -2,7 +2,7 @@
   "landmarkId": "oude-kerk-amsterdam",
   "cityId": "amsterdam-centrum",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": 408.8,
     "z": -176.16
   },
-  "scaleNote": "Red-brick medieval hall church with three steep slate roofs and tall brick tower to ~68 m (clock faces, belfry louvres, octagonal lantern and spire) at measured OSM tower offset.",
-  "triangleCount": 9386,
+  "scaleNote": "Grey-stone medieval church with lower side-aisle roofs (~23 m) and a taller central nave/gable (~34 m); stone tower to ~68 m has pale clock stage and stacked open octagonal lanterns at the measured OSM offset.",
+  "triangleCount": 13198,
   "boundsLocal": {
     "min": [
       -31.35,
@@ -23,8 +23,8 @@
       -27.95
     ],
     "max": [
-      42.053,
-      68,
+      41.953,
+      68.05,
       28.45
     ]
   },
@@ -36,6 +36,13 @@
     {
       "title": "OSM Oude Kerk way 57857592 and tower part near (372.9, -175.5)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Amsterdam-508-Oude_Kerk-2010-gje.jpg",
+      "author": "Gerd Eichmann",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/oude-kerk-amsterdam.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

@@ -8,7 +8,7 @@ import berlin from './models/berlin.mjs';
 import leipzig from './models/leipzig.mjs';
 import prague from './models/prague.mjs';
 
-const SPEC_VERSION = 'atlas-landmarks-v1.0.0';
+const SPEC_VERSION = 'atlas-landmarks-v1.1.0';
 
 authorGroup({
   specs: [...prague, ...leipzig, ...berlin],

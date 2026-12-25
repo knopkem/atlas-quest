@@ -2,7 +2,7 @@
   "landmarkId": "st-nicholas-church-leipzig",
   "cityId": "leipzig-center",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-landmarks-v1.0.0",
+  "specVersion": "atlas-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,18 +14,18 @@
     "x": 132,
     "z": -57.5
   },
-  "scaleNote": "Hall church with western Baroque tower at OSM local (-14.05, -2.9) rising to 78 m pointed slate spire.",
-  "triangleCount": 5856,
+  "scaleNote": "Hall church with steep intersecting slate roofs and western Baroque tower at OSM local (-14.05, -2.9), with staged open lanterns and slender spire to 78 m.",
+  "triangleCount": 8276,
   "boundsLocal": {
     "min": [
       -20.53,
       0,
-      -16.35
+      -18.23
     ],
     "max": [
-      30.897,
+      30.4,
       78,
-      10.55
+      12.43
     ]
   },
   "references": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM tower part at world (117.7, -58.7) -> local (-14.05, -2.9)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Nicolaikirche_Leipzig.jpg",
+      "author": "JesterWr",
+      "license": "CC BY 3.0",
+      "localAsset": "images/st-nicholas-church-leipzig.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

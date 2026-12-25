@@ -27,7 +27,7 @@
     "y": 72,
     "z": -176.16
   },
-  "footprintRadius": 36.7,
+  "footprintRadius": 36.6,
   "model": {
     "section": "landmarks/oude-kerk-amsterdam.lmr",
     "bounds": {
@@ -37,13 +37,13 @@
         -27.95
       ],
       "max": [
-        42.053,
-        68,
+        41.953,
+        68.05,
         28.45
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-5e45fcc99a20",
-    "sourceSha256": "5e45fcc99a20d48ae4880e06aa61036bdaf6a5ff197e811bf964e4f76bd98a80",
+    "sourceRevision": "atlas-m7-landmarks-v1.1.0-f837af0bc1e7",
+    "sourceSha256": "f837af0bc1e7e9d81ab1992c2c17f0866b104dfe412e24dbdf9352d29e69959b",
     "validated": true,
     "yaw": -3.08
   },

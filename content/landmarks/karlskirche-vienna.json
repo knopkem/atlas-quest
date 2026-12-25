@@ -42,8 +42,8 @@
         23.2
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-cdc85d48ad18",
-    "sourceSha256": "cdc85d48ad18a8f9c8616b6e0db8b4f4fa1795c3ec54c6d72a07954b3491ca68",
+    "sourceRevision": "atlas-m7-landmarks-v1.1.0-d8214f732b5b",
+    "sourceSha256": "d8214f732b5b07ae6a962525b18011f9571d255ef74d350b4010cb92dcf6c21d",
     "validated": true,
     "yaw": 0.4614
   },
@@ -61,7 +61,7 @@
       725.7
     ],
     "yaw": 3.6,
-    "zoomIndex": 1,
+    "zoomIndex": 0,
     "orbitSeconds": 20,
     "minZoomIndex": 0,
     "maxZoomIndex": 3,

@@ -24,7 +24,7 @@
   },
   "labelAnchor": {
     "x": -48.5,
-    "y": 51,
+    "y": 55.3,
     "z": -41.3
   },
   "footprintRadius": 39,
@@ -38,12 +38,12 @@
       ],
       "max": [
         39,
-        47,
+        51.3,
         32.75
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-9b4cef0da99c",
-    "sourceSha256": "9b4cef0da99ccd946c66246d01dd921bdfbe9c44d71a8112c5859a8624665f3a",
+    "sourceRevision": "atlas-m7-landmarks-v1.1.0-580b24498ca1",
+    "sourceSha256": "580b24498ca1394f5d44441e3dd5541c8569c41a9161013f1c47a6026f39cc49",
     "validated": true,
     "yaw": 1.57
   },
@@ -57,7 +57,7 @@
   "quizCamera": {
     "target": [
       -48.5,
-      21.6,
+      23.6,
       -41.3
     ],
     "yaw": 1.5,
@@ -70,7 +70,7 @@
   "explorerCamera": {
     "target": [
       -48.5,
-      21.6,
+      23.6,
       -41.3
     ],
     "yaw": 1.75,

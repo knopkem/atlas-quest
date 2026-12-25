@@ -156,14 +156,14 @@ const contentById = {
     localName: 'Kostel svatého Mikuláše',
     aliases: ['St. Nicholas Church (Old Town)', 'Kostel svatého Mikuláše (Staré Město)'],
     summary:
-      "The Church of St. Nicholas on Prague's Old Town side is a Late-Gothic and Baroque church built between 1732 and 1737 on the site of an earlier Gothic church dedicated to the same saint. Its pale stucco walls are crowned by a broad Baroque dome and a separate bell tower, creating a rounded silhouette quite distinct from nearby Gothic spires. Since 1920 it has been the main church of the Czechoslovak Hussite Church and its Prague diocese.",
+      "The Church of St. Nicholas on Prague's Old Town side is a Late-Gothic and Baroque church built between 1732 and 1737 on the site of an earlier Gothic church dedicated to the same saint. Its warm stucco facade is framed by two ornate green-topped towers, with a rounded apse, red roofs and a recessed dome behind. Since 1920 it has been the main church of the Czechoslovak Hussite Church and its Prague diocese.",
     fact: 'During the Prague uprising in 1945, the church sheltered a concealed site for Radio Prague while the main radio building was under attack.',
   },
   'estates-theatre': {
     localName: 'Stavovské divadlo',
     aliases: ['Stavovské divadlo', 'Estates Theatre Prague'],
     summary:
-      "The Estates Theatre is a neoclassical theatre in Prague's Old Town, built in the late eighteenth century in response to Enlightenment ideas about wider public access to the performing arts. Its calm cream facade is centred on a triple-arched ground floor, a columned upper order and a triangular pediment. Since 1948 it has belonged to the National Theatre group, today hosting opera, ballet and drama alongside productions at the National and Kolowrat theatres.",
+      "The Estates Theatre is a neoclassical theatre in Prague's Old Town, built in the late eighteenth century in response to Enlightenment ideas about wider public access to the performing arts. Its pale green facade has a recessed centre, four-column upper order and triangular pediment above a rusticated ground floor. Since 1948 it has belonged to the National Theatre group, today hosting opera, ballet and drama alongside productions at the National and Kolowrat theatres.",
     fact: 'Wolfgang Amadeus Mozart personally conducted the world premiere of his opera Don Giovanni here on 29 October 1787.',
   },
   'st-james-church-prague': {
@@ -177,7 +177,7 @@ const contentById = {
     localName: 'Španělská synagoga',
     aliases: ['Španělská synagoga', 'Spanish Synagogue (Prague)'],
     summary:
-      "The Spanish Synagogue is a former Reform synagogue in Prague's Josefov district, completed in 1868 in an ornate Moorish Revival style. It was built on the site of the presumed oldest synagogue in Prague, traditionally known as the Old School. Its cubic block, small domed corner towers and central dome create an unmistakable eastern silhouette among Josefov's streets. Since 1955 it has served as a museum administered by the Jewish Museum in Prague.",
+      "The Spanish Synagogue is a former Reform synagogue in Prague's Josefov district, completed in 1868 in an ornate Moorish Revival style. It was built on the site of the presumed oldest synagogue in Prague, traditionally known as the Old School. Its pale street facade combines grouped horseshoe-arch windows, gilded decorative work and rows of small parapet ornaments, with a small green corner cupola above the shallow roof. Since 1955 it has served as a museum administered by the Jewish Museum in Prague.",
     fact: 'A small park beside the synagogue holds a modern statue of Franz Kafka created by sculptor Jaroslav Róna.',
   },
   'new-town-hall-prague': {

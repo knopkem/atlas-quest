@@ -2,7 +2,7 @@
   "landmarkId": "christiansborg-palace",
   "cityId": "copenhagen-indre-by",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": -60,
     "z": 225
   },
-  "scaleNote": "Palace courtyard wings (~88×84 m outer envelope) with verdigris copper hip roofs and tall square central palace tower to ~106 m at measured OSM tower offset.",
-  "triangleCount": 10988,
+  "scaleNote": "Stone palace courtyard wings (~88×84 m outer envelope) with dark hipped roofs, paired taller east-entrance pavilions and tall staged central palace tower to ~106 m at measured OSM tower offset.",
+  "triangleCount": 13044,
   "boundsLocal": {
     "min": [
       -44.9,
@@ -36,6 +36,13 @@
     {
       "title": "OSM Christiansborg tower parts near (-34.1, 208.3) (height tags 100.6–106 m)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Christiansborg_Slot_Copenhagen_2014_01.jpg",
+      "author": "Julian Herzog ( Website )",
+      "license": "CC BY 4.0",
+      "localAsset": "images/christiansborg-palace.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

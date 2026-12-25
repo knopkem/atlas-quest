@@ -2,7 +2,7 @@
   "landmarkId": "church-of-our-lady-before-tyn",
   "cityId": "prague-old-town",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-landmarks-v1.0.0",
+  "specVersion": "atlas-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -15,17 +15,17 @@
     "z": 9.11
   },
   "scaleNote": "Twin 80 m Gothic spires separated by 20.2 m matching measured OSM tower footprints; local origin on nave axis.",
-  "triangleCount": 8808,
+  "triangleCount": 12228,
   "boundsLocal": {
     "min": [
-      -15.58,
+      -15.62,
       0,
       -29.4
     ],
     "max": [
-      15.58,
+      15.62,
       80,
-      26.35
+      26.52
     ]
   },
   "references": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM building:part tower footprints at (-10.1, 20.9) and (10.1, 21.0) local metres",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Prague_07-2016_View_from_Old_Town_Hall_Tower_img2.jpg",
+      "author": "A.Savin",
+      "license": "FAL",
+      "localAsset": "images/church-of-our-lady-before-tyn.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

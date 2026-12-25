@@ -32,18 +32,18 @@
     "section": "landmarks/westerkerk-amsterdam.lmr",
     "bounds": {
       "min": [
-        -19.715,
+        -19.7,
         0,
         -31.58
       ],
       "max": [
-        10.115,
+        10.1,
         86.6,
-        30.679
+        30.65
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-7478386922ff",
-    "sourceSha256": "7478386922ff4b5ba48f46053a0d809f201517e3f2167d6fc67117f77b380e41",
+    "sourceRevision": "atlas-m7-landmarks-v1.1.0-5e76862fe9ed",
+    "sourceSha256": "5e76862fe9ed71c7873160998bff2f4413c1daf6893d589a37d164d876581f1e",
     "validated": true,
     "yaw": 1.52
   },

@@ -33,7 +33,7 @@
       31.75,
       84
     ],
-    "yaw": 0.7,
+    "yaw": 0.4,
     "zoomIndex": 1
   },
   "summary": "The Paulinum is a university building of the University of Leipzig near Augustusplatz, designed by architect Erick van Egeraat with construction beginning in 2007. It stands on the exact site of the former Paulinerkirche, the university church destroyed in 1968 under East German communist rule. Its pale vertical piers and steep roof deliberately recall collegiate Gothic church forms, while a tall, clean-lined tower rises beside the hall. Inside, the assembly hall includes a place for common prayer and memorial objects.",
@@ -68,18 +68,18 @@
     "section": "landmarks/paulinum-leipzig.lmr",
     "bounds": {
       "min": [
-        -20.82,
-        0,
-        -24.08
+        -20.8,
+        -0.02,
+        -23.9
       ],
       "max": [
-        21.37,
-        55,
-        20
+        23.25,
+        55.02,
+        16.85
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-745eb69509f6",
-    "sourceSha256": "745eb69509f63db079a2b7401d7b27d15c6887da46f4b772dc49578397a52d8a",
+    "sourceRevision": "atlas-landmarks-v1.1.0-3575a6e1c2d8",
+    "sourceSha256": "3575a6e1c2d8cbc570df622fb4f1e7d1891710aa619b0f8625007ad5280fe129",
     "validated": true,
     "yaw": -0.23
   },
@@ -96,7 +96,7 @@
       30.8,
       84
     ],
-    "yaw": 0.88,
+    "yaw": 0.25,
     "zoomIndex": 1,
     "orbitSeconds": 20,
     "minZoomIndex": 0,

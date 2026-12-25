@@ -2,7 +2,7 @@
   "landmarkId": "french-cathedral-berlin",
   "cityId": "berlin-mitte",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-landmarks-v1.0.0",
+  "specVersion": "atlas-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -15,17 +15,17 @@
     "z": 345.1
   },
   "scaleNote": "Huguenot church hall with multi-stage domed bell tower on Gendarmenmarkt to ~52 m.",
-  "triangleCount": 3542,
+  "triangleCount": 10412,
   "boundsLocal": {
     "min": [
       -22,
       0,
-      -11.5
+      -12.5
     ],
     "max": [
-      12,
+      15.3,
       52.15,
-      11.5
+      12.5
     ]
   },
   "references": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM tower part (161.6, 345.2, height 40 m upper part) and way 28248283",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Berlin,_Franz%C3%B6sischer_Dom_--_2013_--_4581.jpg",
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/french-cathedral-berlin.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

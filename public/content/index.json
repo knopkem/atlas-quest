@@ -19,8 +19,8 @@
         "maxZ": 1056
       },
       "previewPath": "previews/berlin-mitte.png",
-      "sha256": "6551635ac385a84e9ba3305862bca15140164393600b07d8034b1b4d5fc32ae2",
-      "byteLength": 41088941
+      "sha256": "fe30d2cbfd5f8517900f6342da382f5fe65a46bbfeb4e144d8cb743dbf6df0a5",
+      "byteLength": 42653199
     },
     {
       "id": "vienna-innere-stadt",
@@ -39,8 +39,8 @@
         "maxZ": 873
       },
       "previewPath": "previews/vienna-innere-stadt.png",
-      "sha256": "b9f87c1843ae617ab5ca1bb224561362c395734e51658805ce260d3ec8d0a0c4",
-      "byteLength": 24022645
+      "sha256": "4fa06d03f1c004a5cb86eef7ced2fdbfe1538f88c352901a56dc6b3a2a3eb9ab",
+      "byteLength": 24024069
     },
     {
       "id": "paris-ile-louvre",
@@ -59,8 +59,8 @@
         "maxZ": 606
       },
       "previewPath": "previews/paris-ile-louvre.png",
-      "sha256": "7411fa728113d6b1871c4eceadc2834321b8ee8a1a9b475de701132ed3289efd",
-      "byteLength": 18606592
+      "sha256": "99cf15d7c0be78203e2f762ac51833224fb407742b625f0fb393671cda079543",
+      "byteLength": 19178622
     },
     {
       "id": "amsterdam-centrum",
@@ -79,8 +79,8 @@
         "maxZ": 864.5
       },
       "previewPath": "previews/amsterdam-centrum.png",
-      "sha256": "3833fd8a33f9dc8badb7fdf471f1b2097e0d1587ffce5d97814d6533188aacf1",
-      "byteLength": 28663659
+      "sha256": "efe9b9893dedf5784b26690fa7774eeee45dabecaab21760268f823dea45d7cd",
+      "byteLength": 29156314
     },
     {
       "id": "barcelona-gotic",
@@ -99,8 +99,8 @@
         "maxZ": 806
       },
       "previewPath": "previews/barcelona-gotic.png",
-      "sha256": "376876effecbbfd497afcf6b5243d7b617f3db30e3b8e83f018b49ed89769e29",
-      "byteLength": 26946220
+      "sha256": "0c79cb2d2ba615ad302396ed997d31eff192e8cf0bac65f874a4a4db8bd7dc50",
+      "byteLength": 27319925
     },
     {
       "id": "copenhagen-indre-by",
@@ -119,8 +119,8 @@
         "maxZ": 906
       },
       "previewPath": "previews/copenhagen-indre-by.png",
-      "sha256": "92d865142cabd93c210e08af04b318c48b330d59fa984b33515d514a5a34c360",
-      "byteLength": 31803045
+      "sha256": "130c9314f7f6d578c7c36e68226e4e562db6e8e370c45214c6cee90079223bf2",
+      "byteLength": 33044547
     },
     {
       "id": "prague-old-town",
@@ -139,8 +139,8 @@
         "maxZ": 503
       },
       "previewPath": "previews/prague-old-town.png",
-      "sha256": "5cc791e57036b52743eda502f2a78d9d3f2ab49a83e47bdfa4304187208d4bf5",
-      "byteLength": 22975093
+      "sha256": "c56239135005cf1f7c0690b39689afa352645f8df0dda259d3553bc7338aa6a7",
+      "byteLength": 24174016
     },
     {
       "id": "london-westminster",
@@ -159,8 +159,8 @@
         "maxZ": 722.5
       },
       "previewPath": "previews/london-westminster.png",
-      "sha256": "005c9f469d9f25c7716f5f107c16fe5d74eac38eb38ace2a6943cdd7a5accbfc",
-      "byteLength": 15786301
+      "sha256": "c2d479a28d0e513a818e6d06f844da7afc4266aa97818f9f1dcd647aadc2ddd4",
+      "byteLength": 16231368
     },
     {
       "id": "leipzig-center",
@@ -179,8 +179,8 @@
         "maxZ": 512
       },
       "previewPath": "previews/leipzig-center.png",
-      "sha256": "cd04ac19f8211ca5f0ed78685073398cedd38c6b5b1d87eb3c7a905f133739a5",
-      "byteLength": 20948417
+      "sha256": "35005be4f80f76a248156d89999fd57182a29957b8e105fb0da6d0590cfc6593",
+      "byteLength": 20998844
     }
   ],
   "landmarks": [
@@ -411,7 +411,7 @@
       },
       "labelAnchor": {
         "x": 543.9,
-        "y": 60.8,
+        "y": 60.6,
         "z": -617.75
       },
       "footprintRadius": 78.5,
@@ -421,16 +421,16 @@
           "min": [
             -78.5,
             0,
-            -86.55
+            -81.4
           ],
           "max": [
             78.5,
-            56.8,
+            56.65,
             6.05
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-246694014642",
-        "sourceSha256": "246694014642092660d7a7adf1cdaf51e23871fcf6e614c3266c67eaebb26eb4",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-6adf79e6b9e6",
+        "sourceSha256": "6adf79e6b9e6b73b9e4c679f7d6f1bc632046c85dcd9cf7feae67de038b07d9d",
         "validated": true,
         "yaw": -0.53907
       },
@@ -517,10 +517,10 @@
       },
       "labelAnchor": {
         "x": -79.7,
-        "y": 79.3,
+        "y": 93.3,
         "z": -250
       },
-      "footprintRadius": 48.4,
+      "footprintRadius": 50.2,
       "model": {
         "section": "landmarks/barcelona-cathedral.lmr",
         "bounds": {
@@ -530,13 +530,13 @@
             -2.73
           ],
           "max": [
-            45.8,
-            75.3,
+            49.4,
+            89.3,
             44.75
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-71aabc8e6d48",
-        "sourceSha256": "71aabc8e6d484dd529da237395f5114492e9aca407289235daf1e70a31ebcd61",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-498ec6c5d8c5",
+        "sourceSha256": "498ec6c5d8c56a7ba9668a79f51ecd6c69c83a7ef35b61c7315e1a4301df8458",
         "validated": true,
         "yaw": 2.3831
       },
@@ -550,24 +550,24 @@
       "quizCamera": {
         "target": [
           -79.7,
-          34.6,
+          41.1,
           -250
         ],
         "yaw": 4.5836,
-        "zoomIndex": 1,
+        "zoomIndex": 0,
         "orbitSeconds": 20,
-        "minZoomIndex": 0,
-        "maxZoomIndex": 3,
+        "minZoomIndex": -1,
+        "maxZoomIndex": 2,
         "validated": true
       },
       "explorerCamera": {
         "target": [
           -79.7,
-          34.6,
+          41.1,
           -250
         ],
         "yaw": 4.73,
-        "zoomIndex": 0
+        "zoomIndex": -1
       },
       "summary": "Barcelona Cathedral — the Cathedral of the Holy Cross and Saint Eulalia — is the seat of the Archbishop of Barcelona. Constructed from the thirteenth to the fifteenth centuries, with the principal work done in the fourteenth century, it is vaulted over five aisles as a pseudo-basilica. Its cloister, enclosing the Well of the Geese, was completed in 1448. In the late nineteenth century a neo-Gothic facade was built over the plainer exterior typical of Catalan churches, giving the cathedral its ornate spired west front.",
       "fact": "Its cloister, completed in 1448, encloses the “Well of the Geese” (Font de les Oques).",
@@ -677,8 +677,8 @@
             43
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-d353eeb6c359",
-        "sourceSha256": "d353eeb6c359136bee13f23ef68f16f33c2c849ab87f983738798396e7feb5ef",
+        "sourceRevision": "atlas-landmarks-v1.1.0-e3ebe5a4c927",
+        "sourceSha256": "e3ebe5a4c927284286ad81970aafa9092ab38700aa00cbe581c28f70f94215dc",
         "validated": true,
         "yaw": -1.5708
       },
@@ -696,7 +696,7 @@
           -178
         ],
         "yaw": -1.38,
-        "zoomIndex": 1,
+        "zoomIndex": 0,
         "orbitSeconds": 20,
         "minZoomIndex": 0,
         "maxZoomIndex": 3,
@@ -747,8 +747,8 @@
             7.2
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-f7cd1c7fca46",
-        "sourceSha256": "f7cd1c7fca46111d458c28c606f7b7d492c94c5280ad12b75edb5c33ac39f83e",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-8bd92a8a06f3",
+        "sourceSha256": "8bd92a8a06f32939d410a05b94c655b32947299b1f338eed76ad17ec79424147",
         "validated": true,
         "yaw": -0.1109
       },
@@ -835,7 +835,7 @@
       },
       "labelAnchor": {
         "x": 192.8,
-        "y": 60,
+        "y": 59.9,
         "z": 287.2
       },
       "footprintRadius": 62.5,
@@ -849,12 +849,12 @@
           ],
           "max": [
             62.5,
-            56,
+            55.9,
             12.2
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-c7d3b58b612a",
-        "sourceSha256": "c7d3b58b612a289d87ffe4f7c6c7ecf0a1d3da2fdddf426d90b430fb80bd4dd8",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-5cee3ce40286",
+        "sourceSha256": "5cee3ce4028640d975a7bf25ae4ca61c11e5f4557ba8ef87e860606c75aed309",
         "validated": true,
         "yaw": -0.3939
       },
@@ -868,7 +868,7 @@
       "quizCamera": {
         "target": [
           192.8,
-          25.8,
+          25.7,
           287.2
         ],
         "yaw": 2.75,
@@ -881,7 +881,7 @@
       "explorerCamera": {
         "target": [
           192.8,
-          25.8,
+          25.7,
           287.2
         ],
         "yaw": 3,
@@ -987,16 +987,16 @@
           "min": [
             -35.4,
             0,
-            -8.6
+            -8.4
           ],
           "max": [
             35.4,
             25.99,
-            8.6
+            8.4
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-528bb4f049e0",
-        "sourceSha256": "528bb4f049e03fdfe5945e945c1a425a5a1094f7b8fddd21f85a8d69efafa850",
+        "sourceRevision": "atlas-landmarks-v1.1.0-09a177df7aec",
+        "sourceSha256": "09a177df7aec8331a473a9e4bde5f8f420678abb2e28ad38db98c52c553ee741",
         "validated": true,
         "yaw": 1.5708
       },
@@ -1047,7 +1047,7 @@
       },
       "labelAnchor": {
         "x": 542.1,
-        "y": 44.8,
+        "y": 46.1,
         "z": -393.4
       },
       "footprintRadius": 32,
@@ -1057,16 +1057,16 @@
           "min": [
             -32,
             0,
-            -22
+            -22.204
           ],
           "max": [
             32,
-            40.8,
-            23.41
+            42.1,
+            23.575
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-0dd4587540b5",
-        "sourceSha256": "0dd4587540b506746455394c4885496b085777402e1c0d47281c7831b8d6924d",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-5e63acb8ebfc",
+        "sourceSha256": "5e63acb8ebfc5906a0a3f0a9ffdd1e341dd5480191601a6c3689e6867a810d79",
         "validated": true,
         "yaw": -1.9143
       },
@@ -1080,7 +1080,7 @@
       "quizCamera": {
         "target": [
           542.1,
-          18.8,
+          19.4,
           -393.4
         ],
         "yaw": -1.91,
@@ -1093,7 +1093,7 @@
       "explorerCamera": {
         "target": [
           542.1,
-          18.8,
+          19.4,
           -393.4
         ],
         "yaw": -1.45,
@@ -1171,8 +1171,8 @@
             42.9
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-4a1235a2880a",
-        "sourceSha256": "4a1235a2880a721dccdc5aa1e17bbea913af0fa701b6f2c094c57e7d94075805",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-862bfaef90ee",
+        "sourceSha256": "862bfaef90ee91b2e776517495f1509325d2f8dd7b025d296c1b1c582faa9257",
         "validated": true,
         "yaw": 0.574
       },
@@ -1303,18 +1303,18 @@
         "section": "landmarks/church-of-our-lady-before-tyn.lmr",
         "bounds": {
           "min": [
-            -15.58,
+            -15.62,
             0,
             -29.4
           ],
           "max": [
-            15.58,
+            15.62,
             80,
-            26.35
+            26.52
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-75e44e845bff",
-        "sourceSha256": "75e44e845bff1ee8478dde10216c23770c0ace68ead3f700465855103e0a0c4a",
+        "sourceRevision": "atlas-landmarks-v1.1.0-6304d0abd211",
+        "sourceSha256": "6304d0abd211483ec54fd1d311ad3d878befca8e24d0d117a8ea2cc0537e5d58",
         "validated": true,
         "yaw": -1.244
       },
@@ -1365,7 +1365,7 @@
       },
       "labelAnchor": {
         "x": 833.9,
-        "y": 95.7,
+        "y": 95.5,
         "z": 577.3
       },
       "footprintRadius": 23.3,
@@ -1379,12 +1379,12 @@
           ],
           "max": [
             26.5,
-            91.65,
+            91.45,
             20.113
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-3d7c49868758",
-        "sourceSha256": "3d7c498687588194d713134748bfadbac485d15d4b5b990f08cc0ef2f06bce97",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-6f939ffcf797",
+        "sourceSha256": "6f939ffcf7970833e8b5f76eabbbf733d4248a35fed5992009f8cbb84117a567",
         "validated": true,
         "yaw": 0.0388
       },
@@ -1398,7 +1398,7 @@
       "quizCamera": {
         "target": [
           833.9,
-          42.2,
+          42.1,
           577.3
         ],
         "yaw": 0.6,
@@ -1411,7 +1411,7 @@
       "explorerCamera": {
         "target": [
           833.9,
-          42.2,
+          42.1,
           577.3
         ],
         "yaw": 0.85,
@@ -1521,12 +1521,12 @@
           ],
           "max": [
             17.62,
-            142.5,
-            13.12
+            142.443,
+            15.26
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-1ebd2c124aeb",
-        "sourceSha256": "1ebd2c124aeba9f2465030352190dd4687c811599dcf2d830d70ae7e3d3b3af3",
+        "sourceRevision": "atlas-landmarks-v1.1.0-3043b4388afe",
+        "sourceSha256": "3043b4388afed05657bc166917b6d0ed9aab360b1e2449f56a56596dcb078aa5",
         "validated": true,
         "yaw": 0.18
       },
@@ -1595,8 +1595,8 @@
             11
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-637a294dfb0f",
-        "sourceSha256": "637a294dfb0fcf42f01557e1f98e4c1f27f8c591b9d025a30b90695a994e3ad1",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-65ae7db45271",
+        "sourceSha256": "65ae7db4527186aca2892447527b488a0c6113586919ebb63dbf489103fc2008",
         "validated": true,
         "yaw": 0
       },
@@ -1683,7 +1683,7 @@
       },
       "labelAnchor": {
         "x": -72,
-        "y": 53.7,
+        "y": 58,
         "z": 102
       },
       "footprintRadius": 33.3,
@@ -1697,12 +1697,12 @@
           ],
           "max": [
             34.58,
-            49.7,
+            53.95,
             25.8
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-c65101809b80",
-        "sourceSha256": "c65101809b80b6ba82c99862a83d5e93afb68c7f3ff4c9ec3cc08a73eda2a25b",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-813f4cab82fd",
+        "sourceSha256": "813f4cab82fd1718eca103c08545c97b38fa0340234ae5556a61edfe729698e4",
         "validated": true,
         "yaw": 0.56
       },
@@ -1716,10 +1716,10 @@
       "quizCamera": {
         "target": [
           -72,
-          22.9,
+          24.8,
           102
         ],
-        "yaw": 0.56,
+        "yaw": 3.7,
         "zoomIndex": 2,
         "orbitSeconds": 20,
         "minZoomIndex": 1,
@@ -1729,10 +1729,10 @@
       "explorerCamera": {
         "target": [
           -72,
-          22.9,
+          24.8,
           102
         ],
-        "yaw": 0.63,
+        "yaw": 3.77,
         "zoomIndex": 1
       },
       "summary": "The Conciergerie is a former courthouse and prison on the west side of the Île de la Cité in Paris, below the Palais de Justice. Originally part of the royal Palais de la Cité, which also included the Sainte-Chapelle, two large medieval halls of the palace survive within it. During the French Revolution, 2,781 prisoners — including Marie Antoinette — were imprisoned, tried and sentenced here before being sent to execution. Its medieval stone river facade and conical-roofed round towers reflect its fortified royal origins.",
@@ -1797,18 +1797,18 @@
         "section": "landmarks/copenhagen-city-hall.lmr",
         "bounds": {
           "min": [
-            -41.05,
+            -40.9,
             0,
             -49.9
           ],
           "max": [
-            40.598,
+            41.8,
             106.15,
             49.9
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-0a52b609474c",
-        "sourceSha256": "0a52b609474ce40ed72e0eac27d7a1280eb7782b913f1438622ef7935c2f4733",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-92767b87b5a7",
+        "sourceSha256": "92767b87b5a74bd9fb2797e64f6b6e0443e9eac13188f5ae95e8d96a4fd1fdb1",
         "validated": true,
         "yaw": 0.8463
       },
@@ -1907,7 +1907,7 @@
         "yaw": -1.05,
         "zoomIndex": 2
       },
-      "summary": "The Estates Theatre is a neoclassical theatre in Prague's Old Town, built in the late eighteenth century in response to Enlightenment ideas about wider public access to the performing arts. Its calm cream facade is centred on a triple-arched ground floor, a columned upper order and a triangular pediment. Since 1948 it has belonged to the National Theatre group, today hosting opera, ballet and drama alongside productions at the National and Kolowrat theatres.",
+      "summary": "The Estates Theatre is a neoclassical theatre in Prague's Old Town, built in the late eighteenth century in response to Enlightenment ideas about wider public access to the performing arts. Its pale green facade has a recessed centre, four-column upper order and triangular pediment above a rusticated ground floor. Since 1948 it has belonged to the National Theatre group, today hosting opera, ballet and drama alongside productions at the National and Kolowrat theatres.",
       "fact": "Wolfgang Amadeus Mozart personally conducted the world premiere of his opera Don Giovanni here on 29 October 1787.",
       "sources": [
         {
@@ -1939,18 +1939,18 @@
         "section": "landmarks/estates-theatre.lmr",
         "bounds": {
           "min": [
-            -20.945,
-            0,
-            -25.1
+            -20.7,
+            -0.05,
+            -24.5
           ],
           "max": [
-            20.945,
-            28.75,
-            23.48
+            21.7,
+            29.1,
+            20.95
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-972d42a66031",
-        "sourceSha256": "972d42a660319cf063be3640897718e0b3ca29ee063168f6a483126c4b46362e",
+        "sourceRevision": "atlas-landmarks-v1.1.0-24e016eeaeb6",
+        "sourceSha256": "24e016eeaeb60b64485de92a59df1ca03ad6e3bc67dcf03e8b82d1c2b27ac557",
         "validated": true,
         "yaw": -1.5708
       },
@@ -2047,16 +2047,16 @@
           "min": [
             -22,
             0,
-            -11.5
+            -12.5
           ],
           "max": [
-            12,
+            15.3,
             52.15,
-            11.5
+            12.5
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-10e587293499",
-        "sourceSha256": "10e587293499f6462f1e192b8f9528fe71a0dbe361730346a570790d728dd382",
+        "sourceRevision": "atlas-landmarks-v1.1.0-ec44533e1ca2",
+        "sourceSha256": "ec44533e1ca28c978225d9800c68431b72aaaf8740be9fb22ea2b7f4ac4203b0",
         "validated": true,
         "yaw": 0.25
       },
@@ -2107,26 +2107,26 @@
       },
       "labelAnchor": {
         "x": -102,
-        "y": 68.5,
+        "y": 45.5,
         "z": -178
       },
-      "footprintRadius": 44,
+      "footprintRadius": 49.6,
       "model": {
         "section": "landmarks/hofburg-vienna.lmr",
         "bounds": {
           "min": [
-            -44,
+            -49.64,
             0,
-            -32
+            -29.5
           ],
           "max": [
-            44,
-            64.5,
-            40.4
+            49.64,
+            41.55,
+            27.492
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-6c7231d45b05",
-        "sourceSha256": "6c7231d45b059484aa8deaa8bde144c3e6a5aa049456ab309ee1e806e20a2e80",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-08c1abb940ad",
+        "sourceSha256": "08c1abb940ad2dbd56b6ad8b59f3095c1cf8f7d465bb59b4d799616124b3830d",
         "validated": true,
         "yaw": 1.52
       },
@@ -2140,7 +2140,7 @@
       "quizCamera": {
         "target": [
           -102,
-          29.7,
+          19.1,
           -178
         ],
         "yaw": 0.9882,
@@ -2153,7 +2153,7 @@
       "explorerCamera": {
         "target": [
           -102,
-          29.7,
+          19.1,
           -178
         ],
         "yaw": 1.5,
@@ -2213,7 +2213,7 @@
       },
       "labelAnchor": {
         "x": 550.7,
-        "y": 65,
+        "y": 64.3,
         "z": 63.8
       },
       "footprintRadius": 41.3,
@@ -2223,16 +2223,16 @@
           "min": [
             -41.33,
             0,
-            -18.75
+            -18.63
           ],
           "max": [
             41.33,
-            61,
+            60.35,
             20.65
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-65e5ca8886df",
-        "sourceSha256": "65e5ca8886df646a5758235ebbe2ff141656a58a5317302fff3c322989cd3727",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-1a350f5bd21f",
+        "sourceSha256": "1a350f5bd21faa2e85f31b90beb4a056ee359a42d3dbd657757aff6e44fc8afd",
         "validated": true,
         "yaw": 1.57
       },
@@ -2246,7 +2246,7 @@
       "quizCamera": {
         "target": [
           550.7,
-          28.1,
+          27.8,
           63.8
         ],
         "yaw": 1.57,
@@ -2259,7 +2259,7 @@
       "explorerCamera": {
         "target": [
           550.7,
-          28.1,
+          27.8,
           63.8
         ],
         "yaw": 1.65,
@@ -2337,8 +2337,8 @@
             23.2
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-cdc85d48ad18",
-        "sourceSha256": "cdc85d48ad18a8f9c8616b6e0db8b4f4fa1795c3ec54c6d72a07954b3491ca68",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-d8214f732b5b",
+        "sourceSha256": "d8214f732b5b07ae6a962525b18011f9571d255ef74d350b4010cb92dcf6c21d",
         "validated": true,
         "yaw": 0.4614
       },
@@ -2356,7 +2356,7 @@
           725.7
         ],
         "yaw": 3.6,
-        "zoomIndex": 1,
+        "zoomIndex": 0,
         "orbitSeconds": 20,
         "minZoomIndex": 0,
         "maxZoomIndex": 3,
@@ -2475,12 +2475,12 @@
           ],
           "max": [
             35.6,
-            31.85,
-            28.8
+            32.15,
+            28.825
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-fa9dbafdaa9c",
-        "sourceSha256": "fa9dbafdaa9cb08ac17316fa08a217ba327443d70d4d72e6a932494761c98ea4",
+        "sourceRevision": "atlas-landmarks-v1.1.0-150c850f85cf",
+        "sourceSha256": "150c850f85cfd8be43ca815fd60ceca5da6a54f332c39f991c0531f60f4a4758",
         "validated": true,
         "yaw": -1.5708
       },
@@ -2575,18 +2575,18 @@
         "section": "landmarks/krochhochhaus-leipzig.lmr",
         "bounds": {
           "min": [
-            -11.8,
+            -11.85,
             0,
-            -8.8
+            -8.85
           ],
           "max": [
-            11.8,
+            11.85,
             43.6,
-            8.8
+            8.85
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-c781d03ad1e5",
-        "sourceSha256": "c781d03ad1e5c2fdd20a11550202e861935ecfbb1551426c14638efac28180a3",
+        "sourceRevision": "atlas-landmarks-v1.1.0-274390962643",
+        "sourceSha256": "274390962643256d325d9489dc12f62760bb068f9c2242115395a8bcc1a294ec",
         "validated": true,
         "yaw": -1.5708
       },
@@ -2655,8 +2655,8 @@
             60.25
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-db2d52063b5e",
-        "sourceSha256": "db2d52063b5e096c37c73632d590da1262493086a87fce4e54cb25fe0b74656a",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-6647744cdaed",
+        "sourceSha256": "6647744cdaedd4c39ecf51343b9ee45fda6e92036dac08ab9140e20410ba5b3f",
         "validated": true,
         "yaw": 0.73
       },
@@ -2743,26 +2743,26 @@
       },
       "labelAnchor": {
         "x": 313.1,
-        "y": 139.8,
+        "y": 141.1,
         "z": 56.5
       },
-      "footprintRadius": 63,
+      "footprintRadius": 63.8,
       "model": {
         "section": "landmarks/london-eye.lmr",
         "bounds": {
           "min": [
-            -63.052,
+            -63.751,
             -2,
             -20
           ],
           "max": [
-            63.052,
-            133.827,
+            63.751,
+            135.126,
             42
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-404d4438988a",
-        "sourceSha256": "404d4438988acdd5c2ceb316a3334153e85e233daf33262eba0d6aec4ec7f3d3",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-dd3bab69ed38",
+        "sourceSha256": "dd3bab69ed38b9b196274c0cafd63904ff144a6d9f91f9ad51ded0d883638e73",
         "validated": true,
         "yaw": 1.4435
       },
@@ -2776,7 +2776,7 @@
       "quizCamera": {
         "target": [
           313.1,
-          62.5,
+          63.1,
           56.5
         ],
         "yaw": 1.88,
@@ -2789,7 +2789,7 @@
       "explorerCamera": {
         "target": [
           313.1,
-          62.5,
+          63.1,
           56.5
         ],
         "yaw": 2.13,
@@ -2863,12 +2863,12 @@
           ],
           "max": [
             29,
-            21.742,
+            21.692,
             29
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-b66b7df79d3a",
-        "sourceSha256": "b66b7df79d3a0a48c4932b3a46bf846d4347750c7d9ba31b7de56ca9941b01c1",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-b3058b80e40f",
+        "sourceSha256": "b3058b80e40f3d00135d1144deb8f69bc7892148d0ac24a349d41ec64e4a5f0b",
         "validated": true,
         "yaw": -0.3638
       },
@@ -2973,8 +2973,8 @@
             31.9
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-b44f72fa1306",
-        "sourceSha256": "b44f72fa13068f0c5473365010662f62db79481c7c00ce6ac96e4d9ee898a0cc",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-c509c527de45",
+        "sourceSha256": "c509c527de45eb40541663e19b20b0995f05d2fae625c3d4663c0462b98bf1eb",
         "validated": true,
         "yaw": 1.1305
       },
@@ -3061,7 +3061,7 @@
       },
       "labelAnchor": {
         "x": 87.1,
-        "y": 50.5,
+        "y": 52.2,
         "z": 648.2
       },
       "footprintRadius": 10.1,
@@ -3075,12 +3075,12 @@
           ],
           "max": [
             10.1,
-            45,
+            46.72,
             10.1
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-ecd5ea6cfa38",
-        "sourceSha256": "ecd5ea6cfa3835e8748deed935a356bbbe523f54b2541af0083918d1209b1885",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-3c49b3f06e09",
+        "sourceSha256": "3c49b3f06e096d98b79dd169882c3906fbf46af36331bd727839198636745e08",
         "validated": true,
         "yaw": 0.2
       },
@@ -3094,7 +3094,7 @@
       "quizCamera": {
         "target": [
           87.1,
-          21.4,
+          22.2,
           648.2
         ],
         "yaw": 0.5,
@@ -3107,7 +3107,7 @@
       "explorerCamera": {
         "target": [
           87.1,
-          21.4,
+          22.2,
           648.2
         ],
         "yaw": 0.75,
@@ -3234,7 +3234,7 @@
       },
       "labelAnchor": {
         "x": -312,
-        "y": 46.9,
+        "y": 46.6,
         "z": -580
       },
       "footprintRadius": 57.3,
@@ -3248,12 +3248,12 @@
           ],
           "max": [
             37.8,
-            42.9,
+            42.6,
             57.3
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-4bbcf3f96c06",
-        "sourceSha256": "4bbcf3f96c06c79e1de5a918c67cb5bb21dbe9a53e7223a61b994697b25946eb",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-119e4f2f544d",
+        "sourceSha256": "119e4f2f544d0ebeb7fb3539ce7af8f1b32e82c3e1cfe115054c0a84bd03679d",
         "validated": true,
         "yaw": -1.57
       },
@@ -3267,7 +3267,7 @@
       "quizCamera": {
         "target": [
           -312,
-          19.7,
+          19.6,
           -580
         ],
         "yaw": 0.36,
@@ -3280,7 +3280,7 @@
       "explorerCamera": {
         "target": [
           -312,
-          19.7,
+          19.6,
           -580
         ],
         "yaw": 0.61,
@@ -3358,8 +3358,8 @@
             10
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-e4b599a7d865",
-        "sourceSha256": "e4b599a7d865ed4fc48cf01044027a9b90bb441de186d566e6d0684086839809",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-bc1632aeb88c",
+        "sourceSha256": "bc1632aeb88ced75d251621b4fb24ead7a92c854a4316d1161239934915806b2",
         "validated": true,
         "yaw": 0.3
       },
@@ -3525,13 +3525,13 @@
             -27.757
           ],
           "max": [
-            29.7,
+            30.091,
             46.1,
             39.757
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-a0ed104e67a0",
-        "sourceSha256": "a0ed104e67a05733f430a650482d6bb30ce4ce6c92621b67d6b7fccfef59719d",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-b2464f7ec6a7",
+        "sourceSha256": "b2464f7ec6a762b249a7eeb69993757a6b5f7f113d4bf85f0f48a18b6f859859",
         "validated": true,
         "yaw": -0.96
       },
@@ -3636,8 +3636,8 @@
             71.307
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-aeeab1c9ab96",
-        "sourceSha256": "aeeab1c9ab96c36e25312946f6fbb81f02801fa62681882f190f6b9616f84040",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-2aadedaac6dd",
+        "sourceSha256": "2aadedaac6dd1d259cab4f373f53e94035c4a4bf41b919782bdfb6654f4894ef",
         "validated": true,
         "yaw": 0.89994
       },
@@ -3775,11 +3775,11 @@
           "max": [
             47.32,
             44,
-            13.52
+            14.04
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-57ebf3a653af",
-        "sourceSha256": "57ebf3a653af86b2f799804c8a137b63cf7819eb1006f9c689c0453c4513f1cc",
+        "sourceRevision": "atlas-landmarks-v1.1.0-ad3b9e406050",
+        "sourceSha256": "ad3b9e406050c9897d8a1ac50caa6568020526f1f4e19929155e2c59abe61964",
         "validated": true,
         "yaw": -1.6
       },
@@ -3869,23 +3869,23 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25",
-      "footprintRadius": 7.5,
+      "footprintRadius": 12.5,
       "model": {
         "section": "landmarks/old-town-hall-tower.lmr",
         "bounds": {
           "min": [
-            -7.3,
+            -12.27,
             0,
-            -7.3
+            -6.723
           ],
           "max": [
-            7.3,
+            6.4,
             70.5,
-            7.3
+            6.77
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-94790265e0c6",
-        "sourceSha256": "94790265e0c667d6976631685c2960dcda7bdc8220908a70869ddea283b35cef",
+        "sourceRevision": "atlas-landmarks-v1.1.0-448b03dfa1a1",
+        "sourceSha256": "448b03dfa1a1b56da9cec4d6859df3c0860b17e20cdbdaed814da11be8bad95d",
         "validated": true,
         "yaw": 0
       },
@@ -3899,7 +3899,7 @@
       "quizCamera": {
         "target": [
           -9.3,
-          29,
+          31,
           83.8
         ],
         "yaw": 0.82,
@@ -3939,7 +3939,7 @@
         "y": 72,
         "z": -176.16
       },
-      "footprintRadius": 36.7,
+      "footprintRadius": 36.6,
       "model": {
         "section": "landmarks/oude-kerk-amsterdam.lmr",
         "bounds": {
@@ -3949,13 +3949,13 @@
             -27.95
           ],
           "max": [
-            42.053,
-            68,
+            41.953,
+            68.05,
             28.45
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-5e45fcc99a20",
-        "sourceSha256": "5e45fcc99a20d48ae4880e06aa61036bdaf6a5ff197e811bf964e4f76bd98a80",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-f837af0bc1e7",
+        "sourceSha256": "f837af0bc1e7e9d81ab1992c2c17f0866b104dfe412e24dbdf9352d29e69959b",
         "validated": true,
         "yaw": -3.08
       },
@@ -4060,8 +4060,8 @@
             28
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-931dcf68c089",
-        "sourceSha256": "931dcf68c0898aeba869d9b8f73c8df6480d678f0958afa60aba17246e6247eb",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-dfac8e2dca11",
+        "sourceSha256": "dfac8e2dca11b417cc470f9ad370e5f71fe80f80e8da63ccaf8ba8fdfd1633ca",
         "validated": true,
         "yaw": -1.77386
       },
@@ -4148,26 +4148,26 @@
       },
       "labelAnchor": {
         "x": -178.38,
-        "y": 40.8,
+        "y": 41.4,
         "z": -666.7
       },
-      "footprintRadius": 18.5,
+      "footprintRadius": 19.4,
       "model": {
         "section": "landmarks/palau-de-la-musica.lmr",
         "bounds": {
           "min": [
-            -18.525,
+            -19.42,
             0,
-            -15
+            -15.4
           ],
           "max": [
-            18.525,
-            36.8,
-            15.125
+            19.42,
+            37.4,
+            18.45
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-b6ed518b1c5a",
-        "sourceSha256": "b6ed518b1c5a18736be23a796da263199cb16a3422882dc62135093515983807",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-f6f8de485757",
+        "sourceSha256": "f6f8de485757450ccb56c0bd785e8baa2734558479421f435d2c57ab979e7bfb",
         "validated": true,
         "yaw": 2.313
       },
@@ -4181,7 +4181,7 @@
       "quizCamera": {
         "target": [
           -178.38,
-          16.9,
+          17.2,
           -666.7
         ],
         "yaw": 2.313,
@@ -4194,7 +4194,7 @@
       "explorerCamera": {
         "target": [
           -178.38,
-          16.9,
+          17.2,
           -666.7
         ],
         "yaw": 2.33,
@@ -4254,7 +4254,7 @@
       },
       "labelAnchor": {
         "x": -59.9,
-        "y": 41.2,
+        "y": 35.5,
         "z": -145.8
       },
       "footprintRadius": 17.6,
@@ -4268,12 +4268,12 @@
           ],
           "max": [
             17.6,
-            37.2,
-            17.44
+            31.55,
+            17.3
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-addb7d542b13",
-        "sourceSha256": "addb7d542b139e7e80a301108e02f0e8acfcd4d04a3262aa71cea1cf9844dfd1",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-8adcc364c400",
+        "sourceSha256": "8adcc364c40082cf2531694da23f48777ae4e1ec29ac07c29e8170de90ff8f36",
         "validated": true,
         "yaw": 0.844
       },
@@ -4287,7 +4287,7 @@
       "quizCamera": {
         "target": [
           -59.9,
-          17.1,
+          14.5,
           -145.8
         ],
         "yaw": 0.844,
@@ -4300,7 +4300,7 @@
       "explorerCamera": {
         "target": [
           -59.9,
-          17.1,
+          14.5,
           -145.8
         ],
         "yaw": 0.87,
@@ -4368,7 +4368,7 @@
         "section": "landmarks/palau-guell.lmr",
         "bounds": {
           "min": [
-            -12.68,
+            -12.69,
             -0.043,
             -11.8
           ],
@@ -4378,8 +4378,8 @@
             11.8
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-a08110571f3d",
-        "sourceSha256": "a08110571f3d2e677591c97851915c04227d3d9fd6364aae7f4aba351f190f8f",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-3565a5569a8e",
+        "sourceSha256": "3565a5569a8e0034b843a70aa7e06b541789fb3695911b861a299fb902f7bc37",
         "validated": true,
         "yaw": -0.6507
       },
@@ -4475,7 +4475,7 @@
           31.75,
           84
         ],
-        "yaw": 0.7,
+        "yaw": 0.4,
         "zoomIndex": 1
       },
       "summary": "The Paulinum is a university building of the University of Leipzig near Augustusplatz, designed by architect Erick van Egeraat with construction beginning in 2007. It stands on the exact site of the former Paulinerkirche, the university church destroyed in 1968 under East German communist rule. Its pale vertical piers and steep roof deliberately recall collegiate Gothic church forms, while a tall, clean-lined tower rises beside the hall. Inside, the assembly hall includes a place for common prayer and memorial objects.",
@@ -4510,18 +4510,18 @@
         "section": "landmarks/paulinum-leipzig.lmr",
         "bounds": {
           "min": [
-            -20.82,
-            0,
-            -24.08
+            -20.8,
+            -0.02,
+            -23.9
           ],
           "max": [
-            21.37,
-            55,
-            20
+            23.25,
+            55.02,
+            16.85
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-745eb69509f6",
-        "sourceSha256": "745eb69509f63db079a2b7401d7b27d15c6887da46f4b772dc49578397a52d8a",
+        "sourceRevision": "atlas-landmarks-v1.1.0-3575a6e1c2d8",
+        "sourceSha256": "3575a6e1c2d8cbc570df622fb4f1e7d1891710aa619b0f8625007ad5280fe129",
         "validated": true,
         "yaw": -0.23
       },
@@ -4538,7 +4538,7 @@
           30.8,
           84
         ],
-        "yaw": 0.88,
+        "yaw": 0.25,
         "zoomIndex": 1,
         "orbitSeconds": 20,
         "minZoomIndex": 0,
@@ -4574,7 +4574,7 @@
         "y": 61.8,
         "z": -516.1
       },
-      "footprintRadius": 24,
+      "footprintRadius": 24.2,
       "model": {
         "section": "landmarks/peterskirche-vienna.lmr",
         "bounds": {
@@ -4586,11 +4586,11 @@
           "max": [
             15.2,
             57.8,
-            25.3
+            25.59
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-7e79e36b8674",
-        "sourceSha256": "7e79e36b867426ea441e29879dc1882258d3f703404d072a2c661582173a7ceb",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-0e39c849e881",
+        "sourceSha256": "0e39c849e881d06373b5480bb2ad9373cba6b0a90ae8b2a6a1a1fb439389d075",
         "validated": true,
         "yaw": -0.8948
       },
@@ -4608,7 +4608,7 @@
           -516.1
         ],
         "yaw": 5.4978,
-        "zoomIndex": 2,
+        "zoomIndex": 1,
         "orbitSeconds": 20,
         "minZoomIndex": 1,
         "maxZoomIndex": 4,
@@ -4728,11 +4728,11 @@
           "max": [
             64.8,
             47.35,
-            51
+            56.075
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-e636baf8fc14",
-        "sourceSha256": "e636baf8fc14dc98c370847e0cc6fbba14e0711674f47abe3ff161dc0bd6435e",
+        "sourceRevision": "atlas-landmarks-v1.1.0-dbfa5fd54819",
+        "sourceSha256": "dbfa5fd54819dc75a2c7c1db6cb5013a300e87f8d764cf65fe09fd3a66b8f5c7",
         "validated": true,
         "yaw": -1.5708
       },
@@ -4783,7 +4783,7 @@
       },
       "labelAnchor": {
         "x": -323.3,
-        "y": 45.8,
+        "y": 41.2,
         "z": -362.7
       },
       "footprintRadius": 19,
@@ -4797,12 +4797,12 @@
           ],
           "max": [
             10.1,
-            41.8,
+            37.22,
             28.8
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-173594a1a7e3",
-        "sourceSha256": "173594a1a7e3d50cd8a6b99b20d5968279afc59ca87bb2febc06f2fcc6cd5f9e",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-e98fa80eaf94",
+        "sourceSha256": "e98fa80eaf941a6accf3b38225fbc7dce2410ff2dda9da773f2475f1e09a0157",
         "validated": true,
         "yaw": 0
       },
@@ -4816,7 +4816,7 @@
       "quizCamera": {
         "target": [
           -323.3,
-          19.2,
+          17.1,
           -362.7
         ],
         "yaw": 5.4,
@@ -4829,7 +4829,7 @@
       "explorerCamera": {
         "target": [
           -323.3,
-          19.2,
+          17.1,
           -362.7
         ],
         "yaw": 5.65,
@@ -4889,7 +4889,7 @@
       },
       "labelAnchor": {
         "x": -48.5,
-        "y": 51,
+        "y": 55.3,
         "z": -41.3
       },
       "footprintRadius": 39,
@@ -4903,12 +4903,12 @@
           ],
           "max": [
             39,
-            47,
+            51.3,
             32.75
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-9b4cef0da99c",
-        "sourceSha256": "9b4cef0da99ccd946c66246d01dd921bdfbe9c44d71a8112c5859a8624665f3a",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-580b24498ca1",
+        "sourceSha256": "580b24498ca1394f5d44441e3dd5541c8569c41a9161013f1c47a6026f39cc49",
         "validated": true,
         "yaw": 1.57
       },
@@ -4922,7 +4922,7 @@
       "quizCamera": {
         "target": [
           -48.5,
-          21.6,
+          23.6,
           -41.3
         ],
         "yaw": 1.5,
@@ -4935,7 +4935,7 @@
       "explorerCamera": {
         "target": [
           -48.5,
-          21.6,
+          23.6,
           -41.3
         ],
         "yaw": 1.75,
@@ -5080,8 +5080,8 @@
             21.406
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-a2d8134afebb",
-        "sourceSha256": "a2d8134afebb1ae72890340dff3bba265b6a5822a10d55934fb965ee0095749d",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-5ff2822c4c41",
+        "sourceSha256": "5ff2822c4c41247aaec3e85efa2411145bf07fa765a9816ec034eddec205b868",
         "validated": true,
         "yaw": 0
       },
@@ -5176,18 +5176,18 @@
         "section": "landmarks/santa-maria-del-mar.lmr",
         "bounds": {
           "min": [
-            -19.882,
+            -19.524,
             0,
-            -40.882
+            -40.85
           ],
           "max": [
-            19.882,
+            19.524,
             45.5,
             38.15
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-151d4511900d",
-        "sourceSha256": "151d4511900d12097dbb348735e066ad3d45bbc13219c0fd96a1bfac1635bcd2",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-5862415c56e4",
+        "sourceSha256": "5862415c56e40e0a968ae3a393b8fb65224141fcffd6c784d8f810ca077256a4",
         "validated": true,
         "yaw": 2.6223
       },
@@ -5274,19 +5274,19 @@
       },
       "labelAnchor": {
         "x": 1.4,
-        "y": 39.4,
+        "y": 25.4,
         "z": -285.9
       },
       "explorerCamera": {
         "target": [
           1.4,
-          15,
+          9.5,
           -285.9
         ],
         "yaw": 0.1,
         "zoomIndex": 1
       },
-      "summary": "The Spanish Synagogue is a former Reform synagogue in Prague's Josefov district, completed in 1868 in an ornate Moorish Revival style. It was built on the site of the presumed oldest synagogue in Prague, traditionally known as the Old School. Its cubic block, small domed corner towers and central dome create an unmistakable eastern silhouette among Josefov's streets. Since 1955 it has served as a museum administered by the Jewish Museum in Prague.",
+      "summary": "The Spanish Synagogue is a former Reform synagogue in Prague's Josefov district, completed in 1868 in an ornate Moorish Revival style. It was built on the site of the presumed oldest synagogue in Prague, traditionally known as the Old School. Its pale street facade combines grouped horseshoe-arch windows, gilded decorative work and rows of small parapet ornaments, with a small green corner cupola above the shallow roof. Since 1955 it has served as a museum administered by the Jewish Museum in Prague.",
       "fact": "A small park beside the synagogue holds a modern statue of Franz Kafka created by sculptor Jaroslav Róna.",
       "sources": [
         {
@@ -5318,18 +5318,18 @@
         "section": "landmarks/spanish-synagogue-prague.lmr",
         "bounds": {
           "min": [
-            -14.4,
+            -14.85,
             0,
-            -13.5
+            -13.59
           ],
           "max": [
-            14.4,
-            35.4,
-            14.4
+            13.59,
+            21.15,
+            14.8
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-a9a403c23463",
-        "sourceSha256": "a9a403c23463e89fc2d88e38bd9badb6aec301546f89cb6d3e2b1b6adda9d6cb",
+        "sourceRevision": "atlas-landmarks-v1.1.0-34125da92f1e",
+        "sourceSha256": "34125da92f1eb35496a0d2071d937b4d229880fca8731ec7b50d2f9eabc93edb",
         "validated": true,
         "yaw": 0
       },
@@ -5343,7 +5343,7 @@
       "quizCamera": {
         "target": [
           1.4,
-          15,
+          9.5,
           -285.9
         ],
         "yaw": 0.65,
@@ -5431,11 +5431,11 @@
           "max": [
             20.4,
             44,
-            30.5
+            23.375
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-0498acee6063",
-        "sourceSha256": "0498acee60636b90b2906d17431765386128366e34adbc5bba32f695dd8a1bac",
+        "sourceRevision": "atlas-landmarks-v1.1.0-aaa0298ff9b2",
+        "sourceSha256": "aaa0298ff9b2906a9afc9860e3e23abcff402df79aacd61df72e063b8ad9dbff",
         "validated": true,
         "yaw": 0
       },
@@ -5495,7 +5495,7 @@
           28,
           -60.5
         ],
-        "yaw": 2.1,
+        "yaw": -1.3,
         "zoomIndex": 0
       },
       "summary": "The Basilica of St. James in Prague was founded in 1232 for the Minorites and rebuilt in Gothic form after a fire in 1366. After another devastating fire in 1689 it was reconstructed in Baroque style, with stucco figures on its facade and more than twenty altars inside. The long hall-like body is punctuated by a massive bell tower that stands out above the streets east of Old Town Square. In 1974 Pope Paul VI granted it the honorary title of minor basilica.",
@@ -5530,18 +5530,18 @@
         "section": "landmarks/st-james-church-prague.lmr",
         "bounds": {
           "min": [
-            -39.45,
+            -39.5,
             0,
             -10.75
           ],
           "max": [
             38.406,
-            74.5,
-            15.65
+            74.4,
+            15.802
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-89191dac524f",
-        "sourceSha256": "89191dac524f9fd57e851bf9fa24e95101ec65b3d142aed9789d838ce015931a",
+        "sourceRevision": "atlas-landmarks-v1.1.0-b12266dfb7d8",
+        "sourceSha256": "b12266dfb7d8a2f0eeec50862a7f33edd4c70683a005ffdacc35be09fd491f0a",
         "validated": true,
         "yaw": 0.0937
       },
@@ -5558,8 +5558,8 @@
           35,
           -60.5
         ],
-        "yaw": 1.2582,
-        "zoomIndex": 1,
+        "yaw": 4.6616,
+        "zoomIndex": 0,
         "orbitSeconds": 20,
         "minZoomIndex": 0,
         "maxZoomIndex": 4,
@@ -5638,16 +5638,16 @@
           "min": [
             -20.53,
             0,
-            -16.35
+            -18.23
           ],
           "max": [
-            30.897,
+            30.4,
             78,
-            10.55
+            12.43
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-8f65547b6138",
-        "sourceSha256": "8f65547b6138d54c920b432ba5a974a008c77781c6755dd9bf4833748b7f5cd9",
+        "sourceRevision": "atlas-landmarks-v1.1.0-b92c55eabd88",
+        "sourceSha256": "b92c55eabd887f232bcc7e80bbb12083b120da3575b2481932bc8e9e60435f75",
         "validated": true,
         "yaw": 0.12
       },
@@ -5710,7 +5710,7 @@
         "yaw": 1.1,
         "zoomIndex": 1
       },
-      "summary": "The Church of St. Nicholas on Prague's Old Town side is a Late-Gothic and Baroque church built between 1732 and 1737 on the site of an earlier Gothic church dedicated to the same saint. Its pale stucco walls are crowned by a broad Baroque dome and a separate bell tower, creating a rounded silhouette quite distinct from nearby Gothic spires. Since 1920 it has been the main church of the Czechoslovak Hussite Church and its Prague diocese.",
+      "summary": "The Church of St. Nicholas on Prague's Old Town side is a Late-Gothic and Baroque church built between 1732 and 1737 on the site of an earlier Gothic church dedicated to the same saint. Its warm stucco facade is framed by two ornate green-topped towers, with a rounded apse, red roofs and a recessed dome behind. Since 1920 it has been the main church of the Czechoslovak Hussite Church and its Prague diocese.",
       "fact": "During the Prague uprising in 1945, the church sheltered a concealed site for Radio Prague while the main radio building was under attack.",
       "sources": [
         {
@@ -5742,18 +5742,18 @@
         "section": "landmarks/st-nicholas-church-old-town.lmr",
         "bounds": {
           "min": [
-            -17.9,
+            -15.53,
             0,
-            -13.3
+            -16.5
           ],
           "max": [
-            17.9,
-            45.55,
-            12.7
+            15.53,
+            45.45,
+            13.2
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-af03aa093a0b",
-        "sourceSha256": "af03aa093a0b974a6272737f1cb78f0ccc486cddd61dc9de767653607a61dcea",
+        "sourceRevision": "atlas-landmarks-v1.1.0-e8331a7bcaea",
+        "sourceSha256": "e8331a7bcaea49e8f27f8144283814353126837e1a457b383cf82eed4b384a5f",
         "validated": true,
         "yaw": 0.19
       },
@@ -5858,8 +5858,8 @@
             12.95
           ]
         },
-        "sourceRevision": "atlas-landmarks-v1.0.0-e1a11ff846b9",
-        "sourceSha256": "e1a11ff846b953e95db9a2cc4462ff8a648cd9172a1c2158a077db0caed66bc2",
+        "sourceRevision": "atlas-landmarks-v1.1.0-f580c8b1be1e",
+        "sourceSha256": "f580c8b1be1e337a890a9245cbcda27a6a78206947057e32064f3560a592f129",
         "validated": true,
         "yaw": 0.12
       },
@@ -5928,8 +5928,8 @@
             33
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-d099627a8399",
-        "sourceSha256": "d099627a8399d2b9e8bb1daf307eacafe58100e9e7b08df3653aa3c14712145f",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-8858b1ac80b9",
+        "sourceSha256": "8858b1ac80b936f9c1093e9aa470a58690d1ab3a9f6b14ed24de1203741023bb",
         "validated": true,
         "yaw": -0.6134
       },
@@ -6034,8 +6034,8 @@
             61.4
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-4d18087ca303",
-        "sourceSha256": "4d18087ca30378ed1d9fd4e2c24da1fa42e0b22471ef005a1fb81376574ced0c",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-735836757e9f",
+        "sourceSha256": "735836757e9fc0bce2ee5a94abdfbff85f04b8f5477b3b0a4e1db3c95006bd06",
         "validated": true,
         "yaw": 2.816
       },
@@ -6130,18 +6130,18 @@
         "section": "landmarks/westerkerk-amsterdam.lmr",
         "bounds": {
           "min": [
-            -19.715,
+            -19.7,
             0,
             -31.58
           ],
           "max": [
-            10.115,
+            10.1,
             86.6,
-            30.679
+            30.65
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-7478386922ff",
-        "sourceSha256": "7478386922ff4b5ba48f46053a0d809f201517e3f2167d6fc67117f77b380e41",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-5e76862fe9ed",
+        "sourceSha256": "5e76862fe9ed71c7873160998bff2f4413c1daf6893d589a37d164d876581f1e",
         "validated": true,
         "yaw": 1.52
       },
@@ -6245,8 +6245,8 @@
             35.05
           ]
         },
-        "sourceRevision": "atlas-m7-landmarks-v1.0.0-c7ac98068b5d",
-        "sourceSha256": "c7ac98068b5d747b148ce8bdc704dc2ea0410bf482ef8c6e8f59015215b4036b",
+        "sourceRevision": "atlas-m7-landmarks-v1.1.0-790f34a1cf25",
+        "sourceSha256": "790f34a1cf25c34cbbe3a63cbbfffe56b73bc74f738e99bb148fa23847f6a9a3",
         "validated": true,
         "yaw": 3.05
       },
@@ -6263,8 +6263,8 @@
           31.3,
           494.55
         ],
-        "yaw": 4.08,
-        "zoomIndex": 0,
+        "yaw": 4.49,
+        "zoomIndex": -1,
         "orbitSeconds": 20,
         "minZoomIndex": -1,
         "maxZoomIndex": 2,
@@ -6276,7 +6276,7 @@
           31.3,
           494.55
         ],
-        "yaw": 4.33,
+        "yaw": 4.74,
         "zoomIndex": -1
       },
       "summary": "Westminster Abbey — formally the Collegiate Church of Saint Peter at Westminster — is an Anglican Gothic church in the City of Westminster, London. Since 1066 it has witnessed the coronations of 40 English and British monarchs and serves as a burial place for 18 monarchs from England, Scotland and Britain. At least 16 royal weddings have taken place here since 1100. Its soaring nave, flying buttresses and twin western towers give London one of its most iconic medieval silhouettes.",

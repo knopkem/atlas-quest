@@ -2,7 +2,7 @@
   "landmarkId": "sainte-chapelle",
   "cityId": "paris-ile-louvre",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -36,6 +36,13 @@
     {
       "title": "OSM Sainte-Chapelle relation 3344870 outer footprint and part heights",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Sainte_Chapelle_-_Upper_level_1.jpg",
+      "author": "Didier B ( Sam67fr )",
+      "license": "CC BY-SA 2.5",
+      "localAsset": "images/sainte-chapelle.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

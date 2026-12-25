@@ -2,7 +2,7 @@
   "landmarkId": "amsterdam-centraal",
   "cityId": "amsterdam-centrum",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,17 +14,17 @@
     "x": 543.9,
     "z": -617.75
   },
-  "scaleNote": "Gothic/Renaissance Revival red-brick station facade (~156 m wide, 3 grand portals) with twin towers to ~57 m and four pitched glass-and-steel train-shed roofs behind (local -z).",
-  "triangleCount": 16902,
+  "scaleNote": "Gothic/Renaissance Revival red-brick station facade (~156 m wide, 3 grand portals) with shaped central gable to ~44 m and smaller wing gables, twin mansard-and-open-lantern towers to ~57 m, and four pitched glass-and-steel sheds behind.",
+  "triangleCount": 17714,
   "boundsLocal": {
     "min": [
       -78.5,
       0,
-      -86.55
+      -81.4
     ],
     "max": [
       78.5,
-      56.8,
+      56.65,
       6.05
     ]
   },
@@ -36,6 +36,13 @@
     {
       "title": "OSM station tower parts at (527.6, -627.5) and (560.2, -608.0)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Amsterdam_Centraal_2016-09-13.jpg",
+      "author": "Slaunger",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/amsterdam-centraal.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

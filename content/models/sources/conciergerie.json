@@ -2,7 +2,7 @@
   "landmarkId": "conciergerie",
   "cityId": "paris-ile-louvre",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": -72,
     "z": 102
   },
-  "scaleNote": "Medieval royal fortress river facade (~62×38 m stone body) with round conical-roof towers and corner clock tower (~49 m).",
-  "triangleCount": 6928,
+  "scaleNote": "Medieval royal river facade (~62×38 m stone body) with regular Renaissance window bays, dense dormers and chimneys, three round conical-roof towers and the western clock tower with open lantern to ~54 m.",
+  "triangleCount": 8256,
   "boundsLocal": {
     "min": [
       -32,
@@ -24,7 +24,7 @@
     ],
     "max": [
       34.58,
-      49.7,
+      53.95,
       25.8
     ]
   },
@@ -36,6 +36,13 @@
     {
       "title": "OSM building footprints around Conciergerie / Cour d’assise (-69.5, 104.2)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Paris_Conciergerie_265.jpg",
+      "author": "xandru",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/conciergerie.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

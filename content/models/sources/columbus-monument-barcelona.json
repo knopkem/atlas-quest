@@ -2,7 +2,7 @@
   "landmarkId": "columbus-monument-barcelona",
   "cityId": "barcelona-gotic",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": 35.34,
     "z": 644.76
   },
-  "scaleNote": "60 m monument (verified Wikipedia height 60 m) with octagonal stepped plinth, granite column shaft and bronze Columbus statue.",
-  "triangleCount": 1288,
+  "scaleNote": "60 m monument (verified Wikipedia height 60 m) with octagonal stepped plinth, sculptured pedestal buttresses, fluted reddish column shaft, bronze Corinthian capital and pointing Columbus statue.",
+  "triangleCount": 1784,
   "boundsLocal": {
     "min": [
       -11,
@@ -36,6 +36,13 @@
     {
       "title": "OSM Monument a Colom way 126451774 footprint centre",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Photo_of_Colombus_Monument_taken_with_iPhone_13_Pro.jpg",
+      "author": "RayAdvait",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/columbus-monument-barcelona.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

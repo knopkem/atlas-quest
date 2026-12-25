@@ -78,6 +78,33 @@ function roseDisc(b, x, y, z, rotY, radius, frame = C.stoneLight, glass = C.glas
   );
 }
 
+/** Flowing Gothic rose tracery: nested stone petal loops rather than a generic wagon-wheel rose. */
+function traceriedRose(b, x, y, z, rotY, radius) {
+  roseDisc(b, x, y, z, rotY, radius, C.sandstoneLight, C.glassDark, 12);
+  b.translate(x, y, z, () =>
+    b.rotateY(rotY, () => {
+      for (let petal = 0; petal < 12; petal++) {
+        const a = (petal / 12) * Math.PI * 2;
+        const radial = [Math.cos(a), Math.sin(a)];
+        const tangent = [-Math.sin(a), Math.cos(a)];
+        const point = (t) => {
+          const u = Math.cos(t) * radius * 0.34 + radius * 0.47;
+          const v = Math.sin(t) * radius * 0.145;
+          return [radial[0] * u + tangent[0] * v, radial[1] * u + tangent[1] * v, 0.76];
+        };
+        for (let j = 0; j < 10; j++)
+          b.beam(
+            point((j / 10) * Math.PI * 2),
+            point(((j + 1) / 10) * Math.PI * 2),
+            radius * 0.045,
+            C.sandstoneLight,
+          );
+      }
+      discOnZ(b, 0.79, 0, radius * 0.2, { frame: C.sandstoneLight, face: C.glass, depth: 0.16, spokes: 8 });
+    }),
+  );
+}
+
 /** Straight crenellated parapet line running along x from x0 to x1 at (y, z). */
 function crenelLine(b, x0, x1, y, z, col = C.sandstoneLight) {
   const len = x1 - x0;
@@ -153,7 +180,7 @@ function parabolicPortal(b, x, z, w, h) {
     for (let i = 0; i < n; i++) {
       const a = parabolicPoint(i / n, w, h);
       const bPt = parabolicPoint((i + 1) / n, w, h);
-      b.beam([a[0], a[1], 0.18], [bPt[0], bPt[1], 0.18], 0.85, C.sandstone);
+      b.beam([a[0], a[1], 0.18], [bPt[0], bPt[1], 0.18], 0.85, C.greyLight);
       // Inner darker bronze/stone trim line.
       const ai = [a[0] * 0.88, a[1] * 0.94, 0.32];
       const bi = [bPt[0] * 0.88, bPt[1] * 0.94, 0.32];
@@ -173,7 +200,7 @@ export default [
     camYaw: 4.48,
     frontYaw: 4.06,
     scaleNote:
-      'Catalan Gothic cathedral (~96×40 m) with neo-Gothic west rose facade toward Pla de la Seu, two 53 m OSM bell towers at measured positions and octagonal cimborio lantern (~74 m with cross).',
+      'Catalan Gothic cathedral (~96×40 m) with neo-Gothic west front toward Pla de la Seu: ~90 m central openwork spire, ~58 m facade turrets, two 53 m OSM bell towers and octagonal cimborio lantern (~74 m with cross).',
     references: [
       {
         title: 'Barcelona Cathedral (constructed 13th–15th centuries, late 19th-century neo-Gothic facade)',
@@ -293,33 +320,70 @@ export default [
               b.translate(0, 37, 0, () => b.cylinder(1.1, 4.5, 6, C.stoneLight, { rTop: 0.08 }));
             });
           }
-          // Main central portal with gable + two side portals.
+          // Three deep portals; the central portal carries the tall, densely traceried canopy seen from Pla de la Seu.
           gothicPortal(b, 0, 0.2, 0, 5.6, 7.2, 4.4, 0, C.stoneLight, C.brownDark);
-          b.translate(0, 14.8, 0.5, () => b.pediment(9.4, 3.2, 2.2, C.sandstoneLight));
+          b.translate(0, 13.8, 0.5, () => b.pediment(9.4, 8.0, 2.2, C.sandstoneLight));
           for (const px of [-8.4, 8.4]) {
             gothicPortal(b, px, 0.2, 0, 3.6, 5.0, 3.0, 0, C.stoneLight, C.brownDark);
             b.translate(px, 10.2, 0.4, () => b.pediment(6.2, 2.4, 1.6, C.sandstoneLight));
+            lancetWindow(b, px, 20.0, 0.08, 3.0, 10.2, 0, C.glass, C.stoneLight, 2);
           }
-          // Gallery band above portals and large central rose window (radius 5.0, thick stone ring, blue glass, 12 spokes).
+          // The west front has a tall central Gothic window, not a rose: narrow lights and carved vertical tracery.
           for (let i = -9; i <= 9; i++)
-            b.translate(i * 1.25, 18.4, 0.1, () => b.box(0.5, 2.2, 0.3, C.sandstoneDark));
-          roseDisc(b, 0, 27.0, 0.05, 0, 5.0, C.stoneLight, C.copperBlue, 12);
-          // Triangular stone gable above cornice with gold cross finial.
+            b.translate(i * 1.25, 17.8, 0.1, () => b.box(0.42, 1.7, 0.3, C.sandstoneDark));
+          lancetWindow(b, 0, 22.0, 0.08, 5.2, 11.5, 0, C.glassDark, C.stoneLight, 2);
+          for (const px of [-3.5, 3.5])
+            b.translate(px, 20.5, 0.32, () => b.box(0.55, 15.0, 0.55, C.sandstoneLight));
+
+          // Tall openwork central spire above the west gable: the cathedral's defining front-view silhouette (~90 m).
           b.translate(0, 36.2, -1.1, () => {
-            b.prismGable(3.0, 11.0, 28.6, C.sandstoneLight, { axis: 'z', gableColor: C.sandstoneLight });
-            b.translate(0, 10.8, 0, () => b.cross(2.6, C.gold));
+            b.prismGable(3.0, 8.0, 28.6, C.sandstoneLight, { axis: 'z', gableColor: C.sandstoneLight });
+          });
+          b.translate(0, 42.0, -1.1, () => {
+            b.rotateY(Math.PI / 8, () => b.cylinder(6.2, 9.0, 8, C.sandstoneLight));
+            for (let k = 0; k < 8; k++)
+              onOctFace(b, 6.2, k, 1.0, () =>
+                lancetWindow(b, 0, 0, 0, 2.1, 6.2, 0, C.glassDark, C.stoneLight, 1),
+              );
+            b.translate(0, 8.8, 0, () => {
+              b.cylinder(6.5, 1.0, 8, C.stoneLight);
+              b.translate(0, 1.0, 0, () => {
+                b.cylinder(5.9, 32.0, 8, C.sandstoneLight, { rTop: 0.38 });
+                for (let k = 0; k < 8; k++) {
+                  const a = k * (Math.PI / 4);
+                  b.beam(
+                    [Math.sin(a) * 5.95, 0, Math.cos(a) * 5.95],
+                    [Math.sin(a) * 0.38, 31.8, Math.cos(a) * 0.38],
+                    0.5,
+                    C.stoneLight,
+                  );
+                  const px = Math.sin(a) * 6.0;
+                  const pz = Math.cos(a) * 6.0;
+                  b.translate(px, -0.5, pz, () => b.cylinder(0.48, 10.0, 6, C.stoneLight, { rTop: 0.04 }));
+                }
+                b.translate(0, 31.4, 0, () => {
+                  b.cylinder(0.85, 2.2, 8, C.stoneLight, { rTop: 0.45 });
+                  b.translate(0, 2.0, 0, () => b.figure(2.8, C.bronzeDark));
+                  b.translate(0, 4.5, 0, () => b.cross(1.6, C.goldDark));
+                });
+              });
+            });
           });
 
-          // Neo-Gothic corner turrets at front corners (rooted at y=0, overlapping facade and side aisles).
+          // Slender neo-Gothic facade turrets with tall stone spires, not defensive conical caps.
           for (const tx of [-15.5, 15.5]) {
             b.translate(tx, 0, -2.6, () => {
-              b.box(5.4, 36, 5.4, C.sandstoneLight);
-              for (const y of [11, 23, 35]) b.translate(0, y, 0, () => b.box(5.8, 0.6, 5.8, C.stoneLight));
-              lancetWindow(b, 0, 25.5, 2.7, 2.0, 7.0, 0, C.glassDark, C.stoneLight, 1);
-              b.translate(0, 36, 0, () => {
-                b.rotateY(Math.PI / 8, () => b.cylinder(3.5, 7.5, 8, C.sandstoneLight));
-                b.translate(0, 7.5, 0, () => b.cylinder(3.3, 8.5, 8, C.slate, { rTop: 0.12 }));
-                b.translate(0, 16.0, 0, () => b.cross(1.4, C.gold));
+              b.box(5.4, 40, 5.4, C.sandstoneLight);
+              for (const y of [11, 23, 39]) b.translate(0, y, 0, () => b.box(5.8, 0.6, 5.8, C.stoneLight));
+              lancetWindow(b, 0, 25.0, 2.7, 2.0, 10.0, 0, C.glassDark, C.stoneLight, 1);
+              b.translate(0, 40, 0, () => {
+                b.rotateY(Math.PI / 8, () => b.cylinder(3.5, 6.0, 8, C.sandstoneLight));
+                for (let k = 0; k < 8; k += 2)
+                  onOctFace(b, 3.5, k, 1.0, () =>
+                    lancetWindow(b, 0, 0, 0, 1.25, 4.0, 0, C.glassDark, C.stoneLight, 0),
+                  );
+                b.translate(0, 6.0, 0, () => b.cylinder(3.3, 10.0, 8, C.sandstoneLight, { rTop: 0.1 }));
+                b.translate(0, 16.0, 0, () => b.cross(1.5, C.stoneLight));
               });
             });
           }
@@ -414,7 +478,7 @@ export default [
     camYaw: 5.2,
     frontYaw: 5.45,
     scaleNote:
-      'Catalan Gothic basilica (stepped nave and side-aisle body ~77×35 m, twin octagonal west towers to ~43 m and large rose window, roof lantern ~45 m).',
+      'Catalan Gothic basilica (stepped nave and side-aisle body ~77×35 m) with slender twin octagonal west towers to ~45 m, intricate rose window and deep pointed west portal; roof lantern ~45.5 m.',
     references: [
       {
         title: 'Santa Maria del Mar, Barcelona (built 1329–1383, Catalan Gothic purity of style)',
@@ -531,48 +595,64 @@ export default [
         b.box(4.8, 10.6, 0.4, C.brownDark);
         b.translate(0, 0, -0.22, () => b.box(0.26, 9.8, 0.12, C.bronzeDark));
       });
-      // Huge rose window (radius 6.3 m, thick stone ring, glass, 12 spokes) centred on west facade (wall face -39.2).
-      roseDisc(b, 0, 23.4, -39.22, Math.PI, 6.3, C.sandstoneLight, C.glass, 12);
-      // Flanking blind lancets on west facade corners.
-      for (const wx of [-11.2, 11.2])
-        lancetWindow(b, wx, 8.5, -39.22, 2.2, 7.5, Math.PI, C.glassDark, C.sandstoneLight, 0);
+      // Intricate flowing rose tracery and the tall ornamental canopy over the recessed portal.
+      traceriedRose(b, 0, 23.4, -39.22, Math.PI, 6.3);
+      b.translate(0, 13.2, -39.75, () =>
+        b.rotateY(Math.PI, () => b.pediment(9.0, 4.8, 1.8, C.sandstoneLight, { trimColor: C.stoneLight })),
+      );
+      for (const px of [-7.1, 7.1]) {
+        b.translate(px, 0, -39.55, () => {
+          b.box(1.0, 33.2, 1.15, C.sandstoneLight);
+          b.translate(0, 33.2, 0, () => b.cylinder(0.72, 5.5, 6, C.sandstoneLight, { rTop: 0.04 }));
+        });
+      }
+      // Four narrow facade lights flank the portal; their tall stone mullions echo the west-front buttresses.
+      for (const wx of [-14.0, -10.0, 10.0, 14.0])
+        lancetWindow(b, wx, 7.0, -39.22, 2.0, 9.5, Math.PI, C.glass, C.sandstoneLight, 1);
+      for (const wx of [-12.8, 12.8])
+        lancetWindow(b, wx, 18.0, -39.22, 2.1, 7.5, Math.PI, C.glassDark, C.sandstoneLight, 1);
 
-      // Two substantial octagonal bell towers flanking west front (radius 6.2 m, ~42 m shafts to battlements ~44 m).
-      for (const tx of [-13.6, 13.6]) {
+      // Slender octagonal west towers with three belfry tiers and small openwork crowns (not broad fortress drums).
+      for (const [towerIndex, tx] of [-13.6, 13.6].entries()) {
         b.translate(tx, 0, -34.6, () => {
+          const r = 3.65;
           b.rotateY(Math.PI / 8, () => {
-            b.cylinder(6.2, 38.5, 8, C.sandstone);
-            for (const y of [11.5, 25.5, 37.6])
-              b.translate(0, y, 0, () => b.cylinder(6.5, 0.6, 8, C.sandstoneLight));
+            b.cylinder(r, 38.5, 8, C.sandstone);
+            for (const y of [13.5, 23.5, 30.0, 38.0])
+              b.translate(0, y, 0, () => b.cylinder(r + 0.25, 0.45, 8, C.sandstoneLight));
           });
-          // Corner buttress strips along 8 octagon edges.
           for (let k = 0; k < 8; k++) {
             const a = k * (Math.PI / 4) + Math.PI / 8;
-            b.translate(Math.sin(a) * 5.95, 0, Math.cos(a) * 5.95, () =>
-              b.rotateY(a, () => b.box(1.1, 38.2, 1.1, C.sandstoneLight)),
+            b.translate(Math.sin(a) * (r - 0.12), 0, Math.cos(a) * (r - 0.12), () =>
+              b.rotateY(a, () => b.box(0.5, 38.2, 0.55, C.sandstoneLight)),
             );
+            for (const [wy, wh] of [
+              [14.5, 6.5],
+              [24.5, 5.2],
+              [31.0, 5.8],
+            ])
+              onOctFace(b, r, k, wy, () =>
+                lancetWindow(b, 0, 0, 0, 1.35, wh, 0, C.glassDark, C.sandstoneLight, 0),
+              );
+            onOctFace(b, r, k, 4.5, () => b.box(0.45, 2.0, 0.2, C.glassDark));
           }
-          // Belfry arched openings near top on all 8 faces + small mid-shaft slit windows.
-          for (let k = 0; k < 8; k++) {
-            onOctFace(b, 6.2, k, 30.6, () =>
-              lancetWindow(b, 0, 0, 0, 2.1, 5.8, 0, C.glassDark, C.sandstoneLight, 0),
-            );
-            onOctFace(b, 6.2, k, 16.5, () => b.box(0.95, 3.4, 0.3, C.glassDark));
-          }
-          // Battlement parapet rings with merlons on top.
           b.translate(0, 38.5, 0, () => {
             b.rotateY(Math.PI / 8, () => {
-              b.cylinder(6.8, 1.4, 8, C.sandstoneLight);
-              b.cylinder(6.05, 2.2, 8, C.sandstone);
+              b.cylinder(3.95, 0.65, 8, C.sandstoneLight);
+              b.translate(0, 0.65, 0, () => b.cylinder(3.35, 2.4, 8, C.sandstone));
+              b.translate(0, 3.05, 0, () => b.cylinder(3.9, 0.55, 8, C.sandstoneLight));
             });
-          });
-          b.translate(0, 39.9, 0, () => {
             for (let k = 0; k < 8; k++) {
               const a = k * (Math.PI / 4);
-              b.translate(Math.sin(a) * 5.55, 0, Math.cos(a) * 5.55, () =>
-                b.rotateY(a, () => b.box(1.85, 2.5, 1.0, C.sandstoneLight)),
+              b.translate(Math.sin(a) * 3.35, 3.5, Math.cos(a) * 3.35, () =>
+                b.cylinder(0.32, 1.5, 6, C.sandstoneLight, { rTop: 0.03 }),
               );
             }
+            if (towerIndex === 1)
+              b.translate(0, 3.6, 0, () => {
+                b.cylinder(0.12, 3.0, 8, C.bronzeDark, { rTop: 0.06 });
+                b.translate(0, 2.4, 0, () => b.cross(1.0, C.goldDark));
+              });
           });
         });
       }
@@ -602,7 +682,7 @@ export default [
     camYaw: 0.62,
     frontYaw: 0.844,
     scaleNote:
-      'Gothic/Renaissance palazzo block (~35×32 m, matching BLD1 block 37×41 m) with classical columned balcony facade, pediment and rooftop cupola (~37 m).',
+      'Gothic/Renaissance palazzo block (~35×32 m, matching BLD1 block 37×41 m) with Renaissance eight-bay columned balcony facade, low concealed roof, stone balustrade and Catalan flag (~32 m).',
     references: [
       {
         title:
@@ -625,8 +705,14 @@ export default [
       }
       b.translate(0, top, 0, () => b.box(W + 1.2, 1.0, D + 1.2, C.stoneLight));
 
-      // Low terracotta hipped roof on main block (cupola placed on its ridge).
-      b.translate(0, top + 1.0, 0, () => b.hipRoof(W - 0.4, 4.8, D - 0.4, C.terracotta));
+      // Low concealed roof behind the Renaissance balustrade and flagpole.
+      b.translate(0, top + 1.0, 0, () => {
+        b.hipRoof(W - 0.4, 4.8, D - 0.4, C.slateLight);
+        b.parapet(W + 0.8, D + 0.8, 0.45, 0.45, C.stoneLight);
+        for (let x = -16; x <= 16; x += 0.8)
+          b.translate(x, 0.45, D / 2 + 0.15, () => b.box(0.22, 1.05, 0.24, C.stoneLight));
+        b.translate(0, 1.5, D / 2 + 0.15, () => b.box(W + 0.6, 0.25, 0.45, C.stoneLight));
+      });
 
       // Gothic windows and corner details on back and both side walls (plus outer front wings) — all 4 sides detailed.
       for (let i = -3; i <= 3; i++) {
@@ -674,68 +760,49 @@ export default [
           );
         }
 
-      // Outer front wings (either side of central Renaissance bay): 2 bays each with framed Gothic/classical windows.
-      for (const wx of [-14.0, -10.6, 10.6, 14.0]) {
-        winFramed(b, wx, 5.0, D / 2, 2.0, 5.2, 0, C.sandstoneLight, C.glass);
-        winFramed(b, wx, 12.8, D / 2, 2.0, 5.0, 0, C.sandstoneLight, C.glass);
-      }
-
-      // Renaissance front facade on +z: central projecting bay with triple classical columned arches, balcony, pediment.
-      b.translate(0, 3.5, 15.5, () => b.box(15.2, 16.5, 1.6, C.sandstoneLight)); // central bay wall (front face at z=16.3, top 20)
-      // Portico terrace slab attached to plinth.
-      b.translate(0, 3.5, 15.8, () => b.box(17.0, 0.6, 2.8, C.stoneLight));
-
-      // Ground floor triple classical arches with dark recessed loggia backing.
-      b.translate(0, 4.1, 16.1, () => b.box(14.6, 7.3, 0.4, C.brownDark));
-      for (const ax of [-4.4, 0, 4.4]) {
-        b.translate(ax, 4.1, 15.9, () =>
-          b.archWall(4.5, 7.4, 1.1, 2.8, 4.8, 1.4, C.sandstoneLight, { trimColor: C.stoneLight }),
+      // Renaissance front: eight regular bays, small ground/attic lights and tall pedimented piano-nobile windows.
+      const frontBays = [-14.2, -10.15, -6.1, -2.05, 2.05, 6.1, 10.15, 14.2];
+      for (const wx of frontBays) {
+        if (Math.abs(wx) > 3) winFramed(b, wx, 5.0, D / 2, 1.55, 2.4, 0, C.stoneLight, C.glassDark);
+        winFramed(b, wx, 11.5, D / 2, 2.0, 4.7, 0, C.stoneLight, C.glass);
+        b.translate(wx, 16.6, D / 2 + 0.18, () =>
+          b.pediment(3.0, 1.1, 0.65, C.sandstoneLight, { trimColor: C.stoneLight }),
         );
+        winFramed(b, wx, 18.1, D / 2, 1.45, 1.0, 0, C.stoneLight, C.glassDark);
       }
-      // 4 classical columns in front of arch piers standing on terrace slab (y=4.1) to entablature at y=11.5.
-      for (const cx of [-6.6, -2.2, 2.2, 6.6]) {
-        b.translate(cx, 4.1, 16.2, () =>
-          b.column(0.58, 7.4, C.sandstoneLight, { segments: 12, baseColor: C.stoneLight }),
-        );
-      }
-      // Entablature supported by columns and arches.
-      b.translate(0, 11.5, 16.0, () => b.box(16.4, 1.1, 2.6, C.sandstoneLight));
+      for (const px of [-16.4, -8.1, 8.1, 16.4])
+        b.translate(px, 3.5, D / 2 + 0.1, () => b.box(0.85, 16.5, 0.55, C.stoneLight));
 
-      // Upper central balcony with stone balustrade and columns supporting upper entablature.
-      b.translate(0, 12.6, 16.1, () => b.box(15.8, 0.5, 2.6, C.stoneLight));
-      for (let i = -12; i <= 12; i++) {
-        b.translate(i * 0.6, 13.1, 17.25, () => b.box(0.22, 0.95, 0.22, C.stoneLight));
-      }
-      b.translate(0, 14.05, 17.25, () => b.box(15.2, 0.22, 0.38, C.stoneLight));
-      // Large upper windows between slender columns.
-      for (const wx of [-4.4, 0, 4.4]) winFramed(b, wx, 14.0, 16.3, 2.5, 4.8, 0, C.stoneLight, C.glass);
-      for (const cx of [-6.6, -2.2, 2.2, 6.6]) {
-        b.translate(cx, 13.1, 16.7, () =>
-          b.column(0.4, 6.9, C.sandstoneLight, { segments: 10, baseColor: C.stoneLight }),
-        );
-      }
-      b.translate(0, 20.0, 16.0, () => b.box(16.6, 1.0, 2.8, C.stoneLight));
-      // Triangular pediment on top of central front bay (proud on facade, seated on entablature and main cornice).
-      b.translate(0, 21.0, 15.4, () =>
-        b.pediment(16.2, 4.4, 3.0, C.sandstoneLight, { trimColor: C.stoneLight }),
+      // Single central arched entrance with paired columns on either side, supporting the statue-niche balcony.
+      b.translate(0, 3.5, 15.12, () => b.box(5.4, 6.8, 0.35, C.brownDark));
+      b.translate(0, 3.5, 15.55, () =>
+        b.archWall(8.2, 7.2, 1.0, 4.1, 4.3, 1.8, C.sandstoneLight, { trimColor: C.stoneLight }),
       );
+      for (const cx of [-4.2, -2.8, 2.8, 4.2])
+        b.translate(cx, 3.5, 16.15, () =>
+          b.column(0.48, 6.7, C.sandstoneLight, { segments: 12, baseColor: C.stoneLight }),
+        );
+      b.translate(0, 10.2, 15.9, () => b.box(11.8, 0.7, 2.8, C.stoneLight));
+      for (let i = -9; i <= 9; i++)
+        b.translate(i * 0.58, 10.9, 17.05, () => b.box(0.2, 0.9, 0.22, C.stoneLight));
+      b.translate(0, 11.8, 17.05, () => b.box(11.2, 0.22, 0.38, C.stoneLight));
+      // Central sculptural niche between the two balcony windows, as on the Plaça de Sant Jaume facade.
+      b.translate(0, 11.65, 15.14, () => {
+        b.box(1.8, 4.3, 0.3, C.sandstoneDark);
+        b.translate(0, 0.25, 0.28, () => b.figure(3.1, C.stoneLight));
+        b.translate(0, 4.1, 0.18, () => b.pediment(2.5, 1.0, 0.65, C.sandstoneLight));
+      });
 
-      // Classical rooftop cupola on octagonal drum seated on the roof ridge (NO white roof box!).
-      b.translate(0, 23.2, 0, () => {
-        b.box(7.6, 2.9, 7.6, C.sandstone); // stone sub-base embedded in roof ridge (ridge top y=25.8)
-        b.translate(0, 2.9, 0, () => {
-          b.rotateY(Math.PI / 8, () => b.cylinder(3.7, 4.4, 8, C.sandstoneLight));
-          for (let k = 0; k < 4; k++) {
-            const a = k * (Math.PI / 2);
-            b.translate(Math.sin(a) * 3.42, 1.0, Math.cos(a) * 3.42, () =>
-              b.rotateY(a, () => b.box(1.4, 2.5, 0.3, C.glassDark)),
-            );
-          }
-          b.translate(0, 4.4, 0, () => b.rotateY(Math.PI / 8, () => b.cylinder(4.2, 0.8, 8, C.stoneLight)));
-          b.translate(0, 5.2, 0, () => {
-            b.dome(3.9, 3.2, 14, C.terracotta);
-            b.translate(0, 2.8, 0, () => b.cylinder(1.05, 1.8, 8, C.sandstoneLight));
-            b.translate(0, 4.4, 0, () => b.cross(1.5, C.gold));
+      // The photographed Renaissance facade has a flag above a low roof balustrade,
+      // not a cathedral-like tiled cupola.
+      b.translate(0, 25.2, 0, () => {
+        b.box(3.2, 0.55, 3.2, C.stoneLight);
+        b.translate(0, 0.55, 0, () => {
+          b.cylinder(0.12, 5.8, 8, C.bronzeDark, { rTop: 0.06 });
+          b.translate(1.45, 4.35, 0, () => {
+            b.box(2.9, 1.45, 0.12, C.gold);
+            for (const fy of [0.18, 0.72, 1.26])
+              b.translate(0, fy, 0.07, () => b.box(2.9, 0.18, 0.08, C.tileRed));
           });
         });
       });
@@ -761,54 +828,54 @@ export default [
     build(b) {
       // Rotate so group +z is the Carrer Nou de la Rambla front (outer local -x) with two parabolic portals.
       b.rotateY(-Math.PI / 2, () => {
-        // Rusticated dark base and Catalan dark ashlar body with lighter stone course bands.
-        b.box(22.6, 4.2, 22.6, C.brownDark);
-        b.translate(0, 4.2, 0, () => b.box(22, 19.3, 22, C.sandstoneDark));
+        // Grey Catalan ashlar with dense horizontal courses and a darker rusticated base, as on Carrer Nou de la Rambla.
+        b.box(22.6, 4.2, 22.6, C.tanDark);
+        b.translate(0, 4.2, 0, () => b.box(22, 19.3, 22, C.greyMid));
         for (let y = 6.4; y <= 22.0; y += 2.2) {
-          b.translate(0, y, 0, () => b.box(22.18, 0.26, 22.18, y % 4.4 < 1 ? C.sandstone : C.tanDark));
+          b.translate(0, y, 0, () => b.box(22.18, 0.26, 22.18, y % 4.4 < 1 ? C.greyLight : C.stoneLight));
         }
-        b.translate(0, 4.2, 0, () => b.box(22.6, 0.5, 22.6, C.sandstone));
-        b.translate(0, 12.6, 0, () => b.box(22.5, 0.55, 22.5, C.sandstone));
+        b.translate(0, 4.2, 0, () => b.box(22.6, 0.5, 22.6, C.greyLight));
+        b.translate(0, 12.6, 0, () => b.box(22.5, 0.55, 22.5, C.greyLight));
         b.translate(0, 23.0, 0, () => b.box(22.8, 0.8, 22.8, C.stoneLight));
 
         // Two tall parabolic entrance portals on front facade (+z group face at z=11).
         for (const ax of [-4.7, 4.7]) parabolicPortal(b, ax, 11.0, 5.2, 10.6);
-        // Wrought-iron balcony above portals with iron railings.
+        // Deep continuous corbelled balcony above the two portals.
         b.translate(0, 11.6, 11.35, () => {
-          b.box(15.8, 0.45, 1.4, C.sandstone);
-          for (let i = -18; i <= 18; i++)
-            b.translate(i * 0.42, 0.45, 0.55, () => b.box(0.1, 1.15, 0.1, C.dark));
-          b.translate(0, 1.6, 0.55, () => b.box(15.6, 0.14, 0.2, C.dark));
+          b.box(19.2, 0.65, 1.8, C.greyLight);
+          for (let i = -22; i <= 22; i++)
+            b.translate(i * 0.42, 0.65, 0.7, () => b.box(0.1, 1.0, 0.1, C.dark));
+          b.translate(0, 1.65, 0.7, () => b.box(18.8, 0.14, 0.2, C.dark));
         });
 
-        // Large bay windows (projecting oriels on corbels) and iron railings on front upper floors.
-        for (const bx of [-4.7, 4.7]) {
-          // Stone corbel bracket supporting bay window from wall.
-          b.translate(bx, 12.1, 11.35, () => b.box(4.4, 0.8, 1.3, C.sandstoneLight));
-          b.translate(bx, 12.9, 11.45, () => {
-            b.box(5.0, 8.2, 1.8, C.sandstoneDark);
-            winFramed(b, 0, 0.9, 0.9, 3.2, 5.8, 0, C.sandstone, C.glass);
-            // Side lights of bay window.
-            for (const sx of [-1, 1])
-              winFramed(b, sx * 2.5, 1.2, 0, 0.9, 5.2, sx * (Math.PI / 2), C.sandstone, C.glass);
-            b.translate(0, 8.2, 0, () => b.box(5.4, 0.6, 2.1, C.stoneLight));
-          });
-          // Small balcony railing in front of bay window.
-          for (let i = -4; i <= 4; i++)
-            b.translate(bx + i * 0.5, 12.9, 12.4, () => b.box(0.1, 1.0, 0.1, C.dark));
-          b.translate(bx, 13.9, 12.4, () => b.box(4.8, 0.14, 0.2, C.dark));
-        }
-        // Outer front bays and back wall windows (all storeys, no blank walls).
-        for (const wx of [-8.8, 0, 8.8]) {
-          winFramed(b, wx, 15.2, 11.0, 2.0, 5.2, 0, C.sandstone, C.glass);
-        }
+        // Palau Güell's identifying long projecting window gallery, with dense stone mullions and iron grilles.
+        b.translate(0, 12.9, 11.45, () => {
+          b.box(18.8, 8.0, 1.65, C.greyMid);
+          b.translate(0, 0.65, 0.86, () => b.box(17.8, 6.45, 0.18, C.glassDark));
+          for (let i = -10; i <= 10; i++) {
+            const x = i * 0.84;
+            b.translate(x, 0.45, 1.02, () => {
+              b.box(0.18, 6.85, 0.28, C.stoneLight);
+              b.translate(0, 5.9, 0.08, () => b.box(0.42, 0.42, 0.18, C.greyLight));
+            });
+          }
+          for (const gy of [1.1, 3.0, 5.0])
+            b.translate(0, gy, 1.18, () => b.box(17.9, 0.12, 0.12, C.bronzeDark));
+          for (const sx of [-1, 1]) {
+            b.translate(sx * 9.4, 0.7, 0, () => b.box(0.18, 6.2, 1.35, C.glassDark));
+            for (const z of [-0.45, 0.25])
+              b.translate(sx * 9.52, 0.6, z, () => b.box(0.18, 6.6, 0.16, C.stoneLight));
+          }
+          b.translate(0, 8.0, 0, () => b.box(19.4, 0.55, 2.0, C.stoneLight));
+        });
+        for (const wx of [-6.2, 0, 6.2]) winFramed(b, wx, 21.0, 11.0, 1.5, 1.8, 0, C.greyLight, C.glassDark);
         for (let i = -2; i <= 2; i++) {
           const x = i * 4.2;
           for (const [wy, wh] of [
             [6.2, 4.8],
             [14.2, 5.8],
           ]) {
-            winFramed(b, x, wy, -11.0, 2.1, wh, Math.PI, C.sandstone, C.glass);
+            winFramed(b, x, wy, -11.0, 2.1, wh, Math.PI, C.greyLight, C.glassDark);
             // Wrought-iron juliet balcony rail on back windows.
             b.translate(x, wy - 0.1, -11.45, () => {
               b.box(2.7, 0.16, 0.9, C.stoneLight);
@@ -826,11 +893,11 @@ export default [
               [6.2, 4.8],
               [14.2, 5.8],
             ]) {
-              winFramed(b, sx * 11.0, wy, z, 2.0, wh, sx * (Math.PI / 2), C.sandstone, C.glass);
+              winFramed(b, sx * 11.0, wy, z, 2.0, wh, sx * (Math.PI / 2), C.greyLight, C.glassDark);
             }
             // Balcony ledge on middle floor.
             b.translate(sx * 11.4, 13.6, z, () => {
-              b.box(0.8, 0.3, 2.9, C.sandstone);
+              b.box(0.8, 0.3, 2.9, C.greyLight);
               for (let k = -3; k <= 3; k++)
                 b.translate(sx * 0.28, 0.3, k * 0.42, () => b.box(0.1, 1.0, 0.1, C.dark));
               b.translate(sx * 0.28, 1.3, 0, () => b.box(0.16, 0.14, 2.8, C.dark));
@@ -838,11 +905,10 @@ export default [
           }
         }
 
-        // Ornate roof parapet with cresting on all four sides and terracotta roof terrace deck.
+        // Stepped stone roof parapet with irregular merlons, beneath the trencadís chimney forest.
         b.translate(0, 23.8, 0, () => {
           b.box(21.8, 0.5, 21.8, C.terracotta);
-          b.parapet(22.6, 22.6, 1.5, 0.5, C.sandstoneDark);
-          // Cresting posts and gold-tipped spikes along parapet rails.
+          b.parapet(22.6, 22.6, 1.5, 0.5, C.greyMid);
           for (let i = -5; i <= 5; i++) {
             const p = i * 2.0;
             for (const s of [-1, 1]) {
@@ -850,9 +916,10 @@ export default [
                 [p, s * 11.05],
                 [s * 11.05, p],
               ]) {
+                const h = 0.75 + (Math.abs(i) % 3) * 0.28;
                 b.translate(px, 1.5, pz, () => {
-                  b.box(0.34, 1.2, 0.34, C.bronzeDark);
-                  b.translate(0, 1.2, 0, () => b.cylinder(0.24, 0.6, 6, C.gold, { rTop: 0.03 }));
+                  b.box(0.95, h, 0.85, C.greyLight);
+                  b.translate(0, h, 0, () => b.pyramid(1.05, 0.65, 0.95, C.stoneLight));
                 });
               }
             }
@@ -861,8 +928,8 @@ export default [
 
         // ~18 colourful Gaudí trencadís chimneys on proper shafts rooted IN the roof deck (base at y=24.0) with varied caps.
         const roofY = 24.0;
-        const capsPalette = [C.copperBlue, C.copperBright, C.gold, C.terracotta, C.cream, C.patina];
-        const shaftPalette = [C.terracotta, C.ochre, C.sandstoneLight, C.brown, C.copperBlue];
+        const capsPalette = [C.copperBlue, C.ochrePale, C.terracotta, C.patina, C.cream, C.copperBright];
+        const shaftPalette = [C.greyLight, C.ochre, C.sandstoneLight, C.terracotta, C.cream];
         const positions = [
           [-8, -8, 6.5],
           [-3.5, -8.5, 7.6],
@@ -937,7 +1004,7 @@ export default [
     camYaw: 0.524,
     frontYaw: 0.524,
     scaleNote:
-      '60 m monument (verified Wikipedia height 60 m) with octagonal stepped plinth, granite column shaft and bronze Columbus statue.',
+      '60 m monument (verified Wikipedia height 60 m) with octagonal stepped plinth, sculptured pedestal buttresses, fluted reddish column shaft, bronze Corinthian capital and pointing Columbus statue.',
     references: [
       {
         title: 'Columbus Monument, Barcelona (60 m monument built for 1888 Exposición Universal)',
@@ -967,7 +1034,8 @@ export default [
                 b.translate(0, 0.55, 1.4, () => b.box(0.65, 0.5, 0.45, C.bronzeDark));
               });
             } else {
-              b.figure(3.1, C.bronzeDark);
+              b.box(1.8, 2.4, 1.8, C.sandstoneLight);
+              b.translate(0, 2.4, 0, () => b.figure(3.1, C.sandstoneLight));
             }
           }),
         );
@@ -995,25 +1063,44 @@ export default [
         }
       });
 
+      // Sloping pedestal buttresses and upper allegorical figures break up the tall stone base.
+      for (let k = 0; k < 8; k++) {
+        const a = (k / 8) * Math.PI * 2;
+        const s = Math.sin(a),
+          c = Math.cos(a);
+        b.beam([s * 7.2, 5.0, c * 7.2], [s * 3.5, 14.2, c * 3.5], 1.55, C.sandstoneLight);
+        if (k % 2 === 1)
+          b.translate(s * 5.7, 8.0, c * 5.7, () => b.rotateY(a, () => b.figure(3.4, C.stoneLight)));
+      }
+
       // Column base moulding and tapered shaft to capital at ~50 m.
       b.translate(0, 13.5, 0, () => {
         b.cylinder(3.7, 1.0, 16, C.stoneLight);
         b.translate(0, 1.0, 0, () => {
           b.cylinder(3.2, 1.2, 16, C.sandstoneLight);
           b.translate(0, 1.2, 0, () => {
-            b.cylinder(2.65, 34.0, 16, C.terracotta, { rTop: 2.12 }); // shaft y 15.7..49.7
+            b.cylinder(2.65, 34.0, 24, C.terracotta, { rTop: 2.12 }); // shaft y 15.7..49.7
+            for (let k = 0; k < 24; k++) {
+              const a = (k / 24) * Math.PI * 2;
+              b.beam(
+                [Math.sin(a) * 2.66, 0.25, Math.cos(a) * 2.66],
+                [Math.sin(a) * 2.13, 33.7, Math.cos(a) * 2.13],
+                0.13,
+                C.ochre,
+              );
+            }
             b.translate(0, 34.0, 0, () => {
-              // Corinthian capital moulding rings and flared volutes.
-              b.cylinder(2.45, 0.8, 16, C.sandstoneLight);
-              b.translate(0, 0.8, 0, () => b.cylinder(2.35, 1.8, 16, C.stoneLight, { rTop: 3.2 }));
+              // Dark bronze Corinthian capital with flared volutes, distinct from the reddish shaft.
+              b.cylinder(2.45, 0.8, 16, C.bronzeDark);
+              b.translate(0, 0.8, 0, () => b.cylinder(2.35, 1.8, 16, C.bronzeDark, { rTop: 3.2 }));
               for (let k = 0; k < 8; k++) {
                 const a = k * (Math.PI / 4);
                 b.translate(Math.sin(a) * 2.95, 0.9, Math.cos(a) * 2.95, () =>
-                  b.rotateY(a, () => b.box(0.85, 1.4, 0.85, C.sandstoneLight)),
+                  b.rotateY(a, () => b.box(0.85, 1.4, 0.85, C.patinaDark)),
                 );
               }
               b.translate(0, 2.6, 0, () => {
-                b.cylinder(3.35, 0.8, 16, C.stoneLight); // statue platform top at abs 53.9
+                b.cylinder(3.35, 0.8, 16, C.bronzeDark); // statue platform top at abs 53.9
                 // Clearer, taller standing Columbus statue (~6 m) with raised pointing arm to ~60 m.
                 b.translate(0, 0.8, 0, () => {
                   // Legs on platform.
@@ -1048,7 +1135,7 @@ export default [
     camYaw: 2.08,
     frontYaw: 2.313,
     scaleNote:
-      'Catalan modernista concert hall (~36×30 m core block) with brick-and-mosaic arched windows, twin corner turrets and broad colourful skylight dome (~36.5 m).',
+      'Catalan modernista concert hall (~36×30 m core block) with brick-and-mosaic arched windows, deep ground arcade, sculptured corner balcony and open corner lantern (~38 m); shallow glazed roof skylight.',
     references: [
       {
         title: 'Palau de la Música Catalana (designed by Lluís Domènech i Montaner, built 1905–1908)',
@@ -1078,7 +1165,7 @@ export default [
 
       // Large concert hall arched window bays with mullion columns on front AND side facades (and rear).
       for (const wx of [-10.8, -5.4, 0, 5.4, 10.8]) {
-        archedBayWindow(b, wx, 6.0, D / 2, 3.3, 12.2, 0, C.terracotta, C.ochrePale, C.glass);
+        archedBayWindow(b, wx, 9.0, D / 2, 3.0, 9.0, 0, C.terracotta, C.ochrePale, C.glass);
         // Upper decorative mosaic roundel / small attic window above main arch.
         winFramed(b, wx, 19.0, D / 2 + 0.1, 1.8, 1.4, 0, C.ochreLight, C.copperBright);
       }
@@ -1087,10 +1174,10 @@ export default [
           archedBayWindow(
             b,
             sx * (W / 2),
-            6.0,
+            9.0,
             wz,
-            3.2,
-            12.2,
+            3.0,
+            9.0,
             sx * (Math.PI / 2),
             C.terracotta,
             C.ochrePale,
@@ -1110,7 +1197,7 @@ export default [
         }
       }
       for (const wx of [-10.8, -5.4, 0, 5.4, 10.8]) {
-        archedBayWindow(b, wx, 6.0, -D / 2, 3.2, 12.2, Math.PI, C.terracotta, C.ochrePale, C.glass);
+        archedBayWindow(b, wx, 9.0, -D / 2, 3.0, 9.0, Math.PI, C.terracotta, C.ochrePale, C.glass);
       }
       // Terracotta pilasters between bays on all sides.
       for (const px of [-14.5, -8.1, -2.7, 2.7, 8.1, 14.5]) {
@@ -1121,6 +1208,78 @@ export default [
         for (const sx of [-1, 1])
           b.translate(sx * (W / 2 + 0.15), 2.5, pz, () => b.box(0.45, top - 2.5, 0.9, C.terracotta));
       }
+
+      // Deep street-level arches around the rounded corner, with dark recessed entrances and mosaic-covered piers.
+      for (const ax of [-8.0, 8.0]) {
+        b.translate(ax, 2.5, D / 2 + 0.02, () => b.box(7.4, 6.5, 0.3, C.brownDark));
+        b.translate(ax, 2.5, D / 2 + 0.55, () =>
+          b.archWall(11.2, 7.4, 1.0, 7.4, 4.1, 2.4, C.terracotta, {
+            shape: 'round',
+            trimColor: C.ochrePale,
+          }),
+        );
+      }
+      for (const sx of [-1, 1]) {
+        for (const az of [-6.5, 6.5]) {
+          b.translate(sx * (W / 2 + 0.02), 2.5, az, () =>
+            b.rotateY(sx * (Math.PI / 2), () => {
+              b.box(7.0, 6.3, 0.3, C.brownDark);
+              b.translate(0, 0, 0.48, () =>
+                b.archWall(10.0, 7.2, 0.9, 7.0, 4.0, 2.2, C.terracotta, { trimColor: C.ochrePale }),
+              );
+            }),
+          );
+        }
+      }
+      b.translate(0, 0, D / 2 + 1.0, () => {
+        b.cylinder(2.55, 2.0, 12, C.sandstoneDark);
+        b.translate(0, 2.0, 0, () => b.cylinder(2.35, 7.8, 12, C.sandstoneLight));
+        for (let row = 0; row < 5; row++)
+          for (let k = 0; k < 12; k++) {
+            const a = (k / 12) * Math.PI * 2;
+            const col = (k + row) % 3 === 0 ? C.copperBlue : (k + row) % 3 === 1 ? C.ochrePale : C.terracotta;
+            b.rotateY(a, () => b.translate(0, 2.4 + row * 1.25, 2.34, () => b.box(0.65, 0.65, 0.18, col)));
+          }
+      });
+
+      // Rounded brick corner continues from the mosaic pier to the rooftop lantern, binding the two street facades.
+      b.translate(0, 10.0, D / 2 + 0.3, () => {
+        b.cylinder(2.6, 13.9, 12, C.brick);
+        for (const y of [0.2, 5.0, 12.9]) b.translate(0, y, 0, () => b.cylinder(2.85, 0.45, 12, C.ochrePale));
+        b.translate(0, 6.0, 2.52, () => {
+          b.box(1.8, 4.5, 0.3, C.ochrePale);
+          b.translate(0, 0.25, 0.17, () => b.box(1.25, 3.8, 0.2, C.glassDark));
+        });
+      });
+
+      // Wrap-around mosaic balcony fascia and the large sculpted musical allegory at the street corner.
+      b.translate(0, 9.7, D / 2 + 0.9, () => {
+        b.box(W + 2.8, 0.55, 3.0, C.ochrePale);
+        b.translate(0, 0.55, 1.25, () => b.box(W + 2.5, 0.25, 0.35, C.stoneLight));
+        for (let i = -18; i <= 18; i++) {
+          const col = i % 3 === 0 ? C.copperBlue : i % 3 === 1 ? C.patina : C.cream;
+          b.translate(i * 0.95, -0.7, 1.42, () => b.box(0.78, 0.75, 0.2, col));
+        }
+      });
+      for (const sx of [-1, 1])
+        b.translate(sx * (W / 2 + 0.9), 9.7, 0, () => {
+          b.box(3.0, 0.55, D + 2.8, C.ochrePale);
+          for (let j = -14; j <= 14; j++) {
+            const col = j % 3 === 0 ? C.patina : j % 3 === 1 ? C.cream : C.copperBlue;
+            b.translate(sx * 1.42, -0.7, j * 0.95, () => b.box(0.2, 0.75, 0.78, col));
+          }
+        });
+      b.translate(0, 10.25, D / 2 + 2.0, () => {
+        b.box(4.8, 1.0, 2.4, C.stoneLight);
+        b.translate(0, 1.0, 0, () => {
+          b.box(3.6, 1.4, 1.8, C.sandstoneLight);
+          b.translate(0, 1.2, 0, () => b.figure(5.4, C.stoneLight));
+          for (const sx of [-1, 1]) {
+            b.translate(sx * 1.55, 0.7, 0.15, () => b.figure(3.7, C.sandstoneLight));
+            b.beam([sx * 0.5, 4.7, 0], [sx * 2.4, 6.0, -0.2], 0.45, C.stoneLight);
+          }
+        });
+      });
 
       // Tiled ceramic parapet frieze with colourful mosaic tiles around all 4 sides and roof terrace deck.
       b.translate(0, top, 0, () => {
@@ -1139,21 +1298,42 @@ export default [
         }
       });
 
-      // Twin brick corner turrets on the two front corners (grounded at y=0, overlapping facade corners).
-      for (const sx of [-1, 1]) {
-        b.translate(sx * 15.8, 0, D / 2 - 1.6, () => {
-          b.rotateY(Math.PI / 8, () => {
-            b.cylinder(2.7, 25.2, 8, C.terracotta);
-            for (const y of [6, 12, 18, 24])
-              b.translate(0, y, 0, () => b.cylinder(2.95, 0.5, 8, C.ochrePale));
-            b.translate(0, 25.2, 0, () => {
-              b.cylinder(2.6, 2.6, 8, C.terracotta, { rTop: 0.2 });
-              b.translate(0, 2.5, 0, () => b.cylinder(0.28, 1.0, 8, C.gold, { rTop: 0.05 }));
+      // Single ornate corner lantern above the sculptured street corner: brick base, stone rings and open metal crown.
+      b.translate(0, 23.9, D / 2 + 1.0, () => {
+        b.cylinder(3.3, 2.2, 12, C.terracotta);
+        b.translate(0, 2.2, 0, () => {
+          b.cylinder(3.45, 0.45, 12, C.ochrePale);
+          b.translate(0, 0.45, 0, () => {
+            b.cylinder(2.7, 4.15, 12, C.terracotta, { rTop: 2.1 });
+            for (let k = 0; k < 8; k++) {
+              const a = (k / 8) * Math.PI * 2;
+              b.rotateY(a, () => {
+                b.translate(0, 0.6, 2.35, () => b.box(0.65, 2.7, 0.25, C.glassDark));
+                b.translate(0.55, 0, 2.25, () => b.box(0.3, 4.2, 0.35, C.sandstoneLight));
+              });
+            }
+            b.translate(0, 4.15, 0, () => {
+              b.cylinder(2.55, 0.5, 12, C.stoneLight);
+              b.translate(0, 0.5, 0, () => {
+                b.cylinder(1.65, 3.3, 12, C.glassDark);
+                for (let k = 0; k < 8; k++) {
+                  const a = (k / 8) * Math.PI * 2;
+                  b.translate(Math.sin(a) * 1.75, 0, Math.cos(a) * 1.75, () =>
+                    b.column(0.18, 3.3, C.stoneLight, { segments: 8, baseColor: C.slateLight }),
+                  );
+                }
+                b.translate(0, 3.3, 0, () => {
+                  b.cylinder(2.2, 0.4, 12, C.slateLight);
+                  b.translate(0, 0.4, 0, () => {
+                    b.dome(1.95, 1.35, 12, C.patinaDark);
+                    b.translate(0, 1.25, 0, () => b.cylinder(0.18, 1.25, 8, C.goldDark, { rTop: 0.04 }));
+                  });
+                });
+              });
             });
           });
-          for (let k = 0; k < 8; k += 2) onOctFace(b, 2.7, k, 13.5, () => b.box(1.0, 3.4, 0.3, C.glassDark));
         });
-      }
+      });
 
       // Corner sculptures on pedestals cleanly attached to the roof terrace at outer corners.
       for (const sx of [-1, 1])
@@ -1164,66 +1344,22 @@ export default [
           });
         }
 
-      // Signature large colourful skylight dome over concert hall: wide windowed drum + broad shallow mosaic dome with radial ribs.
-      b.translate(0, 24.0, 0, () => {
-        b.cylinder(9.4, 4.8, 16, C.sandstoneLight); // wide drum seated on roof deck (embedded 0.1 m)
-        // Glazed drum windows around all 16 sides with golden mullion piers between them.
+      // Low stained-glass skylight behind the parapet; the concert hall's inverted dome is primarily an interior feature.
+      b.translate(0, 24.0, -2.5, () => {
+        b.cylinder(7.8, 1.4, 16, C.glassLight);
         for (let k = 0; k < 16; k++) {
-          const a = k * (Math.PI / 8);
-          b.translate(Math.sin(a) * 9.18, 0.55, Math.cos(a) * 9.18, () =>
-            b.rotateY(a, () => b.box(2.35, 3.6, 0.32, k % 2 === 0 ? C.glass : C.glassLight)),
-          );
-          const am = a + Math.PI / 16;
-          b.translate(Math.sin(am) * 9.35, 0, Math.cos(am) * 9.35, () =>
-            b.rotateY(am, () => b.box(0.55, 4.7, 0.45, C.ochrePale)),
-          );
+          const a = (k / 16) * Math.PI * 2;
+          b.rotateY(a, () => b.translate(0, 0, 7.65, () => b.box(0.28, 1.5, 0.3, C.ochrePale)));
         }
-        b.translate(0, 4.75, 0, () => b.cylinder(9.9, 0.7, 16, C.gold));
-
-        // Broad shallow/inverted-profile mosaic dome from local y=5.35 rising to y=9.65 (concentric ceramic bands).
-        const baseY = 5.35;
-        const prof = [
-          [9.7, baseY],
-          [8.1, baseY + 0.85],
-          [6.5, baseY + 1.8],
-          [4.9, baseY + 2.75],
-          [3.4, baseY + 3.65],
-          [2.2, baseY + 4.1],
-        ];
-        const bandCols = [C.ochreLight, C.cream, C.terracotta, C.copperBlue, C.patina];
-        for (let i = 0; i < prof.length - 1; i++) {
-          const [r0, y0] = prof[i];
-          const [r1, y1] = prof[i + 1];
-          b.lathe(
-            [
-              [r0, y0],
-              [r1, y1],
-            ],
-            16,
-            bandCols[i],
-            { capTop: false },
-          );
-        }
-        // Solid inner core cone so dome interior is fully closed (kept below outer shell profile).
-        b.translate(0, baseY - 0.2, 0, () => b.cylinder(9.3, 3.9, 16, C.ochre, { rTop: 2.1 }));
-
-        // Radial ribs lying ON each concentric band segment (16 ribs × 5 band segments).
-        for (let k = 0; k < 16; k++) {
-          const a = k * (Math.PI / 8);
-          const s = Math.sin(a),
-            c = Math.cos(a);
-          for (let i = 0; i < prof.length - 1; i++) {
-            const p0 = [s * prof[i][0], prof[i][1] + 0.08, c * prof[i][0]];
-            const p1 = [s * prof[i + 1][0], prof[i + 1][1] + 0.08, c * prof[i + 1][0]];
-            b.beam(p0, p1, 0.28, C.sandstoneLight);
-          }
-        }
-        // Central glazed lantern cap and finial on top of shallow dome (reaching ~36.8 m total).
-        b.translate(0, baseY + 3.95, 0, () => {
-          b.cylinder(2.35, 1.2, 16, C.glassLight);
-          b.translate(0, 1.1, 0, () => b.cylinder(2.5, 0.35, 16, C.gold));
-          b.translate(0, 1.35, 0, () => b.dome(1.35, 1.15, 12, C.terracotta));
-          b.translate(0, 2.35, 0, () => b.cross(1.15, C.gold));
+        b.translate(0, 1.4, 0, () => {
+          b.cylinder(8.1, 0.35, 16, C.ochrePale);
+          b.translate(0, 0.35, 0, () => {
+            b.dome(7.8, 2.0, 16, C.glassLight);
+            for (let k = 0; k < 16; k++) {
+              const a = (k / 16) * Math.PI * 2;
+              b.beam([0.05, 1.95, 0], [Math.cos(a) * 7.75, 0.05, Math.sin(a) * 7.75], 0.2, C.cream);
+            }
+          });
         });
       });
     },

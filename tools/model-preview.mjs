@@ -7,7 +7,7 @@
  *
  * Usage: node tools/model-preview.mjs --city berlin,paris   (or --all)
  */
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { chromium } from 'playwright';
 import { createServer } from 'vite';
@@ -110,7 +110,7 @@ async function main() {
       const mod = await import(`./models/${slug}.mjs`);
       const specs = mod.default;
       const legacy = !Array.isArray(specs[0].position);
-      const specVersion = legacy ? 'atlas-landmarks-v1.0.0' : 'atlas-m7-landmarks-v1.0.0';
+      const specVersion = legacy ? 'atlas-landmarks-v1.1.0' : 'atlas-m7-landmarks-v1.1.0';
       const outDir = join(root, '.cache', 'model-preview', slug);
       mkdirSync(outDir, { recursive: true });
       const built = previewSpecs(specs, legacy, specVersion, outDir);
@@ -168,20 +168,26 @@ async function main() {
           footprint: b.footprint,
           glError: cm?.glError,
         };
-        cards.push({ label: `${spec.id} — h=${b.height} m`, files: [ff, fb, fc] });
+        cards.push({
+          label: `${spec.id} — h=${b.height} m`,
+          files: [ff, fb, fc],
+          referenceData: readFileSync(join(root, 'content', 'images', `${spec.id}.webp`)).toString('base64'),
+        });
       }
 
       const html = `<!doctype html><html><body style="margin:0;background:#111;color:#f7f4ea;font:600 15px sans-serif;padding:8px">
-        <div style="font-size:20px;margin:4px 0 8px">${cityId} — cols: isolated front / isolated back / city context</div>
-        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+        <div style="font-size:20px;margin:4px 0 8px">${cityId} — cols: reference photo / isolated front / isolated back / city context</div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px">
         ${cards
-          .map((c) =>
-            c.files
-              .map(
-                (f, idx) =>
-                  `<figure style="margin:0;background:#222;border-radius:6px;padding:4px"><img src="data:image/png;base64,${readFileSync(join(outDir, f)).toString('base64')}" style="width:100%;display:block"/><figcaption>${c.label} · ${['front', 'back', 'context'][idx]}</figcaption></figure>`,
-              )
-              .join(''),
+          .map(
+            (c) =>
+              `<figure style="margin:0;background:#222;border-radius:6px;padding:4px"><img src="data:image/webp;base64,${c.referenceData}" style="width:100%;display:block;aspect-ratio:1200/820;object-fit:contain"/><figcaption>${c.label} · reference photo</figcaption></figure>` +
+              c.files
+                .map(
+                  (f, idx) =>
+                    `<figure style="margin:0;background:#222;border-radius:6px;padding:4px"><img src="data:image/png;base64,${readFileSync(join(outDir, f)).toString('base64')}" style="width:100%;display:block"/><figcaption>${c.label} · ${['front', 'back', 'context'][idx]}</figcaption></figure>`,
+                )
+                .join(''),
           )
           .join('')}
         </div></body></html>`;

@@ -2,7 +2,7 @@
   "landmarkId": "nieuwe-kerk-amsterdam",
   "cityId": "amsterdam-centrum",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": -20.75,
     "z": -128.73
   },
-  "scaleNote": "Towerless 15th-century Gothic cruciform basilica (Nieuwe Kerk has no tall tower) with steep dark slate roofs to 34 m ridge, stone buttresses and small ridge flèche to ~46 m.",
-  "triangleCount": 10526,
+  "scaleNote": "Towerless 15th-century Gothic cruciform basilica (Nieuwe Kerk has no tall tower) with steep dark slate roofs to 34 m ridge, ornate west gable and seven-light traceried west window to ~41 m, and small ridge flèche to ~46 m.",
+  "triangleCount": 11744,
   "boundsLocal": {
     "min": [
       -29.25,
@@ -23,7 +23,7 @@
       -27.758
     ],
     "max": [
-      29.7,
+      30.091,
       46.1,
       39.758
     ]
@@ -36,6 +36,13 @@
     {
       "title": "OSM Nieuwe Kerk way 220749328 footprint",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Iglesia_Nueva,_%C3%81msterdam,_Pa%C3%ADses_Bajos,_2016-05-30,_DD_10-12_HDR.jpg",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/nieuwe-kerk-amsterdam.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

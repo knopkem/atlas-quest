@@ -41,8 +41,8 @@
         35.05
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-c7ac98068b5d",
-    "sourceSha256": "c7ac98068b5d747b148ce8bdc704dc2ea0410bf482ef8c6e8f59015215b4036b",
+    "sourceRevision": "atlas-m7-landmarks-v1.1.0-790f34a1cf25",
+    "sourceSha256": "790f34a1cf25c34cbbe3a63cbbfffe56b73bc74f738e99bb148fa23847f6a9a3",
     "validated": true,
     "yaw": 3.05
   },
@@ -59,8 +59,8 @@
       31.3,
       494.55
     ],
-    "yaw": 4.08,
-    "zoomIndex": 0,
+    "yaw": 4.49,
+    "zoomIndex": -1,
     "orbitSeconds": 20,
     "minZoomIndex": -1,
     "maxZoomIndex": 2,
@@ -72,7 +72,7 @@
       31.3,
       494.55
     ],
-    "yaw": 4.33,
+    "yaw": 4.74,
     "zoomIndex": -1
   },
   "summary": "Westminster Abbey — formally the Collegiate Church of Saint Peter at Westminster — is an Anglican Gothic church in the City of Westminster, London. Since 1066 it has witnessed the coronations of 40 English and British monarchs and serves as a burial place for 18 monarchs from England, Scotland and Britain. At least 16 royal weddings have taken place here since 1100. Its soaring nave, flying buttresses and twin western towers give London one of its most iconic medieval silhouettes.",

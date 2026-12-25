@@ -2,7 +2,7 @@
   "landmarkId": "round-tower-copenhagen",
   "cityId": "copenhagen-indre-by",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": -323.3,
     "z": -362.7
   },
-  "scaleNote": "Brick Round Tower (Rundetaarn) with balustraded observatory platform at 34.8 m and small dark copper observatory cap to ~41 m, attached to Trinitatis hall.",
-  "triangleCount": 2480,
+  "scaleNote": "Warm-brick Round Tower (Rundetaarn) with aligned round-headed window stacks, observation platform at 34.8 m and open dark-metal balustrade to ~37.5 m, attached to Trinitatis hall.",
+  "triangleCount": 12384,
   "boundsLocal": {
     "min": [
       -10.1,
@@ -24,7 +24,7 @@
     ],
     "max": [
       10.1,
-      41.8,
+      37.22,
       28.8
     ]
   },
@@ -36,6 +36,13 @@
     {
       "title": "OSM Rundetårn way 1011492033 footprint (~16 m diameter)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Copenhagen_-_Rundet%C3%A5rn_-_2013.jpg",
+      "author": "Avda",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/round-tower-copenhagen.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

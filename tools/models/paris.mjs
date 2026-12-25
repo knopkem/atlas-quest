@@ -1,5 +1,5 @@
 /** Curated architectural model specifications for paris-ile-louvre. Authored in metres, Y-up. */
-import { C, clock4, discOnZ, glassPyramid, hipRoofSurfaceY, toLocal } from './common.mjs';
+import { C, clock4, discOnZ, hipRoofSurfaceY, toLocal } from './common.mjs';
 
 /** Framed rectangular window with sill and lintel, base at local y, outward normal local +z before rotY. */
 function winFramed(b, x, y, z, w, h, rotY = 0, frame = C.stoneLight, glass = C.glass) {
@@ -86,6 +86,46 @@ function roofDormer(b, x, roofBaseY, sy, z, rotY, wallCol = C.sandstoneLight, ro
       winFramed(b, 0, 0.7, 1.4, 1.5, 2.2, 0, C.stoneLight, C.glassDark);
     }),
   );
+}
+
+/** Surface height above a ModelBuilder mansard roof, used to seat dormers on its two slopes. */
+function mansardSurfaceY(w, h, d, x, z) {
+  const lowerH = h * 0.68;
+  const insetX = Math.min(w * 0.12, 4.5);
+  const insetZ = Math.min(d * 0.2, 4.5);
+  const x1 = w / 2 - insetX;
+  const z1 = d / 2 - insetZ;
+  const ax = Math.abs(x),
+    az = Math.abs(z);
+  if (ax <= x1 && az <= z1) return lowerH + hipRoofSurfaceY(x1 * 2, h - lowerH, z1 * 2, x, z);
+  const skirt = Math.max((ax - x1) / insetX, (az - z1) / insetZ);
+  return lowerH * (1 - Math.min(1, Math.max(0, skirt)));
+}
+
+/** Louvre glazing with the dense triangular/diamond metal lattice visible in the photograph. */
+function louvreGlassPyramid(b, halfBase, height) {
+  b.pyramid(halfBase * 2, height, halfBase * 2, C.skyBlue);
+  const n = halfBase > 10 ? 12 : 6;
+  for (let side = 0; side < 4; side++) {
+    b.rotateY((side * Math.PI) / 2, () => {
+      const point = (i, j) => {
+        const remaining = n - j;
+        const t = j / n;
+        const r = halfBase * (1 - t);
+        const u = remaining === 0 ? 0 : -1 + (2 * i) / remaining;
+        return [u * r, height * t, r];
+      };
+      for (let j = 0; j < n; j++) {
+        const row = n - j;
+        for (let i = 0; i <= row; i++) {
+          if (i < row) b.beam(point(i, j), point(i + 1, j), 0.11, C.slateDark);
+          if (i < row) b.beam(point(i, j), point(i, j + 1), 0.11, C.slateDark);
+          if (i > 0) b.beam(point(i, j), point(i - 1, j + 1), 0.11, C.slateDark);
+        }
+      }
+    });
+  }
+  b.box(0.8, 0.7, 0.8, C.slateDark);
 }
 
 /** Deep recessed Gothic stained-glass window: true pointed archWall opening in front of recessed jewel glass + mullions. */
@@ -541,10 +581,10 @@ export default [
     cityId: 'paris-ile-louvre',
     position: [-72, 102],
     yaw: 0.56,
-    camYaw: 0.38,
-    frontYaw: 0.56,
+    camYaw: 3.52,
+    frontYaw: 3.7,
     scaleNote:
-      'Medieval royal fortress river facade (~62×38 m stone body) with round conical-roof towers and corner clock tower (~49 m).',
+      'Medieval royal river facade (~62×38 m stone body) with regular Renaissance window bays, dense dormers and chimneys, three round conical-roof towers and the western clock tower with open lantern to ~54 m.',
     references: [
       {
         title: 'Conciergerie (former courthouse and prison on west of Île de la Cité)',
@@ -563,53 +603,60 @@ export default [
       b.translate(0, 4, 0, () => b.box(W, 21, D, C.sandstone));
 
       // Stone string courses and cornice bands wrapping all four sides.
-      for (const y of [4, 11.5, 19, 24.4]) {
+      for (const y of [4, 8.2, 14.2, 19.6, 24.4]) {
         b.translate(0, y, 0, () => b.box(W + 0.7, 0.55, D + 0.7, C.stoneLight));
       }
 
-      // Arched medieval windows on front (+z), back (-z) and both side walls — none blank.
+      // Four regular storeys of rectangular stone-mullioned windows, not a two-storey Gothic fortress grid.
       const winRows = [
-        [6.2, 2.0, 5.2],
-        [13.2, 2.2, 5.8],
+        [5.0, 1.65, 2.4],
+        [9.0, 1.85, 4.0],
+        [15.0, 1.9, 4.2],
+        [20.5, 1.8, 2.8],
       ];
       for (const [wy, ww, wh] of winRows) {
         for (let i = -5; i <= 5; i++) {
           const x = i * 5.0;
           for (const sz of [-1, 1]) {
-            // Skip windows hidden behind round river towers or clock tower on front row.
-            if (sz > 0 && [-24, -3.5, 17].some((tx) => Math.abs(x - tx) < 6.5)) continue;
-            lancetWindow(b, x, wy, sz * (D / 2), ww, wh, sz > 0 ? 0 : Math.PI, C.glassDark, C.stoneLight, 0);
+            if (sz > 0 && [-17, 3.5, 24].some((tx) => Math.abs(x - tx) < 6.5)) continue;
+            winFramed(b, x, wy, sz * (D / 2), ww, wh, sz > 0 ? 0 : Math.PI, C.stoneLight, C.glassDark);
           }
         }
         for (let j = -2; j <= 2; j++) {
           const z = j * 6.0;
           for (const sx of [-1, 1])
-            lancetWindow(b, sx * (W / 2), wy, z, 2.0, 5.4, sx * (Math.PI / 2), C.glassDark, C.stoneLight, 0);
+            winFramed(b, sx * (W / 2), wy, z, ww, wh, sx * (Math.PI / 2), C.stoneLight, C.glassDark);
         }
       }
 
-      // Crenellated curtain parapets along roof eaves on all sides.
+      // Low stone eaves balustrade; the river facade in the reference is not crenellated.
       b.translate(0, 25, 0, () => {
-        b.parapet(W + 0.6, D + 0.6, 1.5, 0.7, C.sandstoneLight, { merlons: true });
+        b.parapet(W + 0.6, D + 0.6, 0.9, 0.55, C.sandstoneLight);
       });
 
-      // Steep slate hip roof with embedded Gothic dormers computed from hipRoofSurfaceY on front and back slopes.
+      // Steep slate mansard with the dense ornate lucarnes and tall pale chimney stacks of the river elevation.
       const roofBaseY = 25;
       const roofW = 61,
         roofH = 12.5,
         roofD = 36;
-      b.translate(0, roofBaseY, 0, () => b.hipRoof(roofW, roofH, roofD, C.slate));
-      for (let i = -4; i <= 4; i++) {
-        const dx = i * 6.2;
+      b.translate(0, roofBaseY, 0, () => b.mansardRoof(roofW, roofH, roofD, C.slateDark));
+      for (let i = -5; i <= 5; i++) {
+        const dx = i * 5.1;
         for (const sz of [1, -1]) {
-          const dz = sz * 12.6;
-          const sy = hipRoofSurfaceY(roofW, roofH, roofD, dx, dz);
-          roofDormer(b, dx, roofBaseY, sy, dz, sz > 0 ? 0 : Math.PI, C.sandstoneLight, C.slate);
+          const dz = sz * 15.6;
+          const sy = mansardSurfaceY(roofW, roofH, roofD, dx, dz);
+          roofDormer(b, dx, roofBaseY, sy, dz, sz > 0 ? 0 : Math.PI, C.sandstoneLight, C.slateDark);
+        }
+        if (i % 2 !== 0) {
+          b.translate(dx + 1.8, roofBaseY + 9.0, -4.0, () => {
+            b.box(0.95, 5.2, 1.25, C.stoneLight);
+            b.translate(0, 5.2, 0, () => b.box(1.25, 0.45, 1.55, C.sandstoneLight));
+          });
         }
       }
 
-      // Three round river-front towers overlapping the +z front wall so bases connect cleanly to body.
-      for (const tx of [-24, -3.5, 17]) {
+      // Three round river-front towers to the right of the western clock tower, as in the reference photograph.
+      for (const tx of [17, -3.5, -24]) {
         const tz = 18.2;
         b.translate(tx, 0, tz, () => {
           b.cylinder(6.8, 27.5, 16, C.sandstone);
@@ -629,14 +676,14 @@ export default [
           b.translate(0, 28.1, 0, () => {
             b.cylinder(7.5, 11.5, 16, C.slate, { rTop: 0.2 });
             b.translate(0, 11.3, 0, () => {
-              b.cylinder(0.35, 2.2, 8, C.goldDark, { rTop: 0.12 });
-              b.translate(0, 2.0, 0, () => b.cross(1.5, C.gold));
+              b.cylinder(0.28, 2.8, 8, C.goldDark, { rTop: 0.08 });
+              b.translate(0, 1.8, 0, () => b.box(1.3, 0.18, 0.18, C.gold));
             });
           });
         });
       }
 
-      // Square Tour de l’Horloge integrated into the east corner of body (overlaps front and east walls).
+      // Square Tour de l’Horloge at the western end of the river facade.
       b.translate(28.5, 0, 12.5, () => {
         b.box(11.5, 4.5, 11.5, C.sandstoneDark);
         b.box(10.8, 32.0, 10.8, C.sandstone);
@@ -653,11 +700,27 @@ export default [
             lancetWindow(b, 0, 15.5, 5.4, 1.8, 6.2, 0, C.glassDark, C.stoneLight, 0);
           });
         }
-        b.translate(0, 36.5, 0, () => b.parapet(11.4, 11.4, 1.3, 0.6, C.stoneLight, { merlons: true }));
-        b.translate(0, 37.8, 0, () => b.pyramid(11.8, 9.5, 11.8, C.slate));
-        b.translate(0, 47.0, 0, () => {
-          b.cylinder(0.4, 1.5, 8, C.goldDark, { rTop: 0.1 });
-          b.translate(0, 1.3, 0, () => b.cross(1.4, C.gold));
+        b.translate(0, 36.5, 0, () => b.parapet(11.4, 11.4, 0.9, 0.5, C.stoneLight));
+        b.translate(0, 37.4, 0, () => b.mansardRoof(11.8, 6.0, 11.8, C.slateDark));
+        // Open Renaissance lantern above the broad slate cap, with its own small pyramidal crown and finial.
+        b.translate(0, 43.0, 0, () => {
+          b.box(4.8, 0.6, 4.8, C.stoneLight);
+          b.translate(0, 0.6, 0, () => {
+            b.box(3.2, 5.2, 3.2, C.slateDark);
+            for (const sx of [-1, 1])
+              for (const sz of [-1, 1])
+                b.translate(sx * 1.8, 0, sz * 1.8, () => b.column(0.3, 5.2, C.stoneLight, { segments: 8 }));
+            b.translate(0, 5.2, 0, () => {
+              b.box(4.6, 0.55, 4.6, C.stoneLight);
+              b.translate(0, 0.55, 0, () => {
+                b.pyramid(4.4, 2.4, 4.4, C.slateDark);
+                b.translate(0, 2.2, 0, () => {
+                  b.cylinder(0.22, 2.4, 8, C.goldDark, { rTop: 0.06 });
+                  b.translate(0, 1.6, 0, () => b.box(1.2, 0.16, 0.16, C.gold));
+                });
+              });
+            });
+          });
         });
       });
     },
@@ -670,7 +733,7 @@ export default [
     camYaw: 3.0,
     frontYaw: 3.0,
     scaleNote:
-      'Main glass-and-metal Louvre Pyramid (35.4 m base, 21.65 m height per OSM tags) with three smaller companion pyramids.',
+      'Main glass-and-metal Louvre Pyramid (35.4 m base, 21.65 m height per OSM tags) with dense diamond glazing lattice and three smaller companion pyramids.',
     references: [
       {
         title: 'Louvre Pyramid (glass-and-metal entrance way designed by I. M. Pei, Cour Napoléon)',
@@ -697,7 +760,7 @@ export default [
       }
       // Raised granite plinth for main pyramid, then glass pyramid reaching 21.65 m total height.
       b.translate(0, 0.7, 0, () => b.box(38.2, 0.55, 38.2, C.slateDark));
-      b.translate(0, 0.7, 0, () => glassPyramid(b, 17.7, 20.95, C.skyBlue, C.slateDark));
+      b.translate(0, 0.7, 0, () => louvreGlassPyramid(b, 17.7, 20.95, C.skyBlue, C.slateDark));
 
       // Three companion pyramids on matching low granite plinths attached to the basin terrace.
       for (const [px, pz] of [
@@ -706,7 +769,7 @@ export default [
         [-22, 21],
       ]) {
         b.translate(px, 0.65, pz, () => b.box(11.4, 0.5, 11.4, C.slateDark));
-        b.translate(px, 1.15, pz, () => glassPyramid(b, 5.1, 6.1, C.skyBlue, C.slateDark));
+        b.translate(px, 1.15, pz, () => louvreGlassPyramid(b, 5.1, 6.1, C.skyBlue, C.slateDark));
       }
     },
   },
@@ -718,7 +781,7 @@ export default [
     camYaw: -1.7,
     frontYaw: -1.91,
     scaleNote:
-      'High-tech modernist cultural centre block (~64×46 m) with external colour-coded pipework and escalator tubes on its main facade.',
+      'High-tech modernist cultural centre block (~64×46 m, ~42 m high) with white exoskeleton, rear colour-coded service pipes and a continuous clear diagonal escalator with red undercarriage across the main facade.',
     references: [
       {
         title: 'Centre Pompidou (high-tech architecture by Rogers, Piano and Franchini, opened 1977)',
@@ -782,7 +845,7 @@ export default [
         }
       }
 
-      // Main +z facade: colour-coded external service pipes in neat vertical columns (blue air, green water, yellow/red services).
+      // Rear -z service elevation: colour-coded pipes, leaving the west +z facade to the white structure and escalator.
       const pipeCols = [
         [-27.5, C.copperBlue, 0.95],
         [-24.8, C.copperBlue, 0.95],
@@ -798,32 +861,36 @@ export default [
         [28.0, C.rust, 0.7],
       ];
       for (const [px, col, pr] of pipeCols) {
-        b.translate(px, 3.4, 21.3, () => {
+        b.translate(px, 3.4, -21.3, () => {
           b.cylinder(pr, 32.5, 10, col);
           // Wall support brackets connecting pipe back to facade slabs at every floor.
           for (let f = 0; f < 6; f++) {
-            b.translate(0, f * 5.65 + 0.3, -0.9, () => b.box(pr * 1.3, 0.45, 1.8, C.slateDark));
+            b.translate(0, f * 5.65 + 0.3, 0.9, () => b.box(pr * 1.3, 0.45, 1.8, C.slateDark));
           }
           // Top elbow back into roof fascia.
-          b.translate(0, 31.5, -0.8, () => b.box(pr * 1.4, pr * 1.4, 2.2, col));
+          b.translate(0, 31.5, 0.8, () => b.box(pr * 1.4, pr * 1.4, 2.2, col));
         });
       }
 
-      // Famous external escalator in a glass tube zig-zagging cleanly WITHIN building width on +z facade.
-      for (let k = 0; k < 5; k++) {
-        const x0 = k % 2 === 0 ? -10.5 : 9.5;
-        const x1 = -x0;
-        const y0 = 4.6 + k * 6.0;
-        const y1 = y0 + 5.3;
-        const a = [x0, y0, 22.0],
-          bEnd = [x1, y1, 22.0];
-        b.beam(a, bEnd, 2.5, C.copperBright); // glass tube body
-        b.beam([x0, y0 - 1.15, 22.0], [x1, y1 - 1.15, 22.0], 0.55, C.slateDark); // lower chassis beam
-        b.beam([x0, y0 + 0.6, 23.25], [x1, y1 + 0.6, 23.25], 0.32, C.rust); // red handrail accent
-        b.beam([x0, y0 + 0.6, 20.75], [x1, y1 + 0.6, 20.75], 0.32, C.rust);
-        // Landing platforms anchored back to floor slab (z=20.3 to 23.0).
-        b.translate(x1, y1 - 1.1, 21.3, () => b.box(3.4, 1.1, 3.4, C.white));
-        b.beam([x1, y1 - 1.6, 21.3], [x1, y1 - 1.6, 19.8], 0.6, C.slateDark);
+      // The reference's signature caterpillar: one continuous left-to-right diagonal, not a central zig-zag.
+      const escalator = [
+        [-27.0, 4.6],
+        [-18.0, 10.0],
+        [-9.0, 15.4],
+        [0.0, 20.8],
+        [9.0, 26.2],
+        [18.0, 31.6],
+        [27.0, 36.4],
+      ];
+      for (let k = 0; k < escalator.length - 1; k++) {
+        const [x0, y0] = escalator[k],
+          [x1, y1] = escalator[k + 1];
+        b.beam([x0, y0, 22.1], [x1, y1, 22.1], 2.8, C.paleBlue);
+        b.beam([x0, y0 - 1.35, 22.0], [x1, y1 - 1.35, 22.0], 1.05, C.rust);
+        b.beam([x0, y0 + 0.55, 23.45], [x1, y1 + 0.55, 23.45], 0.25, C.stoneLight);
+        b.beam([x0, y0 + 0.55, 20.75], [x1, y1 + 0.55, 20.75], 0.25, C.stoneLight);
+        b.translate(x1, y1 - 1.5, 21.3, () => b.box(3.2, 0.8, 3.6, C.white));
+        b.beam([x1, y1 - 1.8, 21.4], [x1, y1 - 1.8, 19.8], 0.65, C.white);
       }
 
       // Flat roof with regular skylight strips and rooftop ventilation ducts.
@@ -841,6 +908,11 @@ export default [
             b.translate(0, 2.2, 0, () => b.cylinder(1.5, 0.5, 10, C.copperBlue));
           });
         }
+        for (const z of [13.8, 17.0]) {
+          b.beam([-28, 1.2, z], [28, 1.2, z], 1.35, C.copperBlue);
+          for (const x of [-22, 0, 22]) b.translate(x, 0, z, () => b.box(1.8, 2.0, 1.8, C.copperBlue));
+        }
+        b.translate(-21, 1.0, 12.0, () => b.box(6.0, 3.0, 4.0, C.rust));
       });
     },
   },
@@ -852,7 +924,7 @@ export default [
     camYaw: 1.4,
     frontYaw: 1.57,
     scaleNote:
-      'Renaissance Revival town hall (~80×40 m main facade) with steep slate pavilion roofs, dormers and central clock belfry (~61 m).',
+      'Renaissance Revival town hall (~80×40 m main facade) with steep slate mansards, four tall roof pavilions, dense dormers/chimneys and a narrow dark open belfry above the central clock to ~61 m.',
     references: [
       {
         title: 'Hôtel de Ville, Paris (rebuilt 1874–1882 after 1871 fire following original design)',
@@ -937,24 +1009,29 @@ export default [
           for (const ux of [-6.8, 6.8])
             for (const uz of [-17.4, 17.4])
               b.translate(ux, wallTop + 0.1, uz, () => b.cylinder(0.5, 1.4, 8, C.stoneLight, { rTop: 0.3 }));
-          // Hipped slate roof on pavilion.
+          // Tall mansard roof on each end pavilion.
           const rw = 15.6,
-            rh = 9.6,
+            rh = 11.5,
             rd = 35.6;
-          b.translate(0, wallTop + 0.1, 0, () => b.hipRoof(rw, rh, rd, C.slate));
+          b.translate(0, wallTop + 0.1, 0, () => b.mansardRoof(rw, rh, rd, C.slateDark));
           for (const dx of [-3.2, 3.2]) {
             for (const sz of [1, -1]) {
-              const dz = sz * 12.2;
-              const sy = hipRoofSurfaceY(rw, rh, rd, dx, dz);
-              roofDormer(b, dx, wallTop + 0.1, sy, dz, sz > 0 ? 0 : Math.PI, C.sandstoneLight, C.slate);
+              const dz = sz * 14.2;
+              const sy = mansardSurfaceY(rw, rh, rd, dx, dz);
+              roofDormer(b, dx, wallTop + 0.1, sy, dz, sz > 0 ? 0 : Math.PI, C.sandstoneLight, C.slateDark);
             }
           }
+          for (const z of [-10, 10])
+            b.translate(0, wallTop + 8.0, z, () => {
+              b.box(1.3, 6.0, 1.6, C.stoneLight);
+              b.translate(0, 6.0, 0, () => b.box(1.7, 0.5, 2.0, C.sandstoneLight));
+            });
         });
       }
 
-      // Main steep slate hip roof across body (width 80, depth 36) with 2 neat rows of embedded dormers on front & back slopes.
+      // Main steep slate mansard across the body with two rows of embedded dormers.
       const roofBaseY = wallTop + 0.1;
-      b.translate(0, roofBaseY, 0, () => b.hipRoof(80, 14, 36, C.slate));
+      b.translate(0, roofBaseY, 0, () => b.mansardRoof(80, 14, 36, C.slateDark));
       const dormerRows = [
         { dz: 12.8, xs: [-21, -16, 16, 21] },
         { dz: 8.2, xs: [-19.5, -12.5, 12.5, 19.5] },
@@ -963,10 +1040,37 @@ export default [
         for (const dx of row.xs) {
           for (const sz of [1, -1]) {
             const dz = sz * row.dz;
-            const sy = hipRoofSurfaceY(80, 14, 36, dx, dz);
+            const sy = mansardSurfaceY(80, 14, 36, dx, dz);
             roofDormer(b, dx, roofBaseY, sy, dz, sz > 0 ? 0 : Math.PI, C.sandstoneLight, C.slate);
           }
         }
+      }
+
+      // Two inner tall pavilions break the long facade exactly as in the reference's four-mansard rhythm.
+      for (const px of [-17.5, 17.5]) {
+        b.translate(px, 0, 0, () => {
+          b.translate(0, 4, 0, () => b.box(11.5, 24, 35.4, C.sandstoneLight));
+          b.translate(0, 13.0, 0, () => b.box(12.0, 0.7, 35.9, C.stoneLight));
+          b.translate(0, 27.2, 0, () => b.box(12.4, 0.8, 36.0, C.stoneLight));
+          for (const wx of [-3.2, 0, 3.2]) {
+            addBayWindows(wx, 17.75, 0, 17.75, 1.9);
+            addBayWindows(wx, -17.75, Math.PI, 17.75, 1.9);
+          }
+          const rw = 12.4,
+            rh = 13.0,
+            rd = 35.8;
+          b.translate(0, 28.0, 0, () => b.mansardRoof(rw, rh, rd, C.slateDark));
+          for (const sz of [-1, 1]) {
+            const dz = sz * 14.0;
+            const sy = mansardSurfaceY(rw, rh, rd, 0, dz);
+            roofDormer(b, 0, 28.0, sy, dz, sz > 0 ? 0 : Math.PI, C.sandstoneLight, C.slateDark);
+          }
+          for (const z of [-10.5, 10.5])
+            b.translate(0, 36.0, z, () => {
+              b.box(1.1, 6.2, 1.5, C.stoneLight);
+              b.translate(0, 6.2, 0, () => b.box(1.5, 0.45, 1.9, C.sandstoneLight));
+            });
+        });
       }
 
       // Central pavilion: taller risalit body, pilasters, grand windows, pediments on front and back.
@@ -981,9 +1085,21 @@ export default [
         // Above central entrance portal: upper window only (no lower window hidden behind portal archivolts).
         winFramed(b, 0, 14.8, 17.6, 2.8, 7.2, 0, C.stoneLight, C.glass);
         winFramed(b, 0, 14.8, -17.6, 2.8, 7.2, Math.PI, C.stoneLight, C.glass);
-        // Central grand arched entrance doors on front and back at plinth level.
-        gothicPortal(b, 0, 0.4, 17.65, 4.0, 6.5, 2.6, 0, C.stoneLight, C.brownDark);
-        gothicPortal(b, 0, 0.4, -17.65, 4.0, 6.5, 2.6, Math.PI, C.stoneLight, C.brownDark);
+        // Broad round Renaissance entrance arches, not Gothic portals.
+        for (const [pz, rot] of [
+          [17.65, 0],
+          [-17.65, Math.PI],
+        ]) {
+          b.translate(0, 0.4, pz, () =>
+            b.rotateY(rot, () => {
+              b.archWall(8.4, 10.0, 1.2, 4.6, 6.2, 2.3, C.stoneLight, {
+                shape: 'round',
+                trimColor: C.cream,
+              });
+              b.translate(0, 0, -0.35, () => b.box(4.6, 6.2, 0.4, C.brownDark));
+            }),
+          );
+        }
         for (const qx of [-7.8, -2.5, 2.5, 7.8]) {
           b.translate(qx, 4.2, 17.6, () => b.box(0.8, 22.8, 0.45, C.stoneLight));
           b.translate(qx, 4.2, -17.6, () => b.box(0.8, 22.8, 0.45, C.stoneLight));
@@ -1000,35 +1116,46 @@ export default [
         b.translate(0, 28.0, 0, () => b.box(13.4, 1.6, 13.4, C.sandstone));
       });
 
-      // Proper central clock belfry tower rising above the main roof (shaft abs y=28.5..45, clock4 directly on shaft walls).
+      // Sculpted stone clock pedestal and narrow dark open belfry, rather than a broad white second tower.
       b.translate(0, 28.5, 0, () => {
-        b.box(12, 16.5, 12, C.sandstoneLight);
+        b.box(11, 9.0, 11, C.sandstoneLight);
         for (const cx of [-1, 1])
           for (const cz of [-1, 1])
-            b.translate(cx * 5.6, 0, cz * 5.6, () => b.box(1.2, 16.5, 1.2, C.stoneLight));
-        // clock4 centre at local y = 11.3 -> absolute y = 39.8, well above roof surface (34.8 at tower face) and inside shaft.
-        clock4(b, 11.3, 6.03, 2.3, C.gold, C.cream);
-        // Cornice atop clock shaft.
-        b.translate(0, 16.5, 0, () => b.box(13.0, 0.9, 13.0, C.stoneLight));
-        // Arched belfry lantern stage (local 17.4..22.6).
-        b.translate(0, 17.4, 0, () => {
-          b.box(8.6, 5.2, 8.6, C.sandstoneLight);
-          for (const rot of [0, Math.PI / 2, Math.PI, -Math.PI / 2]) {
-            b.rotateY(rot, () => {
-              b.translate(-1.6, 0.8, 4.3, () => b.box(1.6, 3.6, 0.35, C.glassDark));
-              b.translate(1.6, 0.8, 4.3, () => b.box(1.6, 3.6, 0.35, C.glassDark));
+            b.translate(cx * 5.1, 0, cz * 5.1, () => b.box(1.0, 9.0, 1.0, C.stoneLight));
+        clock4(b, 4.8, 5.53, 2.2, C.gold, C.cream);
+        b.translate(0, 9.0, 0, () => b.box(12.0, 0.9, 12.0, C.stoneLight));
+        b.translate(0, 9.9, 0, () => {
+          b.box(8.0, 3.2, 8.0, C.sandstoneLight);
+          for (const sx of [-1, 1])
+            for (const sz of [-1, 1]) b.translate(sx * 3.7, 3.2, sz * 3.7, () => b.figure(2.2, C.stoneLight));
+          b.translate(0, 3.2, 0, () => {
+            b.cylinder(3.2, 10.0, 8, C.slateDark);
+            for (let k = 0; k < 8; k++) {
+              const a = (k * Math.PI) / 4;
+              b.translate(Math.cos(a) * 3.15, 0.6, Math.sin(a) * 3.15, () =>
+                b.rotateY(Math.atan2(Math.cos(a), Math.sin(a)), () => b.box(1.25, 4.8, 0.3, C.dark)),
+              );
+              b.translate(Math.cos(a + Math.PI / 8) * 3.25, 0, Math.sin(a + Math.PI / 8) * 3.25, () =>
+                b.column(0.25, 10.0, C.slateLight, { segments: 6, baseColor: C.slateDark }),
+              );
+            }
+            b.translate(0, 10.0, 0, () => {
+              b.cylinder(3.6, 0.6, 12, C.slateLight);
+              b.translate(0, 0.6, 0, () => {
+                b.dome(3.2, 3.4, 16, C.slateDark, { style: 'onion' });
+                b.translate(0, 3.1, 0, () => {
+                  b.cylinder(1.2, 3.0, 8, C.slateDark, { rTop: 0.35 });
+                  b.translate(0, 2.8, 0, () => {
+                    b.cylinder(0.22, 2.2, 8, C.goldDark, { rTop: 0.06 });
+                    b.translate(0.7, 1.5, 0, () => {
+                      b.box(0.65, 0.75, 0.12, C.copperBlue);
+                      b.translate(0.65, 0, 0, () => b.box(0.65, 0.75, 0.12, C.white));
+                      b.translate(1.3, 0, 0, () => b.box(0.65, 0.75, 0.12, C.rust));
+                    });
+                  });
+                });
+              });
             });
-          }
-          for (const cx of [-1, 1])
-            for (const cz of [-1, 1])
-              b.translate(cx * 4.0, 0, cz * 4.0, () => b.column(0.5, 5.2, C.stoneLight, { segments: 8 }));
-          b.translate(0, 5.2, 0, () => b.box(9.8, 0.8, 9.8, C.stoneLight));
-          // Slate pyramid cap + octagonal lantern + finial cross reaching ~61 m total.
-          b.translate(0, 6.0, 0, () => {
-            b.pyramid(10.0, 4.2, 10.0, C.slate);
-            b.translate(0, 3.8, 0, () => b.cylinder(1.4, 2.2, 8, C.sandstoneLight));
-            b.translate(0, 6.0, 0, () => b.cylinder(1.6, 1.7, 8, C.slate, { rTop: 0.08 }));
-            b.translate(0, 7.5, 0, () => b.cross(1.6, C.gold));
           });
         });
       });

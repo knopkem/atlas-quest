@@ -2,7 +2,7 @@
   "landmarkId": "old-town-hall-leipzig",
   "cityId": "leipzig-center",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-landmarks-v1.0.0",
+  "specVersion": "atlas-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": -80.1,
     "z": -63.8
   },
-  "scaleNote": "93.2 m Renaissance hall with ground arcades, continuous frieze and cornices, steep dormered roof to 31 m and left-offset clock tower to 44 m.",
-  "triangleCount": 24096,
+  "scaleNote": "93.2 m Renaissance hall with ground arcades, ornamental stepped roof gables, red tile roof to 31 m and left-offset clock/copper-lantern tower to 44 m.",
+  "triangleCount": 27846,
   "boundsLocal": {
     "min": [
       -47.32,
@@ -25,7 +25,7 @@
     "max": [
       47.32,
       44,
-      13.52
+      14.04
     ]
   },
   "references": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM Altes Rathaus way 8031319 footprint (-80.1, -63.8), tower part offset (-11.57, +7.94)",
       "url": "https://www.openstreetmap.org/way/8031319"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Leipzig_-_Ancien_Hotel_de_Ville.jpg",
+      "author": "Jean-Christophe BENOIST",
+      "license": "CC BY 4.0",
+      "localAsset": "images/old-town-hall-leipzig.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

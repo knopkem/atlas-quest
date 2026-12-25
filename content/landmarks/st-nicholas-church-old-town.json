@@ -36,7 +36,7 @@
     "yaw": 1.1,
     "zoomIndex": 1
   },
-  "summary": "The Church of St. Nicholas on Prague's Old Town side is a Late-Gothic and Baroque church built between 1732 and 1737 on the site of an earlier Gothic church dedicated to the same saint. Its pale stucco walls are crowned by a broad Baroque dome and a separate bell tower, creating a rounded silhouette quite distinct from nearby Gothic spires. Since 1920 it has been the main church of the Czechoslovak Hussite Church and its Prague diocese.",
+  "summary": "The Church of St. Nicholas on Prague's Old Town side is a Late-Gothic and Baroque church built between 1732 and 1737 on the site of an earlier Gothic church dedicated to the same saint. Its warm stucco facade is framed by two ornate green-topped towers, with a rounded apse, red roofs and a recessed dome behind. Since 1920 it has been the main church of the Czechoslovak Hussite Church and its Prague diocese.",
   "fact": "During the Prague uprising in 1945, the church sheltered a concealed site for Radio Prague while the main radio building was under attack.",
   "sources": [
     {
@@ -68,18 +68,18 @@
     "section": "landmarks/st-nicholas-church-old-town.lmr",
     "bounds": {
       "min": [
-        -17.9,
+        -15.53,
         0,
-        -13.3
+        -16.5
       ],
       "max": [
-        17.9,
-        45.55,
-        12.7
+        15.53,
+        45.45,
+        13.2
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-af03aa093a0b",
-    "sourceSha256": "af03aa093a0b974a6272737f1cb78f0ccc486cddd61dc9de767653607a61dcea",
+    "sourceRevision": "atlas-landmarks-v1.1.0-e8331a7bcaea",
+    "sourceSha256": "e8331a7bcaea49e8f27f8144283814353126837e1a457b383cf82eed4b384a5f",
     "validated": true,
     "yaw": 0.19
   },

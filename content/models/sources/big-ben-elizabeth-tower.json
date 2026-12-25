@@ -2,7 +2,7 @@
   "landmarkId": "big-ben-elizabeth-tower",
   "cityId": "london-westminster",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": -25.82,
     "z": 350.14
   },
-  "scaleNote": "Elizabeth Tower to 96 m (verified Wikipedia height), square 12 m base (verified) and 6.9 m clock dials (verified).",
-  "triangleCount": 6680,
+  "scaleNote": "Elizabeth Tower to 96 m (verified Wikipedia height), square 12 m base (verified), 6.9 m pale-blue clock dials (verified), traceried belfry and grey ornate spire.",
+  "triangleCount": 8040,
   "boundsLocal": {
     "min": [
       -7.2,
@@ -36,6 +36,13 @@
     {
       "title": "OSM Elizabeth Tower way 123557148 footprint",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster,_London.jpg",
+      "author": "Christian David",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/big-ben-elizabeth-tower.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

@@ -24,26 +24,26 @@
   },
   "labelAnchor": {
     "x": -178.38,
-    "y": 40.8,
+    "y": 41.4,
     "z": -666.7
   },
-  "footprintRadius": 18.5,
+  "footprintRadius": 19.4,
   "model": {
     "section": "landmarks/palau-de-la-musica.lmr",
     "bounds": {
       "min": [
-        -18.525,
+        -19.42,
         0,
-        -15
+        -15.4
       ],
       "max": [
-        18.525,
-        36.8,
-        15.125
+        19.42,
+        37.4,
+        18.45
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-b6ed518b1c5a",
-    "sourceSha256": "b6ed518b1c5a18736be23a796da263199cb16a3422882dc62135093515983807",
+    "sourceRevision": "atlas-m7-landmarks-v1.1.0-f6f8de485757",
+    "sourceSha256": "f6f8de485757450ccb56c0bd785e8baa2734558479421f435d2c57ab979e7bfb",
     "validated": true,
     "yaw": 2.313
   },
@@ -57,7 +57,7 @@
   "quizCamera": {
     "target": [
       -178.38,
-      16.9,
+      17.2,
       -666.7
     ],
     "yaw": 2.313,
@@ -70,7 +70,7 @@
   "explorerCamera": {
     "target": [
       -178.38,
-      16.9,
+      17.2,
       -666.7
     ],
     "yaw": 2.33,

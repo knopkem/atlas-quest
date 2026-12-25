@@ -24,19 +24,19 @@
   },
   "labelAnchor": {
     "x": 1.4,
-    "y": 39.4,
+    "y": 25.4,
     "z": -285.9
   },
   "explorerCamera": {
     "target": [
       1.4,
-      15,
+      9.5,
       -285.9
     ],
     "yaw": 0.1,
     "zoomIndex": 1
   },
-  "summary": "The Spanish Synagogue is a former Reform synagogue in Prague's Josefov district, completed in 1868 in an ornate Moorish Revival style. It was built on the site of the presumed oldest synagogue in Prague, traditionally known as the Old School. Its cubic block, small domed corner towers and central dome create an unmistakable eastern silhouette among Josefov's streets. Since 1955 it has served as a museum administered by the Jewish Museum in Prague.",
+  "summary": "The Spanish Synagogue is a former Reform synagogue in Prague's Josefov district, completed in 1868 in an ornate Moorish Revival style. It was built on the site of the presumed oldest synagogue in Prague, traditionally known as the Old School. Its pale street facade combines grouped horseshoe-arch windows, gilded decorative work and rows of small parapet ornaments, with a small green corner cupola above the shallow roof. Since 1955 it has served as a museum administered by the Jewish Museum in Prague.",
   "fact": "A small park beside the synagogue holds a modern statue of Franz Kafka created by sculptor Jaroslav Róna.",
   "sources": [
     {
@@ -68,18 +68,18 @@
     "section": "landmarks/spanish-synagogue-prague.lmr",
     "bounds": {
       "min": [
-        -14.4,
+        -14.85,
         0,
-        -13.5
+        -13.59
       ],
       "max": [
-        14.4,
-        35.4,
-        14.4
+        13.59,
+        21.15,
+        14.8
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-a9a403c23463",
-    "sourceSha256": "a9a403c23463e89fc2d88e38bd9badb6aec301546f89cb6d3e2b1b6adda9d6cb",
+    "sourceRevision": "atlas-landmarks-v1.1.0-34125da92f1e",
+    "sourceSha256": "34125da92f1eb35496a0d2071d937b4d229880fca8731ec7b50d2f9eabc93edb",
     "validated": true,
     "yaw": 0
   },
@@ -93,7 +93,7 @@
   "quizCamera": {
     "target": [
       1.4,
-      15,
+      9.5,
       -285.9
     ],
     "yaw": 0.65,

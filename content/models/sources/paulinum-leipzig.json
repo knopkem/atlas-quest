@@ -2,7 +2,7 @@
   "landmarkId": "paulinum-leipzig",
   "cityId": "leipzig-center",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-landmarks-v1.0.0",
+  "specVersion": "atlas-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,18 +14,18 @@
     "x": 187.7,
     "z": 84
   },
-  "scaleNote": "Contemporary collegiate-Gothic hall with dark pitched roof (ridge 39 m), framed slot windows, mullioned choir glazing and louvre-slotted tower to 55 m.",
-  "triangleCount": 6178,
+  "scaleNote": "Contemporary glazed university hall with white curtain-wall fins, 39 m glazed gable and rose, pointed portal and slender 55 m blade tower.",
+  "triangleCount": 1935,
   "boundsLocal": {
     "min": [
-      -20.82,
-      0,
-      -24.08
+      -20.8,
+      -0.02,
+      -23.9
     ],
     "max": [
-      21.37,
-      55,
-      20
+      23.25,
+      55.02,
+      16.85
     ]
   },
   "references": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM Paulinum (55 m tower part at local (15.67, 14.3), main hall along local z)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:PaulinumAugusteum72012.JPG",
+      "author": "Concord",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/paulinum-leipzig.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

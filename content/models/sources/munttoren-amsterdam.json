@@ -2,7 +2,7 @@
   "landmarkId": "munttoren-amsterdam",
   "cityId": "amsterdam-centrum",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": 87.1,
     "z": 648.2
   },
-  "scaleNote": "Amsterdam Mint Tower (~45 m spire cross above ground): medieval stone gate base with arched passages, octagonal Renaissance lantern and slender dark slate spire on stone quay plinth.",
-  "triangleCount": 2332,
+  "scaleNote": "Amsterdam Mint Tower (~47 m weathervane above ground): red-brick medieval gate base with arched passages, grey octagonal clock stage, open pale belfry and distinctive open metal cage crown on a stone quay plinth.",
+  "triangleCount": 5004,
   "boundsLocal": {
     "min": [
       -10.1,
@@ -24,7 +24,7 @@
     ],
     "max": [
       10.1,
-      45,
+      46.72,
       10.1
     ]
   },
@@ -36,6 +36,13 @@
     {
       "title": "Wikidata P625 tower coordinate projected into city map",
       "url": "https://www.wikidata.org/wiki/Q1429748"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Munttoren_(Amsterdam).JPG",
+      "author": "The original uploader was P.H. Louw at Dutch Wikipedia .",
+      "license": "CC BY 2.5 nl",
+      "localAsset": "images/munttoren-amsterdam.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

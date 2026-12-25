@@ -2,7 +2,7 @@
   "landmarkId": "karlskirche-vienna",
   "cityId": "vienna-innere-stadt",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": 383.9,
     "z": 725.7
   },
-  "scaleNote": "Baroque domed church (~73 m dome and lantern cross) with Greek temple portico on local -z, flanking spiral relief columns and two side pavilions (matches OSM height parts 70–76 m).",
-  "triangleCount": 12408,
+  "scaleNote": "Baroque domed church (~73 m dome and lantern cross) with Greek temple portico on local -z, lantern-topped spiral relief columns (~54 m) and curved-gable side pavilions with small copper caps.",
+  "triangleCount": 15224,
   "boundsLocal": {
     "min": [
       -30.5,
@@ -36,6 +36,13 @@
     {
       "title": "OSM Karlskirche way 8097149 and height parts (73–76 m)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Karlskirche_Abendsonne_1.jpg",
+      "author": "Thomas Ledl",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/karlskirche-vienna.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

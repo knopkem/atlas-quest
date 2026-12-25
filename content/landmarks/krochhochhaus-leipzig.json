@@ -68,18 +68,18 @@
     "section": "landmarks/krochhochhaus-leipzig.lmr",
     "bounds": {
       "min": [
-        -11.8,
+        -11.85,
         0,
-        -8.8
+        -8.85
       ],
       "max": [
-        11.8,
+        11.85,
         43.6,
-        8.8
+        8.85
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-c781d03ad1e5",
-    "sourceSha256": "c781d03ad1e5c2fdd20a11550202e861935ecfbb1551426c14638efac28180a3",
+    "sourceRevision": "atlas-landmarks-v1.1.0-274390962643",
+    "sourceSha256": "274390962643256d325d9489dc12f62760bb068f9c2242115395a8bcc1a294ec",
     "validated": true,
     "yaw": -1.5708
   },

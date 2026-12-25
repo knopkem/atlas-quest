@@ -2,7 +2,7 @@
   "landmarkId": "palau-de-la-musica",
   "cityId": "barcelona-gotic",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,18 +14,18 @@
     "x": -178.38,
     "z": -666.7
   },
-  "scaleNote": "Catalan modernista concert hall (~36×30 m core block) with brick-and-mosaic arched windows, twin corner turrets and broad colourful skylight dome (~36.5 m).",
-  "triangleCount": 8220,
+  "scaleNote": "Catalan modernista concert hall (~36×30 m core block) with brick-and-mosaic arched windows, deep ground arcade, sculptured corner balcony and open corner lantern (~38 m); shallow glazed roof skylight.",
+  "triangleCount": 10726,
   "boundsLocal": {
     "min": [
-      -18.525,
+      -19.42,
       0,
-      -15
+      -15.4
     ],
     "max": [
-      18.525,
-      36.8,
-      15.125
+      19.42,
+      37.4,
+      18.45
     ]
   },
   "references": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM Palau de la Música Catalana way 377216661 footprint",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Palau_m%C3%BAsica_catalana_exterior.jpg",
+      "author": "Doomuu",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/palau-de-la-musica.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

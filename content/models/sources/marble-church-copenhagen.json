@@ -2,7 +2,7 @@
   "landmarkId": "marble-church-copenhagen",
   "cityId": "copenhagen-indre-by",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": 539.2,
     "z": -764.1
   },
-  "scaleNote": "Baroque domed Marble Church (Frederik’s Church) with ~32 m dome span, full peristyle colonnaded drum, front pedimented portico and lantern/cross apex to ~73 m.",
-  "triangleCount": 5860,
+  "scaleNote": "Grey-stone Baroque Marble Church (Frederik’s Church) with ~32 m ribbed copper dome span, dormers and oculi, engaged-column drum, front pedimented portico and lantern/cross apex to ~73 m.",
+  "triangleCount": 8564,
   "boundsLocal": {
     "min": [
       -28,
@@ -36,6 +36,13 @@
     {
       "title": "OSM dome part at (539.2, -764.1) (building part height 70–73 m)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Marble_church_facade_Copenhagen.jpg",
+      "author": "Jebulon",
+      "license": "CC0",
+      "localAsset": "images/marble-church-copenhagen.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

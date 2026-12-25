@@ -2,7 +2,7 @@
   "landmarkId": "stephansdom",
   "cityId": "vienna-innere-stadt",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,7 +14,7 @@
     "x": 481.1,
     "z": -407.2
   },
-  "scaleNote": "Gothic cathedral 109 m long with patterned tile roof; asymmetric south tower 138 m (OSM height tag 138 m) and shorter north tower ~67 m (OSM tag 66.3 m); tower offsets from OSM parts.",
+  "scaleNote": "Gothic cathedral 109 m long with grey-green glazed chevron tile roof; asymmetric south tower 138 m (OSM height tag 138 m) and shorter north tower ~67 m (OSM tag 66.3 m); tower offsets from OSM parts.",
   "triangleCount": 20238,
   "boundsLocal": {
     "min": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM Stephansdom way 212496461 and tower building parts (height tags 138 m and 66.3 m)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Wien_-_Stephansdom_(1).JPG",
+      "author": "C.Stadler/Bwag",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/stephansdom.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

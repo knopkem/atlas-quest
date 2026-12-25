@@ -2,7 +2,7 @@
   "landmarkId": "kunsthistorisches-museum",
   "cityId": "vienna-innere-stadt",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": -377.7,
     "z": 102.5
   },
-  "scaleNote": "Sandstone Renaissance Revival museum block (~168×74 m along OSM envelope) with octagonal central dome, lantern and bronze finial to ~62.1 m (Wikipedia dome height 60 m, OSM finial part 60 m).",
-  "triangleCount": 35798,
+  "scaleNote": "Sandstone Renaissance Revival museum block (~168×74 m along OSM envelope) with tall square central risalit, dark octagonal dome and bronze finial to ~62.1 m; two small roof lanterns flank the dome, while corner pavilions have low slate roofs.",
+  "triangleCount": 38256,
   "boundsLocal": {
     "min": [
       -85.8,
@@ -36,6 +36,13 @@
     {
       "title": "OSM building part at (-377.7, 102.5) height 61 m",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Wien_Kunsthistorisches_Museum.jpg",
+      "author": "Andrzej Otrębski",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/kunsthistorisches-museum.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

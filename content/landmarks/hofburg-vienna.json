@@ -24,26 +24,26 @@
   },
   "labelAnchor": {
     "x": -102,
-    "y": 68.5,
+    "y": 45.5,
     "z": -178
   },
-  "footprintRadius": 44,
+  "footprintRadius": 49.6,
   "model": {
     "section": "landmarks/hofburg-vienna.lmr",
     "bounds": {
       "min": [
-        -44,
+        -49.64,
         0,
-        -32
+        -29.5
       ],
       "max": [
-        44,
-        64.5,
-        40.4
+        49.64,
+        41.55,
+        27.492
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-6c7231d45b05",
-    "sourceSha256": "6c7231d45b059484aa8deaa8bde144c3e6a5aa049456ab309ee1e806e20a2e80",
+    "sourceRevision": "atlas-m7-landmarks-v1.1.0-08c1abb940ad",
+    "sourceSha256": "08c1abb940ad2dbd56b6ad8b59f3095c1cf8f7d465bb59b4d799616124b3830d",
     "validated": true,
     "yaw": 1.52
   },
@@ -57,7 +57,7 @@
   "quizCamera": {
     "target": [
       -102,
-      29.7,
+      19.1,
       -178
     ],
     "yaw": 0.9882,
@@ -70,7 +70,7 @@
   "explorerCamera": {
     "target": [
       -102,
-      29.7,
+      19.1,
       -178
     ],
     "yaw": 1.5,

@@ -2,7 +2,7 @@
   "landmarkId": "st-hedwig-cathedral-berlin",
   "cityId": "berlin-mitte",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-landmarks-v1.0.0",
+  "specVersion": "atlas-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": 328,
     "z": 191.8
   },
-  "scaleNote": "Pantheon-inspired circular domed rotunda (~34 m drum diameter) with straight 6-column portico on local +z and dark copper dome to ~44 m.",
-  "triangleCount": 4140,
+  "scaleNote": "Pantheon-inspired ~34 m rotunda with a shallow relief-fronted portico, broad green copper dome and simple cross at ~44 m.",
+  "triangleCount": 9480,
   "boundsLocal": {
     "min": [
       -20.4,
@@ -25,7 +25,7 @@
     "max": [
       20.4,
       44,
-      30.5
+      23.375
     ]
   },
   "references": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM St. Hedwigs-Kathedrale footprint centre (327.9, 191.8), ~39 m diameter rotunda",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Berlin_Bebelplatz_asv2018-05_img1.jpg",
+      "author": "A.Savin",
+      "license": "FAL",
+      "localAsset": "images/st-hedwig-cathedral-berlin.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

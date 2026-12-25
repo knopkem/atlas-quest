@@ -26,7 +26,7 @@
     "y": 61.8,
     "z": -516.1
   },
-  "footprintRadius": 24,
+  "footprintRadius": 24.2,
   "model": {
     "section": "landmarks/peterskirche-vienna.lmr",
     "bounds": {
@@ -38,11 +38,11 @@
       "max": [
         15.2,
         57.8,
-        25.3
+        25.59
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-7e79e36b8674",
-    "sourceSha256": "7e79e36b867426ea441e29879dc1882258d3f703404d072a2c661582173a7ceb",
+    "sourceRevision": "atlas-m7-landmarks-v1.1.0-0e39c849e881",
+    "sourceSha256": "0e39c849e881d06373b5480bb2ad9373cba6b0a90ae8b2a6a1a1fb439389d075",
     "validated": true,
     "yaw": -0.8948
   },
@@ -60,7 +60,7 @@
       -516.1
     ],
     "yaw": 5.4978,
-    "zoomIndex": 2,
+    "zoomIndex": 1,
     "orbitSeconds": 20,
     "minZoomIndex": 1,
     "maxZoomIndex": 4,

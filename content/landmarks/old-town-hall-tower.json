@@ -63,23 +63,23 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 7.5,
+  "footprintRadius": 12.5,
   "model": {
     "section": "landmarks/old-town-hall-tower.lmr",
     "bounds": {
       "min": [
-        -7.3,
+        -12.27,
         0,
-        -7.3
+        -6.723
       ],
       "max": [
-        7.3,
+        6.4,
         70.5,
-        7.3
+        6.77
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-94790265e0c6",
-    "sourceSha256": "94790265e0c667d6976631685c2960dcda7bdc8220908a70869ddea283b35cef",
+    "sourceRevision": "atlas-landmarks-v1.1.0-448b03dfa1a1",
+    "sourceSha256": "448b03dfa1a1b56da9cec4d6859df3c0860b17e20cdbdaed814da11be8bad95d",
     "validated": true,
     "yaw": 0
   },
@@ -93,7 +93,7 @@
   "quizCamera": {
     "target": [
       -9.3,
-      29,
+      31,
       83.8
     ],
     "yaw": 0.82,

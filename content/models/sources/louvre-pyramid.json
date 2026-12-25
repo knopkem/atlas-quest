@@ -2,7 +2,7 @@
   "landmarkId": "louvre-pyramid",
   "cityId": "paris-ile-louvre",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": -669.3,
     "z": -446.1
   },
-  "scaleNote": "Main glass-and-metal Louvre Pyramid (35.4 m base, 21.65 m height per OSM tags) with three smaller companion pyramids.",
-  "triangleCount": 1710,
+  "scaleNote": "Main glass-and-metal Louvre Pyramid (35.4 m base, 21.65 m height per OSM tags) with dense diamond glazing lattice and three smaller companion pyramids.",
+  "triangleCount": 13710,
   "boundsLocal": {
     "min": [
       -29,
@@ -24,7 +24,7 @@
     ],
     "max": [
       29,
-      21.742,
+      21.692,
       29
     ]
   },
@@ -36,6 +36,13 @@
     {
       "title": "OSM Pyramide du Louvre way 375076234 (37×37 m footprint, height 21.65 m)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://en.wikipedia.org/wiki/File:Louvre_Pyramid.jpg",
+      "author": "Hteink.min",
+      "license": "CC-BY-SA-3.0",
+      "localAsset": "images/louvre-pyramid.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

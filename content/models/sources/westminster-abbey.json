@@ -2,7 +2,7 @@
   "landmarkId": "westminster-abbey",
   "cityId": "london-westminster",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": -220.67,
     "z": 494.55
   },
-  "scaleNote": "Gothic abbey (~125 m nave core) with twin western towers (~69 m) at measured OSM tower positions (-292.6, 497.8) and (-290.7, 477.7).",
-  "triangleCount": 14258,
+  "scaleNote": "Pale-stone Gothic abbey (~125 m nave core) with great multi-light west window, asymmetric clock/rose tower medallions and twin western towers (~69 m) at measured OSM tower positions (-292.6, 497.8) and (-290.7, 477.7).",
+  "triangleCount": 16458,
   "boundsLocal": {
     "min": [
       -67.087,
@@ -36,6 +36,13 @@
     {
       "title": "OSM Abbey twin west tower parts near (-292.6, 497.8) and (-290.7, 477.7)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Westminster_Abbey,_Westminster.jpg",
+      "author": "Antiquary",
+      "license": "CC BY 4.0",
+      "localAsset": "images/westminster-abbey.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

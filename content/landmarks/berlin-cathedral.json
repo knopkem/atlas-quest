@@ -78,8 +78,8 @@
         43
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-d353eeb6c359",
-    "sourceSha256": "d353eeb6c359136bee13f23ef68f16f33c2c849ab87f983738798396e7feb5ef",
+    "sourceRevision": "atlas-landmarks-v1.1.0-e3ebe5a4c927",
+    "sourceSha256": "e3ebe5a4c927284286ad81970aafa9092ab38700aa00cbe581c28f70f94215dc",
     "validated": true,
     "yaw": -1.5708
   },
@@ -97,7 +97,7 @@
       -178
     ],
     "yaw": -1.38,
-    "zoomIndex": 1,
+    "zoomIndex": 0,
     "orbitSeconds": 20,
     "minZoomIndex": 0,
     "maxZoomIndex": 3,

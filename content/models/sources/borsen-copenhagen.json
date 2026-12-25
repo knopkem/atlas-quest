@@ -2,7 +2,7 @@
   "landmarkId": "borsen-copenhagen",
   "cityId": "copenhagen-indre-by",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": 192.8,
     "z": 287.2
   },
-  "scaleNote": "Dutch Renaissance bourse hall (~124×25 m) with Dutch gable dormers on both roof slopes and historic four-dragon-tail twisted copper spire to 56 m at centre-east tower.",
-  "triangleCount": 8812,
+  "scaleNote": "Dutch Renaissance bourse hall (~124×25 m) with verdigris copper roof, tall stepped-gable dormers on both slopes and historic four-dragon-tail twisted spire to 56 m above an open belfry at the centre-east tower.",
+  "triangleCount": 15356,
   "boundsLocal": {
     "min": [
       -62.5,
@@ -24,7 +24,7 @@
     ],
     "max": [
       62.5,
-      56,
+      55.9,
       12.2
     ]
   },
@@ -36,6 +36,13 @@
     {
       "title": "OSM Børsen way 25466204 footprint (127×21 m)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:B%C3%B8rsen_-_The_Stock_Exchange_(34621560292).jpg",
+      "author": "Jorge Láscar from Melbourne, Australia",
+      "license": "CC BY 2.0",
+      "localAsset": "images/borsen-copenhagen.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

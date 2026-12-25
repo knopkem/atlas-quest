@@ -2,7 +2,7 @@
   "landmarkId": "city-hochhaus-leipzig",
   "cityId": "leipzig-center",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-landmarks-v1.0.0",
+  "specVersion": "atlas-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": 190,
     "z": 210
   },
-  "scaleNote": "142.5 m twin-slab curtain-wall tower with limestone pilasters, window grids on all 4 sides and signature split parallel crown slabs.",
-  "triangleCount": 14042,
+  "scaleNote": "142.5 m open-book tower with a shallow-V plan, continuously swept saddle roof, silver window-grid facade and dark glazed narrow face.",
+  "triangleCount": 15504,
   "boundsLocal": {
     "min": [
       -17.62,
@@ -24,8 +24,8 @@
     ],
     "max": [
       17.62,
-      142.5,
-      13.12
+      142.443,
+      15.26
     ]
   },
   "references": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM building parts with height=142 m near (190, 210)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Leipzig_-_Augustusplatz_%2B_City-Hochhaus_03_ies.jpg",
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/city-hochhaus-leipzig.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

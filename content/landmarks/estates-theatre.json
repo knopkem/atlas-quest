@@ -36,7 +36,7 @@
     "yaw": -1.05,
     "zoomIndex": 2
   },
-  "summary": "The Estates Theatre is a neoclassical theatre in Prague's Old Town, built in the late eighteenth century in response to Enlightenment ideas about wider public access to the performing arts. Its calm cream facade is centred on a triple-arched ground floor, a columned upper order and a triangular pediment. Since 1948 it has belonged to the National Theatre group, today hosting opera, ballet and drama alongside productions at the National and Kolowrat theatres.",
+  "summary": "The Estates Theatre is a neoclassical theatre in Prague's Old Town, built in the late eighteenth century in response to Enlightenment ideas about wider public access to the performing arts. Its pale green facade has a recessed centre, four-column upper order and triangular pediment above a rusticated ground floor. Since 1948 it has belonged to the National Theatre group, today hosting opera, ballet and drama alongside productions at the National and Kolowrat theatres.",
   "fact": "Wolfgang Amadeus Mozart personally conducted the world premiere of his opera Don Giovanni here on 29 October 1787.",
   "sources": [
     {
@@ -68,18 +68,18 @@
     "section": "landmarks/estates-theatre.lmr",
     "bounds": {
       "min": [
-        -20.945,
-        0,
-        -25.1
+        -20.7,
+        -0.05,
+        -24.5
       ],
       "max": [
-        20.945,
-        28.75,
-        23.48
+        21.7,
+        29.1,
+        20.95
       ]
     },
-    "sourceRevision": "atlas-landmarks-v1.0.0-972d42a66031",
-    "sourceSha256": "972d42a660319cf063be3640897718e0b3ca29ee063168f6a483126c4b46362e",
+    "sourceRevision": "atlas-landmarks-v1.1.0-24e016eeaeb6",
+    "sourceSha256": "24e016eeaeb60b64485de92a59df1ca03ad6e3bc67dcf03e8b82d1c2b27ac557",
     "validated": true,
     "yaw": -1.5708
   },

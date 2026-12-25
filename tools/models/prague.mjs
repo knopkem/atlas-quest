@@ -148,8 +148,8 @@ export default [
     yaw: 0,
     height: 70.5,
     expectedHeight: 70,
-    footprint: [15, 15],
-    quizCamera: { yaw: 0.82, zoomIndex: 2, minZoomIndex: 1, maxZoomIndex: 4, targetHeight: 29 },
+    footprint: [25, 20],
+    quizCamera: { yaw: 0.82, zoomIndex: 2, minZoomIndex: 1, maxZoomIndex: 4, targetHeight: 31 },
     explorerCamera: { yaw: 0.4, zoomIndex: 1, targetHeight: 30 },
     references: [
       { title: 'Old Town Hall (Prague)', url: 'https://en.wikipedia.org/wiki/Old_Town_Hall_(Prague)' },
@@ -159,121 +159,139 @@ export default [
       },
     ],
     scaleNote:
-      '70.5 m Gothic tower height; stone shaft with corner buttresses, astronomical clock on south face, arcaded top gallery and steep roof.',
+      '70.5 m Gothic tower with an ashlar shaft, large plain clock dials below the arcaded gallery, truncated slate roof with dormers, corner pinnacles and paired finials; astronomical clock and chapel oriel at the base.',
     build(b) {
-      // Stepped stone plinth and main Gothic shaft (OSM tower envelope ~13.2 x 13.3 m).
-      b.box(14.2, 2.5, 14.2, C.sandstoneDark);
-      b.translate(0, 2.5, 0, () => b.box(11.6, 30.5, 11.6, C.sandstone));
-      for (const y of [10.5, 19.5, 32.8]) b.translate(0, y, 0, () => b.box(12.2, 0.55, 12.2, C.stoneLight));
-
-      // Stepped corner buttresses with light stone caps.
-      for (const sx of [-1, 1]) {
-        for (const sz of [-1, 1]) {
-          b.translate(sx * 5.65, 2.5, sz * 5.65, () => {
-            b.box(1.6, 19, 1.6, C.sandstoneLight);
-            b.translate(0, 19, 0, () => b.box(1.3, 12.5, 1.3, C.sandstoneLight));
-          });
-        }
-      }
-
-      // Lancet windows on all 4 sides (south/front leaves space for astronomical clock housing).
+      // Ashlar shaft. Fine mortar courses and alternating joints keep the large stone
+      // surfaces from reading as a featureless concrete extrusion.
+      b.box(11.9, 1.0, 11.9, C.sandstoneDark);
+      b.box(10.8, 46.0, 10.8, C.sandstone);
       for (const side of ['front', 'back', 'left', 'right']) {
-        for (const u of [-2.5, 2.5]) gothicWindow(b, side, 5.8, u, 5.5, 1.3, 5.2, C.glass, C.stoneLight);
-        if (side !== 'front') {
-          for (const u of [-2.5, 2.5]) gothicWindow(b, side, 5.8, u, 14, 1.3, 5.2, C.glass, C.stoneLight);
+        for (let course = 1; course < 32; course++) {
+          const y = 1.0 + course * 1.12;
+          onWall(b, side, 5.43, 0, y, () => b.box(10.55, 0.055, 0.07, C.sandstoneDark));
+          for (let j = -2; j <= 2; j++) {
+            const u = j * 2.05 + (course % 2 ? 0.95 : 0);
+            if (Math.abs(u) < 4.9)
+              onWall(b, side, 5.44, u, y - 1.05, () => b.box(0.045, 1.0, 0.07, C.tanDark));
+          }
         }
-        if (side !== 'front') gothicWindow(b, side, 5.8, 0, 20.8, 1.5, 6.2, C.glass, C.stoneLight);
+      }
+      for (const sx of [-1, 1])
+        for (const sz of [-1, 1])
+          b.translate(sx * 5.25, 1, sz * 5.25, () => b.box(0.65, 44.5, 0.65, C.sandstoneLight));
+      for (const y of [18.5, 34.8, 46.0])
+        b.translate(0, y, 0, () => b.box(11.5, 0.4, 11.5, C.sandstoneLight));
+
+      // Large plain clock dials immediately below the gallery, as in the reference view.
+      clock4(b, 41.1, 5.48, 2.15, C.sandstoneDark, C.cream);
+      for (const side of ['front', 'back', 'left', 'right']) {
+        archWindow(b, side, 5.46, 0, 36.5, 0.95, 2.1, C.slateDark, C.sandstoneLight);
+        gothicWindow(b, side, 5.45, 0, 23.5, 0.8, 3.0, C.glassDark, C.sandstoneLight);
       }
 
-      // Astronomical clock (Orloj) on south (+z) face: Gothic stone housing, blue-and-gold upper dial,
-      // calendar lower dial, gold spokes, pointed arch canopies and flanking statues.
-      b.translate(0, 0, 5.8, () => {
-        b.translate(0, 21.5, 0.1, () => b.box(8.8, 13.2, 0.75, C.sandstoneLight));
-        b.translate(0, 21.5, 0.52, () => b.box(8.0, 0.5, 0.2, C.goldDark));
-        // Upper astronomical dial.
-        discOnZ(b, 0.45, 30.2, 3.05, { frame: C.gold, face: C.glass, depth: 0.42, spokes: 12 });
-        // Inner zodiac ring accent.
-        for (let i = 0; i < 12; i++) {
-          const a = (i / 12) * Math.PI * 2;
-          b.translate(Math.cos(a) * 1.65, 30.2 + Math.sin(a) * 1.65, 1.0, () =>
-            b.box(0.26, 0.26, 0.12, C.gold),
+      // The astronomical clock belongs at the base on the opposite elevation. Both dials,
+      // the Gothic canopy and flanking sculpted figures are modelled rather than painted on.
+      b.translate(0, 5.0, -5.52, () =>
+        b.rotateY(Math.PI, () => {
+          b.box(8.8, 13.5, 0.8, C.sandstoneLight);
+          discOnZ(b, 0.48, 8.8, 2.65, { frame: C.gold, face: C.glass, depth: 0.42, spokes: 12 });
+          discOnZ(b, 0.48, 3.4, 1.75, { frame: C.gold, face: C.patinaDark, depth: 0.36, spokes: 12 });
+          for (let i = 0; i < 12; i++) {
+            const a = (i / 12) * Math.PI * 2;
+            b.translate(Math.cos(a) * 1.45, 8.8 + Math.sin(a) * 1.45, 1.02, () =>
+              b.box(0.22, 0.22, 0.12, C.gold),
+            );
+          }
+          b.translate(0, 13.5, 0.1, () =>
+            b.prismGable(0.8, 2.4, 7.4, C.slate, { axis: 'z', gableColor: C.sandstoneLight }),
           );
-        }
-        // Lower calendar dial.
-        discOnZ(b, 0.45, 24.6, 2.05, { frame: C.gold, face: C.patinaDark, depth: 0.36, spokes: 8 });
-        // Pointed Gothic arch canopy above dial and blind arcades flanking it.
-        b.translate(0, 34.7, 0.15, () =>
-          b.prismGable(0.7, 2.1, 6.8, C.stoneLight, { axis: 'z', gableColor: C.sandstoneLight }),
+          for (const s of [-1, 1]) {
+            b.translate(s * 3.95, 0.8, 0.5, () => {
+              b.box(0.8, 7.2, 0.75, C.sandstone);
+              b.translate(0, 3.2, 0.45, () => b.figure(2.3, C.sandstoneDark));
+              b.translate(0, 7.2, 0, () => b.cylinder(0.48, 2.3, 6, C.stoneLight, { rTop: 0.05 }));
+            });
+          }
+        }),
+      );
+
+      // Gothic chapel oriel attached to the tower foot, including its steep slate roof,
+      // pointed windows, pinnacles and carved portal.
+      b.translate(-8.0, 0, 1.0, () => {
+        b.box(8.0, 1.0, 11.0, C.sandstoneDark);
+        b.box(7.6, 14.2, 10.6, C.sandstone);
+        b.translate(0, 14.2, 0, () =>
+          b.prismGable(11.0, 8.0, 8.2, C.slate, { axis: 'z', gableColor: C.sandstoneLight }),
         );
-        for (const s of [-1, 1]) {
-          b.translate(s * 3.95, 22.0, 0.2, () => {
-            b.box(0.95, 6.8, 0.9, C.sandstone);
-            b.translate(0, 6.8, 0, () => b.figure(2.3, C.sandstoneDark));
-          });
-          b.translate(s * 2.6, 33.6, 0.25, () => {
-            b.cylinder(0.42, 1.8, 6, C.stoneLight, { rTop: 0.06 });
-          });
+        for (const side of ['front', 'back', 'left']) {
+          const extent = side === 'left' ? 3.82 : 5.32;
+          gothicWindow(b, side, extent, 0, 4.0, 2.5, 8.4, C.glassDark, C.stoneLight);
+          for (const u of [-2.6, 2.6]) {
+            onWall(b, side, extent, u, 0.8, () => {
+              b.box(0.7, 14.8, 0.75, C.sandstoneLight);
+              b.translate(0, 14.8, 0, () => b.cylinder(0.52, 4.4, 6, C.slate, { rTop: 0.04 }));
+            });
+          }
         }
-        // Smaller clock faces on non-south walls below; south face carries only the Orloj.
+        b.translate(0, 21.9, 0, () => b.cross(2.0, C.gold));
       });
 
-      // Upper stage with smaller clock faces on east, north and west walls and cornice.
-      b.translate(0, 33, 0, () => b.box(12.6, 5.4, 12.6, C.sandstone));
-      for (const rot of [Math.PI / 2, Math.PI, -Math.PI / 2]) {
-        b.rotateY(rot, () => clockFace(b, 6.33, 35.8, 1.85, C.gold, C.cream));
+      // Open arcaded observation gallery with a pronounced cornice and stone balustrade.
+      b.translate(0, 46.4, 0, () => {
+        b.box(12.5, 0.8, 12.5, C.sandstoneLight);
+        b.translate(0, 0.8, 0, () => {
+          b.box(9.4, 4.4, 9.4, C.sandstoneDark);
+          for (const rot of [0, Math.PI / 2, Math.PI, -Math.PI / 2]) {
+            b.rotateY(rot, () => {
+              for (const x of [-4.35, -1.45, 1.45, 4.35]) {
+                b.translate(x, 0, 5.65, () =>
+                  b.archWall(3.0, 4.4, 0.7, 1.9, 2.5, 1.15, C.sandstoneLight, { trimColor: C.stoneLight }),
+                );
+              }
+              b.translate(0, 0.15, 5.85, () => b.box(12.0, 0.45, 0.35, C.sandstoneLight));
+            });
+          }
+          b.translate(0, 4.4, 0, () => b.box(12.8, 0.65, 12.8, C.sandstoneLight));
+        });
+      });
+
+      // Broad truncated slate roof with small dormers. There is no central church-like spire.
+      b.translate(0, 52.25, 0, () => squareFrustum(b, 6.15, 2.15, 12.05, C.slate));
+      for (const sx of [-1, 1])
+        for (const sz of [-1, 1])
+          b.beam([sx * 6.05, 52.35, sz * 6.05], [sx * 2.12, 64.25, sz * 2.12], 0.16, C.slateLight);
+      for (const rot of [0, Math.PI / 2, Math.PI, -Math.PI / 2]) {
+        b.rotateY(rot, () => {
+          b.translate(0, 56.8, 4.35, () => {
+            b.box(1.9, 2.3, 0.85, C.sandstoneLight);
+            localGothicWindow(b, 0.25, 1.05, 1.65, C.glassDark, C.stoneLight);
+            b.translate(0, 2.3, 0, () => b.prismGable(1.1, 1.1, 2.2, C.slate, { axis: 'z' }));
+          });
+        });
       }
-      b.translate(0, 38.4, 0, () => b.box(14.2, 1.1, 14.2, C.stoneLight));
+      b.translate(0, 64.25, 0, () => b.box(4.4, 0.25, 4.4, C.slateLight));
 
-      // Ornate openwork arcaded observation gallery (base cornice top at 39.5).
-      b.translate(0, 39.5, 0, () => {
-        b.parapet(13.8, 13.8, 1.2, 0.5, C.sandstoneLight);
-        b.box(10.6, 7.0, 10.6, C.sandstoneDark);
-        for (const rot of [0, Math.PI / 2, Math.PI, -Math.PI / 2]) {
-          b.rotateY(rot, () => {
-            for (const x of [-4.35, -1.45, 1.45, 4.35]) {
-              b.translate(x, 0, 6.15, () =>
-                b.archWall(3.05, 6.9, 0.85, 2.05, 4.0, 1.85, C.sandstoneLight, {
-                  shape: 'pointed',
-                  trimColor: C.stoneLight,
-                }),
-              );
-            }
-          });
-        }
-        b.translate(0, 6.9, 0, () => b.box(14.0, 1.0, 14.0, C.stoneLight));
-      });
-
-      // Corner turrets flanking steep roof (attached to gallery top at y=46.4 and lower cornice).
+      // Slender corner pinnacles around the gallery.
       for (const sx of [-1, 1]) {
         for (const sz of [-1, 1]) {
-          b.translate(sx * 5.9, 39.5, sz * 5.9, () => {
-            b.box(1.8, 8.2, 1.8, C.sandstoneLight);
-            b.translate(0, 8.2, 0, () => {
-              b.cylinder(1.25, 2.6, 8, C.cream);
-              b.translate(0, 2.6, 0, () => b.cylinder(1.4, 5.4, 8, C.slate, { rTop: 0.06 }));
-              b.translate(0, 7.9, 0, () => b.cylinder(0.18, 0.8, 6, C.gold));
+          b.translate(sx * 5.55, 47.0, sz * 5.55, () => {
+            b.box(0.95, 7.0, 0.95, C.sandstoneLight);
+            b.translate(0, 7.0, 0, () => {
+              b.cylinder(0.72, 8.2, 8, C.slate, { rTop: 0.04 });
+              b.translate(0, 8.0, 0, () => b.cylinder(0.09, 1.4, 6, C.gold, { rTop: 0.025 }));
             });
           });
         }
       }
 
-      // Steep square dark spire roof (frustum) with flat platform carrying octagonal lantern and cross to 70.5 m.
-      b.translate(0, 47.0, 0, () => squareFrustum(b, 6.3, 2.3, 15.0, C.slate));
-      b.translate(0, 62.0, 0, () => {
-        b.box(4.8, 0.5, 4.8, C.stoneLight);
-        b.translate(0, 0.5, 0, () => {
-          b.cylinder(1.85, 2.9, 8, C.sandstoneLight);
-          for (let i = 0; i < 4; i++) {
-            const a = i * (Math.PI / 2);
-            radial(b, 1.7, 0.8, a, () => b.box(0.7, 1.8, 0.24, C.slateDark));
-          }
-          b.translate(0, 2.9, 0, () => {
-            b.cylinder(2.1, 0.35, 8, C.stoneLight);
-            b.translate(0, 0.35, 0, () => b.cylinder(2.0, 3.2, 8, C.slate, { rTop: 0.1 }));
-          });
+      // Paired light finials on the flat roof crest reach the surveyed 70.5 m height.
+      for (const x of [-1.45, 1.45]) {
+        b.translate(x, 64.45, 0, () => {
+          b.cylinder(0.16, 4.45, 8, C.cream, { rTop: 0.09 });
+          b.translate(0, 3.85, 0, () => b.dome(0.32, 0.45, 10, C.white));
+          b.translate(0, 5.35, 0, () => b.cylinder(0.07, 0.7, 8, C.gold, { rTop: 0.02 }));
         });
-      });
-      b.translate(0, 68.9, 0, () => b.cross(1.6, C.gold));
+      }
     },
   },
   {
@@ -358,8 +376,17 @@ export default [
       b.translate(0, 0, 18.5, () => {
         b.box(11.8, 24, 4.5, C.sandstoneLight);
         b.translate(0, 24, 0, () => {
-          b.prismGable(4.8, 11, 12.4, C.tileRed, { axis: 'z', gableColor: C.sandstoneLight });
-          b.translate(0, 10.3, 0, () => b.cross(2.8, C.gold));
+          b.prismGable(4.8, 20, 12.4, C.slate, { axis: 'z', gableColor: C.sandstoneDark });
+          discOnZ(b, 2.45, 7.0, 1.55, { frame: C.gold, face: C.ochreLight, depth: 0.28, spokes: 12 });
+          b.translate(0, 19.4, 0, () => b.cross(3.2, C.goldDark));
+          for (const sx of [-1, 1]) {
+            for (const zz of [-1.8, 1.8]) {
+              b.translate(sx * 4.6, 0, zz, () => {
+                b.box(0.75, 11.0, 0.75, C.sandstoneDark);
+                b.translate(0, 11.0, 0, () => b.cylinder(0.65, 7.5, 6, C.slate, { rTop: 0.04 }));
+              });
+            }
+          }
         });
         // Portal with pointed stone arch on front face (z local +2.25).
         b.translate(0, 0, 2.25, () => {
@@ -369,8 +396,9 @@ export default [
           });
           b.translate(0, 0, -0.1, () => b.box(4.0, 8.2, 0.5, C.brownDark));
         });
-        roseWindow(b, 2.18, 17.8, 2.75, C.stoneLight, C.glass);
-        for (const u of [-4.2, 4.2]) gothicWindow(b, 'front', 2.25, u, 13.5, 1.0, 4.5, C.glass, C.stoneLight);
+        gothicWindow(b, 'front', 2.25, 0, 8.2, 4.4, 14.6, C.glassDark, C.sandstoneDark);
+        for (const u of [-4.2, 4.2])
+          gothicWindow(b, 'front', 2.25, u, 13.5, 1.0, 6.5, C.glassDark, C.stoneLight);
         // Small pinnacle finials on gable shoulders.
         for (const sx of [-1, 1]) {
           b.translate(sx * 5.6, 24, 2.0, () => b.cylinder(0.6, 4.2, 6, C.stoneLight, { rTop: 0.06 }));
@@ -386,6 +414,11 @@ export default [
           b.box(9.8, 3, 9.8, C.sandstoneDark);
           b.translate(0, 3, 0, () => {
             b.box(8.6, 33, 8.6, C.sandstone);
+            for (const side of ['front', 'back', 'left', 'right']) {
+              for (let course = 0; course < 18; course++) {
+                onWall(b, side, 4.32, 0, course * 1.75, () => b.box(8.35, 0.055, 0.07, C.tanDark));
+              }
+            }
             for (const y of [12.5, 25.5, 32.5])
               b.translate(0, y - 3, 0, () => b.box(9.2, 0.55, 9.2, C.stoneLight));
           });
@@ -402,55 +435,93 @@ export default [
             gothicWindow(b, side, 4.3, 0, 6.5, 1.3, 6.0, C.glass, C.stoneLight);
             gothicWindow(b, side, 4.3, -1.85, 16, 1.15, 6.8, C.glass, C.stoneLight);
             gothicWindow(b, side, 4.3, 1.85, 16, 1.15, 6.8, C.glass, C.stoneLight);
-            gothicWindow(b, side, 4.3, 0, 26.2, 1.8, 7.2, C.glass, C.stoneLight);
+            gothicWindow(b, side, 4.3, 0, 24.0, 2.35, 10.0, C.glassDark, C.sandstoneDark);
           }
 
-          // Tower gallery cornice and octagonal belfry drum.
+          // Square open belfry gallery with stone tracery and dark recessed openings.
           b.translate(0, 36, 0, () => {
-            b.box(10.2, 1.0, 10.2, C.stoneLight);
-            b.translate(0, 1, 0, () => {
-              b.cylinder(4.65, 6.5, 8, C.sandstoneLight);
-              for (let i = 0; i < 8; i++) {
-                const a = (i + 0.5) * (Math.PI / 4);
-                radial(b, 4.65 * Math.cos(Math.PI / 8) - 0.02, 2.0, a, () =>
-                  localGothicWindow(b, 0, 1.15, 4.0, C.glass, C.stoneLight),
-                );
+            b.box(10.2, 0.8, 10.2, C.sandstoneDark);
+            b.translate(0, 0.8, 0, () => {
+              b.box(8.7, 6.2, 8.7, C.sandstoneDark);
+              for (const side of ['front', 'back', 'left', 'right']) {
+                gothicWindow(b, side, 4.38, 0, 0.65, 2.0, 4.9, C.slateDark, C.sandstoneLight);
+                for (const u of [-3.75, 3.75])
+                  onWall(b, side, 4.48, u, 0, () => b.box(0.55, 6.1, 0.5, C.sandstoneLight));
               }
+              b.translate(0, 6.2, 0, () => {
+                b.box(10.5, 0.55, 10.5, C.sandstoneDark);
+                b.parapet(10.2, 10.2, 0.75, 0.35, C.sandstoneLight);
+              });
             });
           });
 
-          // Gallery ring for eight smaller spires per tower (4 corner + 4 cardinal pinnacles).
+          // Layered central spire: a broad eight-sided skirt, stepped upper stages and a
+          // long needle. Fine ribs and dormers preserve the characteristic Tyn silhouette.
           b.translate(0, 43.5, 0, () => {
-            b.cylinder(5.35, 0.9, 8, C.stoneLight);
-            b.translate(0, 0.9, 0, () => {
-              b.cylinder(4.95, 32.6, 8, C.slate, { rTop: 0.16 });
-              // Four spire dormers embedded in the lower cone slope on octagon flat-face directions.
+            b.cylinder(5.0, 0.6, 8, C.sandstoneDark);
+            b.translate(0, 0.6, 0, () => {
+              b.lathe(
+                [
+                  [4.75, 0],
+                  [4.15, 5.0],
+                  [3.25, 10.0],
+                  [2.25, 16.0],
+                  [1.1, 25.0],
+                  [0.22, 32.6],
+                ],
+                8,
+                C.slate,
+              );
+              for (let i = 0; i < 8; i++) {
+                const a = (i + 0.5) * (Math.PI / 4);
+                b.beam(
+                  [Math.cos(a) * 4.65, 0.1, Math.sin(a) * 4.65],
+                  [Math.cos(a) * 3.2, 10.0, Math.sin(a) * 3.2],
+                  0.16,
+                  C.slateLight,
+                );
+                b.beam(
+                  [Math.cos(a) * 3.2, 10.0, Math.sin(a) * 3.2],
+                  [Math.cos(a) * 0.2, 32.4, Math.sin(a) * 0.2],
+                  0.12,
+                  C.slateLight,
+                );
+              }
               for (const i of [0, 2, 4, 6]) {
                 const a = (i + 0.5) * (Math.PI / 4);
-                radial(b, 3.65, 0.6, a, () => {
-                  b.box(1.3, 3.2, 2.4, C.slate);
-                  b.translate(0, 3.2, 0, () => b.prismGable(2.5, 1.1, 1.4, C.slate, { axis: 'z' }));
+                radial(b, 3.7, 3.0, a, () => {
+                  b.box(1.25, 3.0, 1.6, C.slate);
+                  localGothicWindow(b, 0.35, 0.7, 1.8, C.glassDark, C.sandstoneDark);
+                  b.translate(0, 3.0, 0, () => b.prismGable(1.8, 1.0, 1.4, C.slate, { axis: 'z' }));
                 });
               }
             });
           });
-          // Cross base embedded in spire apex at y = 77.0, top at exactly 80.0 m.
-          b.translate(0, 76.9, 0, () => b.cross(3.1, C.gold));
+          b.translate(0, 76.7, 0, () => {
+            b.cylinder(0.16, 1.0, 8, C.goldDark, { rTop: 0.07 });
+            b.translate(0, 0.2, 0, () => b.cross(3.1, C.gold));
+          });
 
-          // Four large corner spirelets rising from square cornice (y=37) past drum.
+          // Four large corner spirelets and four smaller cardinal pinnacles per tower.
           for (const sx of [-1, 1]) {
             for (const sz of [-1, 1]) {
-              b.translate(sx * 4.4, 37, sz * 4.4, () => {
-                b.box(1.45, 7.0, 1.45, C.sandstoneLight);
-                b.translate(0, 7, 0, () => b.cylinder(1.08, 8.4, 6, C.slate, { rTop: 0.06 }));
+              b.translate(sx * 4.4, 37.0, sz * 4.4, () => {
+                b.box(1.35, 8.0, 1.35, C.sandstoneDark);
+                gothicWindow(b, 'front', 0.7, 0, 2.0, 0.55, 3.2, C.glassDark, C.sandstoneLight);
+                b.translate(0, 8.0, 0, () => {
+                  b.cylinder(1.12, 11.5, 8, C.slate, { rTop: 0.05 });
+                  b.translate(0, 11.2, 0, () => b.cylinder(0.08, 1.8, 6, C.goldDark, { rTop: 0.02 }));
+                });
               });
             }
           }
-          // Four secondary cardinal pinnacles on the drum cornice ring.
           for (const a of [0, Math.PI / 2, Math.PI, (3 * Math.PI) / 2]) {
-            b.translate(Math.cos(a) * 4.55, 44.0, Math.sin(a) * 4.55, () => {
-              b.cylinder(0.58, 2.2, 6, C.sandstoneLight);
-              b.cylinder(0.66, 4.6, 6, C.slate, { rTop: 0.05 });
+            b.translate(Math.cos(a) * 3.75, 48.0, Math.sin(a) * 3.75, () => {
+              b.cylinder(0.68, 3.2, 8, C.sandstoneDark);
+              b.translate(0, 3.2, 0, () => {
+                b.cylinder(0.85, 9.0, 8, C.slate, { rTop: 0.04 });
+                b.translate(0, 8.8, 0, () => b.cylinder(0.07, 1.4, 6, C.goldDark, { rTop: 0.02 }));
+              });
             });
           }
         });
@@ -473,111 +544,128 @@ export default [
         url: 'https://en.wikipedia.org/wiki/St._Nicholas_Church_(Star%C3%A9_M%C4%9Bsto)',
       },
       {
-        title: 'OSM building parts: dome drum near (-3.9, -3.1) and bell tower near (8.3, 5.5) local metres',
+        title:
+          'OSM church footprint and bundled street reference: paired west towers, rounded apse and recessed crossing dome',
         url: 'https://www.openstreetmap.org/',
       },
     ],
     scaleNote:
-      'Dientzenhofer Baroque church with oval-drum green patina dome (~45.5 m) and adjacent bell tower at OSM offset.',
+      'Dientzenhofer Baroque church with paired ornate green-topped front towers, warm stucco facades, rounded apse, red roofs and a recessed patinated crossing dome.',
     build(b) {
-      // Main Baroque hall block (35 x 22 m) and raised crossing block supporting the dome.
-      b.box(35, 16, 22, C.cream);
-      b.box(35.4, 1.2, 22.4, C.sandstoneLight);
-      b.translate(0, 15.1, 0, () => b.box(35.8, 0.9, 22.8, C.stoneLight));
-      b.translate(0, 16, 0, () => b.hipRoof(34.4, 4.2, 21.4, C.patinaDark));
-
-      // Pilasters and two tiers of framed windows on all four sides.
-      for (const side of ['front', 'back', 'left', 'right']) {
-        const isLong = side === 'front' || side === 'back';
-        const ext = isLong ? 11 : 17.5;
-        const us = isLong ? [-14, -9.3, -4.6, 0, 4.6, 9.3, 14] : [-7.5, -2.5, 2.5, 7.5];
-        for (const u of us) {
-          framedWindow(b, side, ext, u, 2.2, 1.7, 3.0, C.glass, C.stoneLight);
-          framedWindow(b, side, ext, u, 7.2, 1.9, 5.6, C.glass, C.stoneLight);
+      // Warm stucco nave and rounded apse. Red roofs and the paired front towers dominate
+      // the supplied street view; the crossing dome remains comparatively small and recessed.
+      b.box(30, 15.2, 22, C.ochrePale);
+      b.box(30.5, 0.9, 22.5, C.sandstoneLight);
+      for (const y of [1.2, 6.4, 14.5]) b.translate(0, y, 0, () => b.box(30.6, 0.45, 22.6, C.stoneLight));
+      b.translate(0, 15.2, 0, () => b.hipRoofZ(30.0, 6.2, 21.8, C.tileRed));
+      b.translate(0, 0, -9.0, () => {
+        b.cylinder(7.0, 13.8, 20, C.ochrePale);
+        b.translate(0, 13.8, 0, () => b.cylinder(7.5, 5.3, 20, C.tileRed, { rTop: 0.3 }));
+        for (let i = 0; i < 7; i++) {
+          const a = Math.PI + (i * Math.PI) / 6;
+          radial(b, 6.65, 4.0, a, () => localArchWindow(b, 0, 1.6, 6.5, C.glassDark, C.stoneLight));
+          radial(b, 6.85, 0.8, a + Math.PI / 12, () => b.box(0.55, 12.2, 0.35, C.stoneLight));
         }
-        const pil = isLong ? [-16.3, -11.6, -6.9, -2.3, 2.3, 6.9, 11.6, 16.3] : [-10.2, -5.0, 0, 5.0, 10.2];
-        for (const u of pil) onWall(b, side, ext, u, 1.2, () => b.box(0.7, 13.9, 0.34, C.stoneLight));
+      });
+      for (const side of ['left', 'right']) {
+        for (const u of [-7.5, -2.5, 2.5, 7.5]) {
+          archWindow(b, side, 15.03, u, 2.1, 1.5, 3.1, C.glassDark, C.stoneLight);
+          archWindow(b, side, 15.03, u, 7.4, 1.85, 5.6, C.glassDark, C.stoneLight);
+          onWall(b, side, 15.08, u + 2.35, 1.0, () => b.box(0.65, 13.4, 0.38, C.stoneLight));
+        }
       }
 
-      // Curvy Baroque front facade screen (+z) with volute shoulders, pilasters and gold cross.
-      b.translate(-3.9, 0, 11.3, () => {
-        b.box(17.5, 17.2, 1.8, C.cream);
-        for (const x of [-7.5, -4.5, 4.5, 7.5])
-          b.translate(x, 1.2, 0.9, () => b.box(0.8, 14.5, 0.4, C.stoneLight));
-        for (const x of [-5.6, 0, 5.6]) archWindow(b, 'front', 0.9, x, 7.5, 2.1, 5.4, C.glass, C.stoneLight);
-        b.translate(0, 17.2, 0, () => {
-          b.box(18.2, 0.7, 2.2, C.stoneLight);
-          b.translate(0, 0.7, 0, () => curvedPediment(b, 17.4, 4.6, 1.7, C.cream));
+      // Curved central Baroque front with layered portal, niches and sculpture.
+      b.translate(0, 0, 11.0, () => {
+        b.box(14.8, 18.5, 1.3, C.ochrePale);
+        for (const x of [-6.4, -3.5, 3.5, 6.4]) {
+          b.translate(x, 0.8, 0.75, () => {
+            b.column(0.38, 16.4, C.stoneLight, { segments: 12, baseColor: C.sandstoneLight });
+            b.translate(0, 15.9, 0, () => b.box(1.15, 0.55, 0.8, C.white));
+          });
+        }
+        archWindow(b, 'front', 0.72, 0, 0.7, 3.0, 6.3, C.brownDark, C.stoneLight);
+        for (const x of [-4.6, 4.6]) {
+          archWindow(b, 'front', 0.72, x, 2.1, 1.4, 4.3, C.glassDark, C.stoneLight);
+          archWindow(b, 'front', 0.72, x, 9.0, 1.55, 5.3, C.glassDark, C.stoneLight);
+          b.translate(x, 13.8, 1.1, () => b.figure(2.4, C.sandstoneLight));
+        }
+        archWindow(b, 'front', 0.72, 0, 9.1, 2.0, 5.6, C.glassDark, C.stoneLight);
+        b.translate(0, 18.5, 0, () => {
+          b.box(15.8, 0.65, 1.9, C.stoneLight);
+          b.translate(0, 0.65, 0, () => curvedPediment(b, 14.8, 4.6, 1.4, C.ochrePale));
         });
-        b.translate(0, 22.3, 0, () => b.cross(2.2, C.gold));
+        b.translate(0, 23.0, 0, () => b.cross(1.8, C.gold));
       });
 
-      // Raised dome crossing block and oval drum at OSM part offset (-3.9, -3.1).
-      b.translate(-3.9, 0, -3.1, () => {
-        b.box(19.5, 19.2, 19.5, C.cream);
-        b.translate(0, 18.5, 0, () => b.box(20.4, 0.8, 20.4, C.stoneLight));
-        b.translate(0, 19.3, 0, () => b.hipRoof(19.8, 2.6, 19.8, C.patinaDark));
-
-        b.scale(1, 1, 0.88, () => {
-          b.translate(0, 19.8, 0, () => b.cylinder(10.0, 1.2, 24, C.stoneLight));
-          b.translate(0, 21.0, 0, () => {
-            b.cylinder(9.2, 9.9, 24, C.cream);
-            for (let i = 0; i < 12; i++) {
-              const a = (i + 0.5) * (Math.PI / 6);
-              radial(b, 9.2 * Math.cos(Math.PI / 24), 2.2, a, () =>
-                localArchWindow(b, 0, 1.55, 5.4, C.glass, C.stoneLight),
-              );
-              radial(b, 9.1, 0.4, a + Math.PI / 12, () => b.box(0.75, 9.0, 0.35, C.stoneLight));
-            }
-          });
-          b.translate(0, 30.9, 0, () => b.cylinder(9.95, 1.1, 24, C.stoneLight));
-          b.translate(0, 32.0, 0, () => {
-            b.dome(9.6, 8.6, 28, C.patina);
-            domeRibs(b, 9.6, 8.6, 12, C.patinaLight);
-          });
-        });
-
-        // Octagonal lantern on dome apex (base embedded in dome cap) reaching total 45.55 m.
-        b.translate(0, 40.2, 0, () => {
-          b.cylinder(2.5, 0.7, 8, C.stoneLight);
-          b.translate(0, 0.7, 0, () => {
-            b.cylinder(1.8, 2.4, 8, C.cream);
-            for (let i = 0; i < 8; i++) {
-              const a = (i + 0.5) * (Math.PI / 4);
-              radial(b, 1.8 * Math.cos(Math.PI / 8), 0.55, a, () => b.box(0.65, 1.3, 0.22, C.glass));
-            }
-            b.translate(0, 2.4, 0, () => b.cylinder(2.0, 1.4, 8, C.patina, { rTop: 0.15 }));
-          });
-        });
-        b.translate(0, 44.25, 0, () => b.cross(1.3, C.gold));
-      });
-
-      // Slender Baroque bell tower adjacent to dome block at measured local offset (8.3, 5.5).
-      b.translate(8.3, 0, 5.5, () => {
-        b.box(8.0, 1.0, 8.0, C.sandstoneDark);
-        b.box(7.4, 22.2, 7.4, C.cream);
-        for (const sx of [-1, 1]) {
-          for (const sz of [-1, 1])
-            b.translate(sx * 3.55, 1, sz * 3.55, () => b.box(0.8, 21.2, 0.8, C.stoneLight));
-        }
-        for (const side of ['front', 'back', 'left', 'right']) {
-          framedWindow(b, side, 3.7, 0, 5.0, 1.5, 4.2, C.glass, C.stoneLight);
-          framedWindow(b, side, 3.7, 0, 12.5, 1.6, 4.8, C.glass, C.stoneLight);
-        }
-        b.translate(0, 22.2, 0, () => b.box(8.4, 0.8, 8.4, C.stoneLight));
-        b.translate(0, 23.0, 0, () => {
-          b.box(6.6, 6.2, 6.6, C.cream);
+      // Twin ornate towers: square stone shafts, open belfries, green skirts and lanterns.
+      for (const tx of [-10.2, 10.2]) {
+        b.translate(tx, 0, 9.2, () => {
+          b.box(7.2, 0.9, 7.2, C.sandstoneDark);
+          b.box(6.7, 24.7, 6.7, C.ochrePale);
+          for (const y of [6.5, 15.5, 23.8]) b.translate(0, y, 0, () => b.box(7.25, 0.5, 7.25, C.stoneLight));
+          for (const sx of [-1, 1])
+            for (const sz of [-1, 1])
+              b.translate(sx * 3.15, 0.9, sz * 3.15, () => b.box(0.6, 23.0, 0.6, C.stoneLight));
           for (const side of ['front', 'back', 'left', 'right']) {
-            archWindow(b, side, 3.3, 0, 1.2, 2.2, 4.2, C.slateDark, C.stoneLight);
+            archWindow(b, side, 3.38, 0, 2.1, 1.35, 3.4, C.glassDark, C.stoneLight);
+            archWindow(b, side, 3.38, 0, 8.2, 1.55, 5.0, C.glassDark, C.stoneLight);
+            archWindow(b, side, 3.38, 0, 17.0, 1.6, 5.2, C.glassDark, C.stoneLight);
           }
-          b.translate(0, 6.2, 0, () => {
-            b.box(7.6, 0.8, 7.6, C.stoneLight);
-            b.translate(0, 0.8, 0, () => {
-              b.cylinder(3.3, 2.2, 8, C.cream);
-              b.translate(0, 2.2, 0, () => {
-                b.dome(3.5, 4.8, 16, C.patina, { style: 'onion' });
-                b.translate(0, 4.6, 0, () => b.cylinder(0.3, 0.9, 8, C.gold));
-                b.translate(0, 5.3, 0, () => b.cross(1.4, C.gold));
+          b.translate(0, 24.7, 0, () => {
+            b.box(6.5, 6.1, 6.5, C.sandstoneDark);
+            for (const side of ['front', 'back', 'left', 'right']) {
+              archWindow(b, side, 3.3, 0, 0.7, 2.15, 4.8, C.slateDark, C.stoneLight);
+              for (const u of [-2.75, 2.75])
+                onWall(b, side, 3.42, u, 0, () => b.column(0.28, 5.9, C.stoneLight));
+            }
+            b.translate(0, 6.1, 0, () => {
+              b.box(7.5, 0.65, 7.5, C.stoneLight);
+              b.translate(0, 0.65, 0, () => {
+                b.dome(4.0, 3.3, 20, C.patina, { style: 'onion' });
+                b.translate(0, 2.9, 0, () => {
+                  b.cylinder(2.35, 3.7, 12, C.slateDark);
+                  for (let i = 0; i < 8; i++) {
+                    const a = (i + 0.5) * (Math.PI / 4);
+                    radial(b, 2.2, 0, a, () => b.column(0.2, 3.6, C.stoneLight));
+                  }
+                  b.translate(0, 3.7, 0, () => {
+                    b.cylinder(2.75, 0.45, 16, C.stoneLight);
+                    b.translate(0, 0.45, 0, () => {
+                      b.dome(2.65, 2.65, 16, C.patina, { style: 'onion' });
+                      b.translate(0, 2.35, 0, () => {
+                        b.cylinder(0.55, 1.2, 8, C.cream);
+                        b.translate(0, 1.2, 0, () => {
+                          b.cylinder(0.1, 2.15, 8, C.goldDark, { rTop: 0.05 });
+                          b.translate(0, 2.05, 0, () => b.cross(1.35, C.gold));
+                        });
+                      });
+                    });
+                  });
+                });
+              });
+            });
+          });
+        });
+      }
+
+      // Recessed crossing drum and compact patinated dome behind the front towers.
+      b.translate(0, 15.0, -3.2, () => {
+        b.cylinder(5.5, 5.7, 20, C.ochrePale);
+        for (let i = 0; i < 10; i++) {
+          const a = (i + 0.5) * (Math.PI / 5);
+          radial(b, 5.35, 1.0, a, () => localArchWindow(b, 0, 1.1, 3.3, C.glassDark, C.stoneLight));
+        }
+        b.translate(0, 5.7, 0, () => {
+          b.cylinder(5.9, 0.5, 20, C.stoneLight);
+          b.translate(0, 0.5, 0, () => {
+            b.dome(5.65, 4.3, 24, C.patina);
+            domeRibs(b, 5.65, 4.3, 10, C.patinaLight);
+            b.translate(0, 3.95, 0, () => {
+              b.cylinder(1.15, 1.8, 10, C.cream);
+              b.translate(0, 1.8, 0, () => {
+                b.cylinder(1.3, 1.2, 10, C.patinaDark, { rTop: 0.12 });
+                b.translate(0, 1.1, 0, () => b.cross(1.5, C.gold));
               });
             });
           });
@@ -603,127 +691,107 @@ export default [
       },
     ],
     scaleNote:
-      'Neoclassical Estates Theatre ~40 m front width with rusticated arcades on all sides, hexastyle upper portico, balustrades and hipped roof to 28.75 m.',
+      'Neoclassical Estates Theatre ~40 m front width with a recessed pale-olive facade, four-column upper order, triangular pediment, rusticated ground floor, side staircase and red hipped roof to 28.75 m.',
     build(b) {
-      // Rusticated ground arcade bays along a wall face of a solid block (arch openings reveal blue glass).
-      const groundArcade = (halfW, halfD, positionsBySide) => {
-        for (const [side, uPositions] of Object.entries(positionsBySide)) {
-          const ext = side === 'front' || side === 'back' ? halfD : halfW;
-          for (const u of uPositions) {
-            onWall(b, side, ext, u, 0, () => {
-              b.translate(0, 0, 0.01, () => b.box(4.2, 6.2, 0.26, C.glass));
-              b.translate(0, 0, 0.32, () =>
-                b.archWall(6.4, 7.2, 0.75, 4.2, 4.0, 2.3, C.sandstone, { trimColor: C.stoneLight }),
-              );
-            });
-          }
-        }
-      };
+      const wall = '#c5c6ad';
 
-      // Rear auditorium/fly body: x ±18, z from -24 to +14 (centre z = -5), walls to 20.8 m.
-      b.translate(0, 0, -5, () => {
-        b.box(36, 20.8, 38, C.ochrePale);
-        b.translate(0, 0, 0, () => b.box(36.4, 7.2, 38.4, C.sandstoneLight));
-        for (const y of [1.4, 2.8, 4.2, 5.6])
-          b.translate(0, y, 0, () => b.box(36.5, 0.14, 38.5, C.sandstoneDark));
-        groundArcade(18.2, 19.2, {
-          back: [-14, -7, 0, 7, 14],
-          left: [-14, -7, 0, 7, 14],
-          right: [-14, -7, 0, 7, 14],
-        });
-        // Piano nobile windows, pilasters and cornice on all rear body faces.
+      // Long auditorium wing with the red roof visible behind the street facade.
+      b.translate(0, 0, -5.0, () => {
+        b.box(36, 19.2, 38, wall);
+        b.box(36.4, 6.8, 38.4, C.cream);
+        for (const y of [1.1, 2.25, 3.4, 4.55, 5.7])
+          b.translate(0, y, 0, () => b.box(36.5, 0.1, 38.5, C.sandstoneLight));
         for (const side of ['back', 'left', 'right']) {
-          const ext = side === 'back' ? 19 : 18;
-          const us = side === 'back' ? [-13.5, -6.75, 0, 6.75, 13.5] : [-14, -7, 0, 7, 14];
-          for (const u of us) framedWindow(b, side, ext, u, 9.4, 2.1, 5.8, C.glass, C.stoneLight);
-        }
-        for (const side of ['front', 'back', 'left', 'right']) {
-          const ext = side === 'front' || side === 'back' ? 19 : 18;
-          const span = side === 'front' || side === 'back' ? 17 : 18;
-          for (let u = -span; u <= span + 0.1; u += 4.5)
-            onWall(b, side, ext, u, 7.6, () => b.box(0.8, 11.6, 0.35, C.stoneLight));
-        }
-        b.translate(0, 19.9, 0, () => b.box(37.2, 0.9, 39.2, C.stoneLight));
-        // Clean hipped roof behind attic and surrounding stone balustrade.
-        b.translate(0, 20.8, 0, () => {
-          b.hipRoof(34.2, 7.6, 36.2, C.slate);
-          b.parapet(37.2, 39.2, 1.35, 0.5, C.stoneLight);
-          // Sculptural attic blocks with figures on solid balustrade piers (back and side parapets).
-          for (const x of [-18.35, -9, 0, 9, 18.35]) {
-            for (const z of [-19.35, 19.35]) {
-              b.translate(x, 1.1, z, () => {
-                b.box(1.5, 0.9, 1.5, C.stoneLight);
-                b.translate(0, 0.9, 0, () => b.figure(2.5, C.stoneLight));
-              });
-            }
+          const extent = side === 'back' ? 19.03 : 18.03;
+          const us = side === 'back' ? [-14, -7, 0, 7, 14] : [-15, -10, -5, 0, 5, 10, 15];
+          for (const u of us) {
+            framedWindow(b, side, extent, u, 7.9, 1.8, 3.8, C.glassDark, C.white);
+            framedWindow(b, side, extent, u, 13.0, 1.8, 4.2, C.glassDark, C.white);
           }
-          for (const z of [-9, 0, 9]) {
-            for (const x of [-18.35, 18.35]) {
-              b.translate(x, 1.1, z, () => {
-                b.box(1.5, 0.9, 1.5, C.stoneLight);
-                b.translate(0, 0.9, 0, () => b.figure(2.5, C.stoneLight));
-              });
-            }
-          }
-        });
+        }
+        for (const y of [6.8, 18.55]) b.translate(0, y, 0, () => b.box(37.0, 0.65, 39.0, C.cream));
+        b.translate(0, 19.2, 0, () => b.hipRoof(35.5, 9.55, 37.5, C.tileRed));
       });
 
-      // Front neoclassical facade block: width 40, depth 12, centre z = 13 (front wall at z = 19).
-      b.translate(0, 0, 13, () => {
-        b.box(40, 20.4, 12, C.ochrePale);
-        b.box(40.4, 7.2, 12.4, C.sandstoneLight);
-        for (const y of [1.4, 2.8, 4.2, 5.6])
-          b.translate(0, y, 0, () => b.box(40.5, 0.14, 12.5, C.sandstoneDark));
-        groundArcade(20.2, 6.2, { front: [-14, -7, 0, 7, 14], left: [0], right: [0] });
-        // Sides of front block also get windows and pilasters above arcade.
-        for (const side of ['left', 'right']) {
-          for (const u of [-2.8, 2.8]) framedWindow(b, side, 20, u, 9.4, 2.0, 5.8, C.glass, C.stoneLight);
-          for (const u of [-5.2, 0, 5.2])
-            onWall(b, side, 20, u, 7.6, () => b.box(0.8, 11.6, 0.35, C.stoneLight));
-        }
-        for (const x of [-15, -9, -3, 3, 9, 15]) {
-          b.translate(x, 7.6, 6.0, () => b.box(0.85, 11.6, 0.4, C.stoneLight));
-        }
-        for (const x of [-12, -6, 0, 6, 12]) {
-          framedWindow(b, 'front', 6, x, 9.4, 2.2, 5.8, C.glass, C.stoneLight);
-        }
-        // Ground arcade entablature / porch floor cornice.
-        b.translate(0, 7.2, 0, () => b.box(41.2, 0.8, 13.6, C.stoneLight));
-        // Main cornice and front roof balustrade.
-        b.translate(0, 19.6, 0, () => b.box(41.4, 0.8, 13.4, C.stoneLight));
-        b.translate(0, 20.4, 0, () => {
-          b.parapet(40.8, 12.8, 1.3, 0.45, C.stoneLight);
-          for (const x of [-20.2, 20.2]) {
-            for (const z of [-6.1, 0, 6.1]) {
-              b.translate(x, 1.1, z, () => {
-                b.box(1.4, 0.8, 1.4, C.stoneLight);
-                b.translate(0, 0.8, 0, () => b.figure(2.4, C.stoneLight));
-              });
-            }
-          }
-        });
+      // Recessed centre and slightly projecting wings approximate the photographed concave front.
+      b.translate(0, 0, 15.4, () => {
+        b.box(20.5, 19.2, 4.2, wall);
+        b.box(20.7, 6.8, 4.4, C.cream);
       });
+      for (const x of [-15.25, 15.25]) {
+        b.translate(x, 0, 16.8, () => {
+          b.box(10.0, 19.2, 7.2, wall);
+          b.box(10.2, 6.8, 7.4, C.cream);
+          for (const y of [1.1, 2.25, 3.4, 4.55, 5.7])
+            b.translate(0, y, 0, () => b.box(10.3, 0.1, 7.5, C.sandstoneLight));
+        });
+      }
 
-      // Supported front balcony slab + ground piers beneath portico (front projects to z ≈ 22.4).
-      b.translate(0, 0, 21.0, () => {
-        for (const x of [-16, -8, 0, 8, 16]) b.translate(x, 0, 0.8, () => b.box(1.3, 7.2, 1.4, C.sandstone));
-        b.translate(0, 7.2, -0.6, () => b.box(37.6, 0.9, 4.4, C.stoneLight));
-        // Six Corinthian-style columns standing on plinths on porch slab.
-        for (const x of [-15, -9, -3, 3, 9, 15]) {
-          b.translate(x, 8.1, -0.1, () => {
-            b.box(1.9, 0.6, 1.9, C.stoneLight);
-            b.translate(0, 0.6, 0, () =>
-              b.column(0.68, 9.1, C.cream, { segments: 12, baseColor: C.stoneLight }),
-            );
+      // Rusticated ground floor: a real central arched passage and rectangular side doors.
+      archWindow(b, 'front', 17.55, 0, 0.25, 3.1, 5.65, C.brownDark, C.sandstoneLight);
+      for (const x of [-15.25, 15.25]) {
+        framedWindow(b, 'front', 20.43, x, 0.35, 2.5, 4.9, C.brownDark, C.sandstoneLight);
+        framedWindow(b, 'front', 20.43, x + (x < 0 ? 3.6 : -3.6), 1.1, 1.1, 2.2, C.glassDark, C.stoneLight);
+      }
+      for (const x of [-7.0, 7.0])
+        framedWindow(b, 'front', 17.55, x, 1.1, 0.9, 1.6, C.glassDark, C.stoneLight);
+      b.translate(0, 6.8, 18.2, () => b.box(41.0, 0.65, 5.3, C.cream));
+
+      // Two storeys of carefully framed windows behind the upper order.
+      for (const x of [-5.2, 0, 5.2]) {
+        framedWindow(b, 'front', 17.55, x, 7.9, 2.0, 3.8, C.glassDark, C.white);
+        archWindow(b, 'front', 17.55, x, 12.8, 2.0, 4.25, C.glassDark, C.white);
+      }
+      for (const x of [-15.25, 15.25]) {
+        framedWindow(b, 'front', 20.43, x, 7.9, 1.9, 3.8, C.glassDark, C.white);
+        archWindow(b, 'front', 20.43, x, 12.8, 1.9, 4.25, C.glassDark, C.white);
+        for (const sx of [-1, 1]) {
+          b.translate(x + sx * 4.55, 7.2, 20.48, () => b.box(0.55, 11.1, 0.32, C.cream));
+        }
+      }
+
+      // Four attached Corinthian columns, not a freestanding six-column portico.
+      for (const x of [-8.3, -2.8, 2.8, 8.3]) {
+        b.translate(x, 7.25, 18.15, () => {
+          b.box(1.55, 0.55, 1.55, C.stoneLight);
+          b.translate(0, 0.55, 0, () => {
+            b.column(0.58, 10.35, C.cream, { segments: 16, baseColor: C.stoneLight });
+            b.translate(0, 9.85, 0, () => {
+              b.box(1.45, 0.4, 1.45, C.ochreLight);
+              b.box(1.7, 0.3, 1.7, C.cream);
+            });
           });
-        }
-        // Portico entablature bridging columns back into front facade wall, plus pediment.
-        b.translate(0, 17.8, -0.8, () => b.box(37.6, 1.5, 5.6, C.stoneLight));
-        b.translate(0, 19.3, -0.7, () => {
-          b.pediment(37.6, 5.6, 5.6, C.ochrePale, { trimColor: C.stoneLight });
-          discOnZ(b, 2.82, 2.2, 1.15, { frame: C.gold, face: C.ochreLight, depth: 0.3 });
+        });
+      }
+
+      // Continuous entablature and the shallow triangular pediment in the photograph.
+      b.translate(0, 18.55, 18.2, () => {
+        b.box(21.8, 0.65, 4.0, C.cream);
+        b.translate(0, 0.65, 0, () => b.box(22.3, 0.35, 4.3, C.white));
+        b.translate(0, 1.0, 0, () => {
+          b.pediment(22.0, 4.45, 3.6, wall, { trimColor: C.cream });
+          discOnZ(b, 1.85, 1.9, 0.65, { frame: C.ochreLight, face: C.sandstoneLight, depth: 0.2 });
         });
       });
+      for (const x of [-15.25, 15.25]) {
+        b.translate(x, 18.55, 18.1, () => {
+          b.box(10.6, 0.7, 5.4, C.cream);
+          b.translate(0, 0.7, 0, () => b.box(10.9, 0.3, 5.7, C.white));
+        });
+      }
+
+      // Side entrance staircase and iron balustrade visible on the right of the reference.
+      for (let i = 0; i < 13; i++) {
+        b.translate(20.2, 0, 12.0 - i * 0.72, () => b.box(2.7, 0.42 * (i + 1), 0.78, C.sandstoneLight));
+      }
+      b.translate(20.2, 5.45, 2.7, () => b.box(3.0, 0.35, 3.0, C.stoneLight));
+      for (const x of [18.85, 21.55]) {
+        b.beam([x, 1.0, 12.2], [x, 6.6, 3.0], 0.12, C.dark);
+        for (let i = 0; i < 8; i++) {
+          const t = i / 7;
+          b.beam([x, 0.5 + t * 5.0, 12.0 - t * 8.7], [x, 1.45 + t * 5.0, 12.0 - t * 8.7], 0.09, C.dark);
+        }
+      }
     },
   },
   {
@@ -735,8 +803,8 @@ export default [
     expectedHeight: 74,
     footprint: [78, 28],
     buildAxis: 'x-long',
-    quizCamera: { yaw: 1.52, zoomIndex: 1, minZoomIndex: 0, maxZoomIndex: 4, targetHeight: 35 },
-    explorerCamera: { yaw: 2.1, zoomIndex: 0, targetHeight: 28 },
+    quizCamera: { yaw: -1.62, zoomIndex: 1, minZoomIndex: 0, maxZoomIndex: 4, targetHeight: 35 },
+    explorerCamera: { yaw: -1.3, zoomIndex: 0, targetHeight: 28 },
     references: [
       {
         title: 'Church of St. James the Greater (Prague) (built from 1232, Baroque rebuild after 1689 fire)',
@@ -748,7 +816,7 @@ export default [
       },
     ],
     scaleNote:
-      'Long Gothic basilica ~76 m along local x with Baroque west facade and ~74.5 m bell tower aligned to OSM tower part.',
+      'Long basilica ~76 m along local x with round-arched side windows, Baroque west facade, plain flat-topped ~74.5 m bell tower and smaller green roof turret aligned to the reference photograph.',
     build(b) {
       // Nave along local x from -31.5 to +37.5 (length 69), centre z = -0.4, width 19, walls to 22 m.
       b.translate(3.0, 0, -0.4, () => {
@@ -773,7 +841,7 @@ export default [
           if (i < 10) {
             const wx = bx + 3.0;
             for (const side of ['front', 'back'])
-              gothicWindow(b, side, 9.5, wx, 6.5, 2.2, 11, C.glass, C.stoneLight);
+              archWindow(b, side, 9.5, wx, 6.5, 2.2, 10.5, C.glassDark, C.stoneLight);
           }
         }
         // East rear gable dressing (+x face).
@@ -813,64 +881,82 @@ export default [
         }),
       );
 
-      // Prominent Baroque square bell tower aligned with OSM tower envelope centre (-33.9, 10.1).
+      // The reference tower is a tall, almost unadorned square shaft with a flat roof,
+      // not a Baroque clock tower with an onion dome. Its red-edged cornices divide the stages.
       b.translate(-33.9, 0, 10.1, () => {
-        b.box(10.6, 2.5, 10.6, C.sandstoneDark);
-        b.box(9.4, 35.5, 9.4, C.ochrePale);
-        for (const sx of [-1, 1]) {
-          for (const sz of [-1, 1])
-            b.translate(sx * 4.5, 2.5, sz * 4.5, () => b.box(1.2, 35.5, 1.2, C.stoneLight));
+        b.box(10.8, 1.2, 10.8, C.sandstoneDark);
+        b.box(10.0, 53.0, 10.0, C.cream);
+        b.box(10.15, 6.0, 10.15, C.sandstoneLight);
+        for (const y of [1.4, 2.7, 4.0, 5.3]) b.translate(0, y, 0, () => b.box(10.2, 0.1, 10.2, C.sandstone));
+        for (const y of [20.0, 39.0, 53.0]) {
+          b.translate(0, y, 0, () => {
+            b.box(10.8, 0.45, 10.8, C.white);
+            b.translate(0, 0.45, 0, () => b.hipRoof(11.0, 0.75, 11.0, C.tileRed));
+            b.translate(0, 1.15, 0, () => b.box(10.35, 0.22, 10.35, C.stoneLight));
+          });
         }
-        for (const y of [14, 26, 36.5]) b.translate(0, y, 0, () => b.box(10.0, 0.6, 10.0, C.stoneLight));
         for (const side of ['front', 'back', 'left', 'right']) {
-          framedWindow(b, side, 4.7, 0, 6.0, 1.7, 4.8, C.glass, C.stoneLight);
-          framedWindow(b, side, 4.7, 0, 17.5, 1.8, 5.2, C.glass, C.stoneLight);
-          archWindow(b, side, 4.7, 0, 28.2, 2.0, 5.4, C.glass, C.stoneLight);
+          archWindow(b, side, 5.03, 0, 8.0, 1.55, 3.8, C.glassDark, C.sandstoneLight);
+          archWindow(b, side, 5.03, 0, 26.0, 1.3, 4.0, C.cream, C.sandstoneLight);
+          onWall(b, side, 5.08, 0, 35.0, () =>
+            discOnZ(b, 0, 0, 0.65, { frame: C.sandstoneLight, face: C.glassDark, depth: 0.18 }),
+          );
+          archWindow(b, side, 5.03, 0, 43.0, 0.85, 2.0, C.glassDark, C.sandstoneLight);
         }
-        clock4(b, 35.2, 4.76, 1.65, C.gold, C.cream);
 
-        // Clock/belfry upper stage with arched openings on 4 sides and Baroque onion-bulb helmet.
-        b.translate(0, 38, 0, () => {
-          b.box(10.8, 1.1, 10.8, C.stoneLight);
-          b.translate(0, 1.1, 0, () => {
-            b.box(8.8, 10.0, 8.8, C.cream);
-            for (const side of ['front', 'back', 'left', 'right']) {
-              archWindow(b, side, 4.4, 0, 1.8, 2.6, 6.8, C.slateDark, C.stoneLight);
-            }
-            b.translate(0, 10.0, 0, () => {
-              b.box(10.6, 1.0, 10.6, C.stoneLight);
-              b.translate(0, 1.0, 0, () => {
-                b.cylinder(4.4, 4.5, 8, C.cream);
-                for (let i = 0; i < 8; i++) {
-                  const a = (i + 0.5) * (Math.PI / 4);
-                  radial(b, 4.4 * Math.cos(Math.PI / 8), 1.1, a, () => b.box(0.9, 2.3, 0.24, C.glass));
-                }
+        // Rectangular belfry stage and simple flat cornice seen in the supplied photograph.
+        b.translate(0, 54.2, 0, () => {
+          b.box(10.0, 13.0, 10.0, C.cream);
+          for (const sx of [-1, 1])
+            for (const sz of [-1, 1])
+              b.translate(sx * 4.8, 0, sz * 4.8, () => b.box(0.45, 13.0, 0.45, C.white));
+          for (const side of ['front', 'back', 'left', 'right']) {
+            archWindow(b, side, 5.03, 0, 3.1, 1.8, 5.4, C.brownDark, C.sandstoneLight);
+            b.translate(0, 10.2, side === 'front' ? 5.1 : side === 'back' ? -5.1 : 0, () => {
+              if (side === 'left' || side === 'right') return;
+              b.box(2.0, 0.25, 0.2, C.sandstoneLight);
+            });
+          }
+          b.translate(0, 12.7, 0, () => {
+            b.box(11.2, 0.45, 11.2, C.white);
+            b.translate(0, 0.45, 0, () => b.hipRoof(10.5, 0.7, 10.5, C.slateLight));
+          });
+        });
+        b.translate(0, 68.3, 0, () => {
+          b.cylinder(0.18, 4.6, 8, C.goldDark, { rTop: 0.07 });
+          b.translate(0, 4.4, 0, () => b.cross(1.7, C.gold));
+        });
+
+        // Richly carved lower facade niches and figures, rather than clock faces.
+        for (const x of [-3.1, 0, 3.1]) {
+          b.translate(x, 7.0, 5.15, () => {
+            b.archWall(2.6, 8.5, 0.45, 1.65, 5.2, 1.2, C.sandstoneLight, { trimColor: C.stoneLight });
+            b.translate(0, 1.0, -0.05, () => b.figure(4.4, C.stoneLight));
+            for (const sx of [-1, 1]) b.translate(sx * 1.25, 0, 0.3, () => b.column(0.18, 7.5, C.cream));
+          });
+        }
+      });
+
+      // Smaller clock turret and green cupola visible behind the plain main tower.
+      b.translate(-12.0, 28.0, -0.4, () => {
+        b.box(5.2, 8.2, 5.2, C.cream);
+        clock4(b, 5.1, 2.64, 1.15, C.sandstoneDark, C.cream);
+        b.translate(0, 8.2, 0, () => {
+          b.box(5.8, 0.5, 5.8, C.stoneLight);
+          b.translate(0, 0.5, 0, () => {
+            b.cylinder(2.25, 2.2, 8, C.cream);
+            b.translate(0, 2.2, 0, () => {
+              b.dome(2.5, 3.6, 16, C.patina, { style: 'onion' });
+              b.translate(0, 3.3, 0, () => {
+                b.cylinder(0.65, 1.5, 8, C.cream);
+                b.translate(0, 1.5, 0, () => {
+                  b.cylinder(0.8, 1.2, 8, C.patinaDark, { rTop: 0.08 });
+                  b.translate(0, 1.1, 0, () => b.cross(1.5, C.gold));
+                });
               });
             });
           });
         });
-        // Corner urn pinnacles on belfry cornice.
-        for (const sx of [-1, 1]) {
-          for (const sz of [-1, 1]) {
-            b.translate(sx * 4.5, 49.1, sz * 4.5, () => {
-              b.cylinder(0.85, 2.0, 8, C.cream);
-              b.cylinder(1.05, 4.2, 8, C.patinaDark, { rTop: 0.08 });
-            });
-          }
-        }
-        // Octagonal cornice ring and Baroque onion bulb cap (bulb top at 67.9 m).
-        b.translate(0, 54.6, 0, () => b.cylinder(5.0, 0.8, 8, C.stoneLight));
-        b.translate(0, 55.4, 0, () => {
-          b.dome(4.8, 12.5, 20, C.patinaDark, { style: 'onion' });
-          b.translate(0, 11.4, 0, () => {
-            b.cylinder(1.45, 3.2, 8, C.cream);
-            b.translate(0, 3.2, 0, () => {
-              b.cylinder(1.75, 2.2, 8, C.patinaDark, { rTop: 0.22 });
-            });
-          });
-        });
-        // Lantern ends at 55.4 + 11.4 + 3.2 + 2.2 = 72.2 m; cross to 74.5 m.
-        b.translate(0, 72.1, 0, () => b.cross(2.4, C.gold));
       });
     },
   },
@@ -879,130 +965,187 @@ export default [
     cityId: 'prague-old-town',
     position: { x: 1.4, z: -285.9 },
     yaw: 0,
-    height: 35.4,
-    expectedHeight: 35,
+    height: 21.4,
+    expectedHeight: 21.4,
     footprint: [28, 28],
-    quizCamera: { yaw: 0.65, zoomIndex: 2, minZoomIndex: 1, maxZoomIndex: 5, targetHeight: 15 },
-    explorerCamera: { yaw: 0.1, zoomIndex: 1, targetHeight: 15 },
+    quizCamera: { yaw: 0.65, zoomIndex: 2, minZoomIndex: 1, maxZoomIndex: 5, targetHeight: 9.5 },
+    explorerCamera: { yaw: 0.1, zoomIndex: 1, targetHeight: 9.5 },
     references: [
       {
         title: 'Spanish Synagogue (Prague), completed 1868 in Moorish Revival style',
         url: 'https://en.wikipedia.org/wiki/Spanish_Synagogue_(Prague)',
       },
+      {
+        title:
+          'Bundled reference photograph by Chmee2: pale street facade, decorative parapets and small green cupola',
+        url: 'https://commons.wikimedia.org/wiki/File:Spanish_Synagogue.jpg',
+      },
       { title: 'OSM way 28517451 footprint (1.4, -285.9), 29×30 m', url: 'https://www.openstreetmap.org/' },
     ],
     scaleNote:
-      'Moorish Revival square block ~26 m wide with striped brick/sandstone walls, horseshoe-arch arcades, twin octagonal corner turrets and ribbed red dome to 35.4 m.',
+      'Moorish Revival 26 m square street block with pale stucco walls, a shallow roof, raised central facade, grouped horseshoe-arch windows, gilded ornament and small corner cupolas; maximum height 21.4 m.',
     build(b) {
-      // Polychrome striped red-brick and sandstone walls.
-      b.box(26, 16, 26, C.terracotta);
-      b.box(26.3, 1.2, 26.3, C.sandstone);
-      for (const y of [3.2, 4.4, 7.8, 9.0, 13.2, 14.4]) {
-        b.translate(0, y, 0, () => b.box(26.12, 0.42, 26.12, C.sandstoneLight));
-      }
-      for (const y of [2.4, 6.8, 11.8]) b.translate(0, y, 0, () => b.box(26.08, 0.3, 26.08, C.brickDark));
+      const finial = (x, y, z, scale = 1) => {
+        b.translate(x, y, z, () =>
+          b.scale(scale, scale, scale, () => {
+            b.box(0.52, 0.3, 0.52, C.sandstoneLight);
+            b.translate(0, 0.3, 0, () => {
+              b.cylinder(0.19, 0.55, 8, C.cream, { rTop: 0.13 });
+              b.translate(0, 0.52, 0, () => {
+                b.dome(0.27, 0.32, 8, C.ochreLight);
+                b.translate(0, 0.29, 0, () => b.cylinder(0.07, 0.24, 6, C.goldDark, { rTop: 0.025 }));
+              });
+            });
+          }),
+        );
+      };
+      const finialRow = (width, y, z, count) => {
+        for (let i = 0; i < count; i++) finial(-width / 2 + (width * i) / (count - 1), y, z, 0.9);
+      };
 
-      // Horseshoe / Moorish arch window arcades with thick trim on all four sides (two tiers).
-      for (const side of ['front', 'back', 'left', 'right']) {
-        for (const u of [-7.4, 0, 7.4]) {
-          archWindow(b, side, 13, u, 1.9, 2.7, 6.6, C.glass, C.sandstoneLight, true);
+      // The reference shows a restrained pale street block, not a domed basilica.
+      b.box(26, 14.8, 26, C.cream);
+      b.box(26.5, 0.75, 26.5, C.sandstoneLight);
+      for (const y of [1.25, 2.45, 3.65, 4.85]) {
+        b.translate(0, y, 0, () => b.box(26.1, 0.12, 26.1, C.sandstoneLight));
+      }
+      for (const [y, h, col] of [
+        [5.65, 0.55, C.sandstoneLight],
+        [6.15, 0.18, C.ochreLight],
+        [13.55, 0.3, C.ochreLight],
+        [14.15, 0.65, C.white],
+      ]) {
+        b.translate(0, y, 0, () => b.box(26.45, h, 26.45, col));
+      }
+
+      // A shallow, dark roof sits behind the ornamented parapets.
+      b.translate(0, 14.8, 0, () => b.hipRoof(25.3, 2.5, 25.3, C.slate));
+      b.translate(0, 14.8, 0, () => {
+        b.parapet(26.4, 26.4, 0.8, 0.42, C.cream);
+        b.box(26.65, 0.18, 26.65, C.sandstoneLight);
+      });
+      for (const z of [-13.15, 13.15]) finialRow(25.2, 15.65, z, 19);
+      for (const x of [-13.15, 13.15]) {
+        for (let i = 1; i < 18; i++) finial(x, 15.65, -13.15 + (26.3 * i) / 18, 0.9);
+      }
+
+      // Side and rear elevations: paired round-headed windows, warm stone frames and gilded friezes.
+      for (const side of ['back', 'left', 'right']) {
+        const extent = 13.03;
+        for (const u of [-9.2, -4.6, 0, 4.6, 9.2]) {
+          archWindow(b, side, extent, u, 7.35, 1.65, 4.45, C.glassDark, C.sandstoneLight, true);
+          onWall(b, side, extent + 0.48, u, 7.45, () => b.box(0.16, 3.85, 0.16, C.cream));
+          archWindow(b, side, extent, u, 1.25, 1.55, 3.65, C.glassDark, C.sandstoneLight, true);
         }
-        for (const u of [-8.4, -4.2, 0, 4.2, 8.4]) {
-          archWindow(b, side, 13, u, 10.3, 1.7, 3.5, C.glass, C.sandstoneLight, true);
-        }
-        // Striped corner pilasters on all four facades.
-        for (const u of [-11.6, 11.6]) {
-          onWall(b, side, 13, u, 1.2, () => b.box(1.3, 14.0, 0.4, C.sandstone));
+        for (const u of [-11.7, -6.9, -2.3, 2.3, 6.9, 11.7]) {
+          onWall(b, side, extent, u, 5.95, () => {
+            b.box(0.42, 7.6, 0.32, C.sandstoneLight);
+            b.translate(0, 7.25, 0.05, () => b.box(0.75, 0.35, 0.45, C.white));
+          });
         }
       }
 
-      // Cornice and Moorish crenellated parapet.
-      b.translate(0, 15.2, 0, () => b.box(27.0, 0.9, 27.0, C.sandstoneLight));
-      b.translate(0, 16.1, 0, () => {
-        b.parapet(26.9, 26.9, 1.3, 0.55, C.terracotta, { merlons: true });
+      // A lower arched entrance on the side elevation, with a projecting stone surround and steps.
+      archWindow(b, 'left', 13.15, 7.0, 0.75, 2.65, 4.9, C.brownDark, C.white, true);
+      b.translate(-13.8, 0, 7.0, () => {
+        b.box(1.7, 0.25, 4.5, C.sandstoneLight);
+        b.translate(-0.35, 0.25, 0, () => b.box(1.4, 0.22, 4.1, C.stoneLight));
       });
 
-      // Ornate Moorish gable parapet on front (+z) with rose window and stepped merlons climbing gable slopes.
-      b.translate(0, 16.1, 13.15, () => {
-        b.prismGable(1.3, 5.3, 14.8, C.terracotta, { axis: 'z', gableColor: C.sandstoneLight });
-        roseWindow(b, 0.58, 2.9, 2.0, C.gold, C.glass);
-        for (let i = 0; i < 7; i++) {
-          const xOff = 6.8 - i * 0.95;
-          const ySlope = 5.3 * (1 - xOff / 7.4);
-          for (const s of [-1, 1]) {
-            b.translate(s * xOff, Math.max(0.4, ySlope - 0.3), 0.35, () =>
-              b.box(0.68, 1.0, 0.7, C.terracotta),
+      // Raised central street front. Its large enclosing arch and gilded tablet panel are the
+      // defining features in the supplied photograph; there is no central red dome.
+      b.translate(0, 0, 13.12, () => b.box(15.9, 18.15, 1.4, C.cream));
+      for (const x of [-7.45, -4.65, 4.65, 7.45]) {
+        b.translate(x, 5.9, 13.88, () => {
+          b.box(0.48, 11.7, 0.42, C.sandstoneLight);
+          b.box(0.82, 0.45, 0.58, C.white);
+          b.translate(0, 11.25, 0, () => b.box(0.85, 0.45, 0.58, C.white));
+        });
+      }
+      for (const x of [-6.55, 6.55]) {
+        archWindow(b, 'front', 14.3, x, 6.75, 1.4, 7.3, C.glassDark, C.sandstoneLight, true);
+        archWindow(b, 'front', 13.86, x, 1.25, 1.25, 3.8, C.glassDark, C.sandstoneLight, true);
+      }
+      for (const x of [-2.45, 0, 2.45]) {
+        archWindow(b, 'front', 13.87, x, 6.15, 1.7, 7.1, C.glassDark, C.white, true);
+        archWindow(b, 'front', 13.87, x, 1.25, 1.45, 3.8, C.glassDark, C.sandstoneLight, true);
+      }
+
+      // Nested horseshoe-arch moulding around the central window group.
+      b.translate(0, 4.9, 14.38, () =>
+        b.archWall(12.2, 12.55, 0.38, 10.9, 7.65, 3.85, C.sandstoneLight, {
+          trimColor: C.ochreLight,
+          segments: 20,
+        }),
+      );
+      b.translate(0, 13.45, 13.98, () => {
+        b.box(4.9, 2.65, 0.2, C.ochreLight);
+        b.box(5.25, 0.18, 0.28, C.goldDark);
+        for (const x of [-0.7, 0.7]) {
+          b.translate(x, 0.25, 0.18, () => {
+            b.box(1.18, 1.85, 0.18, C.bronzeDark);
+            b.translate(0, 1.68, 0, () =>
+              b.rotateX(Math.PI / 2, () => b.cylinder(0.59, 0.18, 16, C.bronzeDark)),
             );
-          }
+            for (const yy of [0.42, 0.78, 1.14])
+              b.translate(0, yy, 0.13, () => b.box(0.72, 0.08, 0.08, C.gold));
+          });
         }
-        b.translate(0, 5.3, 0, () => b.box(1.1, 0.9, 0.9, C.gold));
       });
+      // Small gilded tesserae read as ornament rather than a flat yellow sign.
+      for (const side of [-1, 1]) {
+        for (let i = 0; i < 9; i++) {
+          const a = (i / 8) * Math.PI * 0.5;
+          const x = side * (3.15 + Math.cos(a) * 1.65);
+          const y = 12.5 + Math.sin(a) * 3.35;
+          b.translate(x, y, 14.62, () => b.rotateZ(side * -a, () => b.box(0.32, 0.5, 0.12, C.gold)));
+        }
+      }
 
-      // Central octagonal drum and ribbed reddish-copper dome.
-      b.translate(0, 15.4, -1, () => {
-        b.cylinder(10.4, 1.4, 16, C.sandstoneLight);
-        b.translate(0, 1.4, 0, () => {
-          b.cylinder(9.2, 6.2, 8, C.ochrePale);
-          for (const y of [1.2, 4.8]) b.translate(0, y, 0, () => b.cylinder(9.34, 0.36, 8, C.terracotta));
+      // Layered cornice and the dense row of small parapet ornaments visible in the photograph.
+      for (const [y, w, h, col] of [
+        [16.95, 16.5, 0.28, C.ochreLight],
+        [17.35, 16.75, 0.36, C.white],
+        [17.85, 17.1, 0.3, C.sandstoneLight],
+        [18.15, 16.7, 0.65, C.cream],
+      ]) {
+        b.translate(0, y, 13.25, () => b.box(w, h, 1.8, col));
+      }
+      finialRow(16.0, 18.8, 13.45, 15);
+      for (const x of [-7.45, 7.45]) {
+        b.translate(x, 17.6, 13.05, () => {
+          b.cylinder(0.72, 0.35, 8, C.sandstoneLight);
+          b.translate(0, 0.35, 0, () => {
+            b.cylinder(0.55, 2.1, 8, C.cream);
+            for (const a of [0, Math.PI / 2, Math.PI, (3 * Math.PI) / 2]) {
+              radial(b, 0.51, 0.55, a, () => b.box(0.18, 1.15, 0.12, C.slateDark));
+            }
+            b.translate(0, 2.1, 0, () => {
+              b.cylinder(0.75, 0.25, 8, C.white);
+              b.translate(0, 0.25, 0, () => b.cylinder(0.65, 0.85, 8, C.cream, { rTop: 0.08 }));
+            });
+          });
+        });
+      }
+
+      // Only a small green corner cupola breaks the roof, as in the reference view.
+      b.translate(10.7, 15.0, -9.8, () => {
+        b.cylinder(0.95, 0.35, 8, C.sandstoneLight);
+        b.translate(0, 0.35, 0, () => {
+          b.cylinder(0.75, 2.15, 8, C.cream);
           for (let i = 0; i < 8; i++) {
             const a = (i + 0.5) * (Math.PI / 4);
-            radial(b, 9.2 * Math.cos(Math.PI / 8) - 0.03, 1.4, a, () =>
-              localArchWindow(b, 0, 1.45, 3.9, C.glass, C.sandstoneLight, true),
-            );
+            radial(b, 0.7, 0.55, a, () => b.box(0.22, 1.05, 0.12, C.glassDark));
           }
-          b.translate(0, 6.2, 0, () => {
-            b.cylinder(10.1, 0.8, 8, C.sandstoneLight);
-            b.translate(0, 0.8, 0, () => {
-              b.cylinder(9.9, 0.28, 8, C.gold);
-              b.translate(0, 0.25, 0, () => {
-                b.dome(9.5, 9.15, 24, C.terracotta);
-                domeRibs(b, 9.5, 9.15, 16, C.sandstoneLight);
-                // Gold finial on dome apex reaching total 35.4 m (base world y = 15.4 + 1.4 + 6.2 + 1.05 = 24.05).
-              });
-              b.translate(0, 8.65, 0, () => b.cylinder(0.95, 0.95, 8, C.gold));
-              b.translate(0, 9.5, 0, () => b.cylinder(0.6, 1.1, 8, C.gold, { rTop: 0.1 }));
+          b.translate(0, 2.15, 0, () => {
+            b.cylinder(1.0, 0.25, 8, C.white);
+            b.translate(0, 0.25, 0, () => {
+              b.dome(1.08, 1.35, 16, C.patina, { style: 'onion' });
+              b.translate(0, 1.25, 0, () => b.cylinder(0.09, 0.75, 8, C.goldDark, { rTop: 0.025 }));
             });
           });
         });
       });
-      b.translate(0, 34.7, -1, () => b.cylinder(0.22, 0.7, 6, C.gold));
-
-      // Twin octagonal Moorish Revival corner towers flanking front with red onion cupolas.
-      for (const x of [-10.5, 10.5]) {
-        b.translate(x, 0, 10.5, () => {
-          b.cylinder(3.5, 17.5, 8, C.terracotta);
-          for (const y of [1.2, 3.2, 7.8, 13.2])
-            b.translate(0, y, 0, () => b.cylinder(3.53, 0.42, 8, C.sandstoneLight));
-          for (let i = 0; i < 8; i++) {
-            const a = (i + 0.5) * (Math.PI / 4);
-            radial(b, 3.5 * Math.cos(Math.PI / 8), 2.2, a, () =>
-              localArchWindow(b, 0, 1.2, 4.2, C.glass, C.sandstoneLight, true),
-            );
-            radial(b, 3.5 * Math.cos(Math.PI / 8), 9.6, a, () =>
-              localArchWindow(b, 0, 1.1, 3.2, C.glass, C.sandstoneLight, true),
-            );
-          }
-          b.translate(0, 17.5, 0, () => {
-            b.cylinder(3.9, 0.8, 8, C.stoneLight);
-            b.translate(0, 0.8, 0, () => {
-              b.cylinder(2.9, 4.6, 8, C.ochrePale);
-              for (let i = 0; i < 8; i++) {
-                const a = (i + 0.5) * (Math.PI / 4);
-                radial(b, 2.9 * Math.cos(Math.PI / 8), 0.9, a, () =>
-                  localArchWindow(b, 0, 1.0, 2.8, C.glass, C.sandstoneLight, true),
-                );
-              }
-              b.translate(0, 4.6, 0, () => {
-                b.cylinder(3.4, 0.6, 8, C.sandstoneLight);
-                b.translate(0, 0.6, 0, () => {
-                  b.dome(3.3, 5.2, 16, C.tileRed, { style: 'onion' });
-                  b.translate(0, 5.0, 0, () => b.cylinder(0.22, 1.5, 6, C.gold, { rTop: 0.05 }));
-                });
-              });
-            });
-          });
-        });
-      }
     },
   },
 ];

@@ -2,7 +2,7 @@
   "landmarkId": "barcelona-cathedral",
   "cityId": "barcelona-gotic",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": -79.7,
     "z": -250
   },
-  "scaleNote": "Catalan Gothic cathedral (~96×40 m) with neo-Gothic west rose facade toward Pla de la Seu, two 53 m OSM bell towers at measured positions and octagonal cimborio lantern (~74 m with cross).",
-  "triangleCount": 8834,
+  "scaleNote": "Catalan Gothic cathedral (~96×40 m) with neo-Gothic west front toward Pla de la Seu: ~90 m central openwork spire, ~58 m facade turrets, two 53 m OSM bell towers and octagonal cimborio lantern (~74 m with cross).",
+  "triangleCount": 9904,
   "boundsLocal": {
     "min": [
       -51.076,
@@ -23,8 +23,8 @@
       -2.73
     ],
     "max": [
-      45.8,
-      75.3,
+      49.4,
+      89.3,
       44.75
     ]
   },
@@ -36,6 +36,13 @@
     {
       "title": "OSM Barcelona Cathedral relation footprint and tower part near (-88.5, -286.9)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Barcelona_Cathedral_Saint_Eulalia.jpg",
+      "author": "Fernando",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/barcelona-cathedral.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

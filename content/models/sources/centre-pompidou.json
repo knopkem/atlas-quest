@@ -2,7 +2,7 @@
   "landmarkId": "centre-pompidou",
   "cityId": "paris-ile-louvre",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,18 +14,18 @@
     "x": 542.1,
     "z": -393.4
   },
-  "scaleNote": "High-tech modernist cultural centre block (~64×46 m) with external colour-coded pipework and escalator tubes on its main facade.",
-  "triangleCount": 5136,
+  "scaleNote": "High-tech modernist cultural centre block (~64×46 m, ~42 m high) with white exoskeleton, rear colour-coded service pipes and a continuous clear diagonal escalator with red undercarriage across the main facade.",
+  "triangleCount": 5272,
   "boundsLocal": {
     "min": [
       -32,
       0,
-      -22
+      -22.204
     ],
     "max": [
       32,
-      40.8,
-      23.41
+      42.1,
+      23.575
     ]
   },
   "references": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM Centre Georges Pompidou way footprint and height 42 m",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://en.wikipedia.org/wiki/File:Pompidou_center.jpg",
+      "author": "Leland",
+      "license": "Cc-by-sa-3.0",
+      "localAsset": "images/centre-pompidou.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

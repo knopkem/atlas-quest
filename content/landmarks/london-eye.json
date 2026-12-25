@@ -24,26 +24,26 @@
   },
   "labelAnchor": {
     "x": 313.1,
-    "y": 139.8,
+    "y": 141.1,
     "z": 56.5
   },
-  "footprintRadius": 63,
+  "footprintRadius": 63.8,
   "model": {
     "section": "landmarks/london-eye.lmr",
     "bounds": {
       "min": [
-        -63.052,
+        -63.751,
         -2,
         -20
       ],
       "max": [
-        63.052,
-        133.827,
+        63.751,
+        135.126,
         42
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-404d4438988a",
-    "sourceSha256": "404d4438988acdd5c2ceb316a3334153e85e233daf33262eba0d6aec4ec7f3d3",
+    "sourceRevision": "atlas-m7-landmarks-v1.1.0-dd3bab69ed38",
+    "sourceSha256": "dd3bab69ed38b9b196274c0cafd63904ff144a6d9f91f9ad51ded0d883638e73",
     "validated": true,
     "yaw": 1.4435
   },
@@ -57,7 +57,7 @@
   "quizCamera": {
     "target": [
       313.1,
-      62.5,
+      63.1,
       56.5
     ],
     "yaw": 1.88,
@@ -70,7 +70,7 @@
   "explorerCamera": {
     "target": [
       313.1,
-      62.5,
+      63.1,
       56.5
     ],
     "yaw": 2.13,

@@ -32,18 +32,18 @@
     "section": "landmarks/santa-maria-del-mar.lmr",
     "bounds": {
       "min": [
-        -19.882,
+        -19.524,
         0,
-        -40.882
+        -40.85
       ],
       "max": [
-        19.882,
+        19.524,
         45.5,
         38.15
       ]
     },
-    "sourceRevision": "atlas-m7-landmarks-v1.0.0-151d4511900d",
-    "sourceSha256": "151d4511900d12097dbb348735e066ad3d45bbc13219c0fd96a1bfac1635bcd2",
+    "sourceRevision": "atlas-m7-landmarks-v1.1.0-5862415c56e4",
+    "sourceSha256": "5862415c56e40e0a968ae3a393b8fb65224141fcffd6c784d8f810ca077256a4",
     "validated": true,
     "yaw": 2.6223
   },

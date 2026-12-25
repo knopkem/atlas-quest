@@ -2,7 +2,7 @@
   "landmarkId": "palau-generalitat-barcelona",
   "cityId": "barcelona-gotic",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,8 +14,8 @@
     "x": -59.9,
     "z": -145.8
   },
-  "scaleNote": "Gothic/Renaissance palazzo block (~35×32 m, matching BLD1 block 37×41 m) with classical columned balcony facade, pediment and rooftop cupola (~37 m).",
-  "triangleCount": 3754,
+  "scaleNote": "Gothic/Renaissance palazzo block (~35×32 m, matching BLD1 block 37×41 m) with Renaissance eight-bay columned balcony facade, low concealed roof, stone balustrade and Catalan flag (~32 m).",
+  "triangleCount": 3996,
   "boundsLocal": {
     "min": [
       -17.6,
@@ -24,8 +24,8 @@
     ],
     "max": [
       17.6,
-      37.2,
-      17.44
+      31.55,
+      17.3
     ]
   },
   "references": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM building block footprint centre (-59.9, -145.8), 37×41 m",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Palau_de_la_Generalitat_de_Catalunya_1.jpg",
+      "author": "AndriySadivskyy",
+      "license": "CC BY-SA 3.0 es",
+      "localAsset": "images/palau-generalitat-barcelona.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

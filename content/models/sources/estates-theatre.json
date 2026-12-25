@@ -2,7 +2,7 @@
   "landmarkId": "estates-theatre",
   "cityId": "prague-old-town",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-landmarks-v1.0.0",
+  "specVersion": "atlas-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,18 +14,18 @@
     "x": 203,
     "z": 204.5
   },
-  "scaleNote": "Neoclassical Estates Theatre ~40 m front width with rusticated arcades on all sides, hexastyle upper portico, balustrades and hipped roof to 28.75 m.",
-  "triangleCount": 7502,
+  "scaleNote": "Neoclassical Estates Theatre ~40 m front width with a recessed pale-olive facade, four-column upper order, triangular pediment, rusticated ground floor, side staircase and red hipped roof to 28.75 m.",
+  "triangleCount": 5724,
   "boundsLocal": {
     "min": [
-      -20.945,
-      0,
-      -25.1
+      -20.7,
+      -0.05,
+      -24.5
     ],
     "max": [
-      20.945,
-      28.75,
-      23.48
+      21.7,
+      29.1,
+      20.95
     ]
   },
   "references": [
@@ -36,6 +36,13 @@
     {
       "title": "OSM relation 5012258 Stavovské divadlo footprint centre (203.0, 204.5)",
       "url": "https://www.openstreetmap.org/relation/5012258"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Stavovsk%C3%A9_divadlo_vstup_2.jpg",
+      "author": "VitVit",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/estates-theatre.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

@@ -2,7 +2,7 @@
   "landmarkId": "berlin-cathedral",
   "cityId": "berlin-mitte",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-landmarks-v1.0.0",
+  "specVersion": "atlas-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (Atlas Quest curated architectural primitives)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -15,7 +15,7 @@
     "z": -178
   },
   "scaleNote": "Monumental neo-Renaissance sandstone cathedral (~76×76 m core, ~94 m incl. portals) with dark verdigris main dome and 4 corner cupolas to ~102 m.",
-  "triangleCount": 15404,
+  "triangleCount": 28184,
   "boundsLocal": {
     "min": [
       -45,
@@ -36,6 +36,13 @@
     {
       "title": "OSM Berliner Dom footprint centre near (746.2, -176.4)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:141227_Berliner_Dom.jpg",
+      "author": "Ansgar Koreng",
+      "license": "CC BY 3.0 de",
+      "localAsset": "images/berlin-cathedral.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."

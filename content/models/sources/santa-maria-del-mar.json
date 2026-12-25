@@ -2,7 +2,7 @@
   "landmarkId": "santa-maria-del-mar",
   "cityId": "barcelona-gotic",
   "modelType": "explicit-authored-low-poly",
-  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "specVersion": "atlas-m7-landmarks-v1.1.0",
   "generator": "tools/models/*.mjs (M7 release-city curated models)",
   "author": "Atlas Quest contributors",
   "geometryLicense": "CC0-1.0",
@@ -14,16 +14,16 @@
     "x": 391.8,
     "z": -247.8
   },
-  "scaleNote": "Catalan Gothic basilica (stepped nave and side-aisle body ~77×35 m, twin octagonal west towers to ~43 m and large rose window, roof lantern ~45 m).",
-  "triangleCount": 6076,
+  "scaleNote": "Catalan Gothic basilica (stepped nave and side-aisle body ~77×35 m) with slender twin octagonal west towers to ~45 m, intricate rose window and deep pointed west portal; roof lantern ~45.5 m.",
+  "triangleCount": 9302,
   "boundsLocal": {
     "min": [
-      -19.882,
+      -19.524,
       0,
-      -40.882
+      -40.85
     ],
     "max": [
-      19.882,
+      19.524,
       45.5,
       38.15
     ]
@@ -36,6 +36,13 @@
     {
       "title": "OSM Basílica de Santa Maria del Mar way 51260215 footprint (35×83 m)",
       "url": "https://www.openstreetmap.org/"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Santa_Maria_del_Mar,_Barcelona_%E2%80%93_Main_fa%C3%A7ade_(perspective_corrected).png",
+      "author": "Original photograph: Urga Derivative work: Hendrik Manuels Stoops Lugo (2026-12-19)",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/santa-maria-del-mar.webp"
     }
   ],
   "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
