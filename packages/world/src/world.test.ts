@@ -59,4 +59,17 @@ describe('static CityWorld', () => {
     const bounds = landmarkWorldBounds(fp.position, fp.yaw, fp.localMin, fp.localMax);
     expect(bounds.max[1]).toBe(70);
   });
+
+  it('applies optional extra clearance around landmark envelopes only for generic suppression', () => {
+    const pack = loadPraguePack();
+    const candidate = pack.buildings[0]!;
+    const fp = {
+      position: [candidate.originX + 60, 0, candidate.originZ] as [number, number, number],
+      yaw: 0,
+      localMin: [-5, 0, -5] as [number, number, number],
+      localMax: [5, 20, 5] as [number, number, number],
+    };
+    expect(buildingOverlapsLandmark(candidate, fp)).toBe(false);
+    expect(buildingOverlapsLandmark(candidate, { ...fp, clearanceRadius: 40 })).toBe(true);
+  });
 });

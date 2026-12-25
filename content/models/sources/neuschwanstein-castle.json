@@ -1,0 +1,45 @@
+{
+  "landmarkId": "neuschwanstein-castle",
+  "cityId": "schwangau-castles",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-germany-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Germany tour-pack satellite expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.3336,
+  "positionLocal": {
+    "x": 16.1,
+    "z": -5.86
+  },
+  "scaleNote": "Neuschwanstein Castle at metre scale: picturesque pale-limestone Palas with steep dark hip roof crowning a steep ~15 m rocky crag and stone retaining terrace; castle group footprint ~90 x 46 m on an overall rocky base span of ~112 x 66 m, square keep shaft top at 70 m above ground y=0 (55 m above the 15 m terrace, roof apex ~83 m, finial ~86 m), two freestanding slender round towers with blue-grey conical caps reaching ~75 m and ~72 m cone tips, and gatehouse group on the west approach.",
+  "triangleCount": 40585,
+  "boundsLocal": {
+    "min": [
+      -60,
+      0,
+      -33.064
+    ],
+    "max": [
+      51.553,
+      86.1,
+      32.609
+    ]
+  },
+  "references": [
+    {
+      "title": "Neuschwanstein Castle",
+      "url": "https://en.wikipedia.org/wiki/Neuschwanstein_Castle"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg",
+      "author": "AuHaidhausen",
+      "license": "CC BY 4.0",
+      "localAsset": "images/neuschwanstein-castle.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

@@ -1,0 +1,544 @@
+{
+  "queries": [
+    {
+      "id": "colosseum",
+      "name": "Colosseum",
+      "enTitle": "Colosseum",
+      "localName": "Colosseo",
+      "localLang": "it",
+      "category": "amphitheatre",
+      "difficulty": 1,
+      "importance": 100,
+      "qid": "Q10285",
+      "wgs84": {
+        "lon": 12.492222,
+        "lat": 41.890278
+      }
+    },
+    {
+      "id": "roman-forum",
+      "name": "Roman Forum",
+      "enTitle": "Roman Forum",
+      "localName": "Foro Romano",
+      "localLang": "it",
+      "category": "ruins",
+      "difficulty": 2,
+      "importance": 98,
+      "qid": "Q180212",
+      "wgs84": {
+        "lon": 12.4852,
+        "lat": 41.8922
+      }
+    },
+    {
+      "id": "pantheon-rome",
+      "name": "Pantheon",
+      "enTitle": "Pantheon, Rome",
+      "localName": "Pantheon",
+      "localLang": "it",
+      "category": "basilica",
+      "difficulty": 1,
+      "importance": 99,
+      "qid": "Q99309",
+      "wgs84": {
+        "lon": 12.476944,
+        "lat": 41.898611
+      }
+    },
+    {
+      "id": "trevi-fountain",
+      "name": "Trevi Fountain",
+      "enTitle": "Trevi Fountain",
+      "localName": "Fontana di Trevi",
+      "localLang": "it",
+      "category": "fountain",
+      "difficulty": 1,
+      "importance": 96,
+      "qid": "Q185382",
+      "wgs84": {
+        "lon": 12.483313,
+        "lat": 41.900932
+      }
+    },
+    {
+      "id": "spanish-steps",
+      "name": "Spanish Steps",
+      "enTitle": "Spanish Steps",
+      "localName": "Scalinata di Trinità dei Monti",
+      "localLang": "it",
+      "category": "monument",
+      "difficulty": 1,
+      "importance": 94,
+      "qid": "Q848072",
+      "wgs84": {
+        "lon": 12.48278,
+        "lat": 41.90611
+      }
+    },
+    {
+      "id": "st-peters-basilica",
+      "name": "St. Peter's Basilica",
+      "enTitle": "St. Peter's Basilica",
+      "localName": "Basilica di San Pietro in Vaticano",
+      "localLang": "it",
+      "category": "basilica",
+      "difficulty": 1,
+      "importance": 100,
+      "qid": "Q12512",
+      "wgs84": {
+        "lon": 12.453417,
+        "lat": 41.902222
+      }
+    },
+    {
+      "id": "parthenon",
+      "name": "Parthenon",
+      "enTitle": "Parthenon",
+      "localName": "Παρθενώνας",
+      "localLang": "el",
+      "category": "temple",
+      "difficulty": 1,
+      "importance": 100,
+      "qid": "Q10288",
+      "wgs84": {
+        "lon": 23.726601,
+        "lat": 37.971527
+      }
+    },
+    {
+      "id": "erechtheion",
+      "name": "Erechtheion",
+      "enTitle": "Erechtheion",
+      "localName": "Ερέχθειο",
+      "localLang": "el",
+      "category": "temple",
+      "difficulty": 3,
+      "importance": 94,
+      "qid": "Q242741",
+      "wgs84": {
+        "lon": 23.726528,
+        "lat": 37.972083
+      }
+    },
+    {
+      "id": "propylaea-athens",
+      "name": "Propylaea",
+      "enTitle": "Propylaea (Acropolis of Athens)",
+      "localName": "Προπύλαια",
+      "localLang": "el",
+      "category": "monument",
+      "difficulty": 3,
+      "importance": 90,
+      "qid": "Q3407649",
+      "wgs84": {
+        "lon": 23.725111,
+        "lat": 37.971694
+      }
+    },
+    {
+      "id": "temple-of-athena-nike",
+      "name": "Temple of Athena Nike",
+      "enTitle": "Temple of Athena Nike",
+      "localName": "Ναός Αθηνάς Νίκης",
+      "localLang": "el",
+      "category": "temple",
+      "difficulty": 3,
+      "importance": 88,
+      "qid": "Q384813",
+      "wgs84": {
+        "lon": 23.7249,
+        "lat": 37.9715
+      }
+    },
+    {
+      "id": "temple-of-olympian-zeus",
+      "name": "Temple of Olympian Zeus",
+      "enTitle": "Temple of Olympian Zeus, Athens",
+      "localName": "Ναός του Ολυμπίου Διός",
+      "localLang": "el",
+      "category": "temple",
+      "difficulty": 2,
+      "importance": 92,
+      "qid": "Q1123019",
+      "wgs84": {
+        "lon": 23.733078,
+        "lat": 37.969372
+      }
+    },
+    {
+      "id": "panathenaic-stadium",
+      "name": "Panathenaic Stadium",
+      "enTitle": "Panathenaic Stadium",
+      "localName": "Παναθηναϊκό Στάδιο",
+      "localLang": "el",
+      "category": "stadium",
+      "difficulty": 2,
+      "importance": 92,
+      "qid": "Q208811",
+      "wgs84": {
+        "lon": 23.741111,
+        "lat": 37.968333
+      }
+    },
+    {
+      "id": "belem-tower",
+      "name": "Belém Tower",
+      "enTitle": "Belém Tower",
+      "localName": "Torre de Belém",
+      "localLang": "pt",
+      "category": "fortress",
+      "difficulty": 1,
+      "importance": 100,
+      "qid": "Q215003",
+      "wgs84": {
+        "lon": -9.215833,
+        "lat": 38.691389
+      }
+    },
+    {
+      "id": "jeronimos-monastery",
+      "name": "Jerónimos Monastery",
+      "enTitle": "Jerónimos Monastery",
+      "localName": "Mosteiro dos Jerónimos",
+      "localLang": "pt",
+      "category": "monastery",
+      "difficulty": 2,
+      "importance": 96,
+      "qid": "Q272781",
+      "wgs84": {
+        "lon": -9.205601,
+        "lat": 38.697846
+      }
+    },
+    {
+      "id": "monument-to-the-discoveries",
+      "name": "Monument to the Discoveries",
+      "enTitle": "Monument of the Discoveries",
+      "localName": "Padrão dos Descobrimentos",
+      "localLang": "pt",
+      "category": "monument",
+      "difficulty": 2,
+      "importance": 91,
+      "qid": "Q1133712",
+      "wgs84": {
+        "lon": -9.20569,
+        "lat": 38.693676
+      }
+    },
+    {
+      "id": "sao-jorge-castle",
+      "name": "São Jorge Castle",
+      "enTitle": "São Jorge Castle",
+      "localName": "Castelo de São Jorge",
+      "localLang": "pt",
+      "category": "castle",
+      "difficulty": 2,
+      "importance": 95,
+      "qid": "Q636780",
+      "wgs84": {
+        "lon": -9.13333,
+        "lat": 38.71389
+      }
+    },
+    {
+      "id": "lisbon-cathedral",
+      "name": "Lisbon Cathedral",
+      "enTitle": "Lisbon Cathedral",
+      "localName": "Sé de Lisboa",
+      "localLang": "pt",
+      "category": "cathedral",
+      "difficulty": 2,
+      "importance": 89,
+      "qid": "Q432290",
+      "wgs84": {
+        "lon": -9.132983,
+        "lat": 38.70985
+      }
+    },
+    {
+      "id": "praca-do-comercio",
+      "name": "Praça do Comércio",
+      "enTitle": "Praça do Comércio",
+      "localName": "Praça do Comércio",
+      "localLang": "pt",
+      "category": "square",
+      "difficulty": 2,
+      "importance": 91,
+      "qid": "Q999002",
+      "wgs84": {
+        "lon": -9.136667,
+        "lat": 38.713611
+      }
+    },
+    {
+      "id": "hungarian-parliament",
+      "name": "Hungarian Parliament Building",
+      "enTitle": "Hungarian Parliament Building",
+      "localName": "Országház",
+      "localLang": "hu",
+      "category": "parliament",
+      "difficulty": 1,
+      "importance": 100,
+      "qid": "Q11819",
+      "wgs84": {
+        "lon": 19.045556,
+        "lat": 47.506944
+      }
+    },
+    {
+      "id": "buda-castle",
+      "name": "Buda Castle",
+      "enTitle": "Buda Castle",
+      "localName": "Budavári Palota",
+      "localLang": "hu",
+      "category": "palace",
+      "difficulty": 2,
+      "importance": 95,
+      "qid": "Q46313",
+      "wgs84": {
+        "lon": 19.039722,
+        "lat": 47.496111
+      }
+    },
+    {
+      "id": "fishermans-bastion",
+      "name": "Fisherman's Bastion",
+      "enTitle": "Fisherman's Bastion",
+      "localName": "Halászbástya",
+      "localLang": "hu",
+      "category": "monument",
+      "difficulty": 2,
+      "importance": 92,
+      "qid": "Q493117",
+      "wgs84": {
+        "lon": 19.03472,
+        "lat": 47.50222
+      }
+    },
+    {
+      "id": "matthias-church-budapest",
+      "name": "Matthias Church",
+      "enTitle": "Matthias Church",
+      "localName": "Mátyás-templom",
+      "localLang": "hu",
+      "category": "church",
+      "difficulty": 2,
+      "importance": 90,
+      "qid": "Q493133",
+      "wgs84": {
+        "lon": 19.034167,
+        "lat": 47.501944
+      }
+    },
+    {
+      "id": "szechenyi-chain-bridge",
+      "name": "Széchenyi Chain Bridge",
+      "enTitle": "Széchenyi Chain Bridge",
+      "localName": "Széchenyi lánchíd",
+      "localLang": "hu",
+      "category": "bridge",
+      "difficulty": 1,
+      "importance": 97,
+      "qid": "Q465534",
+      "wgs84": {
+        "lon": 19.043611,
+        "lat": 47.498889
+      }
+    },
+    {
+      "id": "st-stephens-basilica-budapest",
+      "name": "St. Stephen's Basilica",
+      "enTitle": "St. Stephen's Basilica",
+      "localName": "Szent István-bazilika",
+      "localLang": "hu",
+      "category": "basilica",
+      "difficulty": 2,
+      "importance": 91,
+      "qid": "Q338665",
+      "wgs84": {
+        "lon": 19.053889,
+        "lat": 47.500833
+      }
+    },
+    {
+      "id": "royal-castle-warsaw",
+      "name": "Royal Castle",
+      "enTitle": "Royal Castle, Warsaw",
+      "localName": "Zamek Królewski w Warszawie",
+      "localLang": "pl",
+      "category": "castle",
+      "difficulty": 1,
+      "importance": 97,
+      "qid": "Q756098",
+      "wgs84": {
+        "lon": 21.014167,
+        "lat": 52.247778
+      }
+    },
+    {
+      "id": "old-town-market-place-warsaw",
+      "name": "Old Town Market Place",
+      "enTitle": "Old Town Market Square",
+      "localName": "Rynek Starego Miasta w Warszawie",
+      "localLang": "pl",
+      "category": "market-square",
+      "difficulty": 2,
+      "importance": 93,
+      "qid": "Q2712497",
+      "wgs84": {
+        "lon": 21.0122,
+        "lat": 52.2497
+      }
+    },
+    {
+      "id": "warsaw-barbican",
+      "name": "Warsaw Barbican",
+      "enTitle": "Warsaw Barbican",
+      "localName": "Barbakan Warszawski",
+      "localLang": "pl",
+      "category": "fortress",
+      "difficulty": 2,
+      "importance": 88,
+      "qid": "Q1108269",
+      "wgs84": {
+        "lon": 21.01,
+        "lat": 52.2506
+      }
+    },
+    {
+      "id": "st-johns-archcathedral-warsaw",
+      "name": "St. John's Archcathedral",
+      "enTitle": "St. John's Archcathedral, Warsaw",
+      "localName": "Archikatedra św. Jana w Warszawie",
+      "localLang": "pl",
+      "category": "cathedral",
+      "difficulty": 3,
+      "importance": 90,
+      "qid": "Q648754",
+      "wgs84": {
+        "lon": 21.013611,
+        "lat": 52.248889
+      }
+    },
+    {
+      "id": "sigismunds-column",
+      "name": "Sigismund's Column",
+      "enTitle": "Sigismund's Column",
+      "localName": "Kolumna Zygmunta III Wazy",
+      "localLang": "pl",
+      "category": "monument",
+      "difficulty": 1,
+      "importance": 93,
+      "qid": "Q958585",
+      "wgs84": {
+        "lon": 21.013389,
+        "lat": 52.24725
+      }
+    },
+    {
+      "id": "palace-of-culture-and-science",
+      "name": "Palace of Culture and Science",
+      "enTitle": "Palace of Culture and Science",
+      "localName": "Pałac Kultury i Nauki",
+      "localLang": "pl",
+      "category": "tower",
+      "difficulty": 1,
+      "importance": 97,
+      "qid": "Q167566",
+      "wgs84": {
+        "lon": 21.006389,
+        "lat": 52.231667
+      }
+    },
+    {
+      "id": "royal-palace-stockholm",
+      "name": "Royal Palace",
+      "enTitle": "Stockholm Palace",
+      "localName": "Stockholms slott",
+      "localLang": "sv",
+      "category": "palace",
+      "difficulty": 1,
+      "importance": 97,
+      "qid": "Q750444",
+      "wgs84": {
+        "lon": 18.071667,
+        "lat": 59.326667
+      }
+    },
+    {
+      "id": "stockholm-cathedral",
+      "name": "Stockholm Cathedral",
+      "enTitle": "Storkyrkan",
+      "localName": "Storkyrkan",
+      "localLang": "sv",
+      "category": "cathedral",
+      "difficulty": 2,
+      "importance": 90,
+      "qid": "Q1133075",
+      "wgs84": {
+        "lon": 18.070556,
+        "lat": 59.325833
+      }
+    },
+    {
+      "id": "stockholm-city-hall",
+      "name": "Stockholm City Hall",
+      "enTitle": "Stockholm City Hall",
+      "localName": "Stockholms stadshus",
+      "localLang": "sv",
+      "category": "town-hall",
+      "difficulty": 1,
+      "importance": 98,
+      "qid": "Q648483",
+      "wgs84": {
+        "lon": 18.054722,
+        "lat": 59.3275
+      }
+    },
+    {
+      "id": "swedish-parliament-house",
+      "name": "Swedish Parliament House",
+      "enTitle": "Parliament House, Stockholm",
+      "localName": "Riksdagshuset",
+      "localLang": "sv",
+      "category": "parliament",
+      "difficulty": 2,
+      "importance": 90,
+      "qid": "Q1101073",
+      "wgs84": {
+        "lon": 18.0675,
+        "lat": 59.3275
+      }
+    },
+    {
+      "id": "vasa-museum",
+      "name": "Vasa Museum",
+      "enTitle": "Vasa Museum",
+      "localName": "Vasamuseet",
+      "localLang": "sv",
+      "category": "museum",
+      "difficulty": 2,
+      "importance": 96,
+      "qid": "Q901371",
+      "wgs84": {
+        "lon": 18.09139,
+        "lat": 59.32807
+      }
+    },
+    {
+      "id": "riddarholmen-church",
+      "name": "Riddarholmen Church",
+      "enTitle": "Riddarholmen Church",
+      "localName": "Riddarholmskyrkan",
+      "localLang": "sv",
+      "category": "church",
+      "difficulty": 2,
+      "importance": 88,
+      "qid": "Q657118",
+      "wgs84": {
+        "lon": 18.064722,
+        "lat": 59.324722
+      }
+    }
+  ]
+}

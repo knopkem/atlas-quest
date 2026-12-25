@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "st-stephens-basilica-budapest",
+  "cityId": "budapest-danube-centre",
+  "name": "St. Stephen's Basilica",
+  "localName": "Szent István-bazilika",
+  "aliases": [
+    "St. Stephen's Basilica Budapest",
+    "Budapest Basilica of St. Stephen",
+    "Szent István-bazilika Budapest"
+  ],
+  "countryCode": "HU",
+  "category": "basilica",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 91,
+  "position": {
+    "x": 750.26,
+    "y": 0,
+    "z": 79.22
+  },
+  "wgs84": {
+    "lon": 19.053889,
+    "lat": 47.500833
+  },
+  "labelAnchor": {
+    "x": 750.26,
+    "y": 99.9,
+    "z": 79.22
+  },
+  "footprintRadius": 47.2,
+  "model": {
+    "section": "landmarks/st-stephens-basilica-budapest.lmr",
+    "bounds": {
+      "min": [
+        -50.2,
+        0,
+        -31.7
+      ],
+      "max": [
+        44.2,
+        95.9,
+        31.7
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-66cd7bce6524",
+    "sourceSha256": "66cd7bce65248b9c9c843d880d342b1c64aec416026febe0a32cf5842e818ad1",
+    "validated": true,
+    "yaw": 0.1685
+  },
+  "image": {
+    "section": "images/st-stephens-basilica-budapest.webp",
+    "alt": "Photograph of St. Stephen's Basilica in budapest-danube-centre showing the landmark's real architecture",
+    "author": "Marc Ryckaert ( MJJR )",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Budapest_Szent_Istvan_Bazilika_R01.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      750.26,
+      44.1,
+      79.22
+    ],
+    "yaw": -1.4,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      750.26,
+      44.1,
+      79.22
+    ],
+    "yaw": -0.93,
+    "zoomIndex": -1
+  },
+  "summary": "In the Lipótváros district of central Budapest on the Pest side, St. Stephen's Basilica is the largest church in Budapest and a Catholic co-cathedral honouring Hungary's first king, Stephen. Begun in 1851 and completed in the early twentieth century, its classical exterior blends neoclassical and neo-Renaissance forms with a columned entrance front, mosaic tympanum, two large bell towers, and a central dome. At 96 metres tall, its dome matches the Hungarian Parliament.",
+  "fact": "The basilica's southern bell tower holds Hungary's largest bell, the bourdon known as the Great St. Stephen Bell, weighing over nine tonnes. Meanwhile, its 96-metre height matches the Parliament to symbolize the equal importance of spiritual and worldly thought, and regulations long barred taller buildings in Budapest.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/St._Stephen%27s_Basilica",
+      "title": "St. Stephen's Basilica",
+      "language": "en",
+      "revision": "1392660795",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q338665",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

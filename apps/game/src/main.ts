@@ -16,6 +16,7 @@ import {
 } from '@atlas/quiz';
 import {
   CityBundleCache,
+  landmarksForTourPack,
   loadCityBundle,
   parseContentIndex,
   toQuizLandmark,
@@ -24,6 +25,7 @@ import {
   type CityContent,
   type LandmarkContent,
   type RootContentIndex,
+  type TourPackContent,
 } from '@atlas/map-format';
 import { CityView } from './city-view';
 import { SoundEngine } from './sound';
@@ -34,6 +36,8 @@ type ModalId = 'fact-card' | 'panel-journal' | 'panel-settings' | 'panel-about' 
 
 interface ActiveTour {
   mode: 'standard' | 'daily' | 'review';
+  packId: string;
+  pool: QuizLandmark[];
   seed: number;
   dailyKey?: string | undefined;
   plan: TourPlan;
@@ -43,8 +47,9 @@ interface ActiveTour {
   postcardsBefore: Set<string>;
 }
 
-interface SavedTourSession {
+export interface SavedTourSession {
   mode: 'standard' | 'daily' | 'review';
+  packId: string;
   seed: number;
   dailyKey?: string | undefined;
   roundIndex: number;
@@ -130,7 +135,7 @@ function isAbortError(error: unknown): boolean {
   return error instanceof DOMException && error.name === 'AbortError';
 }
 
-function parseSavedSession(raw: Record<string, unknown> | null): SavedTourSession | null {
+export function parseSavedSession(raw: Record<string, unknown> | null): SavedTourSession | null {
   if (!raw || typeof raw !== 'object') return null;
   const mode = raw.mode;
   if (mode !== 'standard' && mode !== 'daily' && mode !== 'review') return null;
@@ -148,8 +153,14 @@ function parseSavedSession(raw: Record<string, unknown> | null): SavedTourSessio
   }
   if (raw.roundIndex >= rounds.length) return null;
   const results = Array.isArray(raw.results) ? (raw.results as RoundResult[]) : [];
+  const hasLeipzigRound = rounds.some((r) => r.cityId === 'leipzig-center');
+  if (mode === 'daily' && hasLeipzigRound) return null;
+  let packId = typeof raw.packId === 'string' && raw.packId.length > 0 ? raw.packId : 'europe';
+  if (mode === 'standard' && hasLeipzigRound) packId = 'germany';
+  if (mode === 'review') packId = 'europe';
   const session: SavedTourSession = {
     mode,
+    packId,
     seed: raw.seed >>> 0,
     roundIndex: raw.roundIndex,
     results,
@@ -172,6 +183,7 @@ export class AtlasQuestApp {
   readonly cities = new Map<string, CityContent>();
   readonly landmarks = new Map<string, LandmarkContent>();
   readonly quizLandmarks: QuizLandmark[] = [];
+  selectedTourPackId = 'europe';
   readonly journal: JournalStore;
   readonly sound: SoundEngine;
   readonly bundleCache: CityBundleCache;
@@ -201,6 +213,7 @@ export class AtlasQuestApp {
   private modalReturnFocus: HTMLElement | null = null;
   private bootedPreview = false;
   private readonly contactMode: boolean;
+  private readonly cityNames = new Map<string, string>();
 
   constructor(content: RootContentIndex, contactMode: boolean) {
     this.content = content;
@@ -215,12 +228,32 @@ export class AtlasQuestApp {
 
     for (const city of content.cities) this.cities.set(city.id, city);
     for (const lm of content.landmarks) this.landmarks.set(lm.id, lm);
-    const cityNames = new Map(content.cities.map((c) => [c.id, c.name]));
+    const cityNames = this.cityNames;
+    for (const c of content.cities) cityNames.set(c.id, c.name);
     for (const lm of content.landmarks) {
       if (lm.status !== 'quiz-ready') continue;
-      this.quizLandmarks.push(toQuizLandmark(lm, cityNames.get(lm.cityId) ?? lm.cityId));
+      this.quizLandmarks.push(
+        toQuizLandmark(
+          lm,
+          cityNames.get(lm.cityId) ?? lm.cityId,
+          this.cities.get(lm.cityId)?.continentId ?? 'europe',
+        ),
+      );
     }
     this.lastCityId = content.cities[0]?.id ?? 'prague-old-town';
+
+    if (!content.tourPacks.some((p) => p.id === this.selectedTourPackId)) {
+      this.selectedTourPackId = content.tourPacks[0]?.id ?? 'europe';
+    }
+    const packSelect = el<HTMLSelectElement>('tour-pack-select');
+    packSelect.textContent = '';
+    for (const pack of content.tourPacks) {
+      const opt = document.createElement('option');
+      opt.value = pack.id;
+      opt.textContent = pack.name;
+      packSelect.appendChild(opt);
+    }
+    packSelect.value = this.selectedTourPackId;
 
     const byUrl = new Map<string, CityContent>();
     for (const city of content.cities) byUrl.set(assetUrl(city.bundlePath), city);
@@ -453,6 +486,39 @@ export class AtlasQuestApp {
 
   // ---------- Home and loading ----------
 
+  private findTourPack(packId: string): TourPackContent | undefined {
+    return (
+      this.content.tourPacks.find((p) => p.id === packId) ??
+      this.content.tourPacks.find((p) => p.id === 'europe')
+    );
+  }
+
+  poolForTourPack(packId: string): QuizLandmark[] {
+    const pack = this.findTourPack(packId);
+    if (!pack) return this.quizLandmarks;
+    return landmarksForTourPack(this.content, pack)
+      .filter((lm) => lm.status === 'quiz-ready')
+      .map((lm) =>
+        toQuizLandmark(
+          lm,
+          this.cityNames.get(lm.cityId) ?? lm.cityId,
+          this.cities.get(lm.cityId)?.continentId ?? 'europe',
+        ),
+      );
+  }
+
+  allReviewPool(): QuizLandmark[] {
+    return this.content.landmarks
+      .filter((lm) => lm.status === 'quiz-ready' && this.cities.get(lm.cityId)?.continentId === 'europe')
+      .map((lm) =>
+        toQuizLandmark(
+          lm,
+          this.cityNames.get(lm.cityId) ?? lm.cityId,
+          this.cities.get(lm.cityId)?.continentId ?? 'europe',
+        ),
+      );
+  }
+
   async showHome(previewCityId?: string): Promise<void> {
     this.closeAllModals();
     this.clearQuizPhoto();
@@ -462,7 +528,7 @@ export class AtlasQuestApp {
     const controller = new AbortController();
     this.previewController = controller;
     this.showScreen('home');
-    document.title = 'Atlas Quest';
+    document.title = 'Atlas Quest: Europe';
     this.refreshHomeUi();
 
     const city = this.cities.get(previewCityId ?? this.lastCityId) ?? this.content.cities[0]!;
@@ -496,13 +562,18 @@ export class AtlasQuestApp {
     if (saved) {
       continueBtn.textContent = `Continue Tour (Round ${saved.roundIndex + 1} / ${saved.rounds.length})`;
     }
+    const packSelect = el<HTMLSelectElement>('tour-pack-select');
+    packSelect.value = this.selectedTourPackId;
     const daily = dailyTourSeed(new Date(), this.content.contentVersion);
     el('btn-daily-tour').textContent = `Daily Tour · ${daily.key} (UTC)`;
+    const pool = this.poolForTourPack(this.selectedTourPackId);
     let postcards = 0;
-    for (const p of Object.values(this.journal.data.landmarks)) if (p.postcardUnlocked) postcards++;
+    for (const ql of pool) {
+      if (this.journal.data.landmarks[ql.id]?.postcardUnlocked) postcards++;
+    }
     const reviewCount = this.journal.data.reviewQueue.length;
     el('home-stats').textContent =
-      `${postcards} / ${this.quizLandmarks.length} postcards unlocked · ${reviewCount} landmark(s) in review list · ` +
+      `${postcards} / ${pool.length} postcards unlocked · ${reviewCount} landmark(s) in review list · ` +
       `${this.journal.data.completedTours.length} tour(s) completed`;
   }
 
@@ -553,6 +624,8 @@ export class AtlasQuestApp {
     this.loadController?.abort();
     this.closeAllModals();
     const mode = options.mode ?? (options.reviewIds ? 'review' : 'standard');
+    const packId = mode === 'standard' ? this.selectedTourPackId : 'europe';
+    const pool = mode === 'review' ? this.allReviewPool() : this.poolForTourPack(packId);
     const seed =
       options.seed ??
       (Date.now() ^ Math.imul(hash32(String(Math.floor(performance.now()))), 0x85ebca6b)) >>> 0;
@@ -563,7 +636,7 @@ export class AtlasQuestApp {
       return;
     }
     const planOptions: Parameters<typeof createTourPlan>[0] = {
-      landmarks: this.quizLandmarks,
+      landmarks: pool,
       seed,
       rounds: mode === 'review' ? Math.min(10, reviewIds.length) : 10,
       reviewLandmarkIds: reviewIds,
@@ -577,6 +650,8 @@ export class AtlasQuestApp {
     }
     this.activeTour = {
       mode,
+      packId,
+      pool,
       seed,
       ...(options.dailyKey ? { dailyKey: options.dailyKey } : {}),
       plan,
@@ -597,6 +672,7 @@ export class AtlasQuestApp {
     }
     const session: SavedTourSession = {
       mode: tour.mode,
+      packId: tour.packId,
       seed: tour.seed,
       ...(tour.dailyKey ? { dailyKey: tour.dailyKey } : {}),
       roundIndex: roundIndexOverride ?? tour.roundIndex,
@@ -609,11 +685,20 @@ export class AtlasQuestApp {
   continueSavedTour(): void {
     const saved = parseSavedSession(this.journal.data.savedSession);
     if (!saved) {
+      if (this.journal.data.savedSession) this.journal.setSavedSession(null);
       this.refreshHomeUi();
       return;
     }
-    // Validate that referenced landmarks are still quiz-ready.
-    if (!saved.rounds.every((r) => this.landmarks.get(r.landmarkId)?.status === 'quiz-ready')) {
+    const pool = saved.mode === 'review' ? this.allReviewPool() : this.poolForTourPack(saved.packId);
+    const poolIds = new Set(pool.map((l) => l.id));
+    // Validate that referenced landmarks are still quiz-ready and in the pack pool (except review).
+    if (
+      !saved.rounds.every(
+        (r) =>
+          this.landmarks.get(r.landmarkId)?.status === 'quiz-ready' &&
+          (saved.mode === 'review' || poolIds.has(r.landmarkId)),
+      )
+    ) {
       this.journal.setSavedSession(null);
       this.refreshHomeUi();
       return;
@@ -626,6 +711,8 @@ export class AtlasQuestApp {
     }
     this.activeTour = {
       mode: saved.mode,
+      packId: saved.packId,
+      pool,
       seed: saved.seed,
       ...(saved.dailyKey ? { dailyKey: saved.dailyKey } : {}),
       plan: { seed: saved.seed, rounds: saved.rounds },
@@ -772,7 +859,7 @@ export class AtlasQuestApp {
       if (controller.signal.aborted || this.loadController !== controller) return;
 
       const round = new RoundController(
-        this.quizLandmarks,
+        tour.pool,
         planned,
         this.journal.data.settings.choiceCount,
         new SeededRandom(roundSeed(tour.seed, roundIndex)),
@@ -1026,6 +1113,7 @@ export class AtlasQuestApp {
       firstAttemptCount,
       rounds: tour.results.length,
       landmarkIds: tour.results.map((r) => r.landmarkId),
+      packId: tour.packId,
       ...(tour.dailyKey ? { dailyKey: tour.dailyKey } : {}),
     });
     this.journal.setSavedSession(null);
@@ -1502,6 +1590,10 @@ export class AtlasQuestApp {
   // ---------- Event wiring ----------
 
   private bindUiEvents(): void {
+    el('tour-pack-select').addEventListener('change', () => {
+      this.selectedTourPackId = el<HTMLSelectElement>('tour-pack-select').value;
+      this.refreshHomeUi();
+    });
     el('btn-new-tour').addEventListener('click', () => {
       this.sound.unlock();
       void this.startNewTour();

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "parthenon",
+    "localName": "Παρθενώνας",
+    "aliases": ["Parthenon of Athens", "Temple of Athena Parthenos", "Parthenōn"],
+    "category": "temple",
+    "difficulty": 1,
+    "importance": 100,
+    "summary": "Standing on the rocky plateau of the Athenian Acropolis, the Parthenon is a Doric temple dedicated to Athena, built from 447 to 438 BC with decoration continuing until 432 BC. Unlike the smaller Ionic shrines nearby, it is a broad rectangular structure ringed by a continuous Pentelic marble colonnade, with eight columns on its gable ends and seventeen along each flank. Triangular pediments crown its ends above the partially ruined cella.",
+    "fact": "A Venetian bomb struck the building during the 1687 siege of the Acropolis, when the Ottomans were using it as a munitions dump, causing an explosion that severely damaged it.",
+    "referenceUrls": ["https://en.wikipedia.org/wiki/Parthenon", "https://www.wikidata.org/wiki/Q10288"]
+  },
+  {
+    "id": "erechtheion",
+    "localName": "Ερέχθειο",
+    "aliases": ["Erechtheum", "Temple of Athena Polias", "Erechtheion of Athens"],
+    "category": "temple",
+    "difficulty": 3,
+    "importance": 94,
+    "summary": "Set on the north side of the Acropolis of Athens, the Erechtheion is a smaller Ionic temple traditionally dated to about 421–406 BC, though some scholars place its start in the 430s. Its asymmetrical, multi-level massing breaks the temple grid: a six-column Ionic porch faces east, a tall portico projects on the north, and the south-facing Porch of the Maidens replaces columns with six sculpted female caryatids standing on a low wall.",
+    "fact": "Its entablature frieze combined dark blue Eleusinian limestone with attached white Pentelic marble figures, producing a rare cameo-like colour contrast among Ionic temples.",
+    "referenceUrls": ["https://en.wikipedia.org/wiki/Erechtheion", "https://www.wikidata.org/wiki/Q242741"]
+  },
+  {
+    "id": "propylaea-athens",
+    "localName": "Προπύλαια",
+    "aliases": ["Propylaia", "Propylaea of Athens", "Acropolis Gateway"],
+    "category": "monument",
+    "difficulty": 3,
+    "importance": 90,
+    "summary": "Marking the western entrance to the Acropolis of Athens, the Propylaea is a monumental Classical gateway complex designed by Mnesikles and built from 437 to 432 BC as part of the Periklean building programme. Its broad Doric facade of six columns, projecting lateral wings and deep central hall announce an entrance rather than a self-contained temple. Inside, a processional passage lined with Ionic columns and divided by five doorways leads upward onto the citadel plateau.",
+    "fact": "The project was abandoned unfinished in 432 BC; lifting bosses left protruding from stone blocks and undressed masonry surfaces remain visible as traces of that interrupted work.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Propylaea_(Acropolis_of_Athens)",
+      "https://www.wikidata.org/wiki/Q3407649"
+    ]
+  },
+  {
+    "id": "temple-of-athena-nike",
+    "localName": "Ναός Αθηνάς Νίκης",
+    "aliases": ["Athena Nike Temple", "Nike Temple of Athens", "Naos Athinas Nikis"],
+    "category": "temple",
+    "difficulty": 3,
+    "importance": 88,
+    "summary": "Perched on a steep bastion at the southwest corner of the Acropolis, immediately to the right of the Propylaea entrance, this tiny white-marble Ionic temple was completed around 420 BC to a design by Kallikrates. It is an amphiprostyle building with four monolithic columns on its east and west fronts and no surrounding colonnade along the sides. Its compact, jewel-like cella rises behind a parapet decorated with reliefs of winged Victories.",
+    "fact": "Its ancient cult image of Athena held a pomegranate in her right hand and a helmet in her left, pairing a symbol of peace with an emblem of war.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Temple_of_Athena_Nike",
+      "https://www.wikidata.org/wiki/Q384813"
+    ]
+  },
+  {
+    "id": "temple-of-olympian-zeus",
+    "localName": "Ναός του Ολυμπίου Διός",
+    "aliases": ["Olympieion", "Columns of the Olympian Zeus", "Temple of Zeus Olympios"],
+    "category": "temple",
+    "difficulty": 2,
+    "importance": 92,
+    "summary": "Southeast of the Acropolis in central Athens, this colossal temple precinct was begun in the sixth century BC under the Athenian tyrants and completed under Hadrian in the second century AD. Originally the largest temple in Greece, it was built as a monumental Corinthian colonnade of 104 columns. Today its open site is defined by sixteen standing columns whose fluted shafts and ornate capitals dwarf visitors below.",
+    "fact": "After being pillaged during a Germanic invasion in 267 AD, roughly a century after its completion, it probably never recovered and was later extensively quarried for building material.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Temple_of_Olympian_Zeus,_Athens",
+      "https://www.wikidata.org/wiki/Q1123019"
+    ]
+  },
+  {
+    "id": "panathenaic-stadium",
+    "localName": "Παναθηναϊκό Στάδιο",
+    "aliases": ["Kallimarmaro", "Panathinaiko Stadium", "Panathenaic Stadium of Athens"],
+    "category": "stadium",
+    "difficulty": 2,
+    "importance": 92,
+    "summary": "Set in a natural valley in Athens, the Panathenaic Stadium forms a horseshoe-shaped bowl of white marble seating tiers around an open track. First built around 330 BC for the Panathenaic Games under Lykourgos and rebuilt in marble by Herodes Atticus by AD 144, it hosted the opening and closing ceremonies of the first modern Olympics in 1896 after nineteenth-century excavation and refurbishment, and served again as an Olympic venue in 2004.",
+    "fact": "It serves as the finish line of the annual Athens Classic Marathon and as the last venue in Greece for the Olympic flame handover to a host nation.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Panathenaic_Stadium",
+      "https://www.wikidata.org/wiki/Q208811"
+    ]
+  }
+]

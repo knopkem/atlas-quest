@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "vasa-museum",
+  "cityId": "stockholm-gamla-stan",
+  "name": "Vasa Museum",
+  "localName": "Vasamuseet",
+  "aliases": [
+    "Vasa Ship Museum",
+    "The Vasa Museum, Stockholm",
+    "Vasamuseet Stockholm"
+  ],
+  "countryCode": "SE",
+  "category": "museum",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 96,
+  "position": {
+    "x": 1036.06,
+    "y": 0,
+    "z": -175.99
+  },
+  "wgs84": {
+    "lon": 18.09139,
+    "lat": 59.32807
+  },
+  "labelAnchor": {
+    "x": 1036.06,
+    "y": 73,
+    "z": -175.99
+  },
+  "footprintRadius": 44,
+  "model": {
+    "section": "landmarks/vasa-museum.lmr",
+    "bounds": {
+      "min": [
+        -44,
+        0,
+        -30
+      ],
+      "max": [
+        44,
+        69,
+        34
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-5f9114d9b3a5",
+    "sourceSha256": "5f9114d9b3a5a9f65f468530f4d82ed6aa3d32c3d7938dd89eafacffdc51e167",
+    "validated": true,
+    "yaw": -1.545
+  },
+  "image": {
+    "section": "images/vasa-museum.webp",
+    "alt": "Photograph of Vasa Museum in stockholm-gamla-stan showing the landmark's real architecture",
+    "author": "Ad Meskens",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_Vasa_Museum_and_Nordic_Museum_09.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      1036.06,
+      31.7,
+      -175.99
+    ],
+    "yaw": -0.795,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      1036.06,
+      31.7,
+      -175.99
+    ],
+    "yaw": -0.545,
+    "zoomIndex": -1
+  },
+  "summary": "On Djurgården island in Stockholm, the Vasa Museum is a maritime museum purpose-built to enclose a salvaged seventeenth-century warship and opened in 1990. Its imposing silhouette is defined by a huge copper roof surmounted by stylised masts representing the ship's full rig height, above wooden-panel walls painted dark red, blue, tar black, ochre yellow and dark green beside the harbour.",
+  "fact": "The 64-gun warship Vasa sank on her maiden voyage in 1628 after sailing for only about 20 minutes, taking in water through her open lower gunports. Today she is the only almost fully intact salvaged seventeenth-century ship.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vasa_Museum",
+      "title": "Vasa Museum",
+      "language": "en",
+      "revision": "1365939198",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q901371",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

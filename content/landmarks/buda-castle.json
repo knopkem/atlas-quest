@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "buda-castle",
+  "cityId": "budapest-danube-centre",
+  "name": "Buda Castle",
+  "localName": "Budavári Palota",
+  "aliases": [
+    "Buda Castle Budapest",
+    "Buda Royal Palace",
+    "Royal Castle of Buda"
+  ],
+  "countryCode": "HU",
+  "category": "palace",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 95,
+  "position": {
+    "x": -323.47,
+    "y": 0,
+    "z": 602.29
+  },
+  "wgs84": {
+    "lon": 19.039722,
+    "lat": 47.496111
+  },
+  "labelAnchor": {
+    "x": -323.47,
+    "y": 82.5,
+    "z": 602.29
+  },
+  "footprintRadius": 132,
+  "model": {
+    "section": "landmarks/buda-castle.lmr",
+    "bounds": {
+      "min": [
+        -132,
+        0,
+        -44.3
+      ],
+      "max": [
+        132,
+        78.5,
+        43
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-70406795e6aa",
+    "sourceSha256": "70406795e6aa748c71972dfefc2181bb3a35ca9426d559fcb5aad0e268693c78",
+    "validated": true,
+    "yaw": -0.94
+  },
+  "image": {
+    "section": "images/buda-castle.webp",
+    "alt": "Photograph of Buda Castle in budapest-danube-centre showing the landmark's real architecture",
+    "author": "Varius",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Budav%C3%A1ri_Palota,_ABCDEF_%C3%A9p%C3%BClet.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -323.47,
+      36.1,
+      602.29
+    ],
+    "yaw": 2.2,
+    "zoomIndex": -2,
+    "orbitSeconds": 20,
+    "minZoomIndex": -3,
+    "maxZoomIndex": 0,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -323.47,
+      36.1,
+      602.29
+    ],
+    "yaw": 2.67,
+    "zoomIndex": -2
+  },
+  "summary": "Perched on the southern tip of Castle Hill on Budapest's Buda side, Buda Castle is the historic castle and palace complex of the Hungarian kings. First completed in 1265, it is dominated today by the Baroque palace built between 1749 and 1769, featuring a long Danube-facing facade, terraced courts, and a central dome, rebuilt after severe World War II damage. It now houses the Hungarian National Gallery, Budapest Historical Museum, and National Széchényi Library.",
+  "fact": "Buda Castle's present central dome is a modern replacement: designed by Lajos Hidasi after Italian Baroque models, it was completed in 1961 to replace the neo-Baroque dome demolished during post-war reconstruction. Castle Hill is also linked straight down to Clark Ádám Square and the Chain Bridge by the Castle Hill Funicular.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Buda_Castle",
+      "title": "Buda Castle",
+      "language": "en",
+      "revision": "1391555079",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q46313",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

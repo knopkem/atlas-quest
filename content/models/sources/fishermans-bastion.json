@@ -1,0 +1,45 @@
+{
+  "landmarkId": "fishermans-bastion",
+  "cityId": "budapest-danube-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -1.2081,
+  "positionLocal": {
+    "x": -699.22,
+    "z": -77
+  },
+  "scaleNote": "Fisherman’s Bastion modelled as its visible river-facing Neo-Romanesque strip ~122 × 24 m (narrow depth for Matthias Church clearance), white arcaded galleries and seven conical-roof towers up to ~43 m.",
+  "triangleCount": 15718,
+  "boundsLocal": {
+    "min": [
+      -61,
+      0,
+      -19.3
+    ],
+    "max": [
+      61,
+      42.95,
+      4.3
+    ]
+  },
+  "references": [
+    {
+      "title": "Fisherman's Bastion",
+      "url": "https://en.wikipedia.org/wiki/Fisherman%27s_Bastion"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Hal%C3%A1szb%C3%A1stya_2017.jpg",
+      "author": "Brian Adamson",
+      "license": "CC BY 2.0",
+      "localAsset": "images/fishermans-bastion.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

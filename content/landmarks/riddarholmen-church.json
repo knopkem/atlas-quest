@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "riddarholmen-church",
+  "cityId": "stockholm-gamla-stan",
+  "name": "Riddarholmen Church",
+  "localName": "Riddarholmskyrkan",
+  "aliases": [
+    "Riddarholmen Church, Stockholm",
+    "Riddarholm Church",
+    "Sweden's Royal Burial Church"
+  ],
+  "countryCode": "SE",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 88,
+  "position": {
+    "x": -475.45,
+    "y": 0,
+    "z": 194.19
+  },
+  "wgs84": {
+    "lon": 18.064722,
+    "lat": 59.324722
+  },
+  "labelAnchor": {
+    "x": -475.45,
+    "y": 84.5,
+    "z": 194.19
+  },
+  "footprintRadius": 36.4,
+  "model": {
+    "section": "landmarks/riddarholmen-church.lmr",
+    "bounds": {
+      "min": [
+        -36.5,
+        0,
+        -18.35
+      ],
+      "max": [
+        36.3,
+        80.5,
+        16.55
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-f715ef23e7d3",
+    "sourceSha256": "f715ef23e7d3bbaedd36175eb87683e040189d0a9ea53e2c14cb754b4ca9cef4",
+    "validated": true,
+    "yaw": 0.1386
+  },
+  "image": {
+    "section": "images/riddarholmen-church.webp",
+    "alt": "Photograph of Riddarholmen Church in stockholm-gamla-stan showing the landmark's real architecture",
+    "author": "Alexandru Baboş Albabos",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhkyrkan_fr_staden.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -475.45,
+      37,
+      194.19
+    ],
+    "yaw": 1.1504,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -475.45,
+      37,
+      194.19
+    ],
+    "yaw": 1.1386,
+    "zoomIndex": 0
+  },
+  "summary": "Standing on Riddarholmen island close to Stockholm's Royal Palace, this medieval Brick Gothic church belonged to a Franciscan Greyfriars friary and is now used for royal burials and commemoration rather than regular parish services. Its brick Gothic walls and pointed-arch details are crowned by a remarkably slender 42-metre latticework cast-iron spire, a striking feature of the Stockholm skyline.",
+  "fact": "Its earlier wooden, copper-clad spire was destroyed by fire in 1835. The neo-Gothic replacement raised in 1838–1840 is a latticework cast-iron structure—42 metres tall, 125 tonnes in weight and assembled from 2,000 iron pieces.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Riddarholmen_Church",
+      "title": "Riddarholmen Church",
+      "language": "en",
+      "revision": "1388220942",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q657118",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

@@ -42,6 +42,7 @@ export interface TourHistoryEntry {
   rounds: number;
   landmarkIds: string[];
   dailyKey?: string | undefined;
+  packId?: string | undefined;
 }
 
 export interface JournalData {
@@ -239,6 +240,7 @@ function sanitizeTours(value: unknown): TourHistoryEntry[] {
         : [],
     };
     if (typeof item.dailyKey === 'string') entry.dailyKey = item.dailyKey;
+    if (typeof item.packId === 'string' && item.packId.length > 0) entry.packId = item.packId;
     out.push(entry);
     if (out.length >= MAX_TOURS) break;
   }

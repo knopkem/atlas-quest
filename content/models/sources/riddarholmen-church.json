@@ -1,0 +1,45 @@
+{
+  "landmarkId": "riddarholmen-church",
+  "cityId": "stockholm-gamla-stan",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.1386,
+  "positionLocal": {
+    "x": -475.45,
+    "z": 194.19
+  },
+  "scaleNote": "Riddarholmskyrkan medieval stone/brick church (~68×36 m footprint) with polygonal choir, side chapel gables, buttressed lancet nave and western tower carrying a visibly open cast-iron lattice spire to ~80.5 m.",
+  "triangleCount": 5694,
+  "boundsLocal": {
+    "min": [
+      -36.5,
+      0,
+      -18.35
+    ],
+    "max": [
+      36.3,
+      80.5,
+      16.55
+    ]
+  },
+  "references": [
+    {
+      "title": "Riddarholmen Church (Riddarholmskyrkan) — medieval burial church and open cast-iron spire",
+      "url": "https://en.wikipedia.org/wiki/Riddarholmen_Church"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Rhkyrkan_fr_staden.jpg",
+      "author": "Alexandru Baboş Albabos",
+      "license": "CC BY 3.0",
+      "localAsset": "images/riddarholmen-church.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

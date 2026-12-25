@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "id": "cologne-cathedral",
+      "localName": "Kölner Dom",
+      "aliases": ["Dom zu Köln", "Hohe Domkirche St. Petrus", "Cathedral of Cologne"],
+      "category": "cathedral",
+      "difficulty": 1,
+      "importance": 100,
+      "summary": "Cologne Cathedral rises beside the Rhine in central Cologne, North Rhine-Westphalia, close to the city's main station, and serves as seat of the Archbishop of Cologne. This monumental Gothic cathedral, begun in 1248 and completed in 1880, is a UNESCO World Heritage Site and Germany's most visited landmark. Its twin spires reach 157 metres, making it the world's tallest cathedral, and their towers give it the largest façade of any church worldwide.",
+      "fact": "Work on the cathedral began in 1248 but was largely halted around 1560; after revival attempts from about 1814 and proper funding from the 1840s, it was finally completed to its original medieval plan in 1880 — more than six centuries later.",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Cologne_Cathedral",
+        "https://whc.unesco.org/en/list/292/",
+        "https://www.koelner-dom.de/en"
+      ]
+    }
+  ]
+}

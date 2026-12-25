@@ -1,0 +1,45 @@
+{
+  "landmarkId": "matthias-church-budapest",
+  "cityId": "budapest-danube-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.516,
+  "positionLocal": {
+    "x": -733.04,
+    "z": -54.12
+  },
+  "scaleNote": "Matthias Church Gothic hall on compact 56 × 27 m plinth with steep patterned Zsolnay-colour tile roof, tall ornate main spire ~81 m and shorter north bell tower ~55 m; OSM yaw 0.516.",
+  "triangleCount": 6336,
+  "boundsLocal": {
+    "min": [
+      -28,
+      0,
+      -13.5
+    ],
+    "max": [
+      28,
+      81.35,
+      13.5
+    ]
+  },
+  "references": [
+    {
+      "title": "Matthias Church",
+      "url": "https://en.wikipedia.org/wiki/Matthias_Church"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:MatyasTemplomFotoThalerTamas20162.JPG",
+      "author": "Thaler Tamas",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/matthias-church-budapest.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

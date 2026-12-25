@@ -1,0 +1,32 @@
+[
+  {
+    "id": "frauenkirche-dresden",
+    "localName": "Frauenkirche Dresden",
+    "aliases": ["Frauenkirche, Dresden", "Dresdner Frauenkirche", "Church of Our Lady Dresden"],
+    "category": "church",
+    "difficulty": 1,
+    "importance": 96,
+    "summary": "Frauenkirche Dresden is a Baroque Lutheran church on Neumarkt square in Dresden, Saxony, distinct from Munich's Frauenkirche. Designed by George Bähr as a statement of civic Protestantism, its exterior combines an octagonal central body, four corner towers and a bell-shaped sandstone dome nicknamed the 'stone bell.' Destroyed in the 1945 bombing and reconstructed between 1994 and 2005, its light new sandstone facade is interspersed with dark original stones as a visible symbol of reconciliation.",
+    "fact": "Built entirely of sandstone, its dome weighs over 12,000 tons and is considered the largest stone dome north of the Alps; the cross atop its lantern was donated and made in the spirit of reconciliation.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Frauenkirche,_Dresden",
+      "https://www.frauenkirche-dresden.de/architecture",
+      "https://www.wikidata.org/wiki/Q157229"
+    ]
+  },
+  {
+    "id": "zwinger-dresden",
+    "localName": "Dresdner Zwinger",
+    "aliases": ["Zwinger", "Zwinger (Dresden)", "Zwinger Palace Dresden"],
+    "category": "palace",
+    "difficulty": 2,
+    "importance": 93,
+    "summary": "Dresdner Zwinger is a Baroque palace courtyard ensemble with gardens in Dresden, built for Augustus the Strong, Elector of Saxony and elected King of Poland. Designed by Matthäus Daniel Pöppelmann from 1709 as an orangery and festival ground, it ranks among Germany's most important Baroque monuments. Three sculpted pavilions, curved galleries and an Elbe-sandstone Nymphs' Bath surround its green courtyard, which is closed toward the Elbe by Gottfried Semper's gallery wing opened in 1855.",
+    "fact": "Although its name refers to the medieval strip between inner and outer fortress walls, Augustus the Strong conceived the Zwinger as the forecourt of a grand new palace toward the Elbe; after his death that palace was never built, and the Elbe side remained provisionally closed by a wall until Semper's gallery.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Zwinger_(Dresden)",
+      "https://www.skd.museum/en/besuch/zwinger-mit-semperbau/",
+      "https://www.wikidata.org/wiki/Q155107"
+    ]
+  }
+]

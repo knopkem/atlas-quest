@@ -1,0 +1,45 @@
+{
+  "landmarkId": "st-stephens-basilica-budapest",
+  "cityId": "budapest-danube-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.1685,
+  "positionLocal": {
+    "x": 750.26,
+    "z": 79.22
+  },
+  "scaleNote": "St Stephen’s Basilica neoclassical church ~95 m long with columned portico, twin bell towers ~79 m and large drum dome with lantern/cross ~96 m; facade faces local -x (Szent István tér).",
+  "triangleCount": 14214,
+  "boundsLocal": {
+    "min": [
+      -50.2,
+      0,
+      -31.7
+    ],
+    "max": [
+      44.2,
+      95.9,
+      31.7
+    ]
+  },
+  "references": [
+    {
+      "title": "St. Stephen's Basilica",
+      "url": "https://en.wikipedia.org/wiki/St._Stephen%27s_Basilica"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Budapest_Szent_Istvan_Bazilika_R01.jpg",
+      "author": "Marc Ryckaert ( MJJR )",
+      "license": "CC BY 3.0",
+      "localAsset": "images/st-stephens-basilica-budapest.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

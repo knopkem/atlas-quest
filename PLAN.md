@@ -10,7 +10,7 @@
 
 **Target release:** the existing itch.io HTML5 release, expanded from 9 to 23 fully playable European city maps, with a multi-city Germany tour pack and desktop, keyboard and touch support retained.
 
-**Expansion status at time of writing:** not started. This document is the scope and handoff, not a claim that the new content already exists.
+**Expansion status:** implemented in code and content production (Europe/Germany packs, 23 city maps, 100 quiz-ready landmarks). Final verification results are recorded in `docs/release-readiness.md`.
 
 ---
 

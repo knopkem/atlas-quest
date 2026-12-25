@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "colosseum",
+  "cityId": "rome-historic-centre",
+  "name": "Colosseum",
+  "localName": "Colosseo",
+  "aliases": [
+    "Flavian Amphitheatre",
+    "Anfiteatro Flavio",
+    "Amphitheatrum Flavium"
+  ],
+  "countryCode": "IT",
+  "category": "amphitheatre",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 100,
+  "position": {
+    "x": 1591.02,
+    "y": 0,
+    "z": 838.63
+  },
+  "wgs84": {
+    "lon": 12.492222,
+    "lat": 41.890278
+  },
+  "labelAnchor": {
+    "x": 1591.02,
+    "y": 52.4,
+    "z": 838.63
+  },
+  "footprintRadius": 98.5,
+  "model": {
+    "section": "landmarks/colosseum.lmr",
+    "bounds": {
+      "min": [
+        -77.5,
+        0,
+        -93
+      ],
+      "max": [
+        119.5,
+        48.4,
+        71
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-6b8f7a5c814a",
+    "sourceSha256": "6b8f7a5c814a3c6f4fbb1eb0b22e44798cb8e0a0677dd307160a6b4d6883fa66",
+    "validated": true,
+    "yaw": -0.3915
+  },
+  "image": {
+    "section": "images/colosseum.webp",
+    "alt": "Photograph of Colosseum in rome-historic-centre showing the landmark's real architecture",
+    "author": "FeaturedPics",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      1591.02,
+      22.3,
+      838.63
+    ],
+    "yaw": 0.75,
+    "zoomIndex": -2,
+    "orbitSeconds": 20,
+    "minZoomIndex": -3,
+    "maxZoomIndex": 0,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      1591.02,
+      22.3,
+      838.63
+    ],
+    "yaw": 1.1,
+    "zoomIndex": -2
+  },
+  "summary": "Standing just east of the Roman Forum in central Rome, this elliptical amphitheatre was begun in AD 72 under Vespasian and completed in AD 80 under Titus as the Flavian Amphitheatre. Its travertine facade originally rose in three superimposed arcades framed by Doric, Ionic and Corinthian half-columns beneath a tall attic storey. Despite earthquakes and stone robbing, its surviving arches and northern outer wall still define the skyline of Imperial Rome.",
+  "fact": "Its silhouette is depicted on the Italian version of the five-cent euro coin.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Colosseum",
+      "title": "Colosseum",
+      "language": "en",
+      "revision": "1392680605",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q10285",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

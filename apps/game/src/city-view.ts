@@ -101,6 +101,7 @@ export class CityView {
         yaw: lm.model.yaw ?? 0,
         localMin: lm.model.bounds.min,
         localMax: lm.model.bounds.max,
+        clearanceRadius: lm.suppressionRadius ?? 0,
       });
     }
     const pack = bundle.loadMapPack();

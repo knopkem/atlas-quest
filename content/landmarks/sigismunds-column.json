@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "sigismunds-column",
+  "cityId": "warsaw-old-town",
+  "name": "Sigismund's Column",
+  "localName": "Kolumna Zygmunta III Wazy",
+  "aliases": [
+    "Sigismund's Column, Warsaw",
+    "Kolumna Zygmunta",
+    "Sigismund III Vasa Column"
+  ],
+  "countryCode": "PL",
+  "category": "monument",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 93,
+  "position": {
+    "x": 211,
+    "y": 0,
+    "z": -680.54
+  },
+  "wgs84": {
+    "lon": 21.013389,
+    "lat": 52.24725
+  },
+  "labelAnchor": {
+    "x": 211,
+    "y": 26.8,
+    "z": -680.54
+  },
+  "footprintRadius": 8,
+  "model": {
+    "section": "landmarks/sigismunds-column.lmr",
+    "bounds": {
+      "min": [
+        -3.15,
+        0,
+        -3.15
+      ],
+      "max": [
+        3.15,
+        22.78,
+        3.15
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-4674ce110f14",
+    "sourceSha256": "4674ce110f1411debccea4f6a224d16e8e4e6394ba7fbf49f9737560c6c9fbf4",
+    "validated": true,
+    "yaw": -0.7629
+  },
+  "image": {
+    "section": "images/sigismunds-column.webp",
+    "alt": "Photograph of Sigismund's Column in warsaw-old-town showing the landmark's real architecture",
+    "author": "Voyager747",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kolumna_Zygmunta_III_Wazy,Warszawa.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      211,
+      10.5,
+      -680.54
+    ],
+    "yaw": -0.0129,
+    "zoomIndex": 3,
+    "orbitSeconds": 20,
+    "minZoomIndex": 2,
+    "maxZoomIndex": 5,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      211,
+      10.5,
+      -680.54
+    ],
+    "yaw": 0.2371,
+    "zoomIndex": 2
+  },
+  "summary": "Rising on Castle Square before the Royal Castle in Warsaw, this monument honours King Sigismund III Vasa, who moved Poland's capital from Kraków to Warsaw. A 2.75-metre bronze figure of the armoured, crowned king stands above a granite Corinthian column and eagles-adorned socle, holding a cross and sabre in a dignified, vertical silhouette.",
+  "fact": "Erected in 1644, it is regarded as the first secular monument in column form of the modern era. Its 2.75-metre bronze figure holds a Latin cross in his left hand and a sabre in his right, above a Corinthian column now of granite though formerly of red marble.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sigismund%27s_Column",
+      "title": "Sigismund's Column",
+      "language": "en",
+      "revision": "1391419505",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q958585",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

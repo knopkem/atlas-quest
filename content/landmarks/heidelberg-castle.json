@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "heidelberg-castle",
+  "cityId": "heidelberg-old-town",
+  "name": "Heidelberg Castle",
+  "localName": "Heidelberger Schloss",
+  "aliases": [
+    "Heidelberger Schloss",
+    "Schloss Heidelberg",
+    "Heidelberg Castle Ruins"
+  ],
+  "countryCode": "DE",
+  "category": "castle",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 97,
+  "position": {
+    "x": -59.8,
+    "y": 0,
+    "z": -21
+  },
+  "wgs84": {
+    "lon": 8.715833,
+    "lat": 49.410556
+  },
+  "labelAnchor": {
+    "x": -59.8,
+    "y": 67,
+    "z": -21
+  },
+  "footprintRadius": 72.5,
+  "suppressionRadius": 35,
+  "model": {
+    "section": "landmarks/heidelberg-castle.lmr",
+    "bounds": {
+      "min": [
+        -73,
+        0,
+        -44
+      ],
+      "max": [
+        72,
+        63,
+        43.5
+      ]
+    },
+    "sourceRevision": "atlas-germany-expansion-v1.0.0-6dff440864c0",
+    "sourceSha256": "6dff440864c0bc48d687563c9a633bcaeaf2c229ebd79f7a12c38d2a447248e8",
+    "validated": true,
+    "yaw": 0.1401
+  },
+  "image": {
+    "section": "images/heidelberg-castle.webp",
+    "alt": "Photograph of Heidelberg Castle in heidelberg-old-town showing the landmark's real architecture",
+    "author": "Motatcho",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heidelberg-2726936.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -59.8,
+      29,
+      -21
+    ],
+    "yaw": 0.75,
+    "zoomIndex": -1,
+    "orbitSeconds": 20,
+    "minZoomIndex": -2,
+    "maxZoomIndex": 1,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -59.8,
+      29,
+      -21
+    ],
+    "yaw": 1,
+    "zoomIndex": -2
+  },
+  "summary": "Heidelberg Castle is a famous ruined palace complex on the Königstuhl hillside, towering over the old town and Neckar valley of Heidelberg in southwestern Germany. Once the residence of the counts palatine and prince-electors, it ranks among the most important Renaissance structures north of the Alps. Its red sandstone ruins frame a courtyard with ornate façades, notably the Ottheinrich and Friedrich wings, left unrestored after wartime demolition and lightning fires.",
+  "fact": "The third and current Great Heidelberg Tun in the castle's Barrel Building, commissioned by Prince-Elector Carl Theodor, held 220,000 litres of wine and featured a staircase leading to an upper platform likely used as a dance floor.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Heidelberg_Castle",
+      "title": "Heidelberg Castle",
+      "language": "en",
+      "revision": "1391335129",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q327265",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

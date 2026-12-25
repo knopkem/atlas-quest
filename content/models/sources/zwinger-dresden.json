@@ -1,0 +1,45 @@
+{
+  "landmarkId": "zwinger-dresden",
+  "cityId": "dresden-altstadt",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-germany-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Germany tour-pack satellite expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -0.985,
+  "positionLocal": {
+    "x": -295.8,
+    "z": -39.4
+  },
+  "scaleNote": "Compact Dresden Zwinger courtyard ensemble (~130 m span): arcaded galleries, four roofed corner pavilions, Crown Gate crown and raised green courtyard with fountain.",
+  "triangleCount": 5486,
+  "boundsLocal": {
+    "min": [
+      -75,
+      0,
+      -71
+    ],
+    "max": [
+      75,
+      38,
+      77
+    ]
+  },
+  "references": [
+    {
+      "title": "Zwinger (Dresden)",
+      "url": "https://en.wikipedia.org/wiki/Zwinger_(Dresden)"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:2006-07-30_Zwinger_dresden2.jpg",
+      "author": "Stephan Czuratis ( Jazz-face )",
+      "license": "CC BY-SA 2.5",
+      "localAsset": "images/zwinger-dresden.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

@@ -1,0 +1,45 @@
+{
+  "landmarkId": "royal-palace-stockholm",
+  "cityId": "stockholm-gamla-stan",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0,
+  "positionLocal": {
+    "x": -78.79,
+    "z": -30.13
+  },
+  "scaleNote": "Quadrangular Baroque Stockholm Palace ~228×123 m enclosing an open inner courtyard, warm buff facades with three window tiers, pilasters, rusticated ground storey and four taller corner pavilions under low hipped slate roofs to ~33 m.",
+  "triangleCount": 33772,
+  "boundsLocal": {
+    "min": [
+      -114.85,
+      0,
+      -61.85
+    ],
+    "max": [
+      115.89,
+      32.7,
+      61.88
+    ]
+  },
+  "references": [
+    {
+      "title": "Stockholm Palace (Stockholms slott) — Baroque quadrangle, facade fronts and corner pavilions",
+      "url": "https://en.wikipedia.org/wiki/Stockholm_Palace"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Royal_Palace_(15891592359).jpg",
+      "author": "Magnus Johansson",
+      "license": "CC BY-SA 2.0",
+      "localAsset": "images/royal-palace-stockholm.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

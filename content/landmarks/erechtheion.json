@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "erechtheion",
+  "cityId": "athens-historic-centre",
+  "name": "Erechtheion",
+  "localName": "Ερέχθειο",
+  "aliases": [
+    "Erechtheum",
+    "Temple of Athena Polias",
+    "Erechtheion of Athens"
+  ],
+  "countryCode": "GR",
+  "category": "temple",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 94,
+  "position": {
+    "x": -574.98,
+    "y": 0,
+    "z": -209.4
+  },
+  "wgs84": {
+    "lon": 23.726528,
+    "lat": 37.972083
+  },
+  "labelAnchor": {
+    "x": -574.98,
+    "y": 21.9,
+    "z": -209.4
+  },
+  "footprintRadius": 15.5,
+  "suppressionRadius": 35,
+  "model": {
+    "section": "landmarks/erechtheion.lmr",
+    "bounds": {
+      "min": [
+        -15.5,
+        0,
+        -16.275
+      ],
+      "max": [
+        15.5,
+        17.952,
+        12.75
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-8318bdb7f70b",
+    "sourceSha256": "8318bdb7f70bc9bba77eec7d0bf5a3fa262a0a236710842ef6aeaae935c2f9df",
+    "validated": true,
+    "yaw": 0.3248
+  },
+  "image": {
+    "section": "images/erechtheion.webp",
+    "alt": "Photograph of Erechtheion in athens-historic-centre showing the landmark's real architecture",
+    "author": "Jebulon",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erechtheum_Acropolis_Athens.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -574.98,
+      8.3,
+      -209.4
+    ],
+    "yaw": 1.0748,
+    "zoomIndex": 3,
+    "orbitSeconds": 20,
+    "minZoomIndex": 2,
+    "maxZoomIndex": 5,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -574.98,
+      8.3,
+      -209.4
+    ],
+    "yaw": 1.3248,
+    "zoomIndex": 2
+  },
+  "summary": "Set on the north side of the Acropolis of Athens, the Erechtheion is a smaller Ionic temple traditionally dated to about 421–406 BC, though some scholars place its start in the 430s. Its asymmetrical, multi-level massing breaks the temple grid: a six-column Ionic porch faces east, a tall portico projects on the north, and the south-facing Porch of the Maidens replaces columns with six sculpted female caryatids standing on a low wall.",
+  "fact": "Its entablature frieze combined dark blue Eleusinian limestone with attached white Pentelic marble figures, producing a rare cameo-like colour contrast among Ionic temples.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Erechtheion",
+      "title": "Erechtheion",
+      "language": "en",
+      "revision": "1390010314",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q242741",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

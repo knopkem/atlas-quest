@@ -309,6 +309,16 @@ describe('buildChoices', () => {
     }
   });
 
+  it('never fills non-European city questions with European external fallback cities', () => {
+    const target = {
+      ...makeLandmark({ id: 'tokyo-1', cityId: 'tokyo', cityName: 'Tokyo' }),
+      continentId: 'asia',
+    };
+    expect(() => buildChoices([target], target, 'city', 5, new SeededRandom(1))).toThrow(
+      /not enough unambiguous city distractors/,
+    );
+  });
+
   it('builds exactly 3, 4, or 5 choices with the correct answer and unique labels', () => {
     const pool = makeMultiCityPool(4, 4);
     const target = pool[0]!;
@@ -455,6 +465,7 @@ describe('metadata labels', () => {
     expect(countryName('CZ')).toBe('Czechia');
     expect(countryName('DE')).toBe('Germany');
     expect(countryName('GB')).toBe('United Kingdom');
+    expect(countryName('VA')).toBe('Vatican City');
     expect(countryName('XX')).toBe('XX');
   });
 });
@@ -519,7 +530,7 @@ describe('RoundController hints', () => {
     expect(cityHint.text.toLowerCase()).not.toContain('czech');
   });
 
-  it('never leaks landmark name, aliases, city or country in hints for all 54 bundled landmarks', () => {
+  it('never leaks landmark name, aliases, city or country in hints for all 100 bundled landmarks', () => {
     const index = JSON.parse(readFileSync('public/content/index.json', 'utf8')) as {
       cities: Array<{ id: string; name: string }>;
       landmarks: QuizLandmark[];
@@ -528,7 +539,7 @@ describe('RoundController hints', () => {
     const pool: QuizLandmark[] = index.landmarks
       .filter((l) => l.status === 'quiz-ready')
       .map((l) => ({ ...l, cityName: cityNames.get(l.cityId) ?? l.cityName }));
-    expect(pool.length).toBe(54);
+    expect(pool.length).toBe(100);
     for (const lm of pool) {
       for (const questionType of ['landmark', 'city'] as const) {
         const c = new RoundController(pool, plannedFor(lm, questionType), 5, new SeededRandom(7));

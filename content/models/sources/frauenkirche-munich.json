@@ -1,0 +1,45 @@
+{
+  "landmarkId": "frauenkirche-munich",
+  "cityId": "munich-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-germany-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Germany tour-pack satellite expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.092,
+  "positionLocal": {
+    "x": -96.36,
+    "z": -46.4
+  },
+  "scaleNote": "Late-Gothic red-brick hall church (Dom zu Unserer Lieben Frau) with ~72 m nave (plus polygonal east choir apse, ~107 m overall local x span), ~42–45 m width and steep dark slate roof; twin symmetric west towers at local x≈-35, z≈±11.8 to 59 m square brick shaft, octagonal belfry and Renaissance onion domes with lantern caps and crosses to ~98.6 m (real 98.57 m / 98.45 m). Unlike Dresden Frauenkirche (stone Baroque church with a single huge central stone dome), this is brick Gothic with two separate onion-domed west towers.",
+  "triangleCount": 13204,
+  "boundsLocal": {
+    "min": [
+      -44.58,
+      0,
+      -21.5
+    ],
+    "max": [
+      62.092,
+      98.6,
+      24.1
+    ]
+  },
+  "references": [
+    {
+      "title": "Frauenkirche, Munich — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Frauenkirche,_Munich"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Frauenkirche_Munich_-_View_from_Peterskirche_Tower2.jpg",
+      "author": "Diliff",
+      "license": "CC BY 2.5",
+      "localAsset": "images/frauenkirche-munich.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

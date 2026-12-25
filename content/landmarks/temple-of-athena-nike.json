@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "temple-of-athena-nike",
+  "cityId": "athens-historic-centre",
+  "name": "Temple of Athena Nike",
+  "localName": "Ναός Αθηνάς Νίκης",
+  "aliases": [
+    "Athena Nike Temple",
+    "Nike Temple of Athens",
+    "Naos Athinas Nikis"
+  ],
+  "countryCode": "GR",
+  "category": "temple",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 88,
+  "position": {
+    "x": -710.52,
+    "y": 0,
+    "z": -143.66
+  },
+  "wgs84": {
+    "lon": 23.7249,
+    "lat": 37.9715
+  },
+  "labelAnchor": {
+    "x": -710.52,
+    "y": 19.7,
+    "z": -143.66
+  },
+  "footprintRadius": 8,
+  "suppressionRadius": 35,
+  "model": {
+    "section": "landmarks/temple-of-athena-nike.lmr",
+    "bounds": {
+      "min": [
+        -5.4,
+        0,
+        -3.8
+      ],
+      "max": [
+        5.4,
+        15.7,
+        3.8
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-53ae63e43aa8",
+    "sourceSha256": "53ae63e43aa866d566427ed8695c81af468a6785cec244abdef50a6fb1721553",
+    "validated": true,
+    "yaw": -0.0841
+  },
+  "image": {
+    "section": "images/temple-of-athena-nike.webp",
+    "alt": "Photograph of Temple of Athena Nike in athens-historic-centre showing the landmark's real architecture",
+    "author": "Jebulon",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_of_Athena_Nik%C3%A8_from_Propylaea,_Acropolis,_Athens,_Greece.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -720.3,
+      11.5,
+      -132.2
+    ],
+    "yaw": 0.6,
+    "zoomIndex": 5,
+    "orbitSeconds": 20,
+    "minZoomIndex": 2,
+    "maxZoomIndex": 5,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -720.3,
+      11.5,
+      -132.2
+    ],
+    "yaw": 0.9,
+    "zoomIndex": 5
+  },
+  "summary": "Perched on a steep bastion at the southwest corner of the Acropolis, immediately to the right of the Propylaea entrance, this tiny white-marble Ionic temple was completed around 420 BC to a design by Kallikrates. It is an amphiprostyle building with four monolithic columns on its east and west fronts and no surrounding colonnade along the sides. Its compact, jewel-like cella rises behind a parapet decorated with reliefs of winged Victories.",
+  "fact": "Its ancient cult image of Athena held a pomegranate in her right hand and a helmet in her left, pairing a symbol of peace with an emblem of war.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Athena_Nike",
+      "title": "Temple of Athena Nike",
+      "language": "en",
+      "revision": "1381533184",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q384813",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

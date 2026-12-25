@@ -1,0 +1,45 @@
+{
+  "landmarkId": "colosseum",
+  "cityId": "rome-historic-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -0.3915,
+  "positionLocal": {
+    "x": 1591.02,
+    "z": 838.63
+  },
+  "scaleNote": "Elliptical Flavian amphitheatre 189 x 156 m outer ring, arena 83 x 48 m; three arched travertine storeys plus attic reaching ~48 m, tiered interior cavea around open arena.",
+  "triangleCount": 19118,
+  "boundsLocal": {
+    "min": [
+      -77.5,
+      0,
+      -93
+    ],
+    "max": [
+      119.5,
+      48.4,
+      71
+    ]
+  },
+  "references": [
+    {
+      "title": "Colosseum",
+      "url": "https://en.wikipedia.org/wiki/Colosseum"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+      "author": "FeaturedPics",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/colosseum.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

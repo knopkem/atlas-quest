@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "matthias-church-budapest",
+  "cityId": "budapest-danube-centre",
+  "name": "Matthias Church",
+  "localName": "Mátyás-templom",
+  "aliases": [
+    "Church of the Assumption of the Buda Castle",
+    "Coronation Church of Buda",
+    "Church of Our Lady of Buda"
+  ],
+  "countryCode": "HU",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 90,
+  "position": {
+    "x": -733.04,
+    "y": 0,
+    "z": -54.12
+  },
+  "wgs84": {
+    "lon": 19.034167,
+    "lat": 47.501944
+  },
+  "labelAnchor": {
+    "x": -733.04,
+    "y": 85.3,
+    "z": -54.12
+  },
+  "footprintRadius": 28,
+  "model": {
+    "section": "landmarks/matthias-church-budapest.lmr",
+    "bounds": {
+      "min": [
+        -28,
+        0,
+        -13.5
+      ],
+      "max": [
+        28,
+        81.35,
+        13.5
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-e3922bae49d9",
+    "sourceSha256": "e3922bae49d93218c771047c9d5748dbeebcfa627d417262f6bc6c6c4962b11e",
+    "validated": true,
+    "yaw": 0.516
+  },
+  "image": {
+    "section": "images/matthias-church-budapest.webp",
+    "alt": "Photograph of Matthias Church in budapest-danube-centre showing the landmark's real architecture",
+    "author": "Thaler Tamas",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MatyasTemplomFotoThalerTamas20162.JPG"
+  },
+  "quizCamera": {
+    "target": [
+      -733.04,
+      37.4,
+      -54.12
+    ],
+    "yaw": -1.05,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -733.04,
+      37.4,
+      -54.12
+    ],
+    "yaw": -0.53,
+    "zoomIndex": 0
+  },
+  "summary": "In Holy Trinity Square at the heart of Budapest's Buda Castle District, opposite Fisherman's Bastion, Matthias Church is a Catholic church formally named the Church of the Assumption of the Buda Castle. Its florid late-Gothic fabric was extensively restored by Frigyes Schulek in the late nineteenth century, giving it a carved Gothic bell tower and a steep roof patterned with diamond-shaped tiles. This coronation church hosted Hungary's last two royal coronations.",
+  "fact": "Hungary's last two kings were crowned inside these walls: Franz Joseph I in 1867 — an event featuring the first performance of Franz Liszt's Coronation Mass — and Charles IV on 30 December 1916. During Ottoman rule, from 1541 to 1686, the church had been converted into Buda's main mosque.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Matthias_Church",
+      "title": "Matthias Church",
+      "language": "en",
+      "revision": "1365737398",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q493133",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "pantheon-rome",
+  "cityId": "rome-historic-centre",
+  "name": "Pantheon",
+  "localName": "Pantheon",
+  "aliases": [
+    "Pantheon of Rome",
+    "Santa Maria ad Martyres",
+    "Santa Maria Rotonda"
+  ],
+  "countryCode": "IT",
+  "category": "basilica",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 99,
+  "position": {
+    "x": 326.51,
+    "y": 0,
+    "z": -87.96
+  },
+  "wgs84": {
+    "lon": 12.476944,
+    "lat": 41.898611
+  },
+  "labelAnchor": {
+    "x": 326.51,
+    "y": 47.4,
+    "z": -87.96
+  },
+  "footprintRadius": 41.4,
+  "model": {
+    "section": "landmarks/pantheon-rome.lmr",
+    "bounds": {
+      "min": [
+        -19.36,
+        0,
+        -34.1
+      ],
+      "max": [
+        37.64,
+        43.4,
+        48.6
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-9a81d87e5fe3",
+    "sourceSha256": "9a81d87e5fe340d47bf62dbc103c14802caf5c976805dddc5d589992e03a4a6f",
+    "validated": true,
+    "yaw": 3.14159
+  },
+  "image": {
+    "section": "images/pantheon-rome.webp",
+    "alt": "Photograph of Pantheon in rome-historic-centre showing the landmark's real architecture",
+    "author": "NikonZ7II",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      326.51,
+      20,
+      -87.96
+    ],
+    "yaw": 2.75,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      326.51,
+      20,
+      -87.96
+    ],
+    "yaw": 2.85,
+    "zoomIndex": 0
+  },
+  "summary": "Facing Piazza della Rotonda in central Rome, the Pantheon was rebuilt by Hadrian around AD 126 on the site of Agrippa's Augustan temple and has served as the Christian basilica of Santa Maria ad Martyres since 609. Its exterior pairs a granite Corinthian portico of eight front columns and a triangular pediment with a vast cylindrical rotunda and broad concrete dome. An open central oculus pierces the dome's crown.",
+  "fact": "Hadrian's rebuilt temple retained Agrippa's original inscription on its facade, which is why its precise construction date long remained uncertain.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+      "title": "Pantheon, Rome",
+      "language": "en",
+      "revision": "1393013413",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q99309",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

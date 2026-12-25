@@ -1,0 +1,45 @@
+{
+  "landmarkId": "heidelberg-castle",
+  "cityId": "heidelberg-old-town",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-germany-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Germany tour-pack satellite expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.1401,
+  "positionLocal": {
+    "x": -59.8,
+    "z": -21
+  },
+  "scaleNote": "Heidelberg Castle courtyard ensemble (~140 x 90 m) with red-sandstone Renaissance wings, roofless ruin wall, round towers and retaining terrace.",
+  "triangleCount": 618,
+  "boundsLocal": {
+    "min": [
+      -73,
+      0,
+      -44
+    ],
+    "max": [
+      72,
+      63,
+      43.5
+    ]
+  },
+  "references": [
+    {
+      "title": "Heidelberg Castle",
+      "url": "https://en.wikipedia.org/wiki/Heidelberg_Castle"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Heidelberg-2726936.jpg",
+      "author": "Motatcho",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/heidelberg-castle.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

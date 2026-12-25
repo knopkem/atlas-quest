@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "elbe-philharmonie",
+  "cityId": "hamburg-hafencity",
+  "name": "Elbphilharmonie",
+  "localName": "Elbphilharmonie",
+  "aliases": [
+    "Elphi",
+    "Elbe Philharmonic Hall",
+    "Hamburg Elbphilharmonie"
+  ],
+  "countryCode": "DE",
+  "category": "concert-hall",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 96,
+  "position": {
+    "x": 2.85,
+    "y": 0,
+    "z": -2.74
+  },
+  "wgs84": {
+    "lon": 9.984194,
+    "lat": 53.541417
+  },
+  "labelAnchor": {
+    "x": 2.85,
+    "y": 113.8,
+    "z": -2.74
+  },
+  "footprintRadius": 57.1,
+  "model": {
+    "section": "landmarks/elbe-philharmonie.lmr",
+    "bounds": {
+      "min": [
+        -57.1,
+        0,
+        -43.6
+      ],
+      "max": [
+        57.1,
+        109.841,
+        43.6
+      ]
+    },
+    "sourceRevision": "atlas-germany-expansion-v1.0.0-ae5971f3db97",
+    "sourceSha256": "ae5971f3db9797f22a4f94a8ea340ce8716b9ab760dc308f4c06550ce89fc59c",
+    "validated": true,
+    "yaw": -0.1198
+  },
+  "image": {
+    "section": "images/elbe-philharmonie.webp",
+    "alt": "Photograph of Elbphilharmonie in hamburg-hafencity showing the landmark's real architecture",
+    "author": "Evgenii Salganik",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elbphilharmonie_2025.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      2.85,
+      50.5,
+      -2.74
+    ],
+    "yaw": 0.85,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      2.85,
+      50.5,
+      -2.74
+    ],
+    "yaw": 0.85,
+    "zoomIndex": -1
+  },
+  "summary": "On the Grasbrook peninsula in Hamburg's HafenCity district, beside the Elbe River and near the historic Speicherstadt, the Elbphilharmonie is a concert hall designed by Herzog & de Meuron. Its curved glass superstructure, recalling a hoisted sail, wave, or iceberg, rises atop the brick Kaispeicher A warehouse built in 1963. Reaching 108 metres, it is Hamburg's tallest inhabited building and the landmark of the HafenCity development.",
+  "fact": "It was officially inaugurated on 11 January 2017 with concerts by the NDR Elbphilharmonie Orchestra and a light show. Its Grand Concert Hall seats 2,100 spectators around centrally placed performers in a vineyard-style layout, with acoustics designed by Yasuhisa Toyota.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Elbphilharmonie",
+      "title": "Elbphilharmonie",
+      "language": "en",
+      "revision": "1390101474",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q673223",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

@@ -1,0 +1,45 @@
+{
+  "landmarkId": "buda-castle",
+  "cityId": "budapest-danube-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -0.94,
+  "positionLocal": {
+    "x": -323.47,
+    "z": 602.29
+  },
+  "scaleNote": "Buda Royal Palace complex ~260 m long on a terraced Castle Hill base from ground 0; central Baroque corps de logis with green dome and Baroque mansard wings; Danube facade on local -z.",
+  "triangleCount": 16200,
+  "boundsLocal": {
+    "min": [
+      -132,
+      0,
+      -44.3
+    ],
+    "max": [
+      132,
+      78.5,
+      43
+    ]
+  },
+  "references": [
+    {
+      "title": "Buda Castle",
+      "url": "https://en.wikipedia.org/wiki/Buda_Castle"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Budav%C3%A1ri_Palota,_ABCDEF_%C3%A9p%C3%BClet.jpg",
+      "author": "Varius",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/buda-castle.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

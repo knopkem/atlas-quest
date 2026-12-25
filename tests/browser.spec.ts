@@ -654,6 +654,64 @@ test('City Explorer labels, picking, toggles and repeated city switches stay lea
   expect(errors).toEqual([]);
 });
 
+test('Europe and Germany tour packs and every new city bundle work in the production build', async ({
+  page,
+}) => {
+  test.setTimeout(900_000);
+  const { external, errors } = await trackOfflineAndErrors(page);
+  await openHome(page);
+  await expect(page.locator('#home-title')).toHaveText('Atlas Quest');
+  const packIds = await page
+    .locator('#tour-pack-select option')
+    .evaluateAll((options) => options.map((option) => (option as HTMLOptionElement).value));
+  expect(packIds).toEqual(['europe', 'germany']);
+  const pools = await page.evaluate(() => ({
+    europe: window.__atlasSession!.poolForTourPack('europe').map((lm) => lm.id),
+    germany: window.__atlasSession!.poolForTourPack('germany').map((lm) => lm.id),
+  }));
+  expect(pools.europe).toHaveLength(94);
+  expect(pools.germany).toHaveLength(22);
+  expect(pools.europe.some((id) => id.endsWith('leipzig'))).toBe(false);
+  expect(pools.germany.some((id) => id === 'st-thomas-church-leipzig')).toBe(true);
+
+  await page.selectOption('#tour-pack-select', 'germany');
+  await expect(page.locator('#tour-pack-select')).toHaveValue('germany');
+  await expect(page.locator('#home-stats')).toContainText('/ 22 postcards');
+
+  const expectedByCity: Record<string, number> = {
+    'rome-historic-centre': 6,
+    'athens-historic-centre': 6,
+    'lisbon-tagus-centre': 6,
+    'budapest-danube-centre': 6,
+    'warsaw-old-town': 6,
+    'stockholm-gamla-stan': 6,
+    'munich-centre': 2,
+    'cologne-centre': 1,
+    'hamburg-hafencity': 1,
+    'schwangau-castles': 1,
+    'dresden-altstadt': 2,
+    'heidelberg-old-town': 1,
+    'potsdam-sanssouci': 1,
+    'aachen-centre': 1,
+  };
+  for (const [cityId, expectedCount] of Object.entries(expectedByCity)) {
+    await page.evaluate((id) => window.__atlasSession!.startExplorer(id), cityId);
+    await expect
+      .poll(() => page.evaluate(() => window.__atlasSession!.view?.city.id), { timeout: 120_000 })
+      .toBe(cityId);
+    await expect
+      .poll(() => page.evaluate(() => window.__atlasSession!.view?.renderer.registeredLandmarkCount ?? 0), {
+        timeout: 120_000,
+      })
+      .toBe(expectedCount);
+  }
+
+  await page.evaluate(() => window.__atlasSession!.startNewTour({ seed: 4242 }));
+  await expect.poll(() => page.evaluate(() => window.__atlasSession!.activeTour?.packId)).toBe('germany');
+  expect(external).toEqual([]);
+  expect(errors).toEqual([]);
+});
+
 test('touch mobile layout, resize and keyboard focus targets work at mobile embed size', async ({
   browser: browserInstance,
 }) => {

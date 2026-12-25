@@ -1,0 +1,45 @@
+{
+  "landmarkId": "trevi-fountain",
+  "cityId": "rome-historic-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0,
+  "positionLocal": {
+    "x": 853.65,
+    "z": -346.04
+  },
+  "scaleNote": "Trevi Fountain against Palazzo Poli: ~49 m wide palace facade ~26 m high (crest ~30 m) with central triumphal arch niche, giant Corinthian columns, sculptural rock cliff and ~50 m wide semicircular basin.",
+  "triangleCount": 2774,
+  "boundsLocal": {
+    "min": [
+      -31.5,
+      0,
+      -26
+    ],
+    "max": [
+      26.5,
+      33.4,
+      18
+    ]
+  },
+  "references": [
+    {
+      "title": "Trevi Fountain",
+      "url": "https://en.wikipedia.org/wiki/Trevi_Fountain"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_-_Roma_cropped.jpg",
+      "author": "NikonZ7II",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/trevi-fountain.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

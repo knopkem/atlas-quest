@@ -1,0 +1,91 @@
+[
+  {
+    "id": "royal-palace-stockholm",
+    "localName": "Stockholms slott",
+    "aliases": ["Stockholm Palace", "Kungliga slottet", "Stockholm Royal Palace"],
+    "category": "palace",
+    "difficulty": 1,
+    "importance": 97,
+    "summary": "On Stadsholmen in northern Gamla stan, Stockholm's Royal Palace stands by the Norrström waterfront as the Swedish monarch's official residence and the seat of the Royal Court. Nicodemus Tessin the Younger's vast Baroque quadrangle groups four sandstone-and-brick wings around an inner courtyard, with regular window rows, copper roofs, stone balustrades, a stern Roman Baroque north front and an ornate triumphal-arch south facade.",
+    "fact": "It rises on the site of the medieval Tre Kronor Castle, destroyed by fire on 7 May 1697. Construction of Tessin's new palace was halted from 1709 to 1727 during the Great Northern War, and King Adolf Frederick and Queen Louisa Ulrika did not move in until 1754.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Stockholm_Palace",
+      "https://www.kungligaslotten.se/english/royal-palaces-and-sites/the-royal-palace.html",
+      "https://www.kungligaslotten.se/english/royal-palaces-and-sites/the-royal-palace/history.html"
+    ]
+  },
+  {
+    "id": "stockholm-cathedral",
+    "localName": "Storkyrkan",
+    "aliases": ["Stockholms domkyrka", "Sankt Nikolai kyrka", "Church of Saint Nicholas, Stockholm"],
+    "category": "cathedral",
+    "difficulty": 2,
+    "importance": 90,
+    "summary": "Stockholm Cathedral, or Storkyrkan, stands in Gamla stan between the Royal Palace and Stortorget as the city's oldest church and the seat of the Bishop of Stockholm within the Church of Sweden. Its uniformly Baroque brick exterior, shaped by eighteenth-century rebuilding, uses buttresses treated as pilasters, moulded gables and a western tower housing the main entrance, concealing a medieval hall church.",
+    "fact": "Mass was first celebrated in Swedish here during the Reformation, and for centuries Storkyrkan served as a coronation church. Despite its medieval origins, its exterior now looks uniformly Baroque after eighteenth-century changes, and Crown Princess Victoria married Daniel Westling inside in 2010.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Storkyrkan",
+      "https://www.svenskakyrkan.se/stockholmsdomkyrkoforsamling"
+    ]
+  },
+  {
+    "id": "stockholm-city-hall",
+    "localName": "Stockholms stadshus",
+    "aliases": ["Stadshuset", "City Hall, Stockholm", "Stockholm Stadshus"],
+    "category": "town-hall",
+    "difficulty": 1,
+    "importance": 98,
+    "summary": "Rising on the eastern tip of Kungsholmen beside Riddarfjärden, Stockholm City Hall is Ragnar Östberg's monumental National Romantic seat of the municipality. Massive dark-red brick walls, patterned window openings, courtyard-inspired arcades and small turrets give it a rugged yet ornate character, dominated at its southeast corner by a 106-metre tower topped by the Three Crowns, Sweden's national symbol.",
+    "fact": "Alongside its role as venue of the Nobel Prize banquet, its 106-metre tower is a landmark in its own right, reached by roughly 365 steps above Riddarfjärden.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Stockholm_City_Hall",
+      "https://stadshuset.stockholm/en/visit-stockholm-city-hall/city-hall-tower/",
+      "https://stadshuset.stockholm/utforska-stadshuset/stadshusets-historia/stadshustornet"
+    ]
+  },
+  {
+    "id": "swedish-parliament-house",
+    "localName": "Riksdagshuset",
+    "aliases": ["Parliament House, Stockholm", "Swedish Riksdag Building", "Riksdag House, Stockholm"],
+    "category": "parliament",
+    "difficulty": 2,
+    "importance": 90,
+    "summary": "Occupying nearly half of Helgeandsholmen island just north of the Royal Palace, this is the seat of Sweden's Riksdag. Built in 1897–1905 to Aron Johansson's design, its neo-Baroque East Wing is articulated by colossal Corinthian columns and pilasters, open colonnades linking projecting bays, and a classical cornice topped by a sculpted attic with a Mother Svea group.",
+    "fact": "During renovations in 1938–1942, the roof lost most of its rich ornaments, including obelisks and several 'apples of the Realm', partly so that Aron Johansson's neo-Baroque building would not outshine neighbouring Stockholm Palace.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Parliament_House,_Stockholm",
+      "https://www.riksdagen.se/en/contact-and-visit/the-art-and-buildings-of-the-riksdag/the-riksdag-buildings/",
+      "https://sv.wikipedia.org/wiki/Riksdagshuset_i_Stockholm"
+    ]
+  },
+  {
+    "id": "vasa-museum",
+    "localName": "Vasamuseet",
+    "aliases": ["Vasa Ship Museum", "The Vasa Museum, Stockholm", "Vasamuseet Stockholm"],
+    "category": "museum",
+    "difficulty": 2,
+    "importance": 96,
+    "summary": "On Djurgården island in Stockholm, the Vasa Museum is a maritime museum purpose-built to enclose a salvaged seventeenth-century warship and opened in 1990. Its imposing silhouette is defined by a huge copper roof surmounted by stylised masts representing the ship's full rig height, above wooden-panel walls painted dark red, blue, tar black, ochre yellow and dark green beside the harbour.",
+    "fact": "The 64-gun warship Vasa sank on her maiden voyage in 1628 after sailing for only about 20 minutes, taking in water through her open lower gunports. Today she is the only almost fully intact salvaged seventeenth-century ship.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Vasa_Museum",
+      "https://www.vasamuseet.se/en/explore/short-facts-about-vasa",
+      "https://www.vasamuseet.se/en/explore/history-of-the-ship-vasa/history-of-the-vasa-museum"
+    ]
+  },
+  {
+    "id": "riddarholmen-church",
+    "localName": "Riddarholmskyrkan",
+    "aliases": ["Riddarholmen Church, Stockholm", "Riddarholm Church", "Sweden's Royal Burial Church"],
+    "category": "church",
+    "difficulty": 2,
+    "importance": 88,
+    "summary": "Standing on Riddarholmen island close to Stockholm's Royal Palace, this medieval Brick Gothic church belonged to a Franciscan Greyfriars friary and is now used for royal burials and commemoration rather than regular parish services. Its brick Gothic walls and pointed-arch details are crowned by a remarkably slender 42-metre latticework cast-iron spire, a striking feature of the Stockholm skyline.",
+    "fact": "Its earlier wooden, copper-clad spire was destroyed by fire in 1835. The neo-Gothic replacement raised in 1838–1840 is a latticework cast-iron structure—42 metres tall, 125 tonnes in weight and assembled from 2,000 iron pieces.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Riddarholmen_Church",
+      "https://www.kungligaslotten.se/english/royal-palaces-and-sites/the-riddarholmen-church.html",
+      "https://www.kungligaslotten.se/english/articles-movies-360/riddarholmen-church/2025-11-12-the-riddarholmen-churchs-spire-will-be-restored.html"
+    ]
+  }
+]

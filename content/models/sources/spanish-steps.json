@@ -1,0 +1,45 @@
+{
+  "landmarkId": "spanish-steps",
+  "cityId": "rome-historic-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.4507,
+  "positionLocal": {
+    "x": 815.06,
+    "z": -913.66
+  },
+  "scaleNote": "Spanish Steps ~90 m fan/curved stair run climbing ~17 m from Piazza di Spagna to Trinità dei Monti terrace; church facade and twin bell towers with spires reaching ~59 m above the piazza.",
+  "triangleCount": 4288,
+  "boundsLocal": {
+    "min": [
+      -67.2,
+      0,
+      -27.1
+    ],
+    "max": [
+      85,
+      60.5,
+      27.1
+    ]
+  },
+  "references": [
+    {
+      "title": "Spanish Steps",
+      "url": "https://en.wikipedia.org/wiki/Spanish_Steps"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Piazza_di_Spagna_(Rome)_0004.jpg",
+      "author": "Arnaud 25",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/spanish-steps.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

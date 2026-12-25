@@ -1,0 +1,45 @@
+{
+  "landmarkId": "erechtheion",
+  "cityId": "athens-historic-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.3248,
+  "positionLocal": {
+    "x": -574.98,
+    "z": -209.4
+  },
+  "scaleNote": "Asymmetric Ionic Erechtheion complex (~28×25 m main footprint on ~32×30 m rock podium): east 6-column Ionic portico, projecting tall north porch with pediment, west engaged columns/windows, and south caryatid porch with six sculpted column-figures.",
+  "triangleCount": 5594,
+  "boundsLocal": {
+    "min": [
+      -15.5,
+      0,
+      -16.275
+    ],
+    "max": [
+      15.5,
+      17.952,
+      12.75
+    ]
+  },
+  "references": [
+    {
+      "title": "Erechtheion",
+      "url": "https://en.wikipedia.org/wiki/Erechtheion"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Erechtheum_Acropolis_Athens.jpg",
+      "author": "Jebulon",
+      "license": "CC0",
+      "localAsset": "images/erechtheion.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

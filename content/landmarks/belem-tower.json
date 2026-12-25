@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "belem-tower",
+  "cityId": "lisbon-tagus-centre",
+  "name": "Belém Tower",
+  "localName": "Torre de Belém",
+  "aliases": [
+    "Tower of Saint Vincent",
+    "Torre de São Vicente",
+    "Belém Tower Lisbon"
+  ],
+  "countryCode": "PT",
+  "category": "fortress",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 100,
+  "position": {
+    "x": -3599.58,
+    "y": 0,
+    "z": 1218.77
+  },
+  "wgs84": {
+    "lon": -9.215833,
+    "lat": 38.691389
+  },
+  "labelAnchor": {
+    "x": -3599.58,
+    "y": 38.4,
+    "z": 1218.77
+  },
+  "footprintRadius": 20.1,
+  "model": {
+    "section": "landmarks/belem-tower.lmr",
+    "bounds": {
+      "min": [
+        -25.615,
+        0,
+        -13.871
+      ],
+      "max": [
+        14.633,
+        34.4,
+        13.871
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-4201cf71f2f4",
+    "sourceSha256": "4201cf71f2f46c21fadb936f697a472b94dd0ec24649e4cfb8cf5408801cab46",
+    "validated": true,
+    "yaw": 1.2088
+  },
+  "image": {
+    "section": "images/belem-tower.webp",
+    "alt": "Photograph of Belém Tower in lisbon-tagus-centre showing the landmark's real architecture",
+    "author": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -3599.58,
+      15.8,
+      1218.77
+    ],
+    "yaw": -0.362,
+    "zoomIndex": 3,
+    "orbitSeconds": 20,
+    "minZoomIndex": 2,
+    "maxZoomIndex": 5,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -3599.58,
+      15.8,
+      1218.77
+    ],
+    "yaw": 0.638,
+    "zoomIndex": 2
+  },
+  "summary": "Standing on the northern bank of the Tagus in Lisbon's Belém district, Belém Tower is a sixteenth-century river fortress built to defend the estuary and greet Portugal's explorers. Crafted from pale lioz limestone in ornate Manueline style with Moorish touches, its profile combines a projecting angular bastion, a four-storey keep, carved nautical emblems, and domed watchturrets. A UNESCO World Heritage Site since 1983, it symbolizes Portugal's Age of Discovery.",
+  "fact": "One of the corner turret bases on Belém Tower's lower bastion bears a carved rhinoceros — probably modelled on the animal King Manuel I sent to Pope Leo X in 1515 and considered the first sculpture of a rhinoceros in Western European art. The bastion walls also hold embrasures for 17 cannons.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bel%C3%A9m_Tower",
+      "title": "Belém Tower",
+      "language": "en",
+      "revision": "1384722154",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q215003",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

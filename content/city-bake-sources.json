@@ -71,6 +71,189 @@
       "generatedAt": "2026-12-25T00:00:00Z",
       "osmInput": ".cache/osm/london-westminster.osm",
       "mapOutput": ".cache/maps/london-westminster"
+    },
+    {
+      "id": "rome-historic-centre",
+      "name": "Rome Historic Centre",
+      "bbox": "12.451498,41.888310,12.494500,41.907330",
+      "resolution": 2.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "maxMegabytes": 256,
+      "osmInput": ".cache/osm/rome-historic-centre.osm",
+      "mapOutput": ".cache/maps/rome-historic-centre",
+      "noInferredProps": true
+    },
+    {
+      "id": "athens-historic-centre",
+      "name": "Athens Historic Centre",
+      "bbox": "23.720900,37.964333,23.745111,37.976083",
+      "resolution": 2.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "maxMegabytes": 256,
+      "osmInput": ".cache/osm/athens-historic-centre.osm",
+      "mapOutput": ".cache/maps/athens-historic-centre",
+      "noInferredProps": true
+    },
+    {
+      "id": "lisbon-tagus-centre",
+      "name": "Lisbon and Belém",
+      "bbox": "-9.219833,38.687389,-9.128983,38.717890",
+      "resolution": 2.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "maxMegabytes": 384,
+      "osmInput": ".cache/osm/lisbon-tagus-centre.osm",
+      "mapOutput": ".cache/maps/lisbon-tagus-centre",
+      "noInferredProps": true
+    },
+    {
+      "id": "budapest-danube-centre",
+      "name": "Budapest Danube Centre",
+      "bbox": "19.030167,47.492111,19.057889,47.510944",
+      "resolution": 2.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "maxMegabytes": 256,
+      "osmInput": ".cache/osm/budapest-danube-centre.osm",
+      "mapOutput": ".cache/maps/budapest-danube-centre",
+      "noInferredProps": true
+    },
+    {
+      "id": "warsaw-old-town",
+      "name": "Warsaw Old Town",
+      "bbox": "21.002389,52.227667,21.018167,52.254600",
+      "resolution": 2.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "maxMegabytes": 256,
+      "osmInput": ".cache/osm/warsaw-old-town.osm",
+      "mapOutput": ".cache/maps/warsaw-old-town",
+      "noInferredProps": true
+    },
+    {
+      "id": "stockholm-gamla-stan",
+      "name": "Stockholm and Gamla Stan",
+      "bbox": "18.050722,59.320722,18.095390,59.332070",
+      "resolution": 2.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "maxMegabytes": 256,
+      "osmInput": ".cache/osm/stockholm-gamla-stan.osm",
+      "mapOutput": ".cache/maps/stockholm-gamla-stan",
+      "noInferredProps": true,
+      "landPatches": [
+        {
+          "x": -1040,
+          "z": -125,
+          "width": 260,
+          "depth": 200,
+          "kind": 0
+        },
+        {
+          "x": 1030,
+          "z": -170,
+          "radius": 95,
+          "kind": 0
+        }
+      ]
+    },
+    {
+      "id": "munich-centre",
+      "name": "Munich Centre",
+      "bbox": "11.569616,48.133778,11.579833,48.142579",
+      "resolution": 1.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "maxMegabytes": 256,
+      "osmInput": ".cache/osm/munich-centre.osm",
+      "mapOutput": ".cache/maps/munich-centre"
+    },
+    {
+      "id": "cologne-centre",
+      "name": "Cologne Cathedral Quarter",
+      "bbox": "6.953833,50.936889,6.962833,50.945889",
+      "resolution": 1.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "maxMegabytes": 256,
+      "osmInput": ".cache/osm/cologne-centre.osm",
+      "mapOutput": ".cache/maps/cologne-centre"
+    },
+    {
+      "id": "hamburg-hafencity",
+      "name": "Hamburg HafenCity",
+      "bbox": "9.979694,53.536917,9.988694,53.545917",
+      "resolution": 1.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "maxMegabytes": 256,
+      "osmInput": ".cache/osm/hamburg-hafencity.osm",
+      "mapOutput": ".cache/maps/hamburg-hafencity"
+    },
+    {
+      "id": "schwangau-castles",
+      "name": "Neuschwanstein and Schwangau",
+      "bbox": "10.744942,47.552989,10.753942,47.561989",
+      "resolution": 1.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "maxMegabytes": 256,
+      "osmInput": ".cache/osm/schwangau-castles.osm",
+      "mapOutput": ".cache/maps/schwangau-castles"
+    },
+    {
+      "id": "dresden-altstadt",
+      "name": "Dresden Altstadt",
+      "bbox": "13.729889,51.047944,13.745667,51.057056",
+      "resolution": 1.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "maxMegabytes": 256,
+      "osmInput": ".cache/osm/dresden-altstadt.osm",
+      "mapOutput": ".cache/maps/dresden-altstadt",
+      "landPatches": [
+        {
+          "x": -295.8,
+          "z": -39.4,
+          "radius": 120,
+          "kind": 0
+        }
+      ]
+    },
+    {
+      "id": "heidelberg-old-town",
+      "name": "Heidelberg Castle and Old Town",
+      "bbox": "8.711333,49.406056,8.720333,49.415056",
+      "resolution": 1.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "maxMegabytes": 256,
+      "osmInput": ".cache/osm/heidelberg-old-town.osm",
+      "mapOutput": ".cache/maps/heidelberg-old-town"
+    },
+    {
+      "id": "potsdam-sanssouci",
+      "name": "Potsdam Sanssouci",
+      "bbox": "13.034126,52.398757,13.043126,52.407757",
+      "resolution": 1.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "maxMegabytes": 256,
+      "osmInput": ".cache/osm/potsdam-sanssouci.osm",
+      "mapOutput": ".cache/maps/potsdam-sanssouci"
+    },
+    {
+      "id": "aachen-centre",
+      "name": "Aachen Cathedral Quarter",
+      "bbox": "6.079422,50.770250,6.088422,50.779250",
+      "resolution": 1.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "maxMegabytes": 256,
+      "osmInput": ".cache/osm/aachen-centre.osm",
+      "mapOutput": ".cache/maps/aachen-centre"
     }
   ]
 }

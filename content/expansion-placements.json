@@ -1,0 +1,784 @@
+{
+  "colosseum": {
+    "cityId": "rome-historic-centre",
+    "position": {
+      "x": 1591.02,
+      "y": 0,
+      "z": 838.63
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": 12.492222,
+      "lat": 41.890278
+    },
+    "matchType": "wikidata-p625"
+  },
+  "roman-forum": {
+    "cityId": "rome-historic-centre",
+    "position": {
+      "x": 1009.84,
+      "y": 0,
+      "z": 624.92
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": 12.4852,
+      "lat": 41.8922
+    },
+    "matchType": "wikidata-p625"
+  },
+  "pantheon-rome": {
+    "cityId": "rome-historic-centre",
+    "position": {
+      "x": 326.51,
+      "y": 0,
+      "z": -87.96
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": 12.476944,
+      "lat": 41.898611
+    },
+    "matchType": "wikidata-p625"
+  },
+  "trevi-fountain": {
+    "cityId": "rome-historic-centre",
+    "position": {
+      "x": 853.65,
+      "y": 0,
+      "z": -346.04
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": 12.483313,
+      "lat": 41.900932
+    },
+    "matchType": "wikidata-p625"
+  },
+  "spanish-steps": {
+    "cityId": "rome-historic-centre",
+    "position": {
+      "x": 815.06,
+      "y": 0,
+      "z": -913.66
+    },
+    "groundY": 0,
+    "yaw": 0.4507,
+    "camYaw": 1.2007,
+    "footprintHint": [94, 146],
+    "wgs84Footprint": {
+      "lon": 12.482847,
+      "lat": 41.906037
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "st-peters-basilica": {
+    "cityId": "rome-historic-centre",
+    "position": {
+      "x": -1613.55,
+      "y": 0,
+      "z": -489.03
+    },
+    "groundY": 0,
+    "yaw": -0.5929,
+    "camYaw": 0.1571,
+    "footprintHint": [282, 500],
+    "wgs84Footprint": {
+      "lon": 12.453504,
+      "lat": 41.902218
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "parthenon": {
+    "cityId": "athens-historic-centre",
+    "position": {
+      "x": -553.64,
+      "y": 0,
+      "z": -148.96
+    },
+    "groundY": 0,
+    "yaw": 0.3248,
+    "camYaw": 1.0748,
+    "footprintHint": [96, 43],
+    "wgs84Footprint": {
+      "lon": 23.72669,
+      "lat": 37.971548
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "erechtheion": {
+    "cityId": "athens-historic-centre",
+    "position": {
+      "x": -574.98,
+      "y": 0,
+      "z": -209.4
+    },
+    "groundY": 0,
+    "yaw": 0.7995,
+    "camYaw": 1.5495,
+    "footprintHint": [37, 47],
+    "wgs84Footprint": {
+      "lon": 23.726446,
+      "lat": 37.972091
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "propylaea-athens": {
+    "cityId": "athens-historic-centre",
+    "position": {
+      "x": -692.02,
+      "y": 0,
+      "z": -165.24
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": 23.725111,
+      "lat": 37.971694
+    },
+    "matchType": "wikidata-p625"
+  },
+  "temple-of-athena-nike": {
+    "cityId": "athens-historic-centre",
+    "position": {
+      "x": -710.52,
+      "y": 0,
+      "z": -143.66
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": 23.7249,
+      "lat": 37.9715
+    },
+    "matchType": "wikidata-p625"
+  },
+  "temple-of-olympian-zeus": {
+    "cityId": "athens-historic-centre",
+    "position": {
+      "x": 16.08,
+      "y": 0,
+      "z": 95.22
+    },
+    "groundY": 0,
+    "yaw": -0.1205,
+    "camYaw": 0.6295,
+    "footprintHint": [135, 54],
+    "wgs84Footprint": {
+      "lon": 23.733189,
+      "lat": 37.969352
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "panathenaic-stadium": {
+    "cityId": "athens-historic-centre",
+    "position": {
+      "x": 710.52,
+      "y": 0,
+      "z": 208.49
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": 23.741111,
+      "lat": 37.968333
+    },
+    "matchType": "wikidata-p625"
+  },
+  "belem-tower": {
+    "cityId": "lisbon-tagus-centre",
+    "position": {
+      "x": -3599.58,
+      "y": 0,
+      "z": 1218.77
+    },
+    "groundY": 0,
+    "yaw": 1.2088,
+    "camYaw": 1.9588,
+    "footprintHint": [61, 43],
+    "wgs84Footprint": {
+      "lon": -9.215889,
+      "lat": 38.691679
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "jeronimos-monastery": {
+    "cityId": "lisbon-tagus-centre",
+    "position": {
+      "x": -2706.83,
+      "y": 0,
+      "z": 533.01
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": -9.205601,
+      "lat": 38.697846
+    },
+    "matchType": "wikidata-p625"
+  },
+  "monument-to-the-discoveries": {
+    "cityId": "lisbon-tagus-centre",
+    "position": {
+      "x": -2717.01,
+      "y": 0,
+      "z": 999.36
+    },
+    "groundY": 0,
+    "yaw": -1.3082,
+    "camYaw": -0.5582,
+    "footprintHint": [59, 29],
+    "wgs84Footprint": {
+      "lon": -9.205718,
+      "lat": 38.693652
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "sao-jorge-castle": {
+    "cityId": "lisbon-tagus-centre",
+    "position": {
+      "x": 3542.06,
+      "y": 0,
+      "z": -1257.95
+    },
+    "groundY": 0,
+    "yaw": 0.9968,
+    "camYaw": 1.7468,
+    "footprintHint": [121, 179],
+    "wgs84Footprint": {
+      "lon": -9.13359,
+      "lat": 38.713952
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "lisbon-cathedral": {
+    "cityId": "lisbon-tagus-centre",
+    "position": {
+      "x": 3594.73,
+      "y": 0,
+      "z": -801.77
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": -9.132983,
+      "lat": 38.70985
+    },
+    "matchType": "wikidata-p625"
+  },
+  "praca-do-comercio": {
+    "cityId": "lisbon-tagus-centre",
+    "position": {
+      "x": 3288.77,
+      "y": 0,
+      "z": -558.74
+    },
+    "groundY": 0,
+    "yaw": -1.4675,
+    "camYaw": -0.7175,
+    "footprintHint": [270, 478],
+    "wgs84Footprint": {
+      "lon": -9.136509,
+      "lat": 38.707664
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "hungarian-parliament": {
+    "cityId": "budapest-danube-centre",
+    "position": {
+      "x": 114.78,
+      "y": 0,
+      "z": -602.29
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": 19.045556,
+      "lat": 47.506944
+    },
+    "matchType": "wikidata-p625"
+  },
+  "buda-castle": {
+    "cityId": "budapest-danube-centre",
+    "position": {
+      "x": -323.47,
+      "y": 0,
+      "z": 602.29
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": 19.039722,
+      "lat": 47.496111
+    },
+    "matchType": "wikidata-p625"
+  },
+  "fishermans-bastion": {
+    "cityId": "budapest-danube-centre",
+    "position": {
+      "x": -699.22,
+      "y": 0,
+      "z": -77
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": 19.03472,
+      "lat": 47.50222
+    },
+    "matchType": "wikidata-p625"
+  },
+  "matthias-church-budapest": {
+    "cityId": "budapest-danube-centre",
+    "position": {
+      "x": -733.04,
+      "y": 0,
+      "z": -54.12
+    },
+    "groundY": 0,
+    "yaw": 0.516,
+    "camYaw": 1.266,
+    "footprintHint": [67, 110],
+    "wgs84Footprint": {
+      "lon": 19.03427,
+      "lat": 47.502014
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "szechenyi-chain-bridge": {
+    "cityId": "budapest-danube-centre",
+    "position": {
+      "x": -38.84,
+      "y": 0,
+      "z": 286.69
+    },
+    "groundY": 0,
+    "yaw": 0.2742,
+    "camYaw": 1.0242,
+    "footprintHint": [485, 395],
+    "wgs84Footprint": {
+      "lon": 19.043511,
+      "lat": 47.498949
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "st-stephens-basilica-budapest": {
+    "cityId": "budapest-danube-centre",
+    "position": {
+      "x": 750.26,
+      "y": 0,
+      "z": 79.22
+    },
+    "groundY": 0,
+    "yaw": 0.1685,
+    "camYaw": 0.9185,
+    "footprintHint": [103, 162],
+    "wgs84Footprint": {
+      "lon": 19.054015,
+      "lat": 47.500815
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "royal-castle-warsaw": {
+    "cityId": "warsaw-old-town",
+    "position": {
+      "x": 264.8,
+      "y": 0,
+      "z": -738.84
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": 21.014167,
+      "lat": 52.247778
+    },
+    "matchType": "wikidata-p625"
+  },
+  "old-town-market-place-warsaw": {
+    "cityId": "warsaw-old-town",
+    "position": {
+      "x": 119.57,
+      "y": 0,
+      "z": -968.57
+    },
+    "groundY": 0,
+    "yaw": -0.8198,
+    "camYaw": -0.0698,
+    "footprintHint": [135, 315],
+    "wgs84Footprint": {
+      "lon": 21.012034,
+      "lat": 52.249844
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "warsaw-barbican": {
+    "cityId": "warsaw-old-town",
+    "position": {
+      "x": -11.78,
+      "y": 0,
+      "z": -1052.28
+    },
+    "groundY": 0,
+    "yaw": -0.1652,
+    "camYaw": 0.5848,
+    "footprintHint": [39, 67],
+    "wgs84Footprint": {
+      "lon": 21.010105,
+      "lat": 52.250597
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "st-johns-archcathedral-warsaw": {
+    "cityId": "warsaw-old-town",
+    "position": {
+      "x": 230.93,
+      "y": 0,
+      "z": -860.27
+    },
+    "groundY": 0,
+    "yaw": 0.7281,
+    "camYaw": 1.4781,
+    "footprintHint": [77, 192],
+    "wgs84Footprint": {
+      "lon": 21.01367,
+      "lat": 52.24887
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "sigismunds-column": {
+    "cityId": "warsaw-old-town",
+    "position": {
+      "x": 211,
+      "y": 0,
+      "z": -680.54
+    },
+    "groundY": 0,
+    "yaw": -0.7629,
+    "camYaw": -0.0129,
+    "footprintHint": [9, 20],
+    "wgs84Footprint": {
+      "lon": 21.013377,
+      "lat": 52.247254
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "palace-of-culture-and-science": {
+    "cityId": "warsaw-old-town",
+    "position": {
+      "x": -264.8,
+      "y": 0,
+      "z": 1052.63
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": 21.006389,
+      "lat": 52.231667
+    },
+    "matchType": "wikidata-p625"
+  },
+  "royal-palace-stockholm": {
+    "cityId": "stockholm-gamla-stan",
+    "position": {
+      "x": -78.79,
+      "y": 0,
+      "z": -30.13
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": 18.071667,
+      "lat": 59.326667
+    },
+    "matchType": "wikidata-p625"
+  },
+  "stockholm-cathedral": {
+    "cityId": "stockholm-gamla-stan",
+    "position": {
+      "x": -154.38,
+      "y": 0,
+      "z": 73.78
+    },
+    "groundY": 0,
+    "yaw": 0.3626,
+    "camYaw": 1.1126,
+    "footprintHint": [89, 99],
+    "wgs84Footprint": {
+      "lon": 18.070335,
+      "lat": 59.325733
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "stockholm-city-hall": {
+    "cityId": "stockholm-gamla-stan",
+    "position": {
+      "x": -1040.01,
+      "y": 0,
+      "z": -122.76
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": 18.054722,
+      "lat": 59.3275
+    },
+    "matchType": "wikidata-p625"
+  },
+  "swedish-parliament-house": {
+    "cityId": "stockholm-gamla-stan",
+    "position": {
+      "x": -315.17,
+      "y": 0,
+      "z": -122.76
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": 18.0675,
+      "lat": 59.3275
+    },
+    "matchType": "wikidata-p625"
+  },
+  "vasa-museum": {
+    "cityId": "stockholm-gamla-stan",
+    "position": {
+      "x": 1036.06,
+      "y": 0,
+      "z": -175.99
+    },
+    "groundY": 0,
+    "yaw": -1.545,
+    "camYaw": -0.795,
+    "footprintHint": [215, 165],
+    "wgs84Footprint": {
+      "lon": 18.09132,
+      "lat": 59.327979
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "riddarholmen-church": {
+    "cityId": "stockholm-gamla-stan",
+    "position": {
+      "x": -475.45,
+      "y": 0,
+      "z": 194.19
+    },
+    "groundY": 0,
+    "yaw": 0.1386,
+    "camYaw": 0.8886,
+    "footprintHint": [74, 92],
+    "wgs84Footprint": {
+      "lon": 18.064675,
+      "lat": 59.32465
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "frauenkirche-munich": {
+    "cityId": "munich-centre",
+    "position": {
+      "x": -96.36,
+      "y": 0,
+      "z": -46.4
+    },
+    "groundY": 0,
+    "yaw": 0.092,
+    "camYaw": 0.842,
+    "footprintHint": [139, 110],
+    "wgs84Footprint": {
+      "lon": 11.573426,
+      "lat": 48.138596
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "new-town-hall-munich": {
+    "cityId": "munich-centre",
+    "position": {
+      "x": 82.26,
+      "y": 0,
+      "z": 44.53
+    },
+    "groundY": 0,
+    "yaw": 0,
+    "camYaw": 0.75,
+    "footprintHint": [40, 40],
+    "wgs84Footprint": {
+      "lon": 11.575833,
+      "lat": 48.137778
+    },
+    "matchType": "wikidata-p625"
+  },
+  "cologne-cathedral": {
+    "cityId": "cologne-centre",
+    "position": {
+      "x": -26.52,
+      "y": 0,
+      "z": 7.72
+    },
+    "groundY": 0,
+    "yaw": 0.1087,
+    "camYaw": 0.8587,
+    "footprintHint": [168, 500],
+    "wgs84Footprint": {
+      "lon": 6.957955,
+      "lat": 50.94132
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "elbe-philharmonie": {
+    "cityId": "hamburg-hafencity",
+    "position": {
+      "x": 2.85,
+      "y": 0,
+      "z": -2.74
+    },
+    "groundY": 0,
+    "yaw": -0.1198,
+    "camYaw": 0.6302,
+    "footprintHint": [158, 78],
+    "wgs84Footprint": {
+      "lon": 9.984237,
+      "lat": 53.541442
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "neuschwanstein-castle": {
+    "cityId": "schwangau-castles",
+    "position": {
+      "x": 16.1,
+      "y": 0,
+      "z": -5.86
+    },
+    "groundY": 0,
+    "yaw": 0.3336,
+    "camYaw": 1.0836,
+    "footprintHint": [177, 128],
+    "wgs84Footprint": {
+      "lon": 10.749657,
+      "lat": 47.557542
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "frauenkirche-dresden": {
+    "cityId": "dresden-altstadt",
+    "position": {
+      "x": 270.62,
+      "y": 0,
+      "z": 63.27
+    },
+    "groundY": 0,
+    "yaw": -0.2832,
+    "camYaw": 0.4668,
+    "footprintHint": [62, 173],
+    "wgs84Footprint": {
+      "lon": 13.74165,
+      "lat": 51.051931
+    },
+    "matchType": "osm-wikidata-way"
+  },
+  "zwinger-dresden": {
+    "cityId": "dresden-altstadt",
+    "position": {
+      "x": -295.8,
+      "y": 0,
+      "z": -39.4
+    },
+    "groundY": 0,
+    "yaw": -0.985,
+    "camYaw": -0.235,
+    "footprintHint": [500, 500],
+    "wgs84Footprint": {
+      "lon": 13.733233,
+      "lat": 51.053135
+    },
+    "matchType": "manual-building-group-alignment"
+  },
+  "heidelberg-castle": {
+    "cityId": "heidelberg-old-town",
+    "position": {
+      "x": -59.8,
+      "y": 0,
+      "z": -21.0
+    },
+    "groundY": 0,
+    "yaw": 0.1401,
+    "camYaw": 0.8901,
+    "footprintHint": [321, 500],
+    "wgs84Footprint": {
+      "lon": 8.715067,
+      "lat": 49.410543
+    },
+    "matchType": "manual-building-group-alignment"
+  },
+  "sanssouci-palace": {
+    "cityId": "potsdam-sanssouci",
+    "position": {
+      "x": -14.6,
+      "y": 0,
+      "z": -120.2
+    },
+    "groundY": 0,
+    "yaw": 0.0682,
+    "camYaw": 0.8182,
+    "footprintHint": [500, 500],
+    "wgs84Footprint": {
+      "lon": 13.031095,
+      "lat": 52.403218
+    },
+    "matchType": "manual-building-group-alignment"
+  },
+  "aachen-cathedral": {
+    "cityId": "aachen-centre",
+    "position": {
+      "x": 2.44,
+      "y": 0,
+      "z": 0.61
+    },
+    "groundY": 0,
+    "yaw": -0.3508,
+    "camYaw": 0.3992,
+    "footprintHint": [89, 240],
+    "wgs84Footprint": {
+      "lon": 6.083957,
+      "lat": 50.774744
+    },
+    "matchType": "osm-wikidata-way"
+  }
+}

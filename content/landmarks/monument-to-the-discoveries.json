@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "monument-to-the-discoveries",
+  "cityId": "lisbon-tagus-centre",
+  "name": "Monument to the Discoveries",
+  "localName": "Padrão dos Descobrimentos",
+  "aliases": [
+    "Monument of the Discoveries",
+    "Discoveries Monument Lisbon",
+    "Padrão dos Descobrimentos Lisbon"
+  ],
+  "countryCode": "PT",
+  "category": "monument",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 91,
+  "position": {
+    "x": -2717.01,
+    "y": 0,
+    "z": 999.36
+  },
+  "wgs84": {
+    "lon": -9.20569,
+    "lat": 38.693676
+  },
+  "labelAnchor": {
+    "x": -2717.01,
+    "y": 59.8,
+    "z": 999.36
+  },
+  "footprintRadius": 28.4,
+  "model": {
+    "section": "landmarks/monument-to-the-discoveries.lmr",
+    "bounds": {
+      "min": [
+        -20,
+        0,
+        -13.5
+      ],
+      "max": [
+        36.9,
+        55.8,
+        13.5
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-ea92fa303f91",
+    "sourceSha256": "ea92fa303f91ce94c39bcf7291f84528e165558666230175f011ab1114404dd7",
+    "validated": true,
+    "yaw": -1.3082
+  },
+  "image": {
+    "section": "images/monument-to-the-discoveries.webp",
+    "alt": "Photograph of Monument to the Discoveries in lisbon-tagus-centre showing the landmark's real architecture",
+    "author": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Padr%C3%A3o_Descobrimentos_April_2009-3c.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -2717.01,
+      25,
+      999.36
+    ],
+    "yaw": -0.4,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 5,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -2717.01,
+      25,
+      999.36
+    ],
+    "yaw": -0.4,
+    "zoomIndex": 1
+  },
+  "summary": "On the northern bank of the Tagus estuary in Lisbon's Belém parish, the Monument to the Discoveries celebrates Portugal's fifteenth- and sixteenth-century Age of Discovery near where expedition ships departed for India. Shaped as a towering slab like a caravel's prow, its two converging ramps carry a total of 33 statues led by Henry the Navigator at the point. A large compass rose and world map of sea routes decorate the square in front.",
+  "fact": "An original temporary monument was erected for the Portuguese World Exhibition of 1940 and demolished in 1943. The present permanent version, built in cement and rose-tinted stone, was inaugurated on 9 August 1960 to mark the 500th anniversary of Henry the Navigator's death.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Monument_of_the_Discoveries",
+      "title": "Monument of the Discoveries",
+      "language": "en",
+      "revision": "1387892100",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1133712",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

@@ -58,6 +58,10 @@ const CATEGORY_NAMES: Record<string, string> = {
   harbor: 'Harbor',
   harbour: 'Harbour',
   gate: 'Gate',
+  amphitheatre: 'Amphitheatre',
+  temple: 'Temple',
+  ruins: 'Ancient ruins',
+  'concert-hall': 'Concert hall',
 };
 
 const COUNTRY_NAMES: Record<string, string> = {
@@ -80,6 +84,7 @@ const COUNTRY_NAMES: Record<string, string> = {
   PL: 'Poland',
   PT: 'Portugal',
   SE: 'Sweden',
+  VA: 'Vatican City',
 };
 
 /** Human-readable category label (e.g. `city-gate` -> `City gate`). */

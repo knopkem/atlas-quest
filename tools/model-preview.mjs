@@ -12,6 +12,7 @@ import { join, resolve } from 'node:path';
 import { chromium } from 'playwright';
 import { createServer } from 'vite';
 import { previewSpecs } from './model-lib.mjs';
+import { EXPANSION_CITY_MODULES, EXPANSION_CITY_SPECS } from './expansion-model-registry.mjs';
 
 const root = process.cwd();
 
@@ -25,6 +26,7 @@ const CITY_MODULES = {
   'barcelona-gotic': 'barcelona',
   'copenhagen-indre-by': 'copenhagen',
   'london-westminster': 'london',
+  ...EXPANSION_CITY_MODULES,
 };
 
 function interpZoom(z) {
@@ -110,7 +112,9 @@ async function main() {
       const mod = await import(`./models/${slug}.mjs`);
       const specs = mod.default;
       const legacy = !Array.isArray(specs[0].position);
-      const specVersion = legacy ? 'atlas-landmarks-v1.1.0' : 'atlas-m7-landmarks-v1.1.0';
+      const specVersion =
+        EXPANSION_CITY_SPECS[cityId]?.specVersion ??
+        (legacy ? 'atlas-landmarks-v1.1.0' : 'atlas-m7-landmarks-v1.1.0');
       const outDir = join(root, '.cache', 'model-preview', slug);
       mkdirSync(outDir, { recursive: true });
       const built = previewSpecs(specs, legacy, specVersion, outDir);

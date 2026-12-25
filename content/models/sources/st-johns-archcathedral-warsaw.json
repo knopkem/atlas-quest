@@ -1,0 +1,49 @@
+{
+  "landmarkId": "st-johns-archcathedral-warsaw",
+  "cityId": "warsaw-old-town",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.7281,
+  "positionLocal": {
+    "x": 230.93,
+    "z": -860.27
+  },
+  "scaleNote": "Brick Gothic cathedral ~72 m long (local x axis) and ~36 m across buttressed aisles; tall pitched tile roof to 44 m, stepped west gable to ~42 m, octagonal crossing flèche/spire to ~58 m.",
+  "triangleCount": 7844,
+  "boundsLocal": {
+    "min": [
+      -37.45,
+      0,
+      -18.75
+    ],
+    "max": [
+      37.9,
+      60.7,
+      18.75
+    ]
+  },
+  "references": [
+    {
+      "title": "St. John's Archcathedral, Warsaw",
+      "url": "https://en.wikipedia.org/wiki/St._John%27s_Archcathedral,_Warsaw"
+    },
+    {
+      "title": "Warsaw Old Town",
+      "url": "https://en.wikipedia.org/wiki/Warsaw_Old_Town"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:StJohnsCathedralWarsawFacade.jpg",
+      "author": "Marcelus",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/st-johns-archcathedral-warsaw.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

@@ -18,10 +18,22 @@ const args = process.argv.slice(2);
 if (!args.includes('--skip-landmarks')) {
   execFileSync('node', ['tools/generate-landmarks.mjs'], { cwd: repoRoot, stdio: 'inherit' });
   execFileSync('node', ['tools/generate-m7-landmarks.mjs'], { cwd: repoRoot, stdio: 'inherit' });
+  execFileSync('node', ['tools/generate-europe-expansion-landmarks.mjs'], {
+    cwd: repoRoot,
+    stdio: 'inherit',
+  });
+  execFileSync('node', ['tools/generate-germany-expansion-landmarks.mjs'], {
+    cwd: repoRoot,
+    stdio: 'inherit',
+  });
 }
 
 const source = loadSourceContent(repoRoot);
-const baseCities = hydrateCities(repoRoot, source.sourceCities);
+const cityFlag = args.indexOf('--city');
+const onlyCities =
+  cityFlag >= 0 && args[cityFlag + 1] ? new Set(args[cityFlag + 1].split(',').map((id) => id.trim())) : null;
+const allBaseCities = hydrateCities(repoRoot, source.sourceCities);
+const baseCities = onlyCities ? allBaseCities.filter((city) => onlyCities.has(city.id)) : allBaseCities;
 mkdirSync(join(repoRoot, '.cache', 'city-content'), { recursive: true });
 mkdirSync(join(repoRoot, '.cache', 'bundle-reports'), { recursive: true });
 
@@ -64,23 +76,24 @@ for (const city of baseCities) {
   );
 }
 
-const cities = attachBundleHashes(repoRoot, baseCities);
+const cities = attachBundleHashes(repoRoot, allBaseCities);
 const fullIndex = {
   formatVersion: 1,
   contentVersion: source.contentVersion,
   cities,
   landmarks: source.landmarks,
+  tourPacks: source.sourceTourPacks,
 };
 const mod = await contentModule();
 const parsed = mod.parseContentIndex(fullIndex);
 const result = mod.validateContentIndex(parsed, { profile: 'vertical-slice' });
-if (result.errors.length > 0) {
+if (!args.includes('--no-validate') && result.errors.length > 0) {
   console.error(result.errors.join('\n'));
   process.exit(1);
 }
 writePublicContentIndex(repoRoot, fullIndex);
 console.log('Bundles packed and public/content/index.json written with bundle hashes and byte lengths.');
-for (const reportFile of cities) {
+for (const reportFile of baseCities) {
   const stats = readJson(join(repoRoot, '.cache', 'bundle-reports', `${reportFile.id}.json`));
   console.log(
     `  ${stats.cityId}: ${(stats.uncompressedBytes / 1048576).toFixed(2)} MB uncompressed, ${(stats.gzipBytes / 1048576).toFixed(2)} MB gzip`,

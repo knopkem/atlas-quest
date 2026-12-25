@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "roman-forum",
+  "cityId": "rome-historic-centre",
+  "name": "Roman Forum",
+  "localName": "Foro Romano",
+  "aliases": [
+    "Forum Romanum",
+    "Forum Magnum"
+  ],
+  "countryCode": "IT",
+  "category": "ruins",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 98,
+  "position": {
+    "x": 1009.84,
+    "y": 0,
+    "z": 624.92
+  },
+  "wgs84": {
+    "lon": 12.4852,
+    "lat": 41.8922
+  },
+  "labelAnchor": {
+    "x": 1009.84,
+    "y": 31.8,
+    "z": 624.92
+  },
+  "footprintRadius": 84.8,
+  "model": {
+    "section": "landmarks/roman-forum.lmr",
+    "bounds": {
+      "min": [
+        -79.5,
+        0,
+        -63.6
+      ],
+      "max": [
+        89.996,
+        27.8,
+        40
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-ff114060f983",
+    "sourceSha256": "ff114060f983a5bf05b015d6220e1ddbf44eccefa8f27d86f7bc83681f6b85f1",
+    "validated": true,
+    "yaw": 0
+  },
+  "image": {
+    "section": "images/roman-forum.webp",
+    "alt": "Photograph of Roman Forum in rome-historic-centre showing the landmark's real architecture",
+    "author": "This Photo was taken by Wolfgang Moroder . Feel free to use my photos, but please mention me as the author and send me a message . This image is not in the publ",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      1009.84,
+      12.8,
+      624.92
+    ],
+    "yaw": 0.75,
+    "zoomIndex": -1,
+    "orbitSeconds": 20,
+    "minZoomIndex": -2,
+    "maxZoomIndex": 1,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      1009.84,
+      12.8,
+      624.92
+    ],
+    "yaw": 0.9,
+    "zoomIndex": -2
+  },
+  "summary": "Lying between Rome's Palatine and Capitoline Hills, the Roman Forum began as a marketplace and became the political, legal, religious and commercial heart of ancient Rome. Its rectangular open plaza is framed today by temple podiums, broken colonnades, basilica foundations, the Curia Julia and triumphal arches. Monuments ranging from the archaic Regia and Temple of Vesta to Constantine's Basilica of Maxentius reflect centuries of rebuilding rather than a single planned complex.",
+  "fact": "The Basilica of Maxentius, completed under Constantine in 312 AD, was the last major expansion of the Forum complex and returned the political centre there.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Roman_Forum",
+      "title": "Roman Forum",
+      "language": "en",
+      "revision": "1391548614",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q180212",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

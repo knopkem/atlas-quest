@@ -259,7 +259,7 @@ export function collectReleaseEntries(distDir) {
     pushIf(f, relative(distDir, f).split('\\').join('/'), (p) => /\.(png|webp)$/.test(p));
 
   const attribution = [
-    'Atlas Quest — offline European landmark game',
+    'Atlas Quest: Europe — offline landmark game',
     '',
     'Map data © OpenStreetMap contributors, licensed under ODbL 1.0 (https://www.openstreetmap.org/copyright).',
     'Leipzig reference map includes adapted building, elevation, tree and aerial data © GeoSN Sachsen under dl-de/by-2-0 (https://www.geosn.sachsen.de/).',

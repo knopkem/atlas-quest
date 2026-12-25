@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "frauenkirche-dresden",
+  "cityId": "dresden-altstadt",
+  "name": "Frauenkirche, Dresden",
+  "localName": "Frauenkirche Dresden",
+  "aliases": [
+    "Frauenkirche, Dresden",
+    "Dresdner Frauenkirche",
+    "Church of Our Lady Dresden"
+  ],
+  "countryCode": "DE",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 96,
+  "position": {
+    "x": 270.62,
+    "y": 0,
+    "z": 63.27
+  },
+  "wgs84": {
+    "lon": 13.741667,
+    "lat": 51.051944
+  },
+  "labelAnchor": {
+    "x": 270.62,
+    "y": 95,
+    "z": 63.27
+  },
+  "footprintRadius": 30.4,
+  "model": {
+    "section": "landmarks/frauenkirche-dresden.lmr",
+    "bounds": {
+      "min": [
+        -30.4,
+        0,
+        -30.4
+      ],
+      "max": [
+        30.4,
+        91,
+        30.4
+      ]
+    },
+    "sourceRevision": "atlas-germany-expansion-v1.0.0-6f3419a69187",
+    "sourceSha256": "6f3419a69187486d58beabe0acbe260eeecf917cb186f3584fd891cf0d30828c",
+    "validated": true,
+    "yaw": -0.2832
+  },
+  "image": {
+    "section": "images/frauenkirche-dresden.webp",
+    "alt": "Photograph of Frauenkirche, Dresden in dresden-altstadt showing the landmark's real architecture",
+    "author": "Netopyr",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      270.62,
+      41.9,
+      63.27
+    ],
+    "yaw": 0.1368,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      270.62,
+      41.9,
+      63.27
+    ],
+    "yaw": 0.3868,
+    "zoomIndex": 0
+  },
+  "summary": "Frauenkirche Dresden is a Baroque Lutheran church on Neumarkt square in Dresden, Saxony, distinct from Munich's Frauenkirche. Designed by George Bähr as a statement of civic Protestantism, its exterior combines an octagonal central body, four corner towers and a bell-shaped sandstone dome nicknamed the 'stone bell.' Destroyed in the 1945 bombing and reconstructed between 1994 and 2005, its light new sandstone facade is interspersed with dark original stones as a visible symbol of reconciliation.",
+  "fact": "Built entirely of sandstone, its dome weighs over 12,000 tons and is considered the largest stone dome north of the Alps; the cross atop its lantern was donated and made in the spirit of reconciliation.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Frauenkirche,_Dresden",
+      "title": "Frauenkirche, Dresden",
+      "language": "en",
+      "revision": "1390191262",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q157229",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

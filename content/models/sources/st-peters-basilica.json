@@ -1,0 +1,45 @@
+{
+  "landmarkId": "st-peters-basilica",
+  "cityId": "rome-historic-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 1.5777,
+  "positionLocal": {
+    "x": -1613.55,
+    "z": -489.03
+  },
+  "scaleNote": "St Peter's Basilica: 216 m nave/apse length, 115 m wide facade ~45.5 m to attic cornice; Michelangelo's central dome with 16 ribs and lantern reaching ~136.5 m to cross, flanked by two minor cupolas and Bernini colonnade hints.",
+  "triangleCount": 18664,
+  "boundsLocal": {
+    "min": [
+      -116.428,
+      0,
+      -93
+    ],
+    "max": [
+      104.428,
+      136.5,
+      342.511
+    ]
+  },
+  "references": [
+    {
+      "title": "St. Peter's Basilica",
+      "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg",
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/st-peters-basilica.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

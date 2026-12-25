@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "parthenon",
+  "cityId": "athens-historic-centre",
+  "name": "Parthenon",
+  "localName": "Παρθενώνας",
+  "aliases": [
+    "Parthenon of Athens",
+    "Temple of Athena Parthenos",
+    "Parthenōn"
+  ],
+  "countryCode": "GR",
+  "category": "temple",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 100,
+  "position": {
+    "x": -553.64,
+    "y": 0,
+    "z": -148.96
+  },
+  "wgs84": {
+    "lon": 23.726601,
+    "lat": 37.971527
+  },
+  "labelAnchor": {
+    "x": -553.64,
+    "y": 25.9,
+    "z": -148.96
+  },
+  "footprintRadius": 40.1,
+  "suppressionRadius": 35,
+  "model": {
+    "section": "landmarks/parthenon.lmr",
+    "bounds": {
+      "min": [
+        -40.295,
+        0,
+        -21.25
+      ],
+      "max": [
+        40,
+        21.873,
+        22.149
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-f68fcf38d5d0",
+    "sourceSha256": "f68fcf38d5d058c26d1e6752d4487ee78fd9898f2e9117cdde2102df5a9e1c75",
+    "validated": true,
+    "yaw": 0.3248
+  },
+  "image": {
+    "section": "images/parthenon.webp",
+    "alt": "Photograph of Parthenon in athens-historic-centre showing the landmark's real architecture",
+    "author": "Steve Swayne",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -553.64,
+      10.1,
+      -148.96
+    ],
+    "yaw": 1.0748,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -553.64,
+      10.1,
+      -148.96
+    ],
+    "yaw": 1.3248,
+    "zoomIndex": 0
+  },
+  "summary": "Standing on the rocky plateau of the Athenian Acropolis, the Parthenon is a Doric temple dedicated to Athena, built from 447 to 438 BC with decoration continuing until 432 BC. Unlike the smaller Ionic shrines nearby, it is a broad rectangular structure ringed by a continuous Pentelic marble colonnade, with eight columns on its gable ends and seventeen along each flank. Triangular pediments crown its ends above the partially ruined cella.",
+  "fact": "A Venetian bomb struck the building during the 1687 siege of the Acropolis, when the Ottomans were using it as a munitions dump, causing an explosion that severely damaged it.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Parthenon",
+      "title": "Parthenon",
+      "language": "en",
+      "revision": "1391929980",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q10288",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

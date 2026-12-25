@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "jeronimos-monastery",
+  "cityId": "lisbon-tagus-centre",
+  "name": "Jerónimos Monastery",
+  "localName": "Mosteiro dos Jerónimos",
+  "aliases": [
+    "Hieronymites Monastery",
+    "Monastery of the Hieronymites",
+    "Jerónimos Monastery Lisbon"
+  ],
+  "countryCode": "PT",
+  "category": "monastery",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 96,
+  "position": {
+    "x": -2706.83,
+    "y": 0,
+    "z": 533.01
+  },
+  "wgs84": {
+    "lon": -9.205601,
+    "lat": 38.697846
+  },
+  "labelAnchor": {
+    "x": -2706.83,
+    "y": 48,
+    "z": 533.01
+  },
+  "footprintRadius": 93.4,
+  "model": {
+    "section": "landmarks/jeronimos-monastery.lmr",
+    "bounds": {
+      "min": [
+        -93,
+        0,
+        -26.8
+      ],
+      "max": [
+        93.725,
+        44,
+        21.5
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-062467ab6275",
+    "sourceSha256": "062467ab6275808a2773ee74cf302af2609ec2250cd1a9cebc375b4a1dab43d1",
+    "validated": true,
+    "yaw": 0
+  },
+  "image": {
+    "section": "images/jeronimos-monastery.webp",
+    "alt": "Photograph of Jerónimos Monastery in lisbon-tagus-centre showing the landmark's real architecture",
+    "author": "Holger Uwe Schmitt",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1502_legte_K%C3%B6nig_Manuel_I._den_Grundstein_f%C3%BCr_das_Hieronymus_Kloster_in_Lissabon._06.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -2706.83,
+      20.2,
+      533.01
+    ],
+    "yaw": -0.08,
+    "zoomIndex": -1,
+    "orbitSeconds": 20,
+    "minZoomIndex": -2,
+    "maxZoomIndex": 1,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -2706.83,
+      20.2,
+      533.01
+    ],
+    "yaw": 1,
+    "zoomIndex": -2
+  },
+  "summary": "Beside the Tagus in Lisbon's Belém district, Jerónimos Monastery is a former Hieronymite monastery and a masterpiece of Portuguese Late Gothic Manueline architecture. Erected in the early 1500s near Vasco da Gama's departure point for India, its long limestone facade features intricately carved portals, pinnacles, and a celebrated two-storey cloister. Funded by overseas trade taxes and later the necropolis of the Aviz dynasty, it became a UNESCO World Heritage Site in 1983.",
+  "fact": "Construction was financed by a tax on the profits of Portugal's yearly India fleets. In 1880, the remains of explorer Vasco da Gama and poet Luís de Camões were moved into newly carved tombs in the church nave, close to the tombs of Kings Manuel I and John III, whom da Gama had served.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jer%C3%B3nimos_Monastery",
+      "title": "Jerónimos Monastery",
+      "language": "en",
+      "revision": "1382821025",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q272781",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

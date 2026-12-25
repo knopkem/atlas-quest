@@ -1,0 +1,94 @@
+[
+  {
+    "id": "royal-castle-warsaw",
+    "localName": "Zamek Królewski w Warszawie",
+    "aliases": ["Royal Castle, Warsaw", "Warsaw Royal Castle", "Zamek Królewski"],
+    "category": "castle",
+    "difficulty": 1,
+    "importance": 97,
+    "summary": "Standing on Castle Square at the entrance to Warsaw's Old Town, the Royal Castle is the former seat of Poland's monarchs and parliament and now houses a state museum. Its reconstructed red-brick Mannerist-Baroque front is dominated by the central Sigismund's Tower clock tower, with square corner towers and bulbous spires punctuating its long brick elevations.",
+    "fact": "The Great Sejm adopted Poland's Constitution of 3 May 1791 within these walls. After German forces deliberately demolished the castle in September 1944, reconstruction was approved in 1971 using surviving fragments, historical records and rescued artworks, and the restored interiors opened to the public in 1984.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Royal_Castle,_Warsaw",
+      "https://www.zamek-krolewski.pl/en",
+      "https://whc.unesco.org/en/list/30/"
+    ]
+  },
+  {
+    "id": "old-town-market-place-warsaw",
+    "localName": "Rynek Starego Miasta w Warszawie",
+    "aliases": ["Old Town Market Square", "Warsaw Old Town Market Square", "Rynek Starego Miasta"],
+    "category": "market-square",
+    "difficulty": 2,
+    "importance": 93,
+    "summary": "The rectangular heart of Warsaw's Old Town, this medieval market square is enclosed by narrow burgher townhouses with steep roofs, ornamental Renaissance and Baroque gables and colourful polychrome or sgraffito facades. Rebuilt after the Second World War to its prewar appearance, its cobbled expanse centres on the fountain setting of the Warsaw Mermaid, the sword-and-shield symbol of the city.",
+    "fact": "The Mermaid standing on the square today is a copy: Konstanty Hegel's 1855 original, cast in tin and subsequently bronzed, suffered repeated wartime and postwar damage and was transferred to the Museum of Warsaw in 2008 to protect it from vandalism.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Old_Town_Market_Square",
+      "https://muzeumwarszawy.pl/en/obiekt/mermaid-sculpture-from-the-fountain-at-the-old-town-market-square/",
+      "https://whc.unesco.org/en/list/30/"
+    ]
+  },
+  {
+    "id": "warsaw-barbican",
+    "localName": "Barbakan Warszawski",
+    "aliases": ["Barbican of Warsaw", "Barbakan w Warszawie", "Warsaw Old Town Walls Barbican"],
+    "category": "fortress",
+    "difficulty": 2,
+    "importance": 88,
+    "summary": "Straddling the former city wall line between Warsaw's Old and New Towns, this semicircular brick bastion projects outward beyond the old fortifications. Its thick red-brick walls, arched gateway passage, crenellated parapets and rounded towers form a three-level artillery outpost. Rebuilt after wartime devastation around surviving fragments, it preserves one of the clearest stretches of Warsaw's former defences.",
+    "fact": "The bastion originated in the mid-sixteenth century as an elongated extension of the northern town gate projecting beyond the wall line. Over the nineteenth century its fortifications were hidden behind new tenement houses, and only in the 1930s did the municipality begin buying up and demolishing those buildings to uncover them.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Warsaw_Barbican",
+      "https://barbakan.muzeumwarszawy.pl/en/warsaw-barbican/",
+      "https://whc.unesco.org/en/list/30/"
+    ]
+  },
+  {
+    "id": "st-johns-archcathedral-warsaw",
+    "localName": "Archikatedra św. Jana w Warszawie",
+    "aliases": [
+      "St John's Archcathedral, Warsaw",
+      "St. John the Baptist Archcathedral",
+      "Archikatedra św. Jana Chrzciciela"
+    ],
+    "category": "cathedral",
+    "difficulty": 3,
+    "importance": 90,
+    "summary": "Set along Świętojańska Street in Warsaw's Old Town beside the Jesuit Church, St John's is the mother church of the Archdiocese of Warsaw and one of Poland's national pantheons. Its red-brick Gothic elevations and profiled-brick pointed-arch portal were recreated after the war in Masovian Gothic form, restoring the original roof height, with a belfry beside the front entrance.",
+    "fact": "During the 1944 Warsaw Uprising an explosive-laden tank was driven into the church and its remains were later blown up with TNT, destroying 90% of its walls. Rebuilt in Masovian Gothic style to Jan Zachwatowicz's design, it was reconsecrated on 9 June 1960.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/St._John%27s_Archcathedral,_Warsaw",
+      "https://katedra.mkw.pl/historia/",
+      "https://katedra.mkw.pl/dla-zwiedzajacych/"
+    ]
+  },
+  {
+    "id": "sigismunds-column",
+    "localName": "Kolumna Zygmunta III Wazy",
+    "aliases": ["Sigismund's Column, Warsaw", "Kolumna Zygmunta", "Sigismund III Vasa Column"],
+    "category": "monument",
+    "difficulty": 1,
+    "importance": 93,
+    "summary": "Rising on Castle Square before the Royal Castle in Warsaw, this monument honours King Sigismund III Vasa, who moved Poland's capital from Kraków to Warsaw. A 2.75-metre bronze figure of the armoured, crowned king stands above a granite Corinthian column and eagles-adorned socle, holding a cross and sabre in a dignified, vertical silhouette.",
+    "fact": "Erected in 1644, it is regarded as the first secular monument in column form of the modern era. Its 2.75-metre bronze figure holds a Latin cross in his left hand and a sabre in his right, above a Corinthian column now of granite though formerly of red marble.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Sigismund%27s_Column",
+      "https://zabytek.pl/en/obiekty/g-225713"
+    ]
+  },
+  {
+    "id": "palace-of-culture-and-science",
+    "localName": "Pałac Kultury i Nauki",
+    "aliases": ["PKiN", "Palace of Culture and Science, Warsaw", "Pekin"],
+    "category": "tower",
+    "difficulty": 1,
+    "importance": 97,
+    "summary": "Dominating central Warsaw's skyline from Parade Square, the Palace of Culture and Science is a 237-metre cultural and office skyscraper completed in 1955. Designed by Soviet architect Lev Rudnev in the spirit of the Seven Sisters, its stepped Art Deco-inspired mass rises through tiered setbacks to a slender spire, its elevations detailed with Polish-inspired parapets, relief sculptures and high-level clock faces.",
+    "fact": "Completed in 1955 and designed by Soviet architect Lev Rudnev, the 237-metre tower held an unexpected record between 2000 and 2002: it was then the world's tallest clock tower.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Palace_of_Culture_and_Science",
+      "https://pkin.pl/en/home/"
+    ]
+  }
+]

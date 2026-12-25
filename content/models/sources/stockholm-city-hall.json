@@ -1,0 +1,45 @@
+{
+  "landmarkId": "stockholm-city-hall",
+  "cityId": "stockholm-gamla-stan",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0,
+  "positionLocal": {
+    "x": -1040.01,
+    "z": -122.76
+  },
+  "scaleNote": "Stockholm City Hall red-brick complex ~120×80 m with four courtyard wings, waterfront arcade colonnade, small copper-roof turrets and single corner tower rising to ~106 m topped by three gilded crown accents.",
+  "triangleCount": 31492,
+  "boundsLocal": {
+    "min": [
+      -61.2,
+      0,
+      -41.2
+    ],
+    "max": [
+      61.2,
+      106,
+      42
+    ]
+  },
+  "references": [
+    {
+      "title": "Stockholm City Hall (Stockholms stadshus) — red brick, courtyard and 106 m tower with Three Crowns",
+      "url": "https://en.wikipedia.org/wiki/Stockholm_City_Hall"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Stockholms_stadshus_February_2026_02.jpg",
+      "author": "ArildV",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/stockholm-city-hall.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

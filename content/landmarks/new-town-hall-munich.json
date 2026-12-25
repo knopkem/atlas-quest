@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "new-town-hall-munich",
+  "cityId": "munich-centre",
+  "name": "New Town Hall, Munich",
+  "localName": "Neues Rathaus",
+  "aliases": [
+    "Neues Rathaus München",
+    "New Town Hall Munich",
+    "Munich New Town Hall"
+  ],
+  "countryCode": "DE",
+  "category": "town-hall",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 95,
+  "position": {
+    "x": 82.26,
+    "y": 0,
+    "z": 44.53
+  },
+  "wgs84": {
+    "lon": 11.575833,
+    "lat": 48.137778
+  },
+  "labelAnchor": {
+    "x": 82.26,
+    "y": 97.8,
+    "z": 44.53
+  },
+  "footprintRadius": 61,
+  "model": {
+    "section": "landmarks/new-town-hall-munich.lmr",
+    "bounds": {
+      "min": [
+        -56.466,
+        0,
+        -54.734
+      ],
+      "max": [
+        65.477,
+        93.8,
+        59.937
+      ]
+    },
+    "sourceRevision": "atlas-germany-expansion-v1.0.0-2cabc432b653",
+    "sourceSha256": "2cabc432b6539a4af4f8c91b2ebd1c40ce5eca5bcdd540886420495ff4a5be1c",
+    "validated": true,
+    "yaw": 0
+  },
+  "image": {
+    "section": "images/new-town-hall-munich.webp",
+    "alt": "Photograph of New Town Hall, Munich in munich-centre showing the landmark's real architecture",
+    "author": "Steffen Flor",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_M%C3%BCnchen_2018.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      82.26,
+      45,
+      44.53
+    ],
+    "yaw": -0.9,
+    "zoomIndex": -1,
+    "orbitSeconds": 20,
+    "minZoomIndex": -2,
+    "maxZoomIndex": 1,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      82.26,
+      45,
+      44.53
+    ],
+    "yaw": -0.9,
+    "zoomIndex": -1
+  },
+  "summary": "Forming the northern edge of Marienplatz in Munich's Old Town, the New Town Hall houses the city's mayor and council. Designed by Georg von Hauberrisser and built from 1867 to 1905 in the Gothic Revival style, its richly carved brick-and-limestone façade is nearly 100 metres long and lined with statues of Bavarian rulers. An 85-metre central tower topped by the Münchner Kindl statue rises above the Glockenspiel.",
+  "fact": "The tower's Glockenspiel has 43 bells with a combined weight of about seven tonnes, and its 32 moving figures re-enact a jousting tournament from the 1568 wedding of Duke William V above and the cooper's dance (Schäfflertanz) below.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/New_Town_Hall_(Munich)",
+      "title": "New Town Hall (Munich)",
+      "language": "en",
+      "revision": "1388098909",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q152979",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

@@ -60,7 +60,7 @@ function buildGlbAndItem(spec, legacy, specVersion, glbPath, outLmr) {
         output: outLmr,
         expectedHeight: boundsHeight,
         toleranceRatio: 0.03,
-        maxExtent: 450,
+        maxExtent: spec.maxExtent ?? 450,
       };
   return { b, info, item, outLmr, glbPath, boundsHeight };
 }

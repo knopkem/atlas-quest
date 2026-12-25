@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "trevi-fountain",
+  "cityId": "rome-historic-centre",
+  "name": "Trevi Fountain",
+  "localName": "Fontana di Trevi",
+  "aliases": [
+    "Fountain of Trevi",
+    "Trevi Fountain of Rome"
+  ],
+  "countryCode": "IT",
+  "category": "fountain",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 96,
+  "position": {
+    "x": 853.65,
+    "y": 0,
+    "z": -346.04
+  },
+  "wgs84": {
+    "lon": 12.483313,
+    "lat": 41.900932
+  },
+  "labelAnchor": {
+    "x": 853.65,
+    "y": 37.4,
+    "z": -346.04
+  },
+  "footprintRadius": 29,
+  "model": {
+    "section": "landmarks/trevi-fountain.lmr",
+    "bounds": {
+      "min": [
+        -31.5,
+        0,
+        -26
+      ],
+      "max": [
+        26.5,
+        33.4,
+        18
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-4c0e2acad279",
+    "sourceSha256": "4c0e2acad2790188b7c68fa98813b2c8628b9e48193087a9e1728b52b8ffa759",
+    "validated": true,
+    "yaw": 0
+  },
+  "image": {
+    "section": "images/trevi-fountain.webp",
+    "alt": "Photograph of Trevi Fountain in rome-historic-centre showing the landmark's real architecture",
+    "author": "NikonZ7II",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_-_Roma_cropped.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      853.65,
+      15.4,
+      -346.04
+    ],
+    "yaw": 0.15,
+    "zoomIndex": 2,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 4,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      853.65,
+      15.4,
+      -346.04
+    ],
+    "yaw": 0.67,
+    "zoomIndex": 1
+  },
+  "summary": "Set at the junction of three streets in Rome's Trevi district, this monumental Baroque fountain was designed by Nicola Salvi and completed by Giuseppe Pannini in 1762. Backed by the giant Corinthian pilasters and central triumphal arch of Palazzo Poli, it stages a sculptural rockwork cascade around Pietro Bracci's statue of Oceanus standing on a shell chariot drawn by hippocamps and guided by tritons. Water spills from multiple levels into a wide basin below.",
+  "fact": "It marks the terminal point of the Acqua Vergine, the modern revival of the Aqua Virgo aqueduct whose water source was located in 19 BC.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Trevi_Fountain",
+      "title": "Trevi Fountain",
+      "language": "en",
+      "revision": "1392443181",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q185382",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

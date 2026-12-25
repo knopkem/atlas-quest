@@ -1,0 +1,49 @@
+{
+  "landmarkId": "jeronimos-monastery",
+  "cityId": "lisbon-tagus-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0,
+  "positionLocal": {
+    "x": -2706.83,
+    "z": 533.01
+  },
+  "scaleNote": "Jerónimos Monastery (~184 m long ensemble): west Santa Maria church (~54 m) with tall Manueline south portal and west portal/rose, 130 m two-storey cloister/dormitory range, ~46 buttress-pinnacle bays on north and south, terracotta pitched roofs, octagonal crossing lantern dome (~43 m) and chapter-house domes. Local +Z is south facade, local +X east cloister end.",
+  "triangleCount": 14640,
+  "boundsLocal": {
+    "min": [
+      -93,
+      0,
+      -26.8
+    ],
+    "max": [
+      93.725,
+      44,
+      21.5
+    ]
+  },
+  "references": [
+    {
+      "title": "Jerónimos Monastery - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jer%C3%B3nimos_Monastery"
+    },
+    {
+      "title": "Manueline - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Manueline"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:1502_legte_K%C3%B6nig_Manuel_I._den_Grundstein_f%C3%BCr_das_Hieronymus_Kloster_in_Lissabon._06.jpg",
+      "author": "Holger Uwe Schmitt",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/jeronimos-monastery.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

@@ -376,5 +376,313 @@
     "inFrameFraction": 1,
     "visibleInFrameFraction": 1,
     "score": 1
+  },
+  "colosseum": {
+    "yaw": 0.75,
+    "zoomIndex": -2,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "pantheon-rome": {
+    "yaw": 2.75,
+    "zoomIndex": 1,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "roman-forum": {
+    "yaw": 0.75,
+    "zoomIndex": -1,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "spanish-steps": {
+    "yaw": -1.05,
+    "zoomIndex": 0,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "st-peters-basilica": {
+    "yaw": -1.4298,
+    "zoomIndex": -3,
+    "inFrameFraction": 0.869,
+    "visibleInFrameFraction": 0.869,
+    "score": 0.7956
+  },
+  "trevi-fountain": {
+    "yaw": 0.15,
+    "zoomIndex": 2,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 0.994,
+    "score": 0.9967
+  },
+  "erechtheion": {
+    "yaw": 1.0748,
+    "zoomIndex": 3,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "panathenaic-stadium": {
+    "yaw": 1.2992,
+    "zoomIndex": -2,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "parthenon": {
+    "yaw": 1.0748,
+    "zoomIndex": 1,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "propylaea-athens": {
+    "yaw": -0.6022,
+    "zoomIndex": 3,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 0.992,
+    "score": 0.9952
+  },
+  "temple-of-athena-nike": {
+    "yaw": 0.6,
+    "zoomIndex": 5,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1,
+    "targetY": 11.5,
+    "explorerYaw": 0.9,
+    "explorerZoomIndex": 5,
+    "explorerTargetY": 11.5,
+    "targetX": -720.3,
+    "targetZ": -132.2,
+    "explorerTargetX": -720.3,
+    "explorerTargetZ": -132.2
+  },
+  "temple-of-olympian-zeus": {
+    "yaw": 0.6295,
+    "zoomIndex": 0,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "belem-tower": {
+    "yaw": -0.362,
+    "zoomIndex": 3,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "jeronimos-monastery": {
+    "yaw": -0.08,
+    "zoomIndex": -1,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "lisbon-cathedral": {
+    "yaw": -1.5708,
+    "zoomIndex": 2,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 0.983,
+    "score": 0.9901
+  },
+  "monument-to-the-discoveries": {
+    "yaw": -0.4,
+    "zoomIndex": 1,
+    "inFrameFraction": 0.997,
+    "visibleInFrameFraction": 0.997,
+    "score": 0.9972,
+    "targetY": 25,
+    "explorerYaw": -0.4,
+    "explorerZoomIndex": 1,
+    "explorerTargetY": 25
+  },
+  "praca-do-comercio": {
+    "yaw": 0.1033,
+    "zoomIndex": -1,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "sao-jorge-castle": {
+    "yaw": 1.7468,
+    "zoomIndex": -2,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "buda-castle": {
+    "yaw": 2.2,
+    "zoomIndex": -2,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "fishermans-bastion": {
+    "yaw": 2.4,
+    "zoomIndex": -1,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1,
+    "targetY": 14,
+    "explorerYaw": 2.4,
+    "explorerZoomIndex": -1,
+    "explorerTargetY": 14
+  },
+  "hungarian-parliament": {
+    "yaw": 4.6,
+    "zoomIndex": -2,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "matthias-church-budapest": {
+    "yaw": -1.05,
+    "zoomIndex": 1,
+    "inFrameFraction": 0.997,
+    "visibleInFrameFraction": 0.997,
+    "score": 0.9972
+  },
+  "st-stephens-basilica-budapest": {
+    "yaw": -1.4,
+    "zoomIndex": 0,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "szechenyi-chain-bridge": {
+    "yaw": 0.5453,
+    "zoomIndex": -2,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 0.9933
+  },
+  "old-town-market-place-warsaw": {
+    "yaw": -0.0698,
+    "zoomIndex": 0,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "palace-of-culture-and-science": {
+    "yaw": 0.75,
+    "zoomIndex": -2,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "royal-castle-warsaw": {
+    "yaw": -2.4,
+    "zoomIndex": 0,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 0.989,
+    "score": 0.9935,
+    "targetY": 25,
+    "explorerYaw": -2.4,
+    "explorerZoomIndex": -1,
+    "explorerTargetY": 25
+  },
+  "sigismunds-column": {
+    "yaw": -0.0129,
+    "zoomIndex": 3,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "st-johns-archcathedral-warsaw": {
+    "yaw": 1.4781,
+    "zoomIndex": 1,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "warsaw-barbican": {
+    "yaw": 0.5848,
+    "zoomIndex": 3,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "riddarholmen-church": {
+    "yaw": 1.1504,
+    "zoomIndex": 1,
+    "inFrameFraction": 0.989,
+    "visibleInFrameFraction": 0.964,
+    "score": 0.9677
+  },
+  "royal-palace-stockholm": {
+    "yaw": 0.75,
+    "zoomIndex": -2,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "stockholm-cathedral": {
+    "yaw": 1.5708,
+    "zoomIndex": 1,
+    "inFrameFraction": 0.997,
+    "visibleInFrameFraction": 0.992,
+    "score": 0.9822
+  },
+  "stockholm-city-hall": {
+    "yaw": 0.2264,
+    "zoomIndex": 0,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 0.9867
+  },
+  "swedish-parliament-house": {
+    "yaw": 0.75,
+    "zoomIndex": 0,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "vasa-museum": {
+    "yaw": -0.795,
+    "zoomIndex": 0,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "frauenkirche-munich": {
+    "yaw": 1.1,
+    "zoomIndex": -1,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1
+  },
+  "new-town-hall-munich": {
+    "yaw": -0.9,
+    "zoomIndex": -1,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 0.994,
+    "score": 0.9967,
+    "targetY": 45,
+    "explorerYaw": -0.9,
+    "explorerZoomIndex": -1,
+    "explorerTargetY": 45
+  },
+  "cologne-cathedral": {
+    "yaw": 0.86,
+    "zoomIndex": -1,
+    "inFrameFraction": 1,
+    "visibleInFrameFraction": 1,
+    "score": 1,
+    "explorerYaw": 0.86,
+    "explorerZoomIndex": -1
+  },
+  "elbe-philharmonie": {
+    "yaw": 0.85,
+    "zoomIndex": 0,
+    "inFrameFraction": 0.997,
+    "visibleInFrameFraction": 0.997,
+    "score": 0.9811,
+    "explorerYaw": 0.85,
+    "explorerZoomIndex": -1
   }
 }

@@ -1,0 +1,49 @@
+{
+  "landmarkId": "monument-to-the-discoveries",
+  "cityId": "lisbon-tagus-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -1.3082,
+  "positionLocal": {
+    "x": -2717.01,
+    "z": 999.36
+  },
+  "scaleNote": "Padrão dos Descobrimentos (~56 m tall to stern cross finial): sharp tapered caravel prow pointing along local +X (Tagus river with yaw -1.3082) from vertical stern slab at x=-15 to prow at x=+17.5, two sloping ledge rows per side with stylised sculpted figures (40 flank figures + Henry the Navigator at prow), Order of Christ cross motifs and ground compass-rose medallion.",
+  "triangleCount": 3118,
+  "boundsLocal": {
+    "min": [
+      -20,
+      0,
+      -13.5
+    ],
+    "max": [
+      36.9,
+      55.8,
+      13.5
+    ]
+  },
+  "references": [
+    {
+      "title": "Monument to the Discoveries - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Monument_to_the_Discoveries"
+    },
+    {
+      "title": "Henry the Navigator (prow figure) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Henry_the_Navigator"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Padr%C3%A3o_Descobrimentos_April_2009-3c.jpg",
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/monument-to-the-discoveries.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

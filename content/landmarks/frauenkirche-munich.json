@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "frauenkirche-munich",
+  "cityId": "munich-centre",
+  "name": "Frauenkirche, Munich",
+  "localName": "Dom zu Unserer Lieben Frau",
+  "aliases": [
+    "Frauenkirche München",
+    "Münchner Dom",
+    "Munich Frauenkirche"
+  ],
+  "countryCode": "DE",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 96,
+  "position": {
+    "x": -96.36,
+    "y": 0,
+    "z": -46.4
+  },
+  "wgs84": {
+    "lon": 11.573616,
+    "lat": 48.138579
+  },
+  "labelAnchor": {
+    "x": -96.36,
+    "y": 102.6,
+    "z": -46.4
+  },
+  "footprintRadius": 53.3,
+  "model": {
+    "section": "landmarks/frauenkirche-munich.lmr",
+    "bounds": {
+      "min": [
+        -44.58,
+        0,
+        -21.5
+      ],
+      "max": [
+        62.092,
+        98.6,
+        24.1
+      ]
+    },
+    "sourceRevision": "atlas-germany-expansion-v1.0.0-861f1e0e0def",
+    "sourceSha256": "861f1e0e0def23eae029e0510d7ddc4d35759aabddf6d14c6da16d541854e366",
+    "validated": true,
+    "yaw": 0.092
+  },
+  "image": {
+    "section": "images/frauenkirche-munich.webp",
+    "alt": "Photograph of Frauenkirche, Munich in munich-centre showing the landmark's real architecture",
+    "author": "Diliff",
+    "license": "CC BY 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frauenkirche_Munich_-_View_from_Peterskirche_Tower2.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -96.36,
+      45.4,
+      -46.4
+    ],
+    "yaw": 1.1,
+    "zoomIndex": -1,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -96.36,
+      45.4,
+      -46.4
+    ],
+    "yaw": 1.092,
+    "zoomIndex": -1
+  },
+  "summary": "Munich's Frauenkirche, formally the Dom zu Unserer Lieben Frau, stands on Frauenplatz in the Bavarian capital's Old Town and serves as cathedral of the Archdiocese of Munich and Freising. This late Gothic red-brick hall church, designed by Jörg von Halsbach and consecrated in 1494, is the world's largest hall church. Its massive brick towers, crowned with Renaissance domes rather than Gothic spires, are Munich's unmistakable landmark.",
+  "fact": "Contrary to a widespread legend that its towers differ in height by a full metre, the north tower measures 98.57 metres and the south tower 98.45 metres — a difference of just 12 centimetres.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Frauenkirche,_Munich",
+      "title": "Frauenkirche, Munich",
+      "language": "en",
+      "revision": "1390054321",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q167193",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

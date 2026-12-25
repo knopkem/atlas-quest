@@ -6,13 +6,18 @@
  * generic foreground occlusion, with a soft preference for the landmark's authored front view.
  * Writes reviewed results to content/camera-presets.json.
  */
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { chromium } from 'playwright';
 import { startStaticServer } from './static-server.mjs';
 
 const root = resolve(process.cwd());
 const manifest = JSON.parse(readFileSync(join(root, 'content', 'models', 'compiled-manifest.json'), 'utf8'));
+const cityFlag = process.argv.indexOf('--city');
+const onlyCities =
+  cityFlag >= 0 && process.argv[cityFlag + 1]
+    ? new Set(process.argv[cityFlag + 1].split(',').map((id) => id.trim()))
+    : null;
 
 function wrapAngle(a) {
   const t = (a + Math.PI) % (Math.PI * 2);
@@ -50,8 +55,10 @@ async function main() {
     await page.goto(`${server.baseUrl}?contactSheet=1`, { waitUntil: 'networkidle' });
     await page.waitForFunction(() => Boolean(window.__atlasContactSheet), null, { timeout: 30_000 });
 
-    const cities = await page.evaluate(() => window.__atlasContactSheet.cities);
-    const out = {};
+    const allCities = await page.evaluate(() => window.__atlasContactSheet.cities);
+    const cities = onlyCities ? allCities.filter((city) => onlyCities.has(city.id)) : allCities;
+    const presetsPath = join(root, 'content', 'camera-presets.json');
+    const out = onlyCities && existsSync(presetsPath) ? JSON.parse(readFileSync(presetsPath, 'utf8')) : {};
 
     for (const city of cities) {
       await page.evaluate((id) => window.__atlasContactSheet.loadCity(id), city.id);

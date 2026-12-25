@@ -1,0 +1,49 @@
+{
+  "landmarkId": "praca-do-comercio",
+  "cityId": "lisbon-tagus-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -1.4675,
+  "positionLocal": {
+    "x": 3288.77,
+    "z": -558.74
+  },
+  "scaleNote": "Praça do Comércio ensemble (~174 m square width, ~129 m deep U opening toward local +X = Tagus river under placement yaw -1.4675): three yellow ochre arcaded wings with terracotta hip roofs, statue balustrades, ornate north Rua Augusta Arch (~32 m) at local x=-77 and central bronze equestrian statue of D. José I. Compact bounds avoid Lisbon Cathedral ~391 m east-north-east.",
+  "triangleCount": 25426,
+  "boundsLocal": {
+    "min": [
+      -85.025,
+      0,
+      -87.4
+    ],
+    "max": [
+      44.4,
+      31.69,
+      87.4
+    ]
+  },
+  "references": [
+    {
+      "title": "Commerce Square (Praça do Comércio) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Commerce_Square"
+    },
+    {
+      "title": "Rua Augusta Arch (Lisbon triumphal arch context) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rua_Augusta"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Plaza_del_Comercio,_Lisboa,_Portugal,_2012-05-12,_DD_01-03_PAN.jpg",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/praca-do-comercio.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

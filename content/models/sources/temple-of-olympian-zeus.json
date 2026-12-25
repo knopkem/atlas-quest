@@ -1,0 +1,45 @@
+{
+  "landmarkId": "temple-of-olympian-zeus",
+  "cityId": "athens-historic-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -0.1205,
+  "positionLocal": {
+    "x": 16.08,
+    "z": 95.22
+  },
+  "scaleNote": "Open-air ruin of the Olympieion on a ~112×47 m three-step crepidoma: 16 standing 17.2 m Corinthian columns (13 in the SE corner cluster plus the separate 3-column group) with only isolated architrave fragments, no roof, and numerous fallen column drums.",
+  "triangleCount": 6152,
+  "boundsLocal": {
+    "min": [
+      -61.5,
+      0,
+      -25.536
+    ],
+    "max": [
+      50.5,
+      21.57,
+      23.5
+    ]
+  },
+  "references": [
+    {
+      "title": "Temple of Olympian Zeus, Athens",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Olympian_Zeus,_Athens"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:L%27Olympieion_(Ath%C3%A8nes)_(30776483926).jpg",
+      "author": "Jean-Pierre Dalbéra from Paris, France",
+      "license": "CC BY 2.0",
+      "localAsset": "images/temple-of-olympian-zeus.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

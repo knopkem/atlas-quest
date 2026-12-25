@@ -1,0 +1,49 @@
+{
+  "landmarkId": "belem-tower",
+  "cityId": "lisbon-tagus-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 1.2088,
+  "positionLocal": {
+    "x": -3599.58,
+    "z": 1218.77
+  },
+  "scaleNote": "Belém Tower (~32 m tall): 12.4 m square Manueline keep (~25 m to parapet) on landward (+X local) side of an octagonal river bastion projecting toward local -X (Tagus river with placement yaw 1.2088); 4 ribbed-cupola corner turrets, 6 bastion bartizans, loggia, Order of Christ shields and merlons.",
+  "triangleCount": 11360,
+  "boundsLocal": {
+    "min": [
+      -25.615,
+      0,
+      -13.871
+    ],
+    "max": [
+      14.633,
+      34.4,
+      13.871
+    ]
+  },
+  "references": [
+    {
+      "title": "Belém Tower - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Bel%C3%A9m_Tower"
+    },
+    {
+      "title": "Manueline architecture (Jerónimos and Belém context)",
+      "url": "https://en.wikipedia.org/wiki/Manueline"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg",
+      "author": "Alvesgaspar",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/belem-tower.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "fishermans-bastion",
+  "cityId": "budapest-danube-centre",
+  "name": "Fisherman's Bastion",
+  "localName": "Halászbástya",
+  "aliases": [
+    "Fisherman's Bastion Budapest",
+    "Halászbástya Budapest",
+    "Fishermen's Bastion"
+  ],
+  "countryCode": "HU",
+  "category": "monument",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 92,
+  "position": {
+    "x": -699.22,
+    "y": 0,
+    "z": -77
+  },
+  "wgs84": {
+    "lon": 19.03472,
+    "lat": 47.50222
+  },
+  "labelAnchor": {
+    "x": -699.22,
+    "y": 47,
+    "z": -77
+  },
+  "footprintRadius": 61,
+  "model": {
+    "section": "landmarks/fishermans-bastion.lmr",
+    "bounds": {
+      "min": [
+        -61,
+        0,
+        -19.3
+      ],
+      "max": [
+        61,
+        42.95,
+        4.3
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-9fa85261cbd8",
+    "sourceSha256": "9fa85261cbd812c1dda7b30ce62e5b56a7a4786124112f3211ec4ad35b7594f9",
+    "validated": true,
+    "yaw": -1.2081
+  },
+  "image": {
+    "section": "images/fishermans-bastion.webp",
+    "alt": "Photograph of Fisherman's Bastion in budapest-danube-centre showing the landmark's real architecture",
+    "author": "Brian Adamson",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hal%C3%A1szb%C3%A1stya_2017.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -699.22,
+      14,
+      -77
+    ],
+    "yaw": 2.4,
+    "zoomIndex": -1,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -699.22,
+      14,
+      -77
+    ],
+    "yaw": 2.4,
+    "zoomIndex": -1
+  },
+  "summary": "Near Buda Castle in Budapest's Castle District, the Fisherman's Bastion is a celebrated Neo-Romanesque lookout monument overlooking the Danube. Designed by Frigyes Schulek and built between 1895 and 1902 on old castle ramparts, its pale stone structure features broad viewing terraces, ornate parapets, and seven high-pitched stone towers. Its main facade runs parallel to the river, offering sweeping panoramas of Budapest, and it belongs to the Castle Quarter listed by UNESCO since 1987.",
+  "fact": "The bastion's seven high-pitched stone towers symbolize the seven chieftains credited with founding Hungary in 895. Its name recalls a tradition that fishermen's guilds guarded this stretch of castle wall in the Middle Ages, though Schulek's Neo-Romanesque structure itself was only built between 1895 and 1902.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Fisherman%27s_Bastion",
+      "title": "Fisherman's Bastion",
+      "language": "en",
+      "revision": "1390041621",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q493117",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

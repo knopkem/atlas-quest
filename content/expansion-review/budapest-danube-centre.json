@@ -1,0 +1,91 @@
+[
+  {
+    "id": "hungarian-parliament",
+    "localName": "Országház",
+    "aliases": ["Parliament of Budapest", "Budapest Parliament Building"],
+    "category": "parliament",
+    "difficulty": 1,
+    "importance": 100,
+    "summary": "Standing on Kossuth Square on the Pest bank of the Danube in Budapest, the Hungarian Parliament Building is the seat of Hungary's National Assembly and has been the country's largest building since completion. Designed by Imre Steindl in Gothic Revival style and opened in 1902, it presents symmetrical neo-Gothic facades toward the Danube, rich sculptural ornament, and a grand central Renaissance Revival cupola. Its Hungarian name, Országház, means 'House of the Country'.",
+    "fact": "Its height of 96 metres alludes to 896, the traditional date of the Hungarian conquest of the Carpathian Basin, and deliberately equals that of St. Stephen's Basilica. Building it consumed roughly 40 million bricks, half a million precious stones, and 40 kilograms of gold.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Hungarian_Parliament_Building",
+      "https://www.wikidata.org/wiki/Q11819"
+    ]
+  },
+  {
+    "id": "buda-castle",
+    "localName": "Budavári Palota",
+    "aliases": ["Buda Castle Budapest", "Buda Royal Palace", "Royal Castle of Buda"],
+    "category": "palace",
+    "difficulty": 2,
+    "importance": 95,
+    "summary": "Perched on the southern tip of Castle Hill on Budapest's Buda side, Buda Castle is the historic castle and palace complex of the Hungarian kings. First completed in 1265, it is dominated today by the Baroque palace built between 1749 and 1769, featuring a long Danube-facing facade, terraced courts, and a central dome, rebuilt after severe World War II damage. It now houses the Hungarian National Gallery, Budapest Historical Museum, and National Széchényi Library.",
+    "fact": "Buda Castle's present central dome is a modern replacement: designed by Lajos Hidasi after Italian Baroque models, it was completed in 1961 to replace the neo-Baroque dome demolished during post-war reconstruction. Castle Hill is also linked straight down to Clark Ádám Square and the Chain Bridge by the Castle Hill Funicular.",
+    "referenceUrls": ["https://en.wikipedia.org/wiki/Buda_Castle", "https://www.wikidata.org/wiki/Q46313"]
+  },
+  {
+    "id": "fishermans-bastion",
+    "localName": "Halászbástya",
+    "aliases": ["Fisherman's Bastion Budapest", "Halászbástya Budapest", "Fishermen's Bastion"],
+    "category": "monument",
+    "difficulty": 2,
+    "importance": 92,
+    "summary": "Near Buda Castle in Budapest's Castle District, the Fisherman's Bastion is a celebrated Neo-Romanesque lookout monument overlooking the Danube. Designed by Frigyes Schulek and built between 1895 and 1902 on old castle ramparts, its pale stone structure features broad viewing terraces, ornate parapets, and seven high-pitched stone towers. Its main facade runs parallel to the river, offering sweeping panoramas of Budapest, and it belongs to the Castle Quarter listed by UNESCO since 1987.",
+    "fact": "The bastion's seven high-pitched stone towers symbolize the seven chieftains credited with founding Hungary in 895. Its name recalls a tradition that fishermen's guilds guarded this stretch of castle wall in the Middle Ages, though Schulek's Neo-Romanesque structure itself was only built between 1895 and 1902.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Fisherman%27s_Bastion",
+      "https://www.wikidata.org/wiki/Q493117"
+    ]
+  },
+  {
+    "id": "matthias-church-budapest",
+    "localName": "Mátyás-templom",
+    "aliases": [
+      "Church of the Assumption of the Buda Castle",
+      "Coronation Church of Buda",
+      "Church of Our Lady of Buda"
+    ],
+    "category": "church",
+    "difficulty": 2,
+    "importance": 90,
+    "summary": "In Holy Trinity Square at the heart of Budapest's Buda Castle District, opposite Fisherman's Bastion, Matthias Church is a Catholic church formally named the Church of the Assumption of the Buda Castle. Its florid late-Gothic fabric was extensively restored by Frigyes Schulek in the late nineteenth century, giving it a carved Gothic bell tower and a steep roof patterned with diamond-shaped tiles. This coronation church hosted Hungary's last two royal coronations.",
+    "fact": "Hungary's last two kings were crowned inside these walls: Franz Joseph I in 1867 — an event featuring the first performance of Franz Liszt's Coronation Mass — and Charles IV on 30 December 1916. During Ottoman rule, from 1541 to 1686, the church had been converted into Buda's main mosque.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Matthias_Church",
+      "https://www.wikidata.org/wiki/Q493133"
+    ]
+  },
+  {
+    "id": "szechenyi-chain-bridge",
+    "localName": "Széchenyi lánchíd",
+    "aliases": ["Chain Bridge Budapest", "Budapest Chain Bridge", "Lánchíd"],
+    "category": "bridge",
+    "difficulty": 1,
+    "importance": 97,
+    "summary": "Spanning the Danube in central Budapest, the Széchenyi Chain Bridge is a chain-suspension bridge whose iron chains pass over two massive stone towers between Pest's Széchenyi Square and Buda's Adam Clark Square. Designed by English engineer William Tierney Clark and built under Scottish engineer Adam Clark, this 375-metre bridge opened in 1849 as Hungary's first permanent crossing of the Danube. Cast-iron ornament and stone lions at its abutments complete its imposing structure.",
+    "fact": "According to a Hungarian legend, the bridge's stone lions have no tongues — but their tongues are really there, just not visible from below. Sculpted by János Marschalkó and installed at the abutments in 1852, the lions appeared three years after the bridge itself opened.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Sz%C3%A9chenyi_Chain_Bridge",
+      "https://www.wikidata.org/wiki/Q465534"
+    ]
+  },
+  {
+    "id": "st-stephens-basilica-budapest",
+    "localName": "Szent István-bazilika",
+    "aliases": [
+      "St. Stephen's Basilica Budapest",
+      "Budapest Basilica of St. Stephen",
+      "Szent István-bazilika Budapest"
+    ],
+    "category": "basilica",
+    "difficulty": 2,
+    "importance": 91,
+    "summary": "In the Lipótváros district of central Budapest on the Pest side, St. Stephen's Basilica is the largest church in Budapest and a Catholic co-cathedral honouring Hungary's first king, Stephen. Begun in 1851 and completed in the early twentieth century, its classical exterior blends neoclassical and neo-Renaissance forms with a columned entrance front, mosaic tympanum, two large bell towers, and a central dome. At 96 metres tall, its dome matches the Hungarian Parliament.",
+    "fact": "The basilica's southern bell tower holds Hungary's largest bell, the bourdon known as the Great St. Stephen Bell, weighing over nine tonnes. Meanwhile, its 96-metre height matches the Parliament to symbolize the equal importance of spiritual and worldly thought, and regulations long barred taller buildings in Budapest.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/St._Stephen%27s_Basilica",
+      "https://www.wikidata.org/wiki/Q338665"
+    ]
+  }
+]

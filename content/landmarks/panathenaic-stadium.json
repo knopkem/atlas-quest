@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "panathenaic-stadium",
+  "cityId": "athens-historic-centre",
+  "name": "Panathenaic Stadium",
+  "localName": "Παναθηναϊκό Στάδιο",
+  "aliases": [
+    "Kallimarmaro",
+    "Panathinaiko Stadium",
+    "Panathenaic Stadium of Athens"
+  ],
+  "countryCode": "GR",
+  "category": "stadium",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 92,
+  "position": {
+    "x": 710.52,
+    "y": 0,
+    "z": 208.49
+  },
+  "wgs84": {
+    "lon": 23.741111,
+    "lat": 37.968333
+  },
+  "labelAnchor": {
+    "x": 710.52,
+    "y": 26.2,
+    "z": 208.49
+  },
+  "footprintRadius": 129.2,
+  "model": {
+    "section": "landmarks/panathenaic-stadium.lmr",
+    "bounds": {
+      "min": [
+        -61.9,
+        0,
+        -132.65
+      ],
+      "max": [
+        61.9,
+        22.22,
+        125.8
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-e724801ee2c7",
+    "sourceSha256": "e724801ee2c747ecd8c55d1e4f39e1e5eee009844160c33ca4ba1eb97dfee9b7",
+    "validated": true,
+    "yaw": 0.5492
+  },
+  "image": {
+    "section": "images/panathenaic-stadium.webp",
+    "alt": "Photograph of Panathenaic Stadium in athens-historic-centre showing the landmark's real architecture",
+    "author": "Mister No",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panathenaic_Stadium_-_panoramio_(1).jpg"
+  },
+  "quizCamera": {
+    "target": [
+      710.52,
+      10.2,
+      208.49
+    ],
+    "yaw": 1.2992,
+    "zoomIndex": -2,
+    "orbitSeconds": 20,
+    "minZoomIndex": -3,
+    "maxZoomIndex": 0,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      710.52,
+      10.2,
+      208.49
+    ],
+    "yaw": 1.5492,
+    "zoomIndex": -2
+  },
+  "summary": "Set in a natural valley in Athens, the Panathenaic Stadium forms a horseshoe-shaped bowl of white marble seating tiers around an open track. First built around 330 BC for the Panathenaic Games under Lykourgos and rebuilt in marble by Herodes Atticus by AD 144, it hosted the opening and closing ceremonies of the first modern Olympics in 1896 after nineteenth-century excavation and refurbishment, and served again as an Olympic venue in 2004.",
+  "fact": "It serves as the finish line of the annual Athens Classic Marathon and as the last venue in Greece for the Olympic flame handover to a host nation.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Panathenaic_Stadium",
+      "title": "Panathenaic Stadium",
+      "language": "en",
+      "revision": "1372204889",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q208811",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

@@ -2500,5 +2500,2167 @@
       "targetHeight": 19.6
     },
     "sourceRecord": "content/models/sources/national-gallery-london.json"
+  },
+  "colosseum": {
+    "position": {
+      "x": 1591.02,
+      "y": 0,
+      "z": 838.63
+    },
+    "yaw": -0.3915,
+    "height": 48.4,
+    "footprint": [
+      197,
+      164
+    ],
+    "frontYaw": 0.75,
+    "modelRef": {
+      "section": "landmarks/colosseum.lmr",
+      "bounds": {
+        "min": [
+          -77.5,
+          0,
+          -93
+        ],
+        "max": [
+          119.5,
+          48.4,
+          71
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-6b8f7a5c814a",
+      "sourceSha256": "6b8f7a5c814a3c6f4fbb1eb0b22e44798cb8e0a0677dd307160a6b4d6883fa66",
+      "validated": true,
+      "yaw": -0.3915
+    },
+    "quizCamera": {
+      "preferredYaw": 0.75,
+      "yaw": 0.85,
+      "zoomIndex": -2,
+      "minZoomIndex": -3,
+      "maxZoomIndex": 0,
+      "targetHeight": 22.3
+    },
+    "explorerCamera": {
+      "yaw": 1.1,
+      "zoomIndex": -2,
+      "targetHeight": 22.3
+    },
+    "sourceRecord": "content/models/sources/colosseum.json"
+  },
+  "roman-forum": {
+    "position": {
+      "x": 1009.84,
+      "y": 0,
+      "z": 624.92
+    },
+    "yaw": 0,
+    "height": 27.8,
+    "footprint": [
+      169.5,
+      103.6
+    ],
+    "frontYaw": 0.75,
+    "modelRef": {
+      "section": "landmarks/roman-forum.lmr",
+      "bounds": {
+        "min": [
+          -79.5,
+          0,
+          -63.6
+        ],
+        "max": [
+          89.996,
+          27.8,
+          40
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-ff114060f983",
+      "sourceSha256": "ff114060f983a5bf05b015d6220e1ddbf44eccefa8f27d86f7bc83681f6b85f1",
+      "validated": true,
+      "yaw": 0
+    },
+    "quizCamera": {
+      "preferredYaw": 0.75,
+      "yaw": 0.65,
+      "zoomIndex": -1,
+      "minZoomIndex": -2,
+      "maxZoomIndex": 1,
+      "targetHeight": 12.8
+    },
+    "explorerCamera": {
+      "yaw": 0.9,
+      "zoomIndex": -2,
+      "targetHeight": 12.8
+    },
+    "sourceRecord": "content/models/sources/roman-forum.json"
+  },
+  "pantheon-rome": {
+    "position": {
+      "x": 326.51,
+      "y": 0,
+      "z": -87.96
+    },
+    "yaw": 3.14159,
+    "height": 43.4,
+    "footprint": [
+      57,
+      82.7
+    ],
+    "frontYaw": 2.75,
+    "modelRef": {
+      "section": "landmarks/pantheon-rome.lmr",
+      "bounds": {
+        "min": [
+          -19.36,
+          0,
+          -34.1
+        ],
+        "max": [
+          37.64,
+          43.4,
+          48.6
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-9a81d87e5fe3",
+      "sourceSha256": "9a81d87e5fe340d47bf62dbc103c14802caf5c976805dddc5d589992e03a4a6f",
+      "validated": true,
+      "yaw": 3.14159
+    },
+    "quizCamera": {
+      "preferredYaw": 2.75,
+      "yaw": 2.6,
+      "zoomIndex": 1,
+      "minZoomIndex": 0,
+      "maxZoomIndex": 3,
+      "targetHeight": 20
+    },
+    "explorerCamera": {
+      "yaw": 2.85,
+      "zoomIndex": 0,
+      "targetHeight": 20
+    },
+    "sourceRecord": "content/models/sources/pantheon-rome.json"
+  },
+  "trevi-fountain": {
+    "position": {
+      "x": 853.65,
+      "y": 0,
+      "z": -346.04
+    },
+    "yaw": 0,
+    "height": 33.4,
+    "footprint": [
+      58,
+      44
+    ],
+    "frontYaw": 0.15,
+    "modelRef": {
+      "section": "landmarks/trevi-fountain.lmr",
+      "bounds": {
+        "min": [
+          -31.5,
+          0,
+          -26
+        ],
+        "max": [
+          26.5,
+          33.4,
+          18
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-4c0e2acad279",
+      "sourceSha256": "4c0e2acad2790188b7c68fa98813b2c8628b9e48193087a9e1728b52b8ffa759",
+      "validated": true,
+      "yaw": 0
+    },
+    "quizCamera": {
+      "preferredYaw": 0.15,
+      "yaw": 0.42,
+      "zoomIndex": 2,
+      "minZoomIndex": 1,
+      "maxZoomIndex": 4,
+      "targetHeight": 15.4
+    },
+    "explorerCamera": {
+      "yaw": 0.67,
+      "zoomIndex": 1,
+      "targetHeight": 15.4
+    },
+    "sourceRecord": "content/models/sources/trevi-fountain.json"
+  },
+  "spanish-steps": {
+    "position": {
+      "x": 815.06,
+      "y": 0,
+      "z": -913.66
+    },
+    "yaw": 0.4507,
+    "height": 60.5,
+    "footprint": [
+      152.2,
+      54.2
+    ],
+    "frontYaw": -1.05,
+    "modelRef": {
+      "section": "landmarks/spanish-steps.lmr",
+      "bounds": {
+        "min": [
+          -67.2,
+          0,
+          -27.1
+        ],
+        "max": [
+          85,
+          60.5,
+          27.1
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-95597e60c6dc",
+      "sourceSha256": "95597e60c6dcccebccda8311a5140b5bd1ec21c83aab3b81571a6fcc12129a5a",
+      "validated": true,
+      "yaw": 0.4507
+    },
+    "quizCamera": {
+      "preferredYaw": -1.05,
+      "yaw": -0.85,
+      "zoomIndex": 0,
+      "minZoomIndex": -1,
+      "maxZoomIndex": 2,
+      "targetHeight": 27.8
+    },
+    "explorerCamera": {
+      "yaw": -0.6,
+      "zoomIndex": -1,
+      "targetHeight": 27.8
+    },
+    "sourceRecord": "content/models/sources/spanish-steps.json"
+  },
+  "st-peters-basilica": {
+    "position": {
+      "x": -1613.55,
+      "y": 0,
+      "z": -489.03
+    },
+    "yaw": 1.5777,
+    "height": 136.5,
+    "footprint": [
+      220.86,
+      435.51
+    ],
+    "frontYaw": 1.45,
+    "modelRef": {
+      "section": "landmarks/st-peters-basilica.lmr",
+      "bounds": {
+        "min": [
+          -116.428,
+          0,
+          -93
+        ],
+        "max": [
+          104.428,
+          136.5,
+          342.511
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-fffc6dba45a1",
+      "sourceSha256": "fffc6dba45a12e0e5f20431c3d1033e1081a3957971ab6f683826596410ec362",
+      "validated": true,
+      "yaw": 1.5777
+    },
+    "quizCamera": {
+      "preferredYaw": 1.45,
+      "yaw": 1.3,
+      "zoomIndex": -2,
+      "minZoomIndex": -3,
+      "maxZoomIndex": 0,
+      "targetHeight": 62.8
+    },
+    "explorerCamera": {
+      "yaw": 1.55,
+      "zoomIndex": -2,
+      "targetHeight": 62.8
+    },
+    "sourceRecord": "content/models/sources/st-peters-basilica.json"
+  },
+  "parthenon": {
+    "position": {
+      "x": -553.64,
+      "y": 0,
+      "z": -148.96
+    },
+    "yaw": 0.3248,
+    "height": 21.87,
+    "footprint": [
+      80.3,
+      43.4
+    ],
+    "frontYaw": 1.0748,
+    "modelRef": {
+      "section": "landmarks/parthenon.lmr",
+      "bounds": {
+        "min": [
+          -40.295,
+          0,
+          -21.25
+        ],
+        "max": [
+          40,
+          21.873,
+          22.149
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-f68fcf38d5d0",
+      "sourceSha256": "f68fcf38d5d058c26d1e6752d4487ee78fd9898f2e9117cdde2102df5a9e1c75",
+      "validated": true,
+      "yaw": 0.3248
+    },
+    "quizCamera": {
+      "preferredYaw": 1.0748,
+      "yaw": 1.0748,
+      "zoomIndex": 1,
+      "minZoomIndex": 0,
+      "maxZoomIndex": 3,
+      "targetHeight": 10.1
+    },
+    "explorerCamera": {
+      "yaw": 1.3248,
+      "zoomIndex": 0,
+      "targetHeight": 10.1
+    },
+    "sourceRecord": "content/models/sources/parthenon.json"
+  },
+  "erechtheion": {
+    "position": {
+      "x": -574.98,
+      "y": 0,
+      "z": -209.4
+    },
+    "yaw": 0.3248,
+    "height": 17.95,
+    "footprint": [
+      31,
+      29.02
+    ],
+    "frontYaw": 1.0748,
+    "modelRef": {
+      "section": "landmarks/erechtheion.lmr",
+      "bounds": {
+        "min": [
+          -15.5,
+          0,
+          -16.275
+        ],
+        "max": [
+          15.5,
+          17.952,
+          12.75
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-8318bdb7f70b",
+      "sourceSha256": "8318bdb7f70bc9bba77eec7d0bf5a3fa262a0a236710842ef6aeaae935c2f9df",
+      "validated": true,
+      "yaw": 0.3248
+    },
+    "quizCamera": {
+      "preferredYaw": 1.0748,
+      "yaw": 1.0748,
+      "zoomIndex": 3,
+      "minZoomIndex": 2,
+      "maxZoomIndex": 5,
+      "targetHeight": 8.3
+    },
+    "explorerCamera": {
+      "yaw": 1.3248,
+      "zoomIndex": 2,
+      "targetHeight": 8.3
+    },
+    "sourceRecord": "content/models/sources/erechtheion.json"
+  },
+  "propylaea-athens": {
+    "position": {
+      "x": -692.02,
+      "y": 0,
+      "z": -165.24
+    },
+    "yaw": -1.3522,
+    "height": 18.45,
+    "footprint": [
+      46.48,
+      25.6
+    ],
+    "frontYaw": -0.6022,
+    "modelRef": {
+      "section": "landmarks/propylaea-athens.lmr",
+      "bounds": {
+        "min": [
+          -25,
+          0,
+          -14.25
+        ],
+        "max": [
+          21.475,
+          18.446,
+          11.35
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-eef64639c005",
+      "sourceSha256": "eef64639c005368ad5e5c6040ce0f1c8f72246a28d963892ccfdadae3d8bcf92",
+      "validated": true,
+      "yaw": -1.3522
+    },
+    "quizCamera": {
+      "preferredYaw": -0.6022,
+      "yaw": -0.6022,
+      "zoomIndex": 3,
+      "minZoomIndex": 2,
+      "maxZoomIndex": 5,
+      "targetHeight": 8.5
+    },
+    "explorerCamera": {
+      "yaw": -0.3522,
+      "zoomIndex": 2,
+      "targetHeight": 8.5
+    },
+    "sourceRecord": "content/models/sources/propylaea-athens.json"
+  },
+  "temple-of-athena-nike": {
+    "position": {
+      "x": -710.52,
+      "y": 0,
+      "z": -143.66
+    },
+    "yaw": -0.0841,
+    "height": 15.7,
+    "footprint": [
+      10.8,
+      7.6
+    ],
+    "frontYaw": 0.6659,
+    "modelRef": {
+      "section": "landmarks/temple-of-athena-nike.lmr",
+      "bounds": {
+        "min": [
+          -5.4,
+          0,
+          -3.8
+        ],
+        "max": [
+          5.4,
+          15.7,
+          3.8
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-53ae63e43aa8",
+      "sourceSha256": "53ae63e43aa866d566427ed8695c81af468a6785cec244abdef50a6fb1721553",
+      "validated": true,
+      "yaw": -0.0841
+    },
+    "quizCamera": {
+      "preferredYaw": 0.6659,
+      "yaw": 0.6659,
+      "zoomIndex": 3,
+      "minZoomIndex": 2,
+      "maxZoomIndex": 5,
+      "targetHeight": 7.2
+    },
+    "explorerCamera": {
+      "yaw": 0.9159,
+      "zoomIndex": 2,
+      "targetHeight": 7.2
+    },
+    "sourceRecord": "content/models/sources/temple-of-athena-nike.json"
+  },
+  "temple-of-olympian-zeus": {
+    "position": {
+      "x": 16.08,
+      "y": 0,
+      "z": 95.22
+    },
+    "yaw": -0.1205,
+    "height": 21.57,
+    "footprint": [
+      112,
+      49.04
+    ],
+    "frontYaw": 0.6295,
+    "modelRef": {
+      "section": "landmarks/temple-of-olympian-zeus.lmr",
+      "bounds": {
+        "min": [
+          -61.5,
+          0,
+          -25.536
+        ],
+        "max": [
+          50.5,
+          21.57,
+          23.5
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-3e13e6d91765",
+      "sourceSha256": "3e13e6d917652964e67f1f1fd0024177cda9ddb04e0ea441c2eae7306e6841cf",
+      "validated": true,
+      "yaw": -0.1205
+    },
+    "quizCamera": {
+      "preferredYaw": 0.6295,
+      "yaw": 0.6295,
+      "zoomIndex": 0,
+      "minZoomIndex": -1,
+      "maxZoomIndex": 2,
+      "targetHeight": 9.9
+    },
+    "explorerCamera": {
+      "yaw": 0.8795,
+      "zoomIndex": -1,
+      "targetHeight": 9.9
+    },
+    "sourceRecord": "content/models/sources/temple-of-olympian-zeus.json"
+  },
+  "panathenaic-stadium": {
+    "position": {
+      "x": 710.52,
+      "y": 0,
+      "z": 208.49
+    },
+    "yaw": 0.5492,
+    "height": 22.22,
+    "footprint": [
+      123.8,
+      258.45
+    ],
+    "frontYaw": 1.2992,
+    "modelRef": {
+      "section": "landmarks/panathenaic-stadium.lmr",
+      "bounds": {
+        "min": [
+          -61.9,
+          0,
+          -132.65
+        ],
+        "max": [
+          61.9,
+          22.22,
+          125.8
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-e724801ee2c7",
+      "sourceSha256": "e724801ee2c747ecd8c55d1e4f39e1e5eee009844160c33ca4ba1eb97dfee9b7",
+      "validated": true,
+      "yaw": 0.5492
+    },
+    "quizCamera": {
+      "preferredYaw": 1.2992,
+      "yaw": 1.2992,
+      "zoomIndex": -2,
+      "minZoomIndex": -3,
+      "maxZoomIndex": 0,
+      "targetHeight": 10.2
+    },
+    "explorerCamera": {
+      "yaw": 1.5492,
+      "zoomIndex": -2,
+      "targetHeight": 10.2
+    },
+    "sourceRecord": "content/models/sources/panathenaic-stadium.json"
+  },
+  "belem-tower": {
+    "position": {
+      "x": -3599.58,
+      "y": 0,
+      "z": 1218.77
+    },
+    "yaw": 1.2088,
+    "height": 34.4,
+    "footprint": [
+      40.25,
+      27.74
+    ],
+    "frontYaw": -0.362,
+    "modelRef": {
+      "section": "landmarks/belem-tower.lmr",
+      "bounds": {
+        "min": [
+          -25.615,
+          0,
+          -13.871
+        ],
+        "max": [
+          14.633,
+          34.4,
+          13.871
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-4201cf71f2f4",
+      "sourceSha256": "4201cf71f2f46c21fadb936f697a472b94dd0ec24649e4cfb8cf5408801cab46",
+      "validated": true,
+      "yaw": 1.2088
+    },
+    "quizCamera": {
+      "preferredYaw": -0.362,
+      "yaw": 0.388,
+      "zoomIndex": 3,
+      "minZoomIndex": 2,
+      "maxZoomIndex": 5,
+      "targetHeight": 15.8
+    },
+    "explorerCamera": {
+      "yaw": 0.638,
+      "zoomIndex": 2,
+      "targetHeight": 15.8
+    },
+    "sourceRecord": "content/models/sources/belem-tower.json"
+  },
+  "jeronimos-monastery": {
+    "position": {
+      "x": -2706.83,
+      "y": 0,
+      "z": 533.01
+    },
+    "yaw": 0,
+    "height": 44,
+    "footprint": [
+      186.72,
+      48.3
+    ],
+    "frontYaw": -0.08,
+    "modelRef": {
+      "section": "landmarks/jeronimos-monastery.lmr",
+      "bounds": {
+        "min": [
+          -93,
+          0,
+          -26.8
+        ],
+        "max": [
+          93.725,
+          44,
+          21.5
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-062467ab6275",
+      "sourceSha256": "062467ab6275808a2773ee74cf302af2609ec2250cd1a9cebc375b4a1dab43d1",
+      "validated": true,
+      "yaw": 0
+    },
+    "quizCamera": {
+      "preferredYaw": -0.08,
+      "yaw": 0.75,
+      "zoomIndex": -1,
+      "minZoomIndex": -2,
+      "maxZoomIndex": 1,
+      "targetHeight": 20.2
+    },
+    "explorerCamera": {
+      "yaw": 1,
+      "zoomIndex": -2,
+      "targetHeight": 20.2
+    },
+    "sourceRecord": "content/models/sources/jeronimos-monastery.json"
+  },
+  "monument-to-the-discoveries": {
+    "position": {
+      "x": -2717.01,
+      "y": 0,
+      "z": 999.36
+    },
+    "yaw": -1.3082,
+    "height": 55.8,
+    "footprint": [
+      56.9,
+      27
+    ],
+    "frontYaw": -1.3082,
+    "modelRef": {
+      "section": "landmarks/monument-to-the-discoveries.lmr",
+      "bounds": {
+        "min": [
+          -20,
+          0,
+          -13.5
+        ],
+        "max": [
+          36.9,
+          55.8,
+          13.5
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-ea92fa303f91",
+      "sourceSha256": "ea92fa303f91ce94c39bcf7291f84528e165558666230175f011ab1114404dd7",
+      "validated": true,
+      "yaw": -1.3082
+    },
+    "quizCamera": {
+      "preferredYaw": -1.3082,
+      "yaw": -0.5582,
+      "zoomIndex": 3,
+      "minZoomIndex": 2,
+      "maxZoomIndex": 5,
+      "targetHeight": 25.7
+    },
+    "explorerCamera": {
+      "yaw": -0.3082,
+      "zoomIndex": 2,
+      "targetHeight": 25.7
+    },
+    "sourceRecord": "content/models/sources/monument-to-the-discoveries.json"
+  },
+  "sao-jorge-castle": {
+    "position": {
+      "x": 3542.06,
+      "y": 0,
+      "z": -1257.95
+    },
+    "yaw": 0.9968,
+    "height": 34.25,
+    "footprint": [
+      170.6,
+      150.39
+    ],
+    "frontYaw": 1.7468,
+    "modelRef": {
+      "section": "landmarks/sao-jorge-castle.lmr",
+      "bounds": {
+        "min": [
+          -86.535,
+          0,
+          -76.351
+        ],
+        "max": [
+          84.065,
+          34.25,
+          74.044
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-7d316e3af149",
+      "sourceSha256": "7d316e3af14972816166f5b8473e60a6361466d458d6a321f039d8d6bf52614f",
+      "validated": true,
+      "yaw": 0.9968
+    },
+    "quizCamera": {
+      "preferredYaw": 1.7468,
+      "yaw": 1.7468,
+      "zoomIndex": -2,
+      "minZoomIndex": -3,
+      "maxZoomIndex": 0,
+      "targetHeight": 15.8
+    },
+    "explorerCamera": {
+      "yaw": 1.9968,
+      "zoomIndex": -2,
+      "targetHeight": 15.8
+    },
+    "sourceRecord": "content/models/sources/sao-jorge-castle.json"
+  },
+  "lisbon-cathedral": {
+    "position": {
+      "x": 3594.73,
+      "y": 0,
+      "z": -801.77
+    },
+    "yaw": 0,
+    "height": 33.9,
+    "footprint": [
+      58.99,
+      35.74
+    ],
+    "frontYaw": -1.5708,
+    "modelRef": {
+      "section": "landmarks/lisbon-cathedral.lmr",
+      "bounds": {
+        "min": [
+          -25.55,
+          0,
+          -20.5
+        ],
+        "max": [
+          33.44,
+          33.9,
+          15.24
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-bef038f9b443",
+      "sourceSha256": "bef038f9b443705554079379dee0856850aea1f6b8f0c2e41df4ed7f9bd8b517",
+      "validated": true,
+      "yaw": 0
+    },
+    "quizCamera": {
+      "preferredYaw": -1.5708,
+      "yaw": -1.05,
+      "zoomIndex": 2,
+      "minZoomIndex": 1,
+      "maxZoomIndex": 4,
+      "targetHeight": 15.6
+    },
+    "explorerCamera": {
+      "yaw": -0.8,
+      "zoomIndex": 1,
+      "targetHeight": 15.6
+    },
+    "sourceRecord": "content/models/sources/lisbon-cathedral.json"
+  },
+  "praca-do-comercio": {
+    "position": {
+      "x": 3288.77,
+      "y": 0,
+      "z": -558.74
+    },
+    "yaw": -1.4675,
+    "height": 31.69,
+    "footprint": [
+      129.43,
+      174.8
+    ],
+    "frontYaw": 0.1033,
+    "modelRef": {
+      "section": "landmarks/praca-do-comercio.lmr",
+      "bounds": {
+        "min": [
+          -85.025,
+          0,
+          -87.4
+        ],
+        "max": [
+          44.4,
+          31.69,
+          87.4
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-15ff059c0c2f",
+      "sourceSha256": "15ff059c0c2f317e6b20a30e587ce7cbebb5a8469b7fb79f8bbcd4c547b1f1e4",
+      "validated": true,
+      "yaw": -1.4675
+    },
+    "quizCamera": {
+      "preferredYaw": 0.1033,
+      "yaw": -0.7175,
+      "zoomIndex": -1,
+      "minZoomIndex": -2,
+      "maxZoomIndex": 1,
+      "targetHeight": 14.6
+    },
+    "explorerCamera": {
+      "yaw": -0.4675,
+      "zoomIndex": -2,
+      "targetHeight": 14.6
+    },
+    "sourceRecord": "content/models/sources/praca-do-comercio.json"
+  },
+  "hungarian-parliament": {
+    "position": {
+      "x": 114.78,
+      "y": 0,
+      "z": -602.29
+    },
+    "yaw": 1.46,
+    "height": 96,
+    "footprint": [
+      271,
+      76.93
+    ],
+    "frontYaw": 4.6,
+    "modelRef": {
+      "section": "landmarks/hungarian-parliament.lmr",
+      "bounds": {
+        "min": [
+          -118.3,
+          0,
+          -36.5
+        ],
+        "max": [
+          152.7,
+          96,
+          40.433
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-aea4d0f5aea5",
+      "sourceSha256": "aea4d0f5aea5d741624687c9a366ecab4f0f34d7333bc1fe72dc32596e6cfecc",
+      "validated": true,
+      "yaw": 1.46
+    },
+    "quizCamera": {
+      "preferredYaw": 4.6,
+      "yaw": 4.38,
+      "zoomIndex": -2,
+      "minZoomIndex": -3,
+      "maxZoomIndex": 0,
+      "targetHeight": 44.2
+    },
+    "explorerCamera": {
+      "yaw": 4.63,
+      "zoomIndex": -2,
+      "targetHeight": 44.2
+    },
+    "sourceRecord": "content/models/sources/hungarian-parliament.json"
+  },
+  "buda-castle": {
+    "position": {
+      "x": -323.47,
+      "y": 0,
+      "z": 602.29
+    },
+    "yaw": -0.94,
+    "height": 78.5,
+    "footprint": [
+      264,
+      87.3
+    ],
+    "frontYaw": 2.2,
+    "modelRef": {
+      "section": "landmarks/buda-castle.lmr",
+      "bounds": {
+        "min": [
+          -132,
+          0,
+          -44.3
+        ],
+        "max": [
+          132,
+          78.5,
+          43
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-70406795e6aa",
+      "sourceSha256": "70406795e6aa748c71972dfefc2181bb3a35ca9426d559fcb5aad0e268693c78",
+      "validated": true,
+      "yaw": -0.94
+    },
+    "quizCamera": {
+      "preferredYaw": 2.2,
+      "yaw": 2.42,
+      "zoomIndex": -2,
+      "minZoomIndex": -3,
+      "maxZoomIndex": 0,
+      "targetHeight": 36.1
+    },
+    "explorerCamera": {
+      "yaw": 2.67,
+      "zoomIndex": -2,
+      "targetHeight": 36.1
+    },
+    "sourceRecord": "content/models/sources/buda-castle.json"
+  },
+  "fishermans-bastion": {
+    "position": {
+      "x": -699.22,
+      "y": 0,
+      "z": -77
+    },
+    "yaw": -1.2081,
+    "height": 42.95,
+    "footprint": [
+      122,
+      23.6
+    ],
+    "frontYaw": 1.93,
+    "modelRef": {
+      "section": "landmarks/fishermans-bastion.lmr",
+      "bounds": {
+        "min": [
+          -61,
+          0,
+          -19.3
+        ],
+        "max": [
+          61,
+          42.95,
+          4.3
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-9fa85261cbd8",
+      "sourceSha256": "9fa85261cbd812c1dda7b30ce62e5b56a7a4786124112f3211ec4ad35b7594f9",
+      "validated": true,
+      "yaw": -1.2081
+    },
+    "quizCamera": {
+      "preferredYaw": 1.93,
+      "yaw": 1.79,
+      "zoomIndex": 0,
+      "minZoomIndex": -1,
+      "maxZoomIndex": 2,
+      "targetHeight": 19.8
+    },
+    "explorerCamera": {
+      "yaw": 2.04,
+      "zoomIndex": -1,
+      "targetHeight": 19.8
+    },
+    "sourceRecord": "content/models/sources/fishermans-bastion.json"
+  },
+  "matthias-church-budapest": {
+    "position": {
+      "x": -733.04,
+      "y": 0,
+      "z": -54.12
+    },
+    "yaw": 0.516,
+    "height": 81.35,
+    "footprint": [
+      56,
+      27
+    ],
+    "frontYaw": -1.05,
+    "modelRef": {
+      "section": "landmarks/matthias-church-budapest.lmr",
+      "bounds": {
+        "min": [
+          -28,
+          0,
+          -13.5
+        ],
+        "max": [
+          28,
+          81.35,
+          13.5
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-e3922bae49d9",
+      "sourceSha256": "e3922bae49d93218c771047c9d5748dbeebcfa627d417262f6bc6c6c4962b11e",
+      "validated": true,
+      "yaw": 0.516
+    },
+    "quizCamera": {
+      "preferredYaw": -1.05,
+      "yaw": -0.78,
+      "zoomIndex": 1,
+      "minZoomIndex": 0,
+      "maxZoomIndex": 3,
+      "targetHeight": 37.4
+    },
+    "explorerCamera": {
+      "yaw": -0.53,
+      "zoomIndex": 0,
+      "targetHeight": 37.4
+    },
+    "sourceRecord": "content/models/sources/matthias-church-budapest.json"
+  },
+  "szechenyi-chain-bridge": {
+    "position": {
+      "x": -38.84,
+      "y": 0,
+      "z": 286.69
+    },
+    "yaw": 0.2835,
+    "height": 40.3,
+    "footprint": [
+      382,
+      27
+    ],
+    "frontYaw": 0.2835,
+    "modelRef": {
+      "section": "landmarks/szechenyi-chain-bridge.lmr",
+      "bounds": {
+        "min": [
+          -179.64,
+          0,
+          -12.36
+        ],
+        "max": [
+          202.36,
+          40.3,
+          14.64
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-b2ee03654bee",
+      "sourceSha256": "b2ee03654bee065e9dc5c534c56f62cb41de0f7d47e42869e2b7398987f09715",
+      "validated": true,
+      "yaw": 0.2835
+    },
+    "quizCamera": {
+      "preferredYaw": 0.2835,
+      "yaw": 0.55,
+      "zoomIndex": -2,
+      "minZoomIndex": -3,
+      "maxZoomIndex": 0,
+      "targetHeight": 18.5
+    },
+    "explorerCamera": {
+      "yaw": 0.8,
+      "zoomIndex": -2,
+      "targetHeight": 18.5
+    },
+    "sourceRecord": "content/models/sources/szechenyi-chain-bridge.json"
+  },
+  "st-stephens-basilica-budapest": {
+    "position": {
+      "x": 750.26,
+      "y": 0,
+      "z": 79.22
+    },
+    "yaw": 0.1685,
+    "height": 95.9,
+    "footprint": [
+      94.4,
+      63.4
+    ],
+    "frontYaw": -1.4,
+    "modelRef": {
+      "section": "landmarks/st-stephens-basilica-budapest.lmr",
+      "bounds": {
+        "min": [
+          -50.2,
+          0,
+          -31.7
+        ],
+        "max": [
+          44.2,
+          95.9,
+          31.7
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-66cd7bce6524",
+      "sourceSha256": "66cd7bce65248b9c9c843d880d342b1c64aec416026febe0a32cf5842e818ad1",
+      "validated": true,
+      "yaw": 0.1685
+    },
+    "quizCamera": {
+      "preferredYaw": -1.4,
+      "yaw": -1.18,
+      "zoomIndex": 0,
+      "minZoomIndex": -1,
+      "maxZoomIndex": 2,
+      "targetHeight": 44.1
+    },
+    "explorerCamera": {
+      "yaw": -0.93,
+      "zoomIndex": -1,
+      "targetHeight": 44.1
+    },
+    "sourceRecord": "content/models/sources/st-stephens-basilica-budapest.json"
+  },
+  "royal-castle-warsaw": {
+    "position": {
+      "x": 264.8,
+      "y": 0,
+      "z": -738.84
+    },
+    "yaw": 0,
+    "height": 51.3,
+    "footprint": [
+      101.03,
+      63.6
+    ],
+    "frontYaw": 0.75,
+    "modelRef": {
+      "section": "landmarks/royal-castle-warsaw.lmr",
+      "bounds": {
+        "min": [
+          -17.13,
+          0,
+          -37.8
+        ],
+        "max": [
+          83.9,
+          51.3,
+          25.8
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-21816a867b58",
+      "sourceSha256": "21816a867b580c2145797dc8231d5c8964c33b6fc493f43719826d188b1d0789",
+      "validated": true,
+      "yaw": 0
+    },
+    "quizCamera": {
+      "preferredYaw": 0.75,
+      "yaw": 0.75,
+      "zoomIndex": 0,
+      "minZoomIndex": -1,
+      "maxZoomIndex": 2,
+      "targetHeight": 23.6
+    },
+    "explorerCamera": {
+      "yaw": 1,
+      "zoomIndex": -1,
+      "targetHeight": 23.6
+    },
+    "sourceRecord": "content/models/sources/royal-castle-warsaw.json"
+  },
+  "old-town-market-place-warsaw": {
+    "position": {
+      "x": 119.57,
+      "y": 0,
+      "z": -968.57
+    },
+    "yaw": -0.8198,
+    "height": 26.8,
+    "footprint": [
+      118.92,
+      94.92
+    ],
+    "frontYaw": -0.0698,
+    "modelRef": {
+      "section": "landmarks/old-town-market-place-warsaw.lmr",
+      "bounds": {
+        "min": [
+          -48.46,
+          0,
+          -50.46
+        ],
+        "max": [
+          70.46,
+          26.8,
+          44.46
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-64b73a137179",
+      "sourceSha256": "64b73a1371794a499b9add3c5122bc3ba45de86cd0b7d61fdcc43849ddab707e",
+      "validated": true,
+      "yaw": -0.8198
+    },
+    "quizCamera": {
+      "preferredYaw": -0.0698,
+      "yaw": -0.0698,
+      "zoomIndex": 0,
+      "minZoomIndex": -1,
+      "maxZoomIndex": 2,
+      "targetHeight": 12.3
+    },
+    "explorerCamera": {
+      "yaw": 0.1802,
+      "zoomIndex": -1,
+      "targetHeight": 12.3
+    },
+    "sourceRecord": "content/models/sources/old-town-market-place-warsaw.json"
+  },
+  "warsaw-barbican": {
+    "position": {
+      "x": -11.78,
+      "y": 0,
+      "z": -1052.28
+    },
+    "yaw": -0.1652,
+    "height": 24.3,
+    "footprint": [
+      43.06,
+      41.3
+    ],
+    "frontYaw": 0.5848,
+    "modelRef": {
+      "section": "landmarks/warsaw-barbican.lmr",
+      "bounds": {
+        "min": [
+          -17.1,
+          0,
+          -20.65
+        ],
+        "max": [
+          25.965,
+          24.3,
+          20.65
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-2ef44b94004f",
+      "sourceSha256": "2ef44b94004f26657aa069fface79b37baf66489a19035b408b72735fb8587af",
+      "validated": true,
+      "yaw": -0.1652
+    },
+    "quizCamera": {
+      "preferredYaw": 0.5848,
+      "yaw": 0.5848,
+      "zoomIndex": 3,
+      "minZoomIndex": 2,
+      "maxZoomIndex": 5,
+      "targetHeight": 11.2
+    },
+    "explorerCamera": {
+      "yaw": 0.8348,
+      "zoomIndex": 2,
+      "targetHeight": 11.2
+    },
+    "sourceRecord": "content/models/sources/warsaw-barbican.json"
+  },
+  "st-johns-archcathedral-warsaw": {
+    "position": {
+      "x": 230.93,
+      "y": 0,
+      "z": -860.27
+    },
+    "yaw": 0.7281,
+    "height": 60.7,
+    "footprint": [
+      75.35,
+      37.5
+    ],
+    "frontYaw": 1.4781,
+    "modelRef": {
+      "section": "landmarks/st-johns-archcathedral-warsaw.lmr",
+      "bounds": {
+        "min": [
+          -37.45,
+          0,
+          -18.75
+        ],
+        "max": [
+          37.9,
+          60.7,
+          18.75
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-ae62386f40dc",
+      "sourceSha256": "ae62386f40dc586a40c25b4a9a767a16422bcc0b0c94f8995b55a94318ff063a",
+      "validated": true,
+      "yaw": 0.7281
+    },
+    "quizCamera": {
+      "preferredYaw": 1.4781,
+      "yaw": 1.4781,
+      "zoomIndex": 1,
+      "minZoomIndex": 0,
+      "maxZoomIndex": 3,
+      "targetHeight": 27.9
+    },
+    "explorerCamera": {
+      "yaw": 1.7281,
+      "zoomIndex": 0,
+      "targetHeight": 27.9
+    },
+    "sourceRecord": "content/models/sources/st-johns-archcathedral-warsaw.json"
+  },
+  "sigismunds-column": {
+    "position": {
+      "x": 211,
+      "y": 0,
+      "z": -680.54
+    },
+    "yaw": -0.7629,
+    "height": 22.78,
+    "footprint": [
+      6.3,
+      6.3
+    ],
+    "frontYaw": -0.0129,
+    "modelRef": {
+      "section": "landmarks/sigismunds-column.lmr",
+      "bounds": {
+        "min": [
+          -3.15,
+          0,
+          -3.15
+        ],
+        "max": [
+          3.15,
+          22.78,
+          3.15
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-4674ce110f14",
+      "sourceSha256": "4674ce110f1411debccea4f6a224d16e8e4e6394ba7fbf49f9737560c6c9fbf4",
+      "validated": true,
+      "yaw": -0.7629
+    },
+    "quizCamera": {
+      "preferredYaw": -0.0129,
+      "yaw": -0.0129,
+      "zoomIndex": 3,
+      "minZoomIndex": 2,
+      "maxZoomIndex": 5,
+      "targetHeight": 10.5
+    },
+    "explorerCamera": {
+      "yaw": 0.2371,
+      "zoomIndex": 2,
+      "targetHeight": 10.5
+    },
+    "sourceRecord": "content/models/sources/sigismunds-column.json"
+  },
+  "palace-of-culture-and-science": {
+    "position": {
+      "x": -264.8,
+      "y": 0,
+      "z": 1052.63
+    },
+    "yaw": 0,
+    "height": 237.2,
+    "footprint": [
+      130.55,
+      130.55
+    ],
+    "frontYaw": 0.75,
+    "modelRef": {
+      "section": "landmarks/palace-of-culture-and-science.lmr",
+      "bounds": {
+        "min": [
+          -79.374,
+          0,
+          -75.774
+        ],
+        "max": [
+          51.174,
+          237.2,
+          54.774
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-a9b047a6c941",
+      "sourceSha256": "a9b047a6c9413e2a2b5fb0f47f7da110482f728942f713858bd9d7ee659a2ee8",
+      "validated": true,
+      "yaw": 0
+    },
+    "quizCamera": {
+      "preferredYaw": 0.75,
+      "yaw": 0.75,
+      "zoomIndex": -2,
+      "minZoomIndex": -3,
+      "maxZoomIndex": 0,
+      "targetHeight": 109.1
+    },
+    "explorerCamera": {
+      "yaw": 1,
+      "zoomIndex": -2,
+      "targetHeight": 109.1
+    },
+    "sourceRecord": "content/models/sources/palace-of-culture-and-science.json"
+  },
+  "royal-palace-stockholm": {
+    "position": {
+      "x": -78.79,
+      "y": 0,
+      "z": -30.13
+    },
+    "yaw": 0,
+    "height": 32.7,
+    "footprint": [
+      230.74,
+      123.73
+    ],
+    "frontYaw": 0.75,
+    "modelRef": {
+      "section": "landmarks/royal-palace-stockholm.lmr",
+      "bounds": {
+        "min": [
+          -114.85,
+          0,
+          -61.85
+        ],
+        "max": [
+          115.89,
+          32.7,
+          61.88
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-730c15ce706d",
+      "sourceSha256": "730c15ce706dd21fdec3c444b592504a8d3430ad0b1bdf4ffbc7bee01708cd0b",
+      "validated": true,
+      "yaw": 0
+    },
+    "quizCamera": {
+      "preferredYaw": 0.75,
+      "yaw": 0.75,
+      "zoomIndex": -2,
+      "minZoomIndex": -3,
+      "maxZoomIndex": 0,
+      "targetHeight": 15
+    },
+    "explorerCamera": {
+      "yaw": 1,
+      "zoomIndex": -2,
+      "targetHeight": 15
+    },
+    "sourceRecord": "content/models/sources/royal-palace-stockholm.json"
+  },
+  "stockholm-cathedral": {
+    "position": {
+      "x": -154.38,
+      "y": 0,
+      "z": 73.78
+    },
+    "yaw": 0.3626,
+    "height": 63.2,
+    "footprint": [
+      71.36,
+      40.55
+    ],
+    "frontYaw": 1.1126,
+    "modelRef": {
+      "section": "landmarks/stockholm-cathedral.lmr",
+      "bounds": {
+        "min": [
+          -31.6,
+          0,
+          -20.6
+        ],
+        "max": [
+          39.762,
+          63.2,
+          19.95
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-ff94e287c9bb",
+      "sourceSha256": "ff94e287c9bb2e9756d4fb0b51b5ca40b68a5e0717d44766646b1f02ad995146",
+      "validated": true,
+      "yaw": 0.3626
+    },
+    "quizCamera": {
+      "preferredYaw": 1.1126,
+      "yaw": 1.1126,
+      "zoomIndex": 1,
+      "minZoomIndex": 0,
+      "maxZoomIndex": 3,
+      "targetHeight": 29.1
+    },
+    "explorerCamera": {
+      "yaw": 1.3626,
+      "zoomIndex": 0,
+      "targetHeight": 29.1
+    },
+    "sourceRecord": "content/models/sources/stockholm-cathedral.json"
+  },
+  "stockholm-city-hall": {
+    "position": {
+      "x": -1040.01,
+      "y": 0,
+      "z": -122.76
+    },
+    "yaw": 0,
+    "height": 106,
+    "footprint": [
+      122.4,
+      83.2
+    ],
+    "frontYaw": 0.75,
+    "modelRef": {
+      "section": "landmarks/stockholm-city-hall.lmr",
+      "bounds": {
+        "min": [
+          -61.2,
+          0,
+          -41.2
+        ],
+        "max": [
+          61.2,
+          106,
+          42
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-352a157abe36",
+      "sourceSha256": "352a157abe36f51c934f84a5517cb850fce041aeaedb60aa492725320d978718",
+      "validated": true,
+      "yaw": 0
+    },
+    "quizCamera": {
+      "preferredYaw": 0.75,
+      "yaw": 0.75,
+      "zoomIndex": 0,
+      "minZoomIndex": -1,
+      "maxZoomIndex": 2,
+      "targetHeight": 48.8
+    },
+    "explorerCamera": {
+      "yaw": 1,
+      "zoomIndex": -1,
+      "targetHeight": 48.8
+    },
+    "sourceRecord": "content/models/sources/stockholm-city-hall.json"
+  },
+  "swedish-parliament-house": {
+    "position": {
+      "x": -315.17,
+      "y": 0,
+      "z": -122.76
+    },
+    "yaw": 0,
+    "height": 36.7,
+    "footprint": [
+      111.33,
+      72.31
+    ],
+    "frontYaw": 0.75,
+    "modelRef": {
+      "section": "landmarks/swedish-parliament-house.lmr",
+      "bounds": {
+        "min": [
+          -55.665,
+          0,
+          -37.04
+        ],
+        "max": [
+          55.665,
+          36.7,
+          35.275
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-1f0cdd81ab80",
+      "sourceSha256": "1f0cdd81ab8090d0dcbc9a8f5a93bb68026b430a31ef75e30399acd3b28802c1",
+      "validated": true,
+      "yaw": 0
+    },
+    "quizCamera": {
+      "preferredYaw": 0.75,
+      "yaw": 0.75,
+      "zoomIndex": 0,
+      "minZoomIndex": -1,
+      "maxZoomIndex": 2,
+      "targetHeight": 16.9
+    },
+    "explorerCamera": {
+      "yaw": 1,
+      "zoomIndex": -1,
+      "targetHeight": 16.9
+    },
+    "sourceRecord": "content/models/sources/swedish-parliament-house.json"
+  },
+  "vasa-museum": {
+    "position": {
+      "x": 1036.06,
+      "y": 0,
+      "z": -175.99
+    },
+    "yaw": -1.545,
+    "height": 69,
+    "footprint": [
+      88,
+      64
+    ],
+    "frontYaw": -0.795,
+    "modelRef": {
+      "section": "landmarks/vasa-museum.lmr",
+      "bounds": {
+        "min": [
+          -44,
+          0,
+          -30
+        ],
+        "max": [
+          44,
+          69,
+          34
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-5f9114d9b3a5",
+      "sourceSha256": "5f9114d9b3a5a9f65f468530f4d82ed6aa3d32c3d7938dd89eafacffdc51e167",
+      "validated": true,
+      "yaw": -1.545
+    },
+    "quizCamera": {
+      "preferredYaw": -0.795,
+      "yaw": -0.795,
+      "zoomIndex": 0,
+      "minZoomIndex": -1,
+      "maxZoomIndex": 2,
+      "targetHeight": 31.7
+    },
+    "explorerCamera": {
+      "yaw": -0.545,
+      "zoomIndex": -1,
+      "targetHeight": 31.7
+    },
+    "sourceRecord": "content/models/sources/vasa-museum.json"
+  },
+  "riddarholmen-church": {
+    "position": {
+      "x": -475.45,
+      "y": 0,
+      "z": 194.19
+    },
+    "yaw": 0.1386,
+    "height": 80.5,
+    "footprint": [
+      72.8,
+      34.9
+    ],
+    "frontYaw": 0.8886,
+    "modelRef": {
+      "section": "landmarks/riddarholmen-church.lmr",
+      "bounds": {
+        "min": [
+          -36.5,
+          0,
+          -18.35
+        ],
+        "max": [
+          36.3,
+          80.5,
+          16.55
+        ]
+      },
+      "sourceRevision": "atlas-europe-expansion-v1.0.0-f715ef23e7d3",
+      "sourceSha256": "f715ef23e7d3bbaedd36175eb87683e040189d0a9ea53e2c14cb754b4ca9cef4",
+      "validated": true,
+      "yaw": 0.1386
+    },
+    "quizCamera": {
+      "preferredYaw": 0.8886,
+      "yaw": 0.8886,
+      "zoomIndex": 1,
+      "minZoomIndex": 0,
+      "maxZoomIndex": 3,
+      "targetHeight": 37
+    },
+    "explorerCamera": {
+      "yaw": 1.1386,
+      "zoomIndex": 0,
+      "targetHeight": 37
+    },
+    "sourceRecord": "content/models/sources/riddarholmen-church.json"
+  },
+  "frauenkirche-munich": {
+    "position": {
+      "x": -96.36,
+      "y": 0,
+      "z": -46.4
+    },
+    "yaw": 0.092,
+    "height": 98.6,
+    "footprint": [
+      106.67,
+      45.6
+    ],
+    "frontYaw": -1.48,
+    "modelRef": {
+      "section": "landmarks/frauenkirche-munich.lmr",
+      "bounds": {
+        "min": [
+          -44.58,
+          0,
+          -21.5
+        ],
+        "max": [
+          62.092,
+          98.6,
+          24.1
+        ]
+      },
+      "sourceRevision": "atlas-germany-expansion-v1.0.0-861f1e0e0def",
+      "sourceSha256": "861f1e0e0def23eae029e0510d7ddc4d35759aabddf6d14c6da16d541854e366",
+      "validated": true,
+      "yaw": 0.092
+    },
+    "quizCamera": {
+      "preferredYaw": -1.48,
+      "yaw": 0.842,
+      "zoomIndex": 0,
+      "minZoomIndex": -1,
+      "maxZoomIndex": 2,
+      "targetHeight": 45.4
+    },
+    "explorerCamera": {
+      "yaw": 1.092,
+      "zoomIndex": -1,
+      "targetHeight": 45.4
+    },
+    "sourceRecord": "content/models/sources/frauenkirche-munich.json"
+  },
+  "new-town-hall-munich": {
+    "position": {
+      "x": 82.26,
+      "y": 0,
+      "z": 44.53
+    },
+    "yaw": 0,
+    "height": 93.8,
+    "footprint": [
+      121.94,
+      114.67
+    ],
+    "frontYaw": -0.31,
+    "modelRef": {
+      "section": "landmarks/new-town-hall-munich.lmr",
+      "bounds": {
+        "min": [
+          -56.466,
+          0,
+          -54.734
+        ],
+        "max": [
+          65.477,
+          93.8,
+          59.937
+        ]
+      },
+      "sourceRevision": "atlas-germany-expansion-v1.0.0-2cabc432b653",
+      "sourceSha256": "2cabc432b6539a4af4f8c91b2ebd1c40ce5eca5bcdd540886420495ff4a5be1c",
+      "validated": true,
+      "yaw": 0
+    },
+    "quizCamera": {
+      "preferredYaw": -0.31,
+      "yaw": 0.75,
+      "zoomIndex": -1,
+      "minZoomIndex": -2,
+      "maxZoomIndex": 1,
+      "targetHeight": 43.1
+    },
+    "explorerCamera": {
+      "yaw": 1,
+      "zoomIndex": -2,
+      "targetHeight": 43.1
+    },
+    "sourceRecord": "content/models/sources/new-town-hall-munich.json"
+  },
+  "cologne-cathedral": {
+    "position": {
+      "x": -26.52,
+      "y": 0,
+      "z": 7.72
+    },
+    "yaw": 0.0209,
+    "height": 157.38,
+    "footprint": [
+      145.17,
+      86.5
+    ],
+    "frontYaw": -1.55,
+    "modelRef": {
+      "section": "landmarks/cologne-cathedral.lmr",
+      "bounds": {
+        "min": [
+          -61.4,
+          0,
+          -41.435
+        ],
+        "max": [
+          83.767,
+          157.38,
+          45.065
+        ]
+      },
+      "sourceRevision": "atlas-germany-expansion-v1.0.0-bcbe11d2bf4d",
+      "sourceSha256": "bcbe11d2bf4d4ce39c9d6c553da4f5d36928a2a823ffc82eafc38dfbcc339d9b",
+      "validated": true,
+      "yaw": 0.0209
+    },
+    "quizCamera": {
+      "preferredYaw": -1.55,
+      "yaw": -0.87,
+      "zoomIndex": -1,
+      "minZoomIndex": -2,
+      "maxZoomIndex": 1,
+      "targetHeight": 72.4
+    },
+    "explorerCamera": {
+      "yaw": -0.62,
+      "zoomIndex": -2,
+      "targetHeight": 72.4
+    },
+    "sourceRecord": "content/models/sources/cologne-cathedral.json"
+  },
+  "elbe-philharmonie": {
+    "position": {
+      "x": 2.85,
+      "y": 0,
+      "z": -2.74
+    },
+    "yaw": -0.1198,
+    "height": 109.84,
+    "footprint": [
+      114.2,
+      87.2
+    ],
+    "frontYaw": 0.6302,
+    "modelRef": {
+      "section": "landmarks/elbe-philharmonie.lmr",
+      "bounds": {
+        "min": [
+          -57.1,
+          0,
+          -43.6
+        ],
+        "max": [
+          57.1,
+          109.841,
+          43.6
+        ]
+      },
+      "sourceRevision": "atlas-germany-expansion-v1.0.0-ae5971f3db97",
+      "sourceSha256": "ae5971f3db9797f22a4f94a8ea340ce8716b9ab760dc308f4c06550ce89fc59c",
+      "validated": true,
+      "yaw": -0.1198
+    },
+    "quizCamera": {
+      "preferredYaw": 0.6302,
+      "yaw": 0.6302,
+      "zoomIndex": 0,
+      "minZoomIndex": -1,
+      "maxZoomIndex": 2,
+      "targetHeight": 50.5
+    },
+    "explorerCamera": {
+      "yaw": 0.8802,
+      "zoomIndex": -1,
+      "targetHeight": 50.5
+    },
+    "sourceRecord": "content/models/sources/elbe-philharmonie.json"
+  },
+  "neuschwanstein-castle": {
+    "position": {
+      "x": 16.1,
+      "y": 0,
+      "z": -5.86
+    },
+    "yaw": 0.3336,
+    "height": 86.1,
+    "footprint": [
+      111.55,
+      65.67
+    ],
+    "frontYaw": -0.1164,
+    "modelRef": {
+      "section": "landmarks/neuschwanstein-castle.lmr",
+      "bounds": {
+        "min": [
+          -60,
+          0,
+          -33.064
+        ],
+        "max": [
+          51.553,
+          86.1,
+          32.609
+        ]
+      },
+      "sourceRevision": "atlas-germany-expansion-v1.0.0-52c6c746738c",
+      "sourceSha256": "52c6c746738c4f466c29fb4f081bef56bbcf99851a94baa6fc0f76532bccb123",
+      "validated": true,
+      "yaw": 0.3336
+    },
+    "quizCamera": {
+      "preferredYaw": -0.1164,
+      "yaw": -0.1164,
+      "zoomIndex": 0,
+      "minZoomIndex": -1,
+      "maxZoomIndex": 2,
+      "targetHeight": 39.6
+    },
+    "explorerCamera": {
+      "yaw": 0.1336,
+      "zoomIndex": -1,
+      "targetHeight": 39.6
+    },
+    "sourceRecord": "content/models/sources/neuschwanstein-castle.json"
+  },
+  "frauenkirche-dresden": {
+    "position": {
+      "x": 270.6,
+      "y": 0,
+      "z": 63.27
+    },
+    "yaw": -0.2832,
+    "height": 91,
+    "footprint": [
+      60.8,
+      60.8
+    ],
+    "frontYaw": -0.2832,
+    "modelRef": {
+      "section": "landmarks/frauenkirche-dresden.lmr",
+      "bounds": {
+        "min": [
+          -30.4,
+          0,
+          -30.4
+        ],
+        "max": [
+          30.4,
+          91,
+          30.4
+        ]
+      },
+      "sourceRevision": "atlas-germany-expansion-v1.0.0-6f3419a69187",
+      "sourceSha256": "6f3419a69187486d58beabe0acbe260eeecf917cb186f3584fd891cf0d30828c",
+      "validated": true,
+      "yaw": -0.2832
+    },
+    "quizCamera": {
+      "preferredYaw": -0.2832,
+      "yaw": 0.1368,
+      "zoomIndex": 1,
+      "minZoomIndex": 0,
+      "maxZoomIndex": 3,
+      "targetHeight": 41.9
+    },
+    "explorerCamera": {
+      "yaw": 0.3868,
+      "zoomIndex": 0,
+      "targetHeight": 41.9
+    },
+    "sourceRecord": "content/models/sources/frauenkirche-dresden.json"
+  },
+  "zwinger-dresden": {
+    "position": {
+      "x": -295.8,
+      "y": 0,
+      "z": -39.4
+    },
+    "yaw": -0.985,
+    "height": 38,
+    "footprint": [
+      150,
+      148
+    ],
+    "frontYaw": 0.15,
+    "modelRef": {
+      "section": "landmarks/zwinger-dresden.lmr",
+      "bounds": {
+        "min": [
+          -75,
+          0,
+          -71
+        ],
+        "max": [
+          75,
+          38,
+          77
+        ]
+      },
+      "sourceRevision": "atlas-germany-expansion-v1.0.0-69bb451f4fc8",
+      "sourceSha256": "69bb451f4fc8367099beb438b3126fe3437d6649822698ba46caea18510fed67",
+      "validated": true,
+      "yaw": -0.985
+    },
+    "quizCamera": {
+      "preferredYaw": 0.15,
+      "yaw": 0.15,
+      "zoomIndex": -1,
+      "minZoomIndex": -2,
+      "maxZoomIndex": 1,
+      "targetHeight": 17.5
+    },
+    "explorerCamera": {
+      "yaw": 0.4,
+      "zoomIndex": -2,
+      "targetHeight": 17.5
+    },
+    "sourceRecord": "content/models/sources/zwinger-dresden.json"
+  },
+  "heidelberg-castle": {
+    "position": {
+      "x": -59.8,
+      "y": 0,
+      "z": -21
+    },
+    "yaw": 0.1401,
+    "height": 63,
+    "footprint": [
+      145,
+      87.5
+    ],
+    "frontYaw": 0.75,
+    "modelRef": {
+      "section": "landmarks/heidelberg-castle.lmr",
+      "bounds": {
+        "min": [
+          -73,
+          0,
+          -44
+        ],
+        "max": [
+          72,
+          63,
+          43.5
+        ]
+      },
+      "sourceRevision": "atlas-germany-expansion-v1.0.0-6dff440864c0",
+      "sourceSha256": "6dff440864c0bc48d687563c9a633bcaeaf2c229ebd79f7a12c38d2a447248e8",
+      "validated": true,
+      "yaw": 0.1401
+    },
+    "quizCamera": {
+      "preferredYaw": 0.75,
+      "yaw": 0.75,
+      "zoomIndex": -1,
+      "minZoomIndex": -2,
+      "maxZoomIndex": 1,
+      "targetHeight": 29
+    },
+    "explorerCamera": {
+      "yaw": 1,
+      "zoomIndex": -2,
+      "targetHeight": 29
+    },
+    "sourceRecord": "content/models/sources/heidelberg-castle.json"
+  },
+  "sanssouci-palace": {
+    "position": {
+      "x": -14.6,
+      "y": 0,
+      "z": -120.2
+    },
+    "yaw": 0.0682,
+    "height": 18.48,
+    "footprint": [
+      135.34,
+      50.88
+    ],
+    "frontYaw": 0.3482,
+    "modelRef": {
+      "section": "landmarks/sanssouci-palace.lmr",
+      "bounds": {
+        "min": [
+          -67.67,
+          0,
+          -14.775
+        ],
+        "max": [
+          67.67,
+          18.48,
+          36.1
+        ]
+      },
+      "sourceRevision": "atlas-germany-expansion-v1.0.0-b6766cb2a84c",
+      "sourceSha256": "b6766cb2a84cb64323ed49ec39e1f59d0a26205f68d79f46306778171d17abad",
+      "validated": true,
+      "yaw": 0.0682
+    },
+    "quizCamera": {
+      "preferredYaw": 0.3482,
+      "yaw": 0.3482,
+      "zoomIndex": 0,
+      "minZoomIndex": -1,
+      "maxZoomIndex": 2,
+      "targetHeight": 8.5
+    },
+    "explorerCamera": {
+      "yaw": 0.5982,
+      "zoomIndex": -1,
+      "targetHeight": 8.5
+    },
+    "sourceRecord": "content/models/sources/sanssouci-palace.json"
+  },
+  "aachen-cathedral": {
+    "position": {
+      "x": 2.44,
+      "y": 0,
+      "z": 0.61
+    },
+    "yaw": -0.3508,
+    "height": 69.95,
+    "footprint": [
+      82.39,
+      65.53
+    ],
+    "frontYaw": -0.6708,
+    "modelRef": {
+      "section": "landmarks/aachen-cathedral.lmr",
+      "bounds": {
+        "min": [
+          -45.607,
+          0,
+          -30.324
+        ],
+        "max": [
+          36.783,
+          69.95,
+          35.205
+        ]
+      },
+      "sourceRevision": "atlas-germany-expansion-v1.0.0-ea9f71d378b8",
+      "sourceSha256": "ea9f71d378b819e763ce353ac999185291eeab34084bc558f6811e9aeb62a069",
+      "validated": true,
+      "yaw": -0.3508
+    },
+    "quizCamera": {
+      "preferredYaw": -0.6708,
+      "yaw": -0.6708,
+      "zoomIndex": 1,
+      "minZoomIndex": 0,
+      "maxZoomIndex": 3,
+      "targetHeight": 32.2
+    },
+    "explorerCamera": {
+      "yaw": -0.4208,
+      "zoomIndex": 0,
+      "targetHeight": 32.2
+    },
+    "sourceRecord": "content/models/sources/aachen-cathedral.json"
   }
 }

@@ -552,7 +552,11 @@ fn add_building(
                         let pz = terrain.min_z + (zz as f64 + 0.5) * terrain.cell_size;
                         let point = Point { x: px, z: pz };
                         if polygon.contains(point) {
-                            terrain.occupied[zz as usize * terrain.width + xx as usize] = true;
+                            let index = zz as usize * terrain.width + xx as usize;
+                            terrain.occupied[index] = true;
+                            if terrain.kinds[index] == ground::WATER {
+                                terrain.kinds[index] = ground::PAVEMENT;
+                            }
                         }
                     }
                 }

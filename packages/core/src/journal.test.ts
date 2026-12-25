@@ -252,4 +252,83 @@ describe('journal', () => {
     fresh.load();
     expect(fresh.data.landmarks).toEqual({});
   });
+
+  it('keeps legacy history without packId and preserves valid packId on completion and reload', () => {
+    const migrated = migrateJournal(
+      {
+        version: 2,
+        completedTours: [
+          {
+            id: 'legacy',
+            seed: 7,
+            completedAt: '2025-06-01T00:00:00.000Z',
+            totalPoints: 400,
+            firstAttemptCount: 4,
+            rounds: 5,
+            landmarkIds: ['prague'],
+          },
+          {
+            id: 'germany-history',
+            seed: 8,
+            completedAt: '2025-06-02T00:00:00.000Z',
+            totalPoints: 500,
+            firstAttemptCount: 5,
+            rounds: 5,
+            landmarkIds: ['city-hochhaus-leipzig'],
+            packId: 'germany',
+          },
+          {
+            id: 'empty-pack',
+            seed: 9,
+            completedAt: '2025-06-03T00:00:00.000Z',
+            totalPoints: 100,
+            firstAttemptCount: 1,
+            rounds: 1,
+            landmarkIds: [],
+            packId: '',
+          },
+        ],
+      },
+      '3',
+    );
+    expect(migrated.version).toBe(2);
+    expect(JOURNAL_VERSION).toBe(2);
+    expect(migrated.completedTours[0]).toBeDefined();
+    expect(migrated.completedTours[0]?.packId).toBeUndefined();
+    expect('packId' in migrated.completedTours[0]!).toBe(false);
+    expect(migrated.completedTours[1]?.packId).toBe('germany');
+    expect(migrated.completedTours[2]?.packId).toBeUndefined();
+
+    const storage = createMemoryStorage();
+    const store = new JournalStore(storage);
+    store.load();
+    const input: TourHistoryEntry = {
+      id: 't-germany',
+      seed: 42,
+      completedAt: '2026-05-01T12:00:00.000Z',
+      totalPoints: 420,
+      firstAttemptCount: 4,
+      rounds: 5,
+      landmarkIds: ['city-hochhaus-leipzig'],
+      packId: 'germany',
+    };
+    store.recordTourCompletion(input);
+    input.landmarkIds.push('mutated');
+    store.recordTourCompletion({
+      id: 't-legacy-copy',
+      seed: 43,
+      completedAt: '2026-05-02T12:00:00.000Z',
+      totalPoints: 100,
+      firstAttemptCount: 1,
+      rounds: 5,
+      landmarkIds: [],
+    });
+
+    const reloaded = new JournalStore(storage);
+    const data = reloaded.load();
+    expect(data.version).toBe(2);
+    expect(data.completedTours[1]).toMatchObject({ id: 't-germany', packId: 'germany' });
+    expect(data.completedTours[1]?.landmarkIds).toEqual(['city-hochhaus-leipzig']);
+    expect('packId' in data.completedTours[0]!).toBe(false);
+  });
 });

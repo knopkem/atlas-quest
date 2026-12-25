@@ -12,6 +12,10 @@ const COUNTRY_LABELS: Record<string, string> = {
   NL: 'Netherlands',
   SE: 'Sweden',
   PL: 'Poland',
+  GR: 'Greece',
+  HU: 'Hungary',
+  PT: 'Portugal',
+  VA: 'Vatican City',
 };
 
 /** Distinctive multi-word architectural feature phrases (also used for phrase-list fallback hints). */
@@ -164,6 +168,10 @@ const CITY_WORDS = [
   'dresden',
   'cologne',
   'frankfurt',
+  'aachen',
+  'heidelberg',
+  'potsdam',
+  'schwangau',
 ];
 
 const NATIONALITY_AND_COUNTRY_WORDS = [
@@ -216,6 +224,7 @@ const NATIONALITY_AND_COUNTRY_WORDS = [
   'bavarian',
   'moravia',
   'moravian',
+  'vatican',
 ];
 
 const GENERIC_NAME_TOKENS = new Set([

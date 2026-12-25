@@ -141,14 +141,32 @@ async function resolvePhotoFile(lm, cacheFileFor) {
 
 async function main() {
   const { landmarks } = loadSourceContent(repoRoot);
-  const targets = landmarks.filter((l) => l.status === 'quiz-ready').sort((a, b) => a.id.localeCompare(b.id));
-  console.log(`Fetching reference images for ${targets.length} quiz-ready landmarks...`);
+  const onlyIndex = process.argv.indexOf('--only');
+  const onlyIds =
+    onlyIndex >= 0 && process.argv[onlyIndex + 1]
+      ? new Set(
+          process.argv[onlyIndex + 1]
+            .split(',')
+            .map((id) => id.trim())
+            .filter(Boolean),
+        )
+      : null;
+  const targets = landmarks
+    .filter((l) =>
+      onlyIds
+        ? onlyIds.has(l.id) && (l.status === 'quiz-ready' || l.status === 'needs-model')
+        : l.status === 'quiz-ready',
+    )
+    .sort((a, b) => a.id.localeCompare(b.id));
+  console.log(
+    `Fetching reference images for ${targets.length} ${onlyIds ? 'targeted' : 'quiz-ready'} landmarks...`,
+  );
 
   const browser = await chromium.launch({ headless: true });
   const page = await browser.newPage();
   const manifestPath = join(repoRoot, 'content', 'images-manifest.json');
   const previous = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {};
-  const manifest = {};
+  const manifest = onlyIds ? { ...previous } : {};
   const errors = [];
 
   try {
@@ -259,7 +277,11 @@ async function main() {
   console.log(
     `Wrote ${Object.keys(sorted).length} images to content/images-manifest.json (${errors.length} errors).`,
   );
-  if (previous && Object.keys(sorted).length !== targets.length) process.exitCode = 1;
+  if (onlyIds) {
+    if (targets.some((lm) => !sorted[lm.id])) process.exitCode = 1;
+  } else if (Object.keys(sorted).length !== targets.length) {
+    process.exitCode = 1;
+  }
   if (errors.length) process.exitCode = 1;
 }
 

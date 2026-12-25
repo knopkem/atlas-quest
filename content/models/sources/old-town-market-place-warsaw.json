@@ -1,0 +1,49 @@
+{
+  "landmarkId": "old-town-market-place-warsaw",
+  "cityId": "warsaw-old-town",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -0.8198,
+  "positionLocal": {
+    "x": 119.57,
+    "z": -968.57
+  },
+  "scaleNote": "Perimeter of ~40 narrow, colourful gabled and stepped-gable burgher houses (13-17 m eaves, steep tiled roofs to ~21 m) around an open ~94 x 70 m square with the Mermaid fountain (~7 m) near the square centre.",
+  "triangleCount": 23000,
+  "boundsLocal": {
+    "min": [
+      -48.46,
+      0,
+      -50.46
+    ],
+    "max": [
+      70.46,
+      26.8,
+      44.46
+    ]
+  },
+  "references": [
+    {
+      "title": "Old Town Market Square",
+      "url": "https://en.wikipedia.org/wiki/Old_Town_Market_Square"
+    },
+    {
+      "title": "Warsaw Old Town",
+      "url": "https://en.wikipedia.org/wiki/Warsaw_Old_Town"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Warsaw_Old_Town_Market_Square_10.JPG",
+      "author": "Adrian Grycuk",
+      "license": "CC BY-SA 3.0 pl",
+      "localAsset": "images/old-town-market-place-warsaw.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

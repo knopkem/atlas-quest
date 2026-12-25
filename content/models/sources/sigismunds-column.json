@@ -1,0 +1,45 @@
+{
+  "landmarkId": "sigismunds-column",
+  "cityId": "warsaw-old-town",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -0.7629,
+  "positionLocal": {
+    "x": 211,
+    "z": -680.54
+  },
+  "scaleNote": "Monument ~22.6 m total height on a compact ~6.3 m three-step base: moulded stone pedestal with bronze plaques and eagles, reddish granite Corinthian shaft (~8.2 m) and 2.75 m royal figure with cross and sabre.",
+  "triangleCount": 760,
+  "boundsLocal": {
+    "min": [
+      -3.15,
+      0,
+      -3.15
+    ],
+    "max": [
+      3.15,
+      22.78,
+      3.15
+    ]
+  },
+  "references": [
+    {
+      "title": "Sigismund's Column",
+      "url": "https://en.wikipedia.org/wiki/Sigismund%27s_Column"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Kolumna_Zygmunta_III_Wazy,Warszawa.jpg",
+      "author": "Voyager747",
+      "license": "CC BY 3.0",
+      "localAsset": "images/sigismunds-column.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

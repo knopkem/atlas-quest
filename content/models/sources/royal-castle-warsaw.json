@@ -1,0 +1,49 @@
+{
+  "landmarkId": "royal-castle-warsaw",
+  "cityId": "warsaw-old-town",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0,
+  "positionLocal": {
+    "x": 264.8,
+    "z": -738.84
+  },
+  "scaleNote": "Compact ~90 m Royal Castle complex set east/north-east of its Q-point (Clock Tower stays on Castle Square near origin) to leave Castle Square clear around Sigismund's Column; brick-red palace wings with mansard roofs ~26-34 m and Baroque Clock Tower to ~50 m.",
+  "triangleCount": 8494,
+  "boundsLocal": {
+    "min": [
+      -17.13,
+      0,
+      -37.8
+    ],
+    "max": [
+      83.9,
+      51.3,
+      25.8
+    ]
+  },
+  "references": [
+    {
+      "title": "Royal Castle, Warsaw",
+      "url": "https://en.wikipedia.org/wiki/Royal_Castle,_Warsaw"
+    },
+    {
+      "title": "Warsaw Old Town",
+      "url": "https://en.wikipedia.org/wiki/Warsaw_Old_Town"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Royal_Castle_in_Warsaw,_Poland,_2022,_03.jpg",
+      "author": "Chris Olszewski",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/royal-castle-warsaw.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

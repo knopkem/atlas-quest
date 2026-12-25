@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "id": "elbe-philharmonie",
+      "localName": "Elbphilharmonie",
+      "aliases": ["Elphi", "Elbe Philharmonic Hall", "Hamburg Elbphilharmonie"],
+      "category": "concert-hall",
+      "difficulty": 1,
+      "importance": 96,
+      "summary": "On the Grasbrook peninsula in Hamburg's HafenCity district, beside the Elbe River and near the historic Speicherstadt, the Elbphilharmonie is a concert hall designed by Herzog & de Meuron. Its curved glass superstructure, recalling a hoisted sail, wave, or iceberg, rises atop the brick Kaispeicher A warehouse built in 1963. Reaching 108 metres, it is Hamburg's tallest inhabited building and the landmark of the HafenCity development.",
+      "fact": "It was officially inaugurated on 11 January 2017 with concerts by the NDR Elbphilharmonie Orchestra and a light show. Its Grand Concert Hall seats 2,100 spectators around centrally placed performers in a vineyard-style layout, with acoustics designed by Yasuhisa Toyota.",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Elbphilharmonie",
+        "https://www.elbphilharmonie.de/en/",
+        "https://www.wikidata.org/wiki/Q673223"
+      ]
+    }
+  ]
+}

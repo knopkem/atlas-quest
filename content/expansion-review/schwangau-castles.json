@@ -1,0 +1,17 @@
+[
+  {
+    "id": "neuschwanstein-castle",
+    "localName": "Schloss Neuschwanstein",
+    "aliases": ["Neuschwanstein Castle", "Neuschwanstein", "New Swan Stone Castle"],
+    "category": "castle",
+    "difficulty": 1,
+    "importance": 100,
+    "summary": "Neuschwanstein Castle stands on a rugged hill above Hohenschwangau in Schwangau, Bavaria, near Füssen and the Austrian border. Commissioned by King Ludwig II of Bavaria as a private retreat honouring Richard Wagner, it joined a UNESCO World Heritage Site in 2025. Built between 1869 and 1892, its three-winged Neo-Romanesque complex was modelled on medieval knights' castles, with light limestone-clad walls and towers rising above the narrow Pöllat gorge.",
+    "fact": "Despite its medieval appearance, Neuschwanstein's walls were built of modern brick merely clad in light-coloured limestone. Ludwig II never saw it finished: for years he stayed in the upper floor of the Gateway Building as provisional accommodation while visiting the construction site.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Neuschwanstein_Castle",
+      "https://www.neuschwanstein.de/englisch/palace/history.htm",
+      "https://www.wikidata.org/wiki/Q4152"
+    ]
+  }
+]

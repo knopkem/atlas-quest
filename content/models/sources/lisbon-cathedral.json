@@ -1,0 +1,49 @@
+{
+  "landmarkId": "lisbon-cathedral",
+  "cityId": "lisbon-tagus-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0,
+  "positionLocal": {
+    "x": 3594.73,
+    "z": -801.77
+  },
+  "scaleNote": "Sé de Lisboa (~58 x 36 m): fortress-like Romanesque west facade facing local -X (west) with twin square crenellated bell towers (~31 m caps), rose window, crenellated gable and nested round-arch portal; terracotta-pitched nave and aisles, transept, crossing lantern (~34 m), east octagonal apse and north cloister wing.",
+  "triangleCount": 8402,
+  "boundsLocal": {
+    "min": [
+      -25.55,
+      0,
+      -20.5
+    ],
+    "max": [
+      33.44,
+      33.9,
+      15.24
+    ]
+  },
+  "references": [
+    {
+      "title": "Lisbon Cathedral - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lisbon_Cathedral"
+    },
+    {
+      "title": "Romanesque architecture (Portuguese Romanesque context) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Romanesque_architecture"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:West_facade_of_Lisbon_Cathedral_(retouched).jpg",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/lisbon-cathedral.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

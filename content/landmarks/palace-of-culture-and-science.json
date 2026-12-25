@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "palace-of-culture-and-science",
+  "cityId": "warsaw-old-town",
+  "name": "Palace of Culture and Science",
+  "localName": "Pałac Kultury i Nauki",
+  "aliases": [
+    "PKiN",
+    "Palace of Culture and Science, Warsaw",
+    "Pekin"
+  ],
+  "countryCode": "PL",
+  "category": "tower",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 97,
+  "position": {
+    "x": -264.8,
+    "y": 0,
+    "z": 1052.63
+  },
+  "wgs84": {
+    "lon": 21.006389,
+    "lat": 52.231667
+  },
+  "labelAnchor": {
+    "x": -264.8,
+    "y": 241.2,
+    "z": 1052.63
+  },
+  "footprintRadius": 65.3,
+  "model": {
+    "section": "landmarks/palace-of-culture-and-science.lmr",
+    "bounds": {
+      "min": [
+        -79.374,
+        0,
+        -75.774
+      ],
+      "max": [
+        51.174,
+        237.2,
+        54.774
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-a9b047a6c941",
+    "sourceSha256": "a9b047a6c9413e2a2b5fb0f47f7da110482f728942f713858bd9d7ee659a2ee8",
+    "validated": true,
+    "yaw": 0
+  },
+  "image": {
+    "section": "images/palace-of-culture-and-science.webp",
+    "alt": "Photograph of Palace of Culture and Science in warsaw-old-town showing the landmark's real architecture",
+    "author": "Adrian Grycuk",
+    "license": "CC BY-SA 3.0 pl",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Kultury_i_Nauki_2019.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -264.8,
+      109.1,
+      1052.63
+    ],
+    "yaw": 0.75,
+    "zoomIndex": -2,
+    "orbitSeconds": 20,
+    "minZoomIndex": -3,
+    "maxZoomIndex": 0,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -264.8,
+      109.1,
+      1052.63
+    ],
+    "yaw": 1,
+    "zoomIndex": -2
+  },
+  "summary": "Dominating central Warsaw's skyline from Parade Square, the Palace of Culture and Science is a 237-metre cultural and office skyscraper completed in 1955. Designed by Soviet architect Lev Rudnev in the spirit of the Seven Sisters, its stepped Art Deco-inspired mass rises through tiered setbacks to a slender spire, its elevations detailed with Polish-inspired parapets, relief sculptures and high-level clock faces.",
+  "fact": "Completed in 1955 and designed by Soviet architect Lev Rudnev, the 237-metre tower held an unexpected record between 2000 and 2002: it was then the world's tallest clock tower.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palace_of_Culture_and_Science",
+      "title": "Palace of Culture and Science",
+      "language": "en",
+      "revision": "1392591844",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q167566",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

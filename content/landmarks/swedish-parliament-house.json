@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "swedish-parliament-house",
+  "cityId": "stockholm-gamla-stan",
+  "name": "Swedish Parliament House",
+  "localName": "Riksdagshuset",
+  "aliases": [
+    "Parliament House, Stockholm",
+    "Swedish Riksdag Building",
+    "Riksdag House, Stockholm"
+  ],
+  "countryCode": "SE",
+  "category": "parliament",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 90,
+  "position": {
+    "x": -315.17,
+    "y": 0,
+    "z": -122.76
+  },
+  "wgs84": {
+    "lon": 18.0675,
+    "lat": 59.3275
+  },
+  "labelAnchor": {
+    "x": -315.17,
+    "y": 40.7,
+    "z": -122.76
+  },
+  "footprintRadius": 55.7,
+  "model": {
+    "section": "landmarks/swedish-parliament-house.lmr",
+    "bounds": {
+      "min": [
+        -55.665,
+        0,
+        -37.04
+      ],
+      "max": [
+        55.665,
+        36.7,
+        35.275
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-1f0cdd81ab80",
+    "sourceSha256": "1f0cdd81ab8090d0dcbc9a8f5a93bb68026b430a31ef75e30399acd3b28802c1",
+    "validated": true,
+    "yaw": 0
+  },
+  "image": {
+    "section": "images/swedish-parliament-house.webp",
+    "alt": "Photograph of Swedish Parliament House in stockholm-gamla-stan showing the landmark's real architecture",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_Sweden_Exterior-view-of-Riksdag-02.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -315.17,
+      16.9,
+      -122.76
+    ],
+    "yaw": 0.75,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -315.17,
+      16.9,
+      -122.76
+    ],
+    "yaw": 1,
+    "zoomIndex": -1
+  },
+  "summary": "Occupying nearly half of Helgeandsholmen island just north of the Royal Palace, this is the seat of Sweden's Riksdag. Built in 1897–1905 to Aron Johansson's design, its neo-Baroque East Wing is articulated by colossal Corinthian columns and pilasters, open colonnades linking projecting bays, and a classical cornice topped by a sculpted attic with a Mother Svea group.",
+  "fact": "During renovations in 1938–1942, the roof lost most of its rich ornaments, including obelisks and several 'apples of the Realm', partly so that Aron Johansson's neo-Baroque building would not outshine neighbouring Stockholm Palace.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Parliament_House,_Stockholm",
+      "title": "Parliament House, Stockholm",
+      "language": "en",
+      "revision": "1373566907",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1101073",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

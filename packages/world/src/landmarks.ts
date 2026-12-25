@@ -7,6 +7,7 @@ export interface LandmarkFootprint {
   /** Local-space model bounds in metres. */
   localMin: [number, number, number];
   localMax: [number, number, number];
+  clearanceRadius?: number;
 }
 
 interface Rect2D {
@@ -45,6 +46,7 @@ export function obb2dOverlap(a: Rect2D, b: Rect2D): boolean {
 export function landmarkWorldRect(fp: LandmarkFootprint, insetScale = 1.15): Rect2D {
   const localCenterX = (fp.localMin[0] + fp.localMax[0]) * 0.5;
   const localCenterZ = (fp.localMin[2] + fp.localMax[2]) * 0.5;
+  const clearance = fp.clearanceRadius ?? 0;
   const cos = Math.cos(fp.yaw);
   const sin = Math.sin(fp.yaw);
   const cx = fp.position[0] + localCenterX * cos + localCenterZ * sin;
@@ -54,8 +56,8 @@ export function landmarkWorldRect(fp: LandmarkFootprint, insetScale = 1.15): Rec
     cz,
     ux: cos,
     uz: -sin,
-    halfU: (fp.localMax[0] - fp.localMin[0]) * 0.5 * insetScale,
-    halfV: (fp.localMax[2] - fp.localMin[2]) * 0.5 * insetScale,
+    halfU: (fp.localMax[0] - fp.localMin[0]) * 0.5 * insetScale + clearance,
+    halfV: (fp.localMax[2] - fp.localMin[2]) * 0.5 * insetScale + clearance,
   };
 }
 

@@ -1,0 +1,45 @@
+{
+  "landmarkId": "roman-forum",
+  "cityId": "rome-historic-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0,
+  "positionLocal": {
+    "x": 1009.84,
+    "z": 624.92
+  },
+  "scaleNote": "Compact ~170 x 130 m representative ensemble of the Roman Forum valley using real relative positions of Curia Julia, Septimius Severus arch, Basilica Julia, temple podiums and colonnade ruins.",
+  "triangleCount": 3472,
+  "boundsLocal": {
+    "min": [
+      -79.5,
+      0,
+      -63.6
+    ],
+    "max": [
+      89.996,
+      27.8,
+      40
+    ]
+  },
+  "references": [
+    {
+      "title": "Roman Forum",
+      "url": "https://en.wikipedia.org/wiki/Roman_Forum"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg",
+      "author": "This Photo was taken by Wolfgang Moroder . Feel free to use my photos, but please mention me as the author and send me a message . This image is not in the publ",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/roman-forum.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

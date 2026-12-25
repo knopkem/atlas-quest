@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "temple-of-olympian-zeus",
+  "cityId": "athens-historic-centre",
+  "name": "Temple of Olympian Zeus",
+  "localName": "Ναός του Ολυμπίου Διός",
+  "aliases": [
+    "Olympieion",
+    "Columns of the Olympian Zeus",
+    "Temple of Zeus Olympios"
+  ],
+  "countryCode": "GR",
+  "category": "temple",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 92,
+  "position": {
+    "x": 16.08,
+    "y": 0,
+    "z": 95.22
+  },
+  "wgs84": {
+    "lon": 23.733078,
+    "lat": 37.969372
+  },
+  "labelAnchor": {
+    "x": 16.08,
+    "y": 25.6,
+    "z": 95.22
+  },
+  "footprintRadius": 56,
+  "model": {
+    "section": "landmarks/temple-of-olympian-zeus.lmr",
+    "bounds": {
+      "min": [
+        -61.5,
+        0,
+        -25.536
+      ],
+      "max": [
+        50.5,
+        21.57,
+        23.5
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-3e13e6d91765",
+    "sourceSha256": "3e13e6d917652964e67f1f1fd0024177cda9ddb04e0ea441c2eae7306e6841cf",
+    "validated": true,
+    "yaw": -0.1205
+  },
+  "image": {
+    "section": "images/temple-of-olympian-zeus.webp",
+    "alt": "Photograph of Temple of Olympian Zeus in athens-historic-centre showing the landmark's real architecture",
+    "author": "Jean-Pierre Dalbéra from Paris, France",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%27Olympieion_(Ath%C3%A8nes)_(30776483926).jpg"
+  },
+  "quizCamera": {
+    "target": [
+      16.08,
+      9.9,
+      95.22
+    ],
+    "yaw": 0.6295,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      16.08,
+      9.9,
+      95.22
+    ],
+    "yaw": 0.8795,
+    "zoomIndex": -1
+  },
+  "summary": "Southeast of the Acropolis in central Athens, this colossal temple precinct was begun in the sixth century BC under the Athenian tyrants and completed under Hadrian in the second century AD. Originally the largest temple in Greece, it was built as a monumental Corinthian colonnade of 104 columns. Today its open site is defined by sixteen standing columns whose fluted shafts and ornate capitals dwarf visitors below.",
+  "fact": "After being pillaged during a Germanic invasion in 267 AD, roughly a century after its completion, it probably never recovered and was later extensively quarried for building material.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Olympian_Zeus,_Athens",
+      "title": "Temple of Olympian Zeus, Athens",
+      "language": "en",
+      "revision": "1387436723",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1123019",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

@@ -1,0 +1,45 @@
+{
+  "landmarkId": "aachen-cathedral",
+  "cityId": "aachen-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-germany-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Germany tour-pack satellite expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -0.3508,
+  "positionLocal": {
+    "x": 2.44,
+    "z": 0.61
+  },
+  "scaleNote": "Aachen Cathedral three-part ensemble at metre scale, overall local footprint ~80 x 65 m with origin near the complex centre: octagonal Palatine Chapel lower walls ~30 m wide with arched arcades and a tall octagonal drum topped by an 8-sided grey-blue ribbed slate dome with open lantern and cross to ~55 m; attached tall Gothic choir (Chorhalle) with 5-facet polygonal apse, steep dark slate roof (~43.6 m ridge), buttress piers with pinnacles and pointed lancets; tall slender dark west spire on the Westwerk reaching ~70 m. Local cathedral axis runs from (-x, +z) westwork to (+x, -z) choir, aligned with OSM and yaw -0.3508.",
+  "triangleCount": 20823,
+  "boundsLocal": {
+    "min": [
+      -45.607,
+      0,
+      -30.324
+    ],
+    "max": [
+      36.783,
+      69.95,
+      35.205
+    ]
+  },
+  "references": [
+    {
+      "title": "Aachen Cathedral — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aachen_Cathedral"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Aachen_Germany_Imperial-Cathedral-01.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/aachen-cathedral.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

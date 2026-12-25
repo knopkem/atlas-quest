@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "frauenkirche-munich",
+      "localName": "Dom zu Unserer Lieben Frau",
+      "aliases": ["Frauenkirche München", "Münchner Dom", "Munich Frauenkirche"],
+      "category": "church",
+      "difficulty": 1,
+      "importance": 96,
+      "summary": "Munich's Frauenkirche, formally the Dom zu Unserer Lieben Frau, stands on Frauenplatz in the Bavarian capital's Old Town and serves as cathedral of the Archdiocese of Munich and Freising. This late Gothic red-brick hall church, designed by Jörg von Halsbach and consecrated in 1494, is the world's largest hall church. Its massive brick towers, crowned with Renaissance domes rather than Gothic spires, are Munich's unmistakable landmark.",
+      "fact": "Contrary to a widespread legend that its towers differ in height by a full metre, the north tower measures 98.57 metres and the south tower 98.45 metres — a difference of just 12 centimetres.",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/Frauenkirche,_Munich",
+        "https://www.muenchner-dom.de/die-kathedrale/geschichte/baugeschichte/",
+        "https://www.wikidata.org/wiki/Q167193"
+      ]
+    },
+    {
+      "id": "new-town-hall-munich",
+      "localName": "Neues Rathaus",
+      "aliases": ["Neues Rathaus München", "New Town Hall Munich", "Munich New Town Hall"],
+      "category": "town-hall",
+      "difficulty": 1,
+      "importance": 95,
+      "summary": "Forming the northern edge of Marienplatz in Munich's Old Town, the New Town Hall houses the city's mayor and council. Designed by Georg von Hauberrisser and built from 1867 to 1905 in the Gothic Revival style, its richly carved brick-and-limestone façade is nearly 100 metres long and lined with statues of Bavarian rulers. An 85-metre central tower topped by the Münchner Kindl statue rises above the Glockenspiel.",
+      "fact": "The tower's Glockenspiel has 43 bells with a combined weight of about seven tonnes, and its 32 moving figures re-enact a jousting tournament from the 1568 wedding of Duke William V above and the cooper's dance (Schäfflertanz) below.",
+      "referenceUrls": [
+        "https://en.wikipedia.org/wiki/New_Town_Hall_(Munich)",
+        "https://www.muenchen.de/sehenswuerdigkeiten/bauwerke-und-denkmaeler/neues-rathaus",
+        "https://www.wikidata.org/wiki/Q152979"
+      ]
+    }
+  ]
+}

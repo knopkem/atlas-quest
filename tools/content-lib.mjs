@@ -34,6 +34,7 @@ export function loadSourceContent(root = repoRoot) {
     formatVersion: 1,
     contentVersion: source.contentVersion,
     sourceCities: source.cities,
+    sourceTourPacks: source.tourPacks ?? [],
     cities: [],
     landmarks,
   };
@@ -48,6 +49,8 @@ export function hydrateCities(root, sourceCities) {
       id: c.id,
       name: c.name,
       countryCode: c.countryCode,
+      continentId: c.continentId,
+      ...(c.additionalCountryCodes ? { additionalCountryCodes: c.additionalCountryCodes } : {}),
       bundlePath: c.bundlePath ?? `cities/${c.id}.pack`,
       mapManifestId: manifest.id,
       center: { lon: manifest.projection.centerLon, lat: manifest.projection.centerLat },
@@ -86,6 +89,7 @@ export function writePublicContentIndex(root, contentIndex) {
     contentVersion: contentIndex.contentVersion,
     cities: contentIndex.cities,
     landmarks: contentIndex.landmarks.filter((lm) => lm.status !== 'candidate'),
+    tourPacks: contentIndex.tourPacks ?? [],
   };
   const out = join(root, 'public', 'content', 'index.json');
   mkdirSync(dirname(out), { recursive: true });

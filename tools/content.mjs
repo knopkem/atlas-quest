@@ -8,6 +8,7 @@
  *
  * Network access only happens inside `fetch-wiki`, never during validation or gameplay.
  */
+import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { readFile } from 'node:fs/promises';
@@ -70,6 +71,7 @@ async function commandValidate(args) {
     contentVersion: source.contentVersion,
     cities,
     landmarks: source.landmarks,
+    tourPacks: source.sourceTourPacks,
   };
   await parseAndValidate(index);
   // Attach bundle hashes if bundles exist, and verify model/image sections inside bundles.
@@ -79,6 +81,7 @@ async function commandValidate(args) {
     contentVersion: source.contentVersion,
     cities: hydratedCities,
     landmarks: source.landmarks,
+    tourPacks: source.sourceTourPacks,
   };
   const reparsed = (await contentModule()).parseContentIndex(fullIndex);
 
@@ -258,15 +261,20 @@ async function commandFetchWiki(args) {
 
   // Batch Wikidata entity lookup (labels, P625 coordinates, sitelinks) in groups of 40.
   const qids = [...new Set(queries.map((q) => q.qid).filter(Boolean))];
+  const labelLanguages = [...new Set(['en', ...queries.map((q) => q.localLang).filter(Boolean)])].join('|');
   const entityCache = new Map();
   for (let start = 0; start < qids.length; start += 40) {
     const chunk = qids.slice(start, start + 40);
-    const cacheFile = join(cacheRoot, `wikidata-${chunk[0]}.json`);
+    const cacheKey = createHash('sha256')
+      .update(`${labelLanguages}:${chunk.join(',')}`)
+      .digest('hex')
+      .slice(0, 16);
+    const cacheFile = join(cacheRoot, `wikidata-${cacheKey}.json`);
     let data;
     if (existsSync(cacheFile) && !args.includes('--refresh')) {
       data = readJson(cacheFile);
     } else {
-      const url = `https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${chunk.join('|')}&props=labels|sitelinks|claims&languages=en|cs|de&format=json`;
+      const url = `https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${chunk.join('|')}&props=labels|sitelinks|claims&languages=${labelLanguages}&format=json`;
       data = await rateLimitedFetch(url);
       writeJson(cacheFile, data);
     }

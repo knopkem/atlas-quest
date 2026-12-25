@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "aachen-cathedral",
+  "cityId": "aachen-centre",
+  "name": "Aachen Cathedral",
+  "localName": "Aachener Dom",
+  "aliases": [
+    "Aachener Dom",
+    "Kaiserdom Aachen",
+    "Imperial Cathedral of Aachen"
+  ],
+  "countryCode": "DE",
+  "category": "cathedral",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 98,
+  "position": {
+    "x": 2.44,
+    "y": 0,
+    "z": 0.61
+  },
+  "wgs84": {
+    "lon": 6.083922,
+    "lat": 50.77475
+  },
+  "labelAnchor": {
+    "x": 2.44,
+    "y": 74,
+    "z": 0.61
+  },
+  "footprintRadius": 41.2,
+  "model": {
+    "section": "landmarks/aachen-cathedral.lmr",
+    "bounds": {
+      "min": [
+        -45.607,
+        0,
+        -30.324
+      ],
+      "max": [
+        36.783,
+        69.95,
+        35.205
+      ]
+    },
+    "sourceRevision": "atlas-germany-expansion-v1.0.0-ea9f71d378b8",
+    "sourceSha256": "ea9f71d378b819e763ce353ac999185291eeab34084bc558f6811e9aeb62a069",
+    "validated": true,
+    "yaw": -0.3508
+  },
+  "image": {
+    "section": "images/aachen-cathedral.webp",
+    "alt": "Photograph of Aachen Cathedral in aachen-centre showing the landmark's real architecture",
+    "author": "CEphoto, Uwe Aranas",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aachen_Germany_Imperial-Cathedral-01.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      2.44,
+      32.2,
+      0.61
+    ],
+    "yaw": -0.6708,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      2.44,
+      32.2,
+      0.61
+    ],
+    "yaw": -0.4208,
+    "zoomIndex": 0
+  },
+  "summary": "Aachen Cathedral in Aachen, western Germany, began as Emperor Charlemagne's royal chapel and is one of the oldest cathedral buildings in Europe. A coronation church for German kings and the burial place of Charlemagne, it joined the first twelve UNESCO World Heritage Sites in 1978. Its silhouette contrasts the compact Carolingian-Romanesque octagon and west building of the Palatine Chapel, modeled on San Vitale in Ravenna, with a later Gothic choir.",
+  "fact": "From 936 to 1531, the Palatine Chapel at Aachen Cathedral witnessed the coronations of thirty-one German kings, nearly six centuries of royal inaugurations centered on Charlemagne's former chapel.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Aachen_Cathedral",
+      "title": "Aachen Cathedral",
+      "language": "en",
+      "revision": "1384673935",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5908",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

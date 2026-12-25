@@ -1,0 +1,45 @@
+{
+  "landmarkId": "temple-of-athena-nike",
+  "cityId": "athens-historic-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -0.0841,
+  "positionLocal": {
+    "x": -710.52,
+    "z": -143.66
+  },
+  "scaleNote": "Tiny amphiprostyle Ionic temple of Athena Nike (~8.8×5.4 m temple) with four-column Ionic porticos on both short (+X east and -X west) ends, perched on a ~10.8×7.6 m battered ashlar bastion rising ~8.7 m above ground; total height ~15.6 m.",
+  "triangleCount": 2244,
+  "boundsLocal": {
+    "min": [
+      -5.4,
+      0,
+      -3.8
+    ],
+    "max": [
+      5.4,
+      15.7,
+      3.8
+    ]
+  },
+  "references": [
+    {
+      "title": "Temple of Athena Nike",
+      "url": "https://en.wikipedia.org/wiki/Temple_of_Athena_Nike"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Temple_of_Athena_Nik%C3%A8_from_Propylaea,_Acropolis,_Athens,_Greece.jpg",
+      "author": "Jebulon",
+      "license": "CC0",
+      "localAsset": "images/temple-of-athena-nike.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

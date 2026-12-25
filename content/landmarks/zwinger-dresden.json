@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "zwinger-dresden",
+  "cityId": "dresden-altstadt",
+  "name": "Zwinger",
+  "localName": "Dresdner Zwinger",
+  "aliases": [
+    "Zwinger",
+    "Zwinger (Dresden)",
+    "Zwinger Palace Dresden"
+  ],
+  "countryCode": "DE",
+  "category": "palace",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 93,
+  "position": {
+    "x": -295.8,
+    "y": 0,
+    "z": -39.4
+  },
+  "wgs84": {
+    "lon": 13.733889,
+    "lat": 51.053056
+  },
+  "labelAnchor": {
+    "x": -295.8,
+    "y": 42,
+    "z": -39.4
+  },
+  "footprintRadius": 75,
+  "suppressionRadius": 35,
+  "model": {
+    "section": "landmarks/zwinger-dresden.lmr",
+    "bounds": {
+      "min": [
+        -75,
+        0,
+        -71
+      ],
+      "max": [
+        75,
+        38,
+        77
+      ]
+    },
+    "sourceRevision": "atlas-germany-expansion-v1.0.0-69bb451f4fc8",
+    "sourceSha256": "69bb451f4fc8367099beb438b3126fe3437d6649822698ba46caea18510fed67",
+    "validated": true,
+    "yaw": -0.985
+  },
+  "image": {
+    "section": "images/zwinger-dresden.webp",
+    "alt": "Photograph of Zwinger in dresden-altstadt showing the landmark's real architecture",
+    "author": "Stephan Czuratis ( Jazz-face )",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006-07-30_Zwinger_dresden2.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -295.8,
+      17.5,
+      -39.4
+    ],
+    "yaw": 0.15,
+    "zoomIndex": -1,
+    "orbitSeconds": 20,
+    "minZoomIndex": -2,
+    "maxZoomIndex": 1,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -295.8,
+      17.5,
+      -39.4
+    ],
+    "yaw": 0.4,
+    "zoomIndex": -2
+  },
+  "summary": "Dresdner Zwinger is a Baroque palace courtyard ensemble with gardens in Dresden, built for Augustus the Strong, Elector of Saxony and elected King of Poland. Designed by Matthäus Daniel Pöppelmann from 1709 as an orangery and festival ground, it ranks among Germany's most important Baroque monuments. Three sculpted pavilions, curved galleries and an Elbe-sandstone Nymphs' Bath surround its green courtyard, which is closed toward the Elbe by Gottfried Semper's gallery wing opened in 1855.",
+  "fact": "Although its name refers to the medieval strip between inner and outer fortress walls, Augustus the Strong conceived the Zwinger as the forecourt of a grand new palace toward the Elbe; after his death that palace was never built, and the Elbe side remained provisionally closed by a wall until Semper's gallery.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Zwinger_(Dresden)",
+      "title": "Zwinger (Dresden)",
+      "language": "en",
+      "revision": "1388467230",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q155107",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

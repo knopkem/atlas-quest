@@ -1,0 +1,154 @@
+{
+  "queries": [
+    {
+      "id": "frauenkirche-munich",
+      "name": "Frauenkirche, Munich",
+      "enTitle": "Frauenkirche, Munich",
+      "localName": "Dom zu Unserer Lieben Frau",
+      "localLang": "de",
+      "category": "church",
+      "difficulty": 1,
+      "importance": 96,
+      "qid": "Q167193",
+      "wgs84": {
+        "lon": 11.573616,
+        "lat": 48.138579
+      }
+    },
+    {
+      "id": "new-town-hall-munich",
+      "name": "New Town Hall, Munich",
+      "enTitle": "New Town Hall (Munich)",
+      "localName": "Neues Rathaus",
+      "localLang": "de",
+      "category": "town-hall",
+      "difficulty": 1,
+      "importance": 95,
+      "qid": "Q152979",
+      "wgs84": {
+        "lon": 11.575833,
+        "lat": 48.137778
+      }
+    },
+    {
+      "id": "cologne-cathedral",
+      "name": "Cologne Cathedral",
+      "enTitle": "Cologne Cathedral",
+      "localName": "Kölner Dom",
+      "localLang": "de",
+      "category": "cathedral",
+      "difficulty": 1,
+      "importance": 100,
+      "qid": "Q4176",
+      "wgs84": {
+        "lon": 6.958333,
+        "lat": 50.941389
+      }
+    },
+    {
+      "id": "elbe-philharmonie",
+      "name": "Elbphilharmonie",
+      "enTitle": "Elbphilharmonie",
+      "localName": "Elbphilharmonie",
+      "localLang": "de",
+      "category": "concert-hall",
+      "difficulty": 1,
+      "importance": 96,
+      "qid": "Q673223",
+      "wgs84": {
+        "lon": 9.984194,
+        "lat": 53.541417
+      }
+    },
+    {
+      "id": "neuschwanstein-castle",
+      "name": "Neuschwanstein Castle",
+      "enTitle": "Neuschwanstein Castle",
+      "localName": "Schloss Neuschwanstein",
+      "localLang": "de",
+      "category": "castle",
+      "difficulty": 1,
+      "importance": 100,
+      "qid": "Q4152",
+      "wgs84": {
+        "lon": 10.749442,
+        "lat": 47.557489
+      }
+    },
+    {
+      "id": "frauenkirche-dresden",
+      "name": "Frauenkirche, Dresden",
+      "enTitle": "Frauenkirche, Dresden",
+      "localName": "Frauenkirche Dresden",
+      "localLang": "de",
+      "category": "church",
+      "difficulty": 1,
+      "importance": 96,
+      "qid": "Q157229",
+      "wgs84": {
+        "lon": 13.741667,
+        "lat": 51.051944
+      }
+    },
+    {
+      "id": "zwinger-dresden",
+      "name": "Zwinger",
+      "enTitle": "Zwinger (Dresden)",
+      "localName": "Dresdner Zwinger",
+      "localLang": "de",
+      "category": "palace",
+      "difficulty": 2,
+      "importance": 93,
+      "qid": "Q155107",
+      "wgs84": {
+        "lon": 13.733889,
+        "lat": 51.053056
+      }
+    },
+    {
+      "id": "heidelberg-castle",
+      "name": "Heidelberg Castle",
+      "enTitle": "Heidelberg Castle",
+      "localName": "Heidelberger Schloss",
+      "localLang": "de",
+      "category": "castle",
+      "difficulty": 1,
+      "importance": 97,
+      "qid": "Q327265",
+      "wgs84": {
+        "lon": 8.715833,
+        "lat": 49.410556
+      }
+    },
+    {
+      "id": "sanssouci-palace",
+      "name": "Sanssouci Palace",
+      "enTitle": "Sanssouci",
+      "localName": "Schloss Sanssouci",
+      "localLang": "de",
+      "category": "palace",
+      "difficulty": 1,
+      "importance": 97,
+      "qid": "Q151330",
+      "wgs84": {
+        "lon": 13.038626,
+        "lat": 52.403257
+      }
+    },
+    {
+      "id": "aachen-cathedral",
+      "name": "Aachen Cathedral",
+      "enTitle": "Aachen Cathedral",
+      "localName": "Aachener Dom",
+      "localLang": "de",
+      "category": "cathedral",
+      "difficulty": 2,
+      "importance": 98,
+      "qid": "Q5908",
+      "wgs84": {
+        "lon": 6.083922,
+        "lat": 50.77475
+      }
+    }
+  ]
+}

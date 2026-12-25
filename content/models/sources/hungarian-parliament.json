@@ -1,0 +1,45 @@
+{
+  "landmarkId": "hungarian-parliament",
+  "cityId": "budapest-danube-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 1.46,
+  "positionLocal": {
+    "x": 114.78,
+    "z": -602.29
+  },
+  "scaleNote": "Neo-Gothic Parliament ~268 m river-facade length along OSM NNE–SSW axis (local x, Danube on local -z); symmetrical wings with pointed lancets, buttresses and ~30 spires, central dome and lantern ~96 m.",
+  "triangleCount": 27844,
+  "boundsLocal": {
+    "min": [
+      -118.3,
+      0,
+      -36.5
+    ],
+    "max": [
+      152.7,
+      96,
+      40.433
+    ]
+  },
+  "references": [
+    {
+      "title": "Hungarian Parliament Building",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_Parliament_Building"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_from_across_the_Danube,_2025-01-11.jpg",
+      "author": "Kilyann Le Hen",
+      "license": "CC BY 4.0",
+      "localAsset": "images/hungarian-parliament.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

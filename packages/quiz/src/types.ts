@@ -14,6 +14,7 @@ export interface QuizLandmark {
   id: string;
   cityId: string;
   cityName: string;
+  continentId?: string;
   countryCode: string;
   name: string;
   localName: string;

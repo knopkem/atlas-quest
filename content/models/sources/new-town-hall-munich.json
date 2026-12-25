@@ -1,0 +1,45 @@
+{
+  "landmarkId": "new-town-hall-munich",
+  "cityId": "munich-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-germany-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Germany tour-pack satellite expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0,
+  "positionLocal": {
+    "x": 82.26,
+    "z": 44.53
+  },
+  "scaleNote": "Neues Rathaus neo-Gothic facade ~98 m wide along Marienplatz (sub-frame rotated -0.31 rad inside model so local front +z faces south onto Marienplatz, matching OSM outer facade line); steep slate roofs, pointed dormers, stepped/pointed gables, bay windows, ruler statues and corner spire turrets; ornate clock tower with clock stage, double-decker Glockenspiel arcades and Münchner Kindl finial to 80 m. Placement origin is Wikidata P625 point inside the block, so tower sits at sub-frame x≈-13.5 (matching OSM tower position relative to placement).",
+  "triangleCount": 21882,
+  "boundsLocal": {
+    "min": [
+      -56.466,
+      0,
+      -54.734
+    ],
+    "max": [
+      65.477,
+      93.8,
+      59.937
+    ]
+  },
+  "references": [
+    {
+      "title": "New Town Hall (Munich) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/New_Town_Hall_(Munich)"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_M%C3%BCnchen_2018.jpg",
+      "author": "Steffen Flor",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/new-town-hall-munich.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

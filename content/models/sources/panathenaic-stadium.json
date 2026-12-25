@@ -1,0 +1,45 @@
+{
+  "landmarkId": "panathenaic-stadium",
+  "cityId": "athens-historic-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.5492,
+  "positionLocal": {
+    "x": 710.52,
+    "z": 208.49
+  },
+  "scaleNote": "Open horseshoe (U-shaped) marble Panathenaic Stadium (~252 m long × ~126 m wide outer tiers) oriented to its OSM long axis (yaw 0.5492): straight sides open at the north arched entrance facade (local -Z) and closed by the curved marble sphendone at local +Z, sandy track and 16 stepped white marble seating tiers.",
+  "triangleCount": 6074,
+  "boundsLocal": {
+    "min": [
+      -61.9,
+      0,
+      -132.65
+    ],
+    "max": [
+      61.9,
+      22.22,
+      125.8
+    ]
+  },
+  "references": [
+    {
+      "title": "Panathenaic Stadium",
+      "url": "https://en.wikipedia.org/wiki/Panathenaic_Stadium"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Panathenaic_Stadium_-_panoramio_(1).jpg",
+      "author": "Mister No",
+      "license": "CC BY 3.0",
+      "localAsset": "images/panathenaic-stadium.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

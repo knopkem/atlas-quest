@@ -1,0 +1,75 @@
+[
+  {
+    "id": "colosseum",
+    "localName": "Colosseo",
+    "aliases": ["Flavian Amphitheatre", "Anfiteatro Flavio", "Amphitheatrum Flavium"],
+    "category": "amphitheatre",
+    "difficulty": 1,
+    "importance": 100,
+    "summary": "Standing just east of the Roman Forum in central Rome, this elliptical amphitheatre was begun in AD 72 under Vespasian and completed in AD 80 under Titus as the Flavian Amphitheatre. Its travertine facade originally rose in three superimposed arcades framed by Doric, Ionic and Corinthian half-columns beneath a tall attic storey. Despite earthquakes and stone robbing, its surviving arches and northern outer wall still define the skyline of Imperial Rome.",
+    "fact": "Its silhouette is depicted on the Italian version of the five-cent euro coin.",
+    "referenceUrls": ["https://en.wikipedia.org/wiki/Colosseum", "https://www.wikidata.org/wiki/Q10285"]
+  },
+  {
+    "id": "roman-forum",
+    "localName": "Foro Romano",
+    "aliases": ["Forum Romanum", "Forum Magnum"],
+    "category": "ruins",
+    "difficulty": 2,
+    "importance": 98,
+    "summary": "Lying between Rome's Palatine and Capitoline Hills, the Roman Forum began as a marketplace and became the political, legal, religious and commercial heart of ancient Rome. Its rectangular open plaza is framed today by temple podiums, broken colonnades, basilica foundations, the Curia Julia and triumphal arches. Monuments ranging from the archaic Regia and Temple of Vesta to Constantine's Basilica of Maxentius reflect centuries of rebuilding rather than a single planned complex.",
+    "fact": "The Basilica of Maxentius, completed under Constantine in 312 AD, was the last major expansion of the Forum complex and returned the political centre there.",
+    "referenceUrls": ["https://en.wikipedia.org/wiki/Roman_Forum", "https://www.wikidata.org/wiki/Q180212"]
+  },
+  {
+    "id": "pantheon-rome",
+    "localName": "Pantheon",
+    "aliases": ["Pantheon of Rome", "Santa Maria ad Martyres", "Santa Maria Rotonda"],
+    "category": "basilica",
+    "difficulty": 1,
+    "importance": 99,
+    "summary": "Facing Piazza della Rotonda in central Rome, the Pantheon was rebuilt by Hadrian around AD 126 on the site of Agrippa's Augustan temple and has served as the Christian basilica of Santa Maria ad Martyres since 609. Its exterior pairs a granite Corinthian portico of eight front columns and a triangular pediment with a vast cylindrical rotunda and broad concrete dome. An open central oculus pierces the dome's crown.",
+    "fact": "Hadrian's rebuilt temple retained Agrippa's original inscription on its facade, which is why its precise construction date long remained uncertain.",
+    "referenceUrls": ["https://en.wikipedia.org/wiki/Pantheon,_Rome", "https://www.wikidata.org/wiki/Q99309"]
+  },
+  {
+    "id": "trevi-fountain",
+    "localName": "Fontana di Trevi",
+    "aliases": ["Fountain of Trevi", "Trevi Fountain of Rome"],
+    "category": "fountain",
+    "difficulty": 1,
+    "importance": 96,
+    "summary": "Set at the junction of three streets in Rome's Trevi district, this monumental Baroque fountain was designed by Nicola Salvi and completed by Giuseppe Pannini in 1762. Backed by the giant Corinthian pilasters and central triumphal arch of Palazzo Poli, it stages a sculptural rockwork cascade around Pietro Bracci's statue of Oceanus standing on a shell chariot drawn by hippocamps and guided by tritons. Water spills from multiple levels into a wide basin below.",
+    "fact": "It marks the terminal point of the Acqua Vergine, the modern revival of the Aqua Virgo aqueduct whose water source was located in 19 BC.",
+    "referenceUrls": ["https://en.wikipedia.org/wiki/Trevi_Fountain", "https://www.wikidata.org/wiki/Q185382"]
+  },
+  {
+    "id": "spanish-steps",
+    "localName": "Scalinata di Trinità dei Monti",
+    "aliases": ["Spanish Staircase", "Steps of Trinità dei Monti", "Piazza di Spagna Steps"],
+    "category": "monument",
+    "difficulty": 1,
+    "importance": 94,
+    "summary": "In central Rome, this monumental eighteenth-century stairway climbs a steep Pincian slope between Piazza di Spagna at its foot and Piazza Trinità dei Monti before the French church of Trinità dei Monti above. Designed by Francesco de Sanctis and Alessandro Specchi, its 135 travertine steps fan outward and fold back through curved flights, terraces and balustraded landings. At the bottom of the square sits the boat-shaped Baroque Fontana della Barcaccia.",
+    "fact": "The stairway was built in 1723–1725, financed from a bequest left in 1660 by the French diplomat Étienne Gueffier.",
+    "referenceUrls": ["https://en.wikipedia.org/wiki/Spanish_Steps", "https://www.wikidata.org/wiki/Q848072"]
+  },
+  {
+    "id": "st-peters-basilica",
+    "localName": "Basilica di San Pietro in Vaticano",
+    "aliases": [
+      "Saint Peter's Basilica",
+      "Basilica of Saint Peter",
+      "Papal Basilica of Saint Peter in the Vatican"
+    ],
+    "category": "basilica",
+    "difficulty": 1,
+    "importance": 100,
+    "summary": "Standing in Vatican City, the independent microstate enclaved within Rome, St. Peter's Basilica is a Renaissance church built between 1506 and 1626 to replace Constantine's fourth-century basilica. Designed principally by Bramante, Michelangelo and Maderno, its monumental facade and attic are crowned by statues, while Michelangelo's towering dome dominates the skyline. Bernini's sweeping elliptical colonnades embrace the adjoining St. Peter's Square, framing one of the grandest ceremonial approaches in Europe.",
+    "fact": "Although St. Peter's is the world's largest church by interior measure, it is not a cathedral because it is not a bishop's seat; Rome's cathedral is Saint John Lateran.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica",
+      "https://www.wikidata.org/wiki/Q12512"
+    ]
+  }
+]

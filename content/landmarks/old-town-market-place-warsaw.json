@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "old-town-market-place-warsaw",
+  "cityId": "warsaw-old-town",
+  "name": "Old Town Market Place",
+  "localName": "Rynek Starego Miasta w Warszawie",
+  "aliases": [
+    "Old Town Market Square",
+    "Warsaw Old Town Market Square",
+    "Rynek Starego Miasta"
+  ],
+  "countryCode": "PL",
+  "category": "market-square",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 93,
+  "position": {
+    "x": 119.57,
+    "y": 0,
+    "z": -968.57
+  },
+  "wgs84": {
+    "lon": 21.0122,
+    "lat": 52.2497
+  },
+  "labelAnchor": {
+    "x": 119.57,
+    "y": 30.8,
+    "z": -968.57
+  },
+  "footprintRadius": 59.5,
+  "model": {
+    "section": "landmarks/old-town-market-place-warsaw.lmr",
+    "bounds": {
+      "min": [
+        -48.46,
+        0,
+        -50.46
+      ],
+      "max": [
+        70.46,
+        26.8,
+        44.46
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-64b73a137179",
+    "sourceSha256": "64b73a1371794a499b9add3c5122bc3ba45de86cd0b7d61fdcc43849ddab707e",
+    "validated": true,
+    "yaw": -0.8198
+  },
+  "image": {
+    "section": "images/old-town-market-place-warsaw.webp",
+    "alt": "Photograph of Old Town Market Place in warsaw-old-town showing the landmark's real architecture",
+    "author": "Adrian Grycuk",
+    "license": "CC BY-SA 3.0 pl",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warsaw_Old_Town_Market_Square_10.JPG"
+  },
+  "quizCamera": {
+    "target": [
+      119.57,
+      12.3,
+      -968.57
+    ],
+    "yaw": -0.0698,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      119.57,
+      12.3,
+      -968.57
+    ],
+    "yaw": 0.1802,
+    "zoomIndex": -1
+  },
+  "summary": "The rectangular heart of Warsaw's Old Town, this medieval market square is enclosed by narrow burgher townhouses with steep roofs, ornamental Renaissance and Baroque gables and colourful polychrome or sgraffito facades. Rebuilt after the Second World War to its prewar appearance, its cobbled expanse centres on the fountain setting of the Warsaw Mermaid, the sword-and-shield symbol of the city.",
+  "fact": "The Mermaid standing on the square today is a copy: Konstanty Hegel's 1855 original, cast in tin and subsequently bronzed, suffered repeated wartime and postwar damage and was transferred to the Museum of Warsaw in 2008 to protect it from vandalism.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Old_Town_Market_Square",
+      "title": "Old Town Market Square",
+      "language": "en",
+      "revision": "1391425015",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2712497",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

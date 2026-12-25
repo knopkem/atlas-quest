@@ -1,0 +1,49 @@
+{
+  "landmarkId": "sao-jorge-castle",
+  "cityId": "lisbon-tagus-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.9968,
+  "positionLocal": {
+    "x": 3542.06,
+    "z": -1257.95
+  },
+  "scaleNote": "Castelo de São Jorge citadel (~168 x 150 m rocky escarpment footprint): irregular 9-sided curtain-wall circuit with crenellations and 9 crenellated square towers (heights 27-32 m above base, 34 m watchtower) rising from a faceted rocky hill base (10.5 m escarpment), courtyard palace/keep buildings inside. Not a solid box.",
+  "triangleCount": 6731,
+  "boundsLocal": {
+    "min": [
+      -86.535,
+      0,
+      -76.351
+    ],
+    "max": [
+      84.065,
+      34.25,
+      74.044
+    ]
+  },
+  "references": [
+    {
+      "title": "São Jorge Castle - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/S%C3%A3o_Jorge_Castle"
+    },
+    {
+      "title": "Castelo (Lisbon castle hill parish context) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Castelo_(Lisbon)"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Castelo_Sao_Jorge_Lisboa_1.JPG",
+      "author": "Wikimedia Commons contributor",
+      "license": "CC BY-SA 2.0",
+      "localAsset": "images/sao-jorge-castle.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

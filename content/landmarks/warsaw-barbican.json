@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "warsaw-barbican",
+  "cityId": "warsaw-old-town",
+  "name": "Warsaw Barbican",
+  "localName": "Barbakan Warszawski",
+  "aliases": [
+    "Barbican of Warsaw",
+    "Barbakan w Warszawie",
+    "Warsaw Old Town Walls Barbican"
+  ],
+  "countryCode": "PL",
+  "category": "fortress",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 88,
+  "position": {
+    "x": -11.78,
+    "y": 0,
+    "z": -1052.28
+  },
+  "wgs84": {
+    "lon": 21.01,
+    "lat": 52.2506
+  },
+  "labelAnchor": {
+    "x": -11.78,
+    "y": 28.3,
+    "z": -1052.28
+  },
+  "footprintRadius": 21.5,
+  "model": {
+    "section": "landmarks/warsaw-barbican.lmr",
+    "bounds": {
+      "min": [
+        -17.1,
+        0,
+        -20.65
+      ],
+      "max": [
+        25.965,
+        24.3,
+        20.65
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-2ef44b94004f",
+    "sourceSha256": "2ef44b94004f26657aa069fface79b37baf66489a19035b408b72735fb8587af",
+    "validated": true,
+    "yaw": -0.1652
+  },
+  "image": {
+    "section": "images/warsaw-barbican.webp",
+    "alt": "Photograph of Warsaw Barbican in warsaw-old-town showing the landmark's real architecture",
+    "author": "Carlos Delgado",
+    "license": "CC BY-SA 3.0 pl",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barbakan_w_Warszawie_-_03.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -11.78,
+      11.2,
+      -1052.28
+    ],
+    "yaw": 0.5848,
+    "zoomIndex": 3,
+    "orbitSeconds": 20,
+    "minZoomIndex": 2,
+    "maxZoomIndex": 5,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -11.78,
+      11.2,
+      -1052.28
+    ],
+    "yaw": 0.8348,
+    "zoomIndex": 2
+  },
+  "summary": "Straddling the former city wall line between Warsaw's Old and New Towns, this semicircular brick bastion projects outward beyond the old fortifications. Its thick red-brick walls, arched gateway passage, crenellated parapets and rounded towers form a three-level artillery outpost. Rebuilt after wartime devastation around surviving fragments, it preserves one of the clearest stretches of Warsaw's former defences.",
+  "fact": "The bastion originated in the mid-sixteenth century as an elongated extension of the northern town gate projecting beyond the wall line. Over the nineteenth century its fortifications were hidden behind new tenement houses, and only in the 1930s did the municipality begin buying up and demolishing those buildings to uncover them.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Warsaw_Barbican",
+      "title": "Warsaw Barbican",
+      "language": "en",
+      "revision": "1364546284",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1108269",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

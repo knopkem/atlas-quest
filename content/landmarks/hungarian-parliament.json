@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "hungarian-parliament",
+  "cityId": "budapest-danube-centre",
+  "name": "Hungarian Parliament Building",
+  "localName": "Országház",
+  "aliases": [
+    "Parliament of Budapest",
+    "Budapest Parliament Building"
+  ],
+  "countryCode": "HU",
+  "category": "parliament",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 100,
+  "position": {
+    "x": 114.78,
+    "y": 0,
+    "z": -602.29
+  },
+  "wgs84": {
+    "lon": 19.045556,
+    "lat": 47.506944
+  },
+  "labelAnchor": {
+    "x": 114.78,
+    "y": 100,
+    "z": -602.29
+  },
+  "footprintRadius": 135.5,
+  "model": {
+    "section": "landmarks/hungarian-parliament.lmr",
+    "bounds": {
+      "min": [
+        -118.3,
+        0,
+        -36.5
+      ],
+      "max": [
+        152.7,
+        96,
+        40.433
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-aea4d0f5aea5",
+    "sourceSha256": "aea4d0f5aea5d741624687c9a366ecab4f0f34d7333bc1fe72dc32596e6cfecc",
+    "validated": true,
+    "yaw": 1.46
+  },
+  "image": {
+    "section": "images/hungarian-parliament.webp",
+    "alt": "Photograph of Hungarian Parliament Building in budapest-danube-centre showing the landmark's real architecture",
+    "author": "Kilyann Le Hen",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_from_across_the_Danube,_2025-01-11.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      114.78,
+      44.2,
+      -602.29
+    ],
+    "yaw": 4.6,
+    "zoomIndex": -2,
+    "orbitSeconds": 20,
+    "minZoomIndex": -3,
+    "maxZoomIndex": 0,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      114.78,
+      44.2,
+      -602.29
+    ],
+    "yaw": 4.63,
+    "zoomIndex": -2
+  },
+  "summary": "Standing on Kossuth Square on the Pest bank of the Danube in Budapest, the Hungarian Parliament Building is the seat of Hungary's National Assembly and has been the country's largest building since completion. Designed by Imre Steindl in Gothic Revival style and opened in 1902, it presents symmetrical neo-Gothic facades toward the Danube, rich sculptural ornament, and a grand central Renaissance Revival cupola. Its Hungarian name, Országház, means 'House of the Country'.",
+  "fact": "Its height of 96 metres alludes to 896, the traditional date of the Hungarian conquest of the Carpathian Basin, and deliberately equals that of St. Stephen's Basilica. Building it consumed roughly 40 million bricks, half a million precious stones, and 40 kilograms of gold.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hungarian_Parliament_Building",
+      "title": "Hungarian Parliament Building",
+      "language": "en",
+      "revision": "1388186689",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11819",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

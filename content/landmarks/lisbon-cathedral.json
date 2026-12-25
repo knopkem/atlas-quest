@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "lisbon-cathedral",
+  "cityId": "lisbon-tagus-centre",
+  "name": "Lisbon Cathedral",
+  "localName": "Sé de Lisboa",
+  "aliases": [
+    "Cathedral of Saint Mary Major Lisbon",
+    "Santa Maria Maior de Lisboa",
+    "Sé Cathedral Lisbon"
+  ],
+  "countryCode": "PT",
+  "category": "cathedral",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 89,
+  "position": {
+    "x": 3594.73,
+    "y": 0,
+    "z": -801.77
+  },
+  "wgs84": {
+    "lon": -9.132983,
+    "lat": 38.70985
+  },
+  "labelAnchor": {
+    "x": 3594.73,
+    "y": 37.9,
+    "z": -801.77
+  },
+  "footprintRadius": 29.5,
+  "model": {
+    "section": "landmarks/lisbon-cathedral.lmr",
+    "bounds": {
+      "min": [
+        -25.55,
+        0,
+        -20.5
+      ],
+      "max": [
+        33.44,
+        33.9,
+        15.24
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-bef038f9b443",
+    "sourceSha256": "bef038f9b443705554079379dee0856850aea1f6b8f0c2e41df4ed7f9bd8b517",
+    "validated": true,
+    "yaw": 0
+  },
+  "image": {
+    "section": "images/lisbon-cathedral.webp",
+    "alt": "Photograph of Lisbon Cathedral in lisbon-tagus-centre showing the landmark's real architecture",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_facade_of_Lisbon_Cathedral_(retouched).jpg"
+  },
+  "quizCamera": {
+    "target": [
+      3594.73,
+      15.6,
+      -801.77
+    ],
+    "yaw": -1.5708,
+    "zoomIndex": 2,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 4,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      3594.73,
+      15.6,
+      -801.77
+    ],
+    "yaw": -0.8,
+    "zoomIndex": 1
+  },
+  "summary": "In Lisbon, Portugal, Lisbon Cathedral — formally the Cathedral of Saint Mary Major and popularly called the Sé — is the city's oldest church, first built in 1147 on the site of the former main mosque. Shaped by repeated earthquakes and restorations, it mixes Romanesque, Gothic, and later styles, fronted by a fortress-like facade with two towers, battlements, and a rose window. It is the seat of the Patriarchate of Lisbon.",
+  "fact": "During the Portuguese succession crisis of 1383–1385, an angry crowd suspecting Bishop Dom Martinho Annes of plotting with Castile threw him out of a window of the cathedral's northern tower. The 1755 earthquake later destroyed the Gothic main chapel and its royal pantheon, though the Romanesque nave survived.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lisbon_Cathedral",
+      "title": "Lisbon Cathedral",
+      "language": "en",
+      "revision": "1391249853",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q432290",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

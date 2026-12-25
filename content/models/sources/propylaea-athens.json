@@ -1,0 +1,45 @@
+{
+  "landmarkId": "propylaea-athens",
+  "cityId": "athens-historic-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -1.3522,
+  "positionLocal": {
+    "x": -692.02,
+    "z": -165.24
+  },
+  "scaleNote": "Winged Propylaea gateway (~47×28 m overall) rotated to its OSM orientation: west hexastyle Doric facade facing local +Z (WSW), cross-wall with five open passage doorways, interior Ionic column rows, north Pinacotheca wing and smaller set-back south wing.",
+  "triangleCount": 3936,
+  "boundsLocal": {
+    "min": [
+      -25,
+      0,
+      -14.25
+    ],
+    "max": [
+      21.475,
+      18.446,
+      11.35
+    ]
+  },
+  "references": [
+    {
+      "title": "Propylaea (Acropolis of Athens)",
+      "url": "https://en.wikipedia.org/wiki/Propylaea_(Acropolis_of_Athens)"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Acropolis_in_Athens,_Propylaea.jpg",
+      "author": "Jsalatas",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/propylaea-athens.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

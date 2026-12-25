@@ -1,0 +1,17 @@
+[
+  {
+    "id": "heidelberg-castle",
+    "localName": "Heidelberger Schloss",
+    "aliases": ["Heidelberger Schloss", "Schloss Heidelberg", "Heidelberg Castle Ruins"],
+    "category": "castle",
+    "difficulty": 1,
+    "importance": 97,
+    "summary": "Heidelberg Castle is a famous ruined palace complex on the Königstuhl hillside, towering over the old town and Neckar valley of Heidelberg in southwestern Germany. Once the residence of the counts palatine and prince-electors, it ranks among the most important Renaissance structures north of the Alps. Its red sandstone ruins frame a courtyard with ornate façades, notably the Ottheinrich and Friedrich wings, left unrestored after wartime demolition and lightning fires.",
+    "fact": "The third and current Great Heidelberg Tun in the castle's Barrel Building, commissioned by Prince-Elector Carl Theodor, held 220,000 litres of wine and featured a staircase leading to an upper platform likely used as a dance floor.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Heidelberg_Castle",
+      "https://www.schloss-heidelberg.de/en/castle",
+      "https://www.schloss-heidelberg.de/en/visitor-experience/castle-garden/buildings/the-barrel-building"
+    ]
+  }
+]

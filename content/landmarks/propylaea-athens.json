@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "id": "propylaea-athens",
+  "cityId": "athens-historic-centre",
+  "name": "Propylaea",
+  "localName": "Προπύλαια",
+  "aliases": [
+    "Propylaia",
+    "Propylaea of Athens",
+    "Acropolis Gateway"
+  ],
+  "countryCode": "GR",
+  "category": "monument",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 90,
+  "position": {
+    "x": -692.02,
+    "y": 0,
+    "z": -165.24
+  },
+  "wgs84": {
+    "lon": 23.725111,
+    "lat": 37.971694
+  },
+  "labelAnchor": {
+    "x": -692.02,
+    "y": 22.4,
+    "z": -165.24
+  },
+  "footprintRadius": 23.2,
+  "suppressionRadius": 35,
+  "model": {
+    "section": "landmarks/propylaea-athens.lmr",
+    "bounds": {
+      "min": [
+        -25,
+        0,
+        -14.25
+      ],
+      "max": [
+        21.475,
+        18.446,
+        11.35
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-eef64639c005",
+    "sourceSha256": "eef64639c005368ad5e5c6040ce0f1c8f72246a28d963892ccfdadae3d8bcf92",
+    "validated": true,
+    "yaw": -1.3522
+  },
+  "image": {
+    "section": "images/propylaea-athens.webp",
+    "alt": "Photograph of Propylaea in athens-historic-centre showing the landmark's real architecture",
+    "author": "Jsalatas",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acropolis_in_Athens,_Propylaea.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -692.02,
+      8.5,
+      -165.24
+    ],
+    "yaw": -0.6022,
+    "zoomIndex": 3,
+    "orbitSeconds": 20,
+    "minZoomIndex": 2,
+    "maxZoomIndex": 5,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -692.02,
+      8.5,
+      -165.24
+    ],
+    "yaw": -0.3522,
+    "zoomIndex": 2
+  },
+  "summary": "Marking the western entrance to the Acropolis of Athens, the Propylaea is a monumental Classical gateway complex designed by Mnesikles and built from 437 to 432 BC as part of the Periklean building programme. Its broad Doric facade of six columns, projecting lateral wings and deep central hall announce an entrance rather than a self-contained temple. Inside, a processional passage lined with Ionic columns and divided by five doorways leads upward onto the citadel plateau.",
+  "fact": "The project was abandoned unfinished in 432 BC; lifting bosses left protruding from stone blocks and undressed masonry surfaces remain visible as traces of that interrupted work.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Propylaea_(Acropolis_of_Athens)",
+      "title": "Propylaea (Acropolis of Athens)",
+      "language": "en",
+      "revision": "1391918955",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3407649",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

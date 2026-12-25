@@ -1,0 +1,45 @@
+{
+  "landmarkId": "vasa-museum",
+  "cityId": "stockholm-gamla-stan",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -1.545,
+  "positionLocal": {
+    "x": 1036.06,
+    "z": -175.99
+  },
+  "scaleNote": "Vasamuseet museum exterior (~88×60 m hall footprint) in dark oxidised copper-brown cladding with steep multi-gabled roofscape, glazed entry bays and four tall ship masts with yards and rigging rising through the roof (museum housing Vasa, not an exposed ship).",
+  "triangleCount": 2162,
+  "boundsLocal": {
+    "min": [
+      -44,
+      0,
+      -30
+    ],
+    "max": [
+      44,
+      69,
+      34
+    ]
+  },
+  "references": [
+    {
+      "title": "Vasa Museum (Vasamuseet) — purpose-built museum hall exterior and roof-piercing ship masts",
+      "url": "https://en.wikipedia.org/wiki/Vasa_Museum"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Stockholm_Vasa_Museum_and_Nordic_Museum_09.jpg",
+      "author": "Ad Meskens",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/vasa-museum.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

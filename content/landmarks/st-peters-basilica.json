@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "st-peters-basilica",
+  "cityId": "rome-historic-centre",
+  "name": "St. Peter's Basilica",
+  "localName": "Basilica di San Pietro in Vaticano",
+  "aliases": [
+    "Saint Peter's Basilica",
+    "Basilica of Saint Peter",
+    "Papal Basilica of Saint Peter in the Vatican"
+  ],
+  "countryCode": "VA",
+  "category": "basilica",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 100,
+  "position": {
+    "x": -1613.55,
+    "y": 0,
+    "z": -489.03
+  },
+  "wgs84": {
+    "lon": 12.453417,
+    "lat": 41.902222
+  },
+  "labelAnchor": {
+    "x": -1613.55,
+    "y": 140.5,
+    "z": -489.03
+  },
+  "footprintRadius": 217.8,
+  "model": {
+    "section": "landmarks/st-peters-basilica.lmr",
+    "bounds": {
+      "min": [
+        -116.428,
+        0,
+        -93
+      ],
+      "max": [
+        104.428,
+        136.5,
+        342.511
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-fffc6dba45a1",
+    "sourceSha256": "fffc6dba45a12e0e5f20431c3d1033e1081a3957971ab6f683826596410ec362",
+    "validated": true,
+    "yaw": 1.5777
+  },
+  "image": {
+    "section": "images/st-peters-basilica.webp",
+    "alt": "Photograph of St. Peter's Basilica in rome-historic-centre showing the landmark's real architecture",
+    "author": "Alvesgaspar",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -1613.55,
+      62.8,
+      -489.03
+    ],
+    "yaw": -1.4298,
+    "zoomIndex": -3,
+    "orbitSeconds": 20,
+    "minZoomIndex": -3,
+    "maxZoomIndex": 0,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -1613.55,
+      62.8,
+      -489.03
+    ],
+    "yaw": 1.55,
+    "zoomIndex": -2
+  },
+  "summary": "Standing in Vatican City, the independent microstate enclaved within Rome, St. Peter's Basilica is a Renaissance church built between 1506 and 1626 to replace Constantine's fourth-century basilica. Designed principally by Bramante, Michelangelo and Maderno, its monumental facade and attic are crowned by statues, while Michelangelo's towering dome dominates the skyline. Bernini's sweeping elliptical colonnades embrace the adjoining St. Peter's Square, framing one of the grandest ceremonial approaches in Europe.",
+  "fact": "Although St. Peter's is the world's largest church by interior measure, it is not a cathedral because it is not a bishop's seat; Rome's cathedral is Saint John Lateran.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica",
+      "title": "St. Peter's Basilica",
+      "language": "en",
+      "revision": "1391415341",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q12512",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

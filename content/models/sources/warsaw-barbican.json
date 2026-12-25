@@ -1,0 +1,49 @@
+{
+  "landmarkId": "warsaw-barbican",
+  "cityId": "warsaw-old-town",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -0.1652,
+  "positionLocal": {
+    "x": -11.78,
+    "z": -1052.28
+  },
+  "scaleNote": "Semicircular brick fortified bastion (~16 m outer radius) with five round towers (three conical roofs to ~24 m, two crenellated tops), crenellated curtain walls and arched inner gatehouse (~12-15 m high).",
+  "triangleCount": 4640,
+  "boundsLocal": {
+    "min": [
+      -17.1,
+      0,
+      -20.65
+    ],
+    "max": [
+      25.965,
+      24.3,
+      20.65
+    ]
+  },
+  "references": [
+    {
+      "title": "Warsaw Barbican",
+      "url": "https://en.wikipedia.org/wiki/Warsaw_Barbican"
+    },
+    {
+      "title": "Warsaw Old Town",
+      "url": "https://en.wikipedia.org/wiki/Warsaw_Old_Town"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Barbakan_w_Warszawie_-_03.jpg",
+      "author": "Carlos Delgado",
+      "license": "CC BY-SA 3.0 pl",
+      "localAsset": "images/warsaw-barbican.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

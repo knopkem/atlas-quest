@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "sao-jorge-castle",
+  "cityId": "lisbon-tagus-centre",
+  "name": "São Jorge Castle",
+  "localName": "Castelo de São Jorge",
+  "aliases": [
+    "Saint George's Castle Lisbon",
+    "St. George's Castle Lisbon",
+    "Castle of São Jorge"
+  ],
+  "countryCode": "PT",
+  "category": "castle",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 95,
+  "position": {
+    "x": 3542.06,
+    "y": 0,
+    "z": -1257.95
+  },
+  "wgs84": {
+    "lon": -9.13333,
+    "lat": 38.71389
+  },
+  "labelAnchor": {
+    "x": 3542.06,
+    "y": 38.3,
+    "z": -1257.95
+  },
+  "footprintRadius": 85.3,
+  "model": {
+    "section": "landmarks/sao-jorge-castle.lmr",
+    "bounds": {
+      "min": [
+        -86.535,
+        0,
+        -76.351
+      ],
+      "max": [
+        84.065,
+        34.25,
+        74.044
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-7d316e3af149",
+    "sourceSha256": "7d316e3af14972816166f5b8473e60a6361466d458d6a321f039d8d6bf52614f",
+    "validated": true,
+    "yaw": 0.9968
+  },
+  "image": {
+    "section": "images/sao-jorge-castle.webp",
+    "alt": "Photograph of São Jorge Castle in lisbon-tagus-centre showing the landmark's real architecture",
+    "author": "Wikimedia Commons contributor",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castelo_Sao_Jorge_Lisboa_1.JPG"
+  },
+  "quizCamera": {
+    "target": [
+      3542.06,
+      15.8,
+      -1257.95
+    ],
+    "yaw": 1.7468,
+    "zoomIndex": -2,
+    "orbitSeconds": 20,
+    "minZoomIndex": -3,
+    "maxZoomIndex": 0,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      3542.06,
+      15.8,
+      -1257.95
+    ],
+    "yaw": 1.9968,
+    "zoomIndex": -2
+  },
+  "summary": "Crowning a hilltop in Lisbon's Santa Maria Maior district, São Jorge Castle is a historic citadel commanding views over the city and the Tagus. Occupied successively by Phoenicians, Carthaginians, Romans, and Moors before Portuguese forces took it in the 1147 Siege of Lisbon, the hill later housed a royal palace, barracks, and royal archive. Today its rectangular keep with ten stone towers, crenellated curtain walls, dry moat, and terraced courtyard preserve a medieval fortress atmosphere.",
+  "fact": "From 1378, Portugal's royal records were kept in the castle's Torre do Tombo — literally 'Tower of the Archive' — giving the national archive a name it kept long after relocating. Today that tower, known as the Tower of Ulysses, contains a camera obscura installed in 1998 that gives a 360-degree view of Lisbon and the Tagus.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/S%C3%A3o_Jorge_Castle",
+      "title": "São Jorge Castle",
+      "language": "en",
+      "revision": "1379583700",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q636780",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

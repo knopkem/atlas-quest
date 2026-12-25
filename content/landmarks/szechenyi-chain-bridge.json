@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "szechenyi-chain-bridge",
+  "cityId": "budapest-danube-centre",
+  "name": "Széchenyi Chain Bridge",
+  "localName": "Széchenyi lánchíd",
+  "aliases": [
+    "Chain Bridge Budapest",
+    "Budapest Chain Bridge",
+    "Lánchíd"
+  ],
+  "countryCode": "HU",
+  "category": "bridge",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 97,
+  "position": {
+    "x": -38.84,
+    "y": 0,
+    "z": 286.69
+  },
+  "wgs84": {
+    "lon": 19.043611,
+    "lat": 47.498889
+  },
+  "labelAnchor": {
+    "x": -38.84,
+    "y": 44.3,
+    "z": 286.69
+  },
+  "footprintRadius": 191,
+  "model": {
+    "section": "landmarks/szechenyi-chain-bridge.lmr",
+    "bounds": {
+      "min": [
+        -179.64,
+        0,
+        -12.36
+      ],
+      "max": [
+        202.36,
+        40.3,
+        14.64
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-b2ee03654bee",
+    "sourceSha256": "b2ee03654bee065e9dc5c534c56f62cb41de0f7d47e42869e2b7398987f09715",
+    "validated": true,
+    "yaw": 0.2835
+  },
+  "image": {
+    "section": "images/szechenyi-chain-bridge.webp",
+    "alt": "Photograph of Széchenyi Chain Bridge in budapest-danube-centre showing the landmark's real architecture",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -38.84,
+      18.5,
+      286.69
+    ],
+    "yaw": 0.5453,
+    "zoomIndex": -2,
+    "orbitSeconds": 20,
+    "minZoomIndex": -3,
+    "maxZoomIndex": 0,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -38.84,
+      18.5,
+      286.69
+    ],
+    "yaw": 0.8,
+    "zoomIndex": -2
+  },
+  "summary": "Spanning the Danube in central Budapest, the Széchenyi Chain Bridge is a chain-suspension bridge whose iron chains pass over two massive stone towers between Pest's Széchenyi Square and Buda's Adam Clark Square. Designed by English engineer William Tierney Clark and built under Scottish engineer Adam Clark, this 375-metre bridge opened in 1849 as Hungary's first permanent crossing of the Danube. Cast-iron ornament and stone lions at its abutments complete its imposing structure.",
+  "fact": "According to a Hungarian legend, the bridge's stone lions have no tongues — but their tongues are really there, just not visible from below. Sculpted by János Marschalkó and installed at the abutments in 1852, the lions appeared three years after the bridge itself opened.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sz%C3%A9chenyi_Chain_Bridge",
+      "title": "Széchenyi Chain Bridge",
+      "language": "en",
+      "revision": "1384726575",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q465534",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

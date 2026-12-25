@@ -144,10 +144,30 @@ describe('production content integration (ATP1 bundles + root index)', () => {
       }
     }
     const quizReady = index.landmarks.filter((lm) => lm.status === 'quiz-ready');
-    expect(quizReady.length).toBe(54);
-    // Full public release profile: all eight PLAN target cities have at least six quiz-ready landmarks.
+    expect(quizReady.length).toBe(100);
+    expect(index.landmarks).toHaveLength(106);
+    expect(index.cities).toHaveLength(23);
+    // Full public release profile: standalone cities keep >=6; Germany satellites belong to a >=6 country pack.
     const releaseCheck = validateContentIndex(index, { profile: 'release' });
     expect(releaseCheck.errors).toEqual([]);
+    expect(releaseCheck.quizReadyByPack.europe).toBe(94);
+    expect(releaseCheck.quizReadyByPack.germany).toBe(22);
+    const europePack = index.tourPacks.find((p) => p.id === 'europe')!;
+    const germanyPack = index.tourPacks.find((p) => p.id === 'germany')!;
+    const europeIds = new Set(
+      quizReady
+        .filter(
+          (lm) =>
+            !europePack.excludedCityIds?.includes(lm.cityId) &&
+            index.cities.find((c) => c.id === lm.cityId)?.continentId === europePack.continentId,
+        )
+        .map((lm) => lm.id),
+    );
+    expect(europeIds.has('st-thomas-church-leipzig')).toBe(false);
+    expect(germanyPack.cityIds).toContain('leipzig-center');
+    for (const lm of quizReady.filter((l) => l.cityId === 'leipzig-center')) {
+      expect(germanyPack.cityIds).toContain(lm.cityId);
+    }
     const targetCityIds = [
       'berlin-mitte',
       'vienna-innere-stadt',
@@ -157,6 +177,12 @@ describe('production content integration (ATP1 bundles + root index)', () => {
       'copenhagen-indre-by',
       'prague-old-town',
       'london-westminster',
+      'rome-historic-centre',
+      'athens-historic-centre',
+      'lisbon-tagus-centre',
+      'budapest-danube-centre',
+      'warsaw-old-town',
+      'stockholm-gamla-stan',
     ];
     for (const cityId of targetCityIds) {
       expect(releaseCheck.quizReadyByCity[cityId]).toBeGreaterThanOrEqual(6);

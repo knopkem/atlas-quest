@@ -23,7 +23,7 @@
     "verify:all": "pnpm verify && cargo test --workspace && cargo fmt --all -- --check && cargo clippy --workspace --all-targets -- -D warnings && pnpm test:browser",
     "content": "node tools/content.mjs",
     "content:validate": "node tools/content.mjs validate --profile release",
-    "models:build": "node tools/author-models.mjs && node tools/author-m7-models.mjs && node tools/build-bundles.mjs",
+    "models:build": "node tools/author-models.mjs && node tools/author-m7-models.mjs && node tools/author-europe-expansion-models.mjs && node tools/author-germany-expansion-models.mjs && node tools/build-bundles.mjs",
     "models:preview": "node tools/model-preview.mjs",
     "images:fetch": "node tools/fetch-images.mjs",
     "bundles:build": "node tools/build-bundles.mjs",

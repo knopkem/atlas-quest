@@ -1,0 +1,45 @@
+{
+  "landmarkId": "palace-of-culture-and-science",
+  "cityId": "warsaw-old-town",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0,
+  "positionLocal": {
+    "x": -264.8,
+    "z": 1052.63
+  },
+  "scaleNote": "Monumental Socialist-Realist stepped skyscraper to 237 m spire tip (body tiers 26-194 m plus octagonal drum and 33 m spire), ~102 m stepped podium, corner pavilions, colonnaded porticos, clock stage at ~158 m and dense vertical facade ribs; aligned to OSM tower centre offset from Q-point.",
+  "triangleCount": 22408,
+  "boundsLocal": {
+    "min": [
+      -79.374,
+      0,
+      -75.774
+    ],
+    "max": [
+      51.174,
+      237.2,
+      54.774
+    ]
+  },
+  "references": [
+    {
+      "title": "Palace of Culture and Science",
+      "url": "https://en.wikipedia.org/wiki/Palace_of_Culture_and_Science"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Kultury_i_Nauki_2019.jpg",
+      "author": "Adrian Grycuk",
+      "license": "CC BY-SA 3.0 pl",
+      "localAsset": "images/palace-of-culture-and-science.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

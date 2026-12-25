@@ -1,11 +1,12 @@
 {
   "formatVersion": 1,
-  "contentVersion": "2026.12.25.2",
+  "contentVersion": "2026.12.25.3",
   "cities": [
     {
       "id": "berlin-mitte",
       "name": "Berlin",
       "countryCode": "DE",
+      "continentId": "europe",
       "bundlePath": "cities/berlin-mitte.pack",
       "mapManifestId": "berlin-mitte",
       "center": {
@@ -26,6 +27,7 @@
       "id": "vienna-innere-stadt",
       "name": "Vienna",
       "countryCode": "AT",
+      "continentId": "europe",
       "bundlePath": "cities/vienna-innere-stadt.pack",
       "mapManifestId": "vienna-innere-stadt",
       "center": {
@@ -46,6 +48,7 @@
       "id": "paris-ile-louvre",
       "name": "Paris",
       "countryCode": "FR",
+      "continentId": "europe",
       "bundlePath": "cities/paris-ile-louvre.pack",
       "mapManifestId": "paris-ile-louvre",
       "center": {
@@ -66,6 +69,7 @@
       "id": "amsterdam-centrum",
       "name": "Amsterdam",
       "countryCode": "NL",
+      "continentId": "europe",
       "bundlePath": "cities/amsterdam-centrum.pack",
       "mapManifestId": "amsterdam-centrum",
       "center": {
@@ -86,6 +90,7 @@
       "id": "barcelona-gotic",
       "name": "Barcelona",
       "countryCode": "ES",
+      "continentId": "europe",
       "bundlePath": "cities/barcelona-gotic.pack",
       "mapManifestId": "barcelona-gotic",
       "center": {
@@ -106,6 +111,7 @@
       "id": "copenhagen-indre-by",
       "name": "Copenhagen",
       "countryCode": "DK",
+      "continentId": "europe",
       "bundlePath": "cities/copenhagen-indre-by.pack",
       "mapManifestId": "copenhagen-indre-by",
       "center": {
@@ -126,6 +132,7 @@
       "id": "prague-old-town",
       "name": "Prague",
       "countryCode": "CZ",
+      "continentId": "europe",
       "bundlePath": "cities/prague-old-town.pack",
       "mapManifestId": "prague-old-town",
       "center": {
@@ -146,6 +153,7 @@
       "id": "london-westminster",
       "name": "London",
       "countryCode": "GB",
+      "continentId": "europe",
       "bundlePath": "cities/london-westminster.pack",
       "mapManifestId": "london-westminster",
       "center": {
@@ -166,6 +174,7 @@
       "id": "leipzig-center",
       "name": "Leipzig",
       "countryCode": "DE",
+      "continentId": "europe",
       "bundlePath": "cities/leipzig-center.pack",
       "mapManifestId": "leipzig-center",
       "center": {
@@ -181,9 +190,413 @@
       "previewPath": "previews/leipzig-center.png",
       "sha256": "35005be4f80f76a248156d89999fd57182a29957b8e105fb0da6d0590cfc6593",
       "byteLength": 20998844
+    },
+    {
+      "id": "rome-historic-centre",
+      "name": "Rome",
+      "countryCode": "IT",
+      "continentId": "europe",
+      "additionalCountryCodes": [
+        "VA"
+      ],
+      "bundlePath": "cities/rome-historic-centre.pack",
+      "mapManifestId": "rome-historic-centre",
+      "center": {
+        "lon": 12.472999000000002,
+        "lat": 41.897819999999996
+      },
+      "worldBounds": {
+        "minX": -1780,
+        "maxX": 1780,
+        "minZ": -1058,
+        "maxZ": 1058
+      },
+      "previewPath": "previews/rome-historic-centre.png",
+      "sha256": "f1cea24fc1686c6c811245d8f0ef7906a932e4c1e1fc61edae7a3f4e87f65fdd",
+      "byteLength": 51753866
+    },
+    {
+      "id": "athens-historic-centre",
+      "name": "Athens",
+      "countryCode": "GR",
+      "continentId": "europe",
+      "bundlePath": "cities/athens-historic-centre.pack",
+      "mapManifestId": "athens-historic-centre",
+      "center": {
+        "lon": 23.7330055,
+        "lat": 37.970208
+      },
+      "worldBounds": {
+        "minX": -1062,
+        "maxX": 1062,
+        "minZ": -654,
+        "maxZ": 654
+      },
+      "previewPath": "previews/athens-historic-centre.png",
+      "sha256": "7673f80fa387dca3e1c6ebccf88be4868487cbbd6e4b492e401d771373340c22",
+      "byteLength": 14618693
+    },
+    {
+      "id": "lisbon-tagus-centre",
+      "name": "Lisbon",
+      "countryCode": "PT",
+      "continentId": "europe",
+      "bundlePath": "cities/lisbon-tagus-centre.pack",
+      "mapManifestId": "lisbon-tagus-centre",
+      "center": {
+        "lon": -9.174408,
+        "lat": 38.702639500000004
+      },
+      "worldBounds": {
+        "minX": -3942,
+        "maxX": 3942,
+        "minZ": -1696,
+        "maxZ": 1696
+      },
+      "previewPath": "previews/lisbon-tagus-centre.png",
+      "sha256": "d21486fe7461a697a38f0de9944ac86ba20294381cb13daddb935199c5fc8c76",
+      "byteLength": 78616306
+    },
+    {
+      "id": "budapest-danube-centre",
+      "name": "Budapest",
+      "countryCode": "HU",
+      "continentId": "europe",
+      "bundlePath": "cities/budapest-danube-centre.pack",
+      "mapManifestId": "budapest-danube-centre",
+      "center": {
+        "lon": 19.044027999999997,
+        "lat": 47.5015275
+      },
+      "worldBounds": {
+        "minX": -1042,
+        "maxX": 1042,
+        "minZ": -1048,
+        "maxZ": 1048
+      },
+      "previewPath": "previews/budapest-danube-centre.png",
+      "sha256": "0344fb2da4d676b83fda77b8ce97677aeb52f822b7de380e9f62233193349102",
+      "byteLength": 25696699
+    },
+    {
+      "id": "warsaw-old-town",
+      "name": "Warsaw",
+      "countryCode": "PL",
+      "continentId": "europe",
+      "bundlePath": "cities/warsaw-old-town.pack",
+      "mapManifestId": "warsaw-old-town",
+      "center": {
+        "lon": 21.010278,
+        "lat": 52.241133500000004
+      },
+      "worldBounds": {
+        "minX": -538,
+        "maxX": 538,
+        "minZ": -1498,
+        "maxZ": 1498
+      },
+      "previewPath": "previews/warsaw-old-town.png",
+      "sha256": "d20b247c8a21aaad39ff224d21d1a8cd96ee77625773db06c392208998cf0e90",
+      "byteLength": 25991082
+    },
+    {
+      "id": "stockholm-gamla-stan",
+      "name": "Stockholm",
+      "countryCode": "SE",
+      "continentId": "europe",
+      "bundlePath": "cities/stockholm-gamla-stan.pack",
+      "mapManifestId": "stockholm-gamla-stan",
+      "center": {
+        "lon": 18.073056,
+        "lat": 59.326396
+      },
+      "worldBounds": {
+        "minX": -1267,
+        "maxX": 1267,
+        "minZ": -631,
+        "maxZ": 631
+      },
+      "previewPath": "previews/stockholm-gamla-stan.png",
+      "sha256": "32491694f8d3fc5082942f607ce26257ec6a00acc43d74a4591d1da228a53579",
+      "byteLength": 18160300
+    },
+    {
+      "id": "munich-centre",
+      "name": "Munich",
+      "countryCode": "DE",
+      "continentId": "europe",
+      "bundlePath": "cities/munich-centre.pack",
+      "mapManifestId": "munich-centre",
+      "center": {
+        "lon": 11.5747245,
+        "lat": 48.138178499999995
+      },
+      "worldBounds": {
+        "minX": -379.5,
+        "maxX": 379.5,
+        "minZ": -489.5,
+        "maxZ": 489.5
+      },
+      "previewPath": "previews/munich-centre.png",
+      "sha256": "bdd3fa380e47aa4affd7c3e73db6843617cf9f1fa0b383bd75dba484156c6b72",
+      "byteLength": 10080286
+    },
+    {
+      "id": "cologne-centre",
+      "name": "Cologne",
+      "countryCode": "DE",
+      "continentId": "europe",
+      "bundlePath": "cities/cologne-centre.pack",
+      "mapManifestId": "cologne-centre",
+      "center": {
+        "lon": 6.958333,
+        "lat": 50.941389
+      },
+      "worldBounds": {
+        "minX": -315.5,
+        "maxX": 315.5,
+        "minZ": -500.5,
+        "maxZ": 500.5
+      },
+      "previewPath": "previews/cologne-centre.png",
+      "sha256": "aeb491a187e42e12b11a08b5c38b3849f0feda09cea5a50e4b8cc82cc5751f81",
+      "byteLength": 8208014
+    },
+    {
+      "id": "hamburg-hafencity",
+      "name": "Hamburg",
+      "countryCode": "DE",
+      "continentId": "europe",
+      "bundlePath": "cities/hamburg-hafencity.pack",
+      "mapManifestId": "hamburg-hafencity",
+      "center": {
+        "lon": 9.984194,
+        "lat": 53.541417
+      },
+      "worldBounds": {
+        "minX": -297.5,
+        "maxX": 297.5,
+        "minZ": -500.5,
+        "maxZ": 500.5
+      },
+      "previewPath": "previews/hamburg-hafencity.png",
+      "sha256": "2c1518d0712286ae552d2b07b33f5aa9feb87850790de039704b7e30e4e56cf9",
+      "byteLength": 4804109
+    },
+    {
+      "id": "schwangau-castles",
+      "name": "Neuschwanstein",
+      "countryCode": "DE",
+      "continentId": "europe",
+      "bundlePath": "cities/schwangau-castles.pack",
+      "mapManifestId": "schwangau-castles",
+      "center": {
+        "lon": 10.749442,
+        "lat": 47.557489
+      },
+      "worldBounds": {
+        "minX": -338,
+        "maxX": 338,
+        "minZ": -500.5,
+        "maxZ": 500.5
+      },
+      "previewPath": "previews/schwangau-castles.png",
+      "sha256": "95d11a6c2f1fa93f20e453fa25bfe8d642aea1c00d46d7b7bcdb70fd614325d4",
+      "byteLength": 4236852
+    },
+    {
+      "id": "dresden-altstadt",
+      "name": "Dresden",
+      "countryCode": "DE",
+      "continentId": "europe",
+      "bundlePath": "cities/dresden-altstadt.pack",
+      "mapManifestId": "dresden-altstadt",
+      "center": {
+        "lon": 13.737777999999999,
+        "lat": 51.0525
+      },
+      "worldBounds": {
+        "minX": -551.5,
+        "maxX": 551.5,
+        "minZ": -507,
+        "maxZ": 507
+      },
+      "previewPath": "previews/dresden-altstadt.png",
+      "sha256": "88615d7cd3d092d17fe5c2bcff38a44132b01367446d0de02f9154993f1c07e3",
+      "byteLength": 13405016
+    },
+    {
+      "id": "heidelberg-old-town",
+      "name": "Heidelberg",
+      "countryCode": "DE",
+      "continentId": "europe",
+      "bundlePath": "cities/heidelberg-old-town.pack",
+      "mapManifestId": "heidelberg-old-town",
+      "center": {
+        "lon": 8.715833,
+        "lat": 49.410556
+      },
+      "worldBounds": {
+        "minX": -326,
+        "maxX": 326,
+        "minZ": -500.5,
+        "maxZ": 500.5
+      },
+      "previewPath": "previews/heidelberg-old-town.png",
+      "sha256": "f28f4fe86c66943bdc25a4eb8994b1d275c34c7eb7b3fea8238c762ee23fe34a",
+      "byteLength": 3258306
+    },
+    {
+      "id": "potsdam-sanssouci",
+      "name": "Potsdam",
+      "countryCode": "DE",
+      "continentId": "europe",
+      "bundlePath": "cities/potsdam-sanssouci.pack",
+      "mapManifestId": "potsdam-sanssouci",
+      "center": {
+        "lon": 13.038626,
+        "lat": 52.403256999999996
+      },
+      "worldBounds": {
+        "minX": -305.5,
+        "maxX": 305.5,
+        "minZ": -500.5,
+        "maxZ": 500.5
+      },
+      "previewPath": "previews/potsdam-sanssouci.png",
+      "sha256": "7892b6b24e63cf0cf7ac15ce39f88c6afd7330e317b5ac79783e87ff8e1c1022",
+      "byteLength": 4405964
+    },
+    {
+      "id": "aachen-centre",
+      "name": "Aachen",
+      "countryCode": "DE",
+      "continentId": "europe",
+      "bundlePath": "cities/aachen-centre.pack",
+      "mapManifestId": "aachen-centre",
+      "center": {
+        "lon": 6.083921999999999,
+        "lat": 50.77475
+      },
+      "worldBounds": {
+        "minX": -316.5,
+        "maxX": 316.5,
+        "minZ": -500.5,
+        "maxZ": 500.5
+      },
+      "previewPath": "previews/aachen-centre.png",
+      "sha256": "4570125faf7d23ab9fe6a0976d5a6eac68e9ed692bf6ca073fec60fe62839cb1",
+      "byteLength": 7111233
     }
   ],
   "landmarks": [
+    {
+      "schemaVersion": 1,
+      "id": "aachen-cathedral",
+      "cityId": "aachen-centre",
+      "name": "Aachen Cathedral",
+      "localName": "Aachener Dom",
+      "aliases": [
+        "Aachener Dom",
+        "Kaiserdom Aachen",
+        "Imperial Cathedral of Aachen"
+      ],
+      "countryCode": "DE",
+      "category": "cathedral",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 98,
+      "position": {
+        "x": 2.44,
+        "y": 0,
+        "z": 0.61
+      },
+      "wgs84": {
+        "lon": 6.083922,
+        "lat": 50.77475
+      },
+      "labelAnchor": {
+        "x": 2.44,
+        "y": 74,
+        "z": 0.61
+      },
+      "footprintRadius": 41.2,
+      "model": {
+        "section": "landmarks/aachen-cathedral.lmr",
+        "bounds": {
+          "min": [
+            -45.607,
+            0,
+            -30.324
+          ],
+          "max": [
+            36.783,
+            69.95,
+            35.205
+          ]
+        },
+        "sourceRevision": "atlas-germany-expansion-v1.0.0-ea9f71d378b8",
+        "sourceSha256": "ea9f71d378b819e763ce353ac999185291eeab34084bc558f6811e9aeb62a069",
+        "validated": true,
+        "yaw": -0.3508
+      },
+      "image": {
+        "section": "images/aachen-cathedral.webp",
+        "alt": "Photograph of Aachen Cathedral in aachen-centre showing the landmark's real architecture",
+        "author": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aachen_Germany_Imperial-Cathedral-01.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          2.44,
+          32.2,
+          0.61
+        ],
+        "yaw": -0.6708,
+        "zoomIndex": 1,
+        "orbitSeconds": 20,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 3,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          2.44,
+          32.2,
+          0.61
+        ],
+        "yaw": -0.4208,
+        "zoomIndex": 0
+      },
+      "summary": "Aachen Cathedral in Aachen, western Germany, began as Emperor Charlemagne's royal chapel and is one of the oldest cathedral buildings in Europe. A coronation church for German kings and the burial place of Charlemagne, it joined the first twelve UNESCO World Heritage Sites in 1978. Its silhouette contrasts the compact Carolingian-Romanesque octagon and west building of the Palatine Chapel, modeled on San Vitale in Ravenna, with a later Gothic choir.",
+      "fact": "From 936 to 1531, the Palatine Chapel at Aachen Cathedral witnessed the coronations of thirty-one German kings, nearly six centuries of royal inaugurations centered on Charlemagne's former chapel.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aachen_Cathedral",
+          "title": "Aachen Cathedral",
+          "language": "en",
+          "revision": "1384673935",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5908",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
     {
       "schemaVersion": 1,
       "id": "alte-handelsboerse-leipzig",
@@ -584,6 +997,113 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q17155",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "belem-tower",
+      "cityId": "lisbon-tagus-centre",
+      "name": "Belém Tower",
+      "localName": "Torre de Belém",
+      "aliases": [
+        "Tower of Saint Vincent",
+        "Torre de São Vicente",
+        "Belém Tower Lisbon"
+      ],
+      "countryCode": "PT",
+      "category": "fortress",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 100,
+      "position": {
+        "x": -3599.58,
+        "y": 0,
+        "z": 1218.77
+      },
+      "wgs84": {
+        "lon": -9.215833,
+        "lat": 38.691389
+      },
+      "labelAnchor": {
+        "x": -3599.58,
+        "y": 38.4,
+        "z": 1218.77
+      },
+      "footprintRadius": 20.1,
+      "model": {
+        "section": "landmarks/belem-tower.lmr",
+        "bounds": {
+          "min": [
+            -25.615,
+            0,
+            -13.871
+          ],
+          "max": [
+            14.633,
+            34.4,
+            13.871
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-4201cf71f2f4",
+        "sourceSha256": "4201cf71f2f46c21fadb936f697a472b94dd0ec24649e4cfb8cf5408801cab46",
+        "validated": true,
+        "yaw": 1.2088
+      },
+      "image": {
+        "section": "images/belem-tower.webp",
+        "alt": "Photograph of Belém Tower in lisbon-tagus-centre showing the landmark's real architecture",
+        "author": "Alvesgaspar",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Torre_Bel%C3%A9m_April_2009-4a.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -3599.58,
+          15.8,
+          1218.77
+        ],
+        "yaw": -0.362,
+        "zoomIndex": 3,
+        "orbitSeconds": 20,
+        "minZoomIndex": 2,
+        "maxZoomIndex": 5,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -3599.58,
+          15.8,
+          1218.77
+        ],
+        "yaw": 0.638,
+        "zoomIndex": 2
+      },
+      "summary": "Standing on the northern bank of the Tagus in Lisbon's Belém district, Belém Tower is a sixteenth-century river fortress built to defend the estuary and greet Portugal's explorers. Crafted from pale lioz limestone in ornate Manueline style with Moorish touches, its profile combines a projecting angular bastion, a four-storey keep, carved nautical emblems, and domed watchturrets. A UNESCO World Heritage Site since 1983, it symbolizes Portugal's Age of Discovery.",
+      "fact": "One of the corner turret bases on Belém Tower's lower bastion bears a carved rhinoceros — probably modelled on the animal King Manuel I sent to Pope Leo X in 1515 and considered the first sculpture of a rhinoceros in Western European art. The bastion walls also hold embrasures for 17 cannons.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bel%C3%A9m_Tower",
+          "title": "Belém Tower",
+          "language": "en",
+          "revision": "1384722154",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q215003",
           "accessedAt": "2026-12-25",
           "license": "CC0-1.0"
         },
@@ -1020,6 +1540,113 @@
         "maxZoomIndex": 5,
         "validated": true
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "buda-castle",
+      "cityId": "budapest-danube-centre",
+      "name": "Buda Castle",
+      "localName": "Budavári Palota",
+      "aliases": [
+        "Buda Castle Budapest",
+        "Buda Royal Palace",
+        "Royal Castle of Buda"
+      ],
+      "countryCode": "HU",
+      "category": "palace",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 95,
+      "position": {
+        "x": -323.47,
+        "y": 0,
+        "z": 602.29
+      },
+      "wgs84": {
+        "lon": 19.039722,
+        "lat": 47.496111
+      },
+      "labelAnchor": {
+        "x": -323.47,
+        "y": 82.5,
+        "z": 602.29
+      },
+      "footprintRadius": 132,
+      "model": {
+        "section": "landmarks/buda-castle.lmr",
+        "bounds": {
+          "min": [
+            -132,
+            0,
+            -44.3
+          ],
+          "max": [
+            132,
+            78.5,
+            43
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-70406795e6aa",
+        "sourceSha256": "70406795e6aa748c71972dfefc2181bb3a35ca9426d559fcb5aad0e268693c78",
+        "validated": true,
+        "yaw": -0.94
+      },
+      "image": {
+        "section": "images/buda-castle.webp",
+        "alt": "Photograph of Buda Castle in budapest-danube-centre showing the landmark's real architecture",
+        "author": "Varius",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Budav%C3%A1ri_Palota,_ABCDEF_%C3%A9p%C3%BClet.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -323.47,
+          36.1,
+          602.29
+        ],
+        "yaw": 2.2,
+        "zoomIndex": -2,
+        "orbitSeconds": 20,
+        "minZoomIndex": -3,
+        "maxZoomIndex": 0,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -323.47,
+          36.1,
+          602.29
+        ],
+        "yaw": 2.67,
+        "zoomIndex": -2
+      },
+      "summary": "Perched on the southern tip of Castle Hill on Budapest's Buda side, Buda Castle is the historic castle and palace complex of the Hungarian kings. First completed in 1265, it is dominated today by the Baroque palace built between 1749 and 1769, featuring a long Danube-facing facade, terraced courts, and a central dome, rebuilt after severe World War II damage. It now houses the Hungarian National Gallery, Budapest Historical Museum, and National Széchényi Library.",
+      "fact": "Buda Castle's present central dome is a modern replacement: designed by Lajos Hidasi after Italian Baroque models, it was completed in 1961 to replace the neo-Baroque dome demolished during post-war reconstruction. Castle Hill is also linked straight down to Clark Ádám Square and the Chain Bridge by the Castle Hill Funicular.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Buda_Castle",
+          "title": "Buda Castle",
+          "language": "en",
+          "revision": "1391555079",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q46313",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
     },
     {
       "schemaVersion": 1,
@@ -1553,6 +2180,220 @@
     },
     {
       "schemaVersion": 1,
+      "id": "cologne-cathedral",
+      "cityId": "cologne-centre",
+      "name": "Cologne Cathedral",
+      "localName": "Kölner Dom",
+      "aliases": [
+        "Dom zu Köln",
+        "Hohe Domkirche St. Petrus",
+        "Cathedral of Cologne"
+      ],
+      "countryCode": "DE",
+      "category": "cathedral",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 100,
+      "position": {
+        "x": -26.52,
+        "y": 0,
+        "z": 7.72
+      },
+      "wgs84": {
+        "lon": 6.958333,
+        "lat": 50.941389
+      },
+      "labelAnchor": {
+        "x": -26.52,
+        "y": 161.4,
+        "z": 7.72
+      },
+      "footprintRadius": 72.6,
+      "model": {
+        "section": "landmarks/cologne-cathedral.lmr",
+        "bounds": {
+          "min": [
+            -61.4,
+            0,
+            -41.435
+          ],
+          "max": [
+            83.767,
+            157.38,
+            45.065
+          ]
+        },
+        "sourceRevision": "atlas-germany-expansion-v1.0.0-bcbe11d2bf4d",
+        "sourceSha256": "bcbe11d2bf4d4ce39c9d6c553da4f5d36928a2a823ffc82eafc38dfbcc339d9b",
+        "validated": true,
+        "yaw": 0.0209
+      },
+      "image": {
+        "section": "images/cologne-cathedral.webp",
+        "alt": "Photograph of Cologne Cathedral in cologne-centre showing the landmark's real architecture",
+        "author": "Raimond Spekking",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -26.52,
+          72.4,
+          7.72
+        ],
+        "yaw": 0.86,
+        "zoomIndex": -1,
+        "orbitSeconds": 20,
+        "minZoomIndex": -2,
+        "maxZoomIndex": 1,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -26.52,
+          72.4,
+          7.72
+        ],
+        "yaw": 0.86,
+        "zoomIndex": -1
+      },
+      "summary": "Cologne Cathedral rises beside the Rhine in central Cologne, North Rhine-Westphalia, close to the city's main station, and serves as seat of the Archbishop of Cologne. This monumental Gothic cathedral, begun in 1248 and completed in 1880, is a UNESCO World Heritage Site and Germany's most visited landmark. Its twin spires reach 157 metres, making it the world's tallest cathedral, and their towers give it the largest façade of any church worldwide.",
+      "fact": "Work on the cathedral began in 1248 but was largely halted around 1560; after revival attempts from about 1814 and proper funding from the 1840s, it was finally completed to its original medieval plan in 1880 — more than six centuries later.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cologne_Cathedral",
+          "title": "Cologne Cathedral",
+          "language": "en",
+          "revision": "1388217519",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4176",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "colosseum",
+      "cityId": "rome-historic-centre",
+      "name": "Colosseum",
+      "localName": "Colosseo",
+      "aliases": [
+        "Flavian Amphitheatre",
+        "Anfiteatro Flavio",
+        "Amphitheatrum Flavium"
+      ],
+      "countryCode": "IT",
+      "category": "amphitheatre",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 100,
+      "position": {
+        "x": 1591.02,
+        "y": 0,
+        "z": 838.63
+      },
+      "wgs84": {
+        "lon": 12.492222,
+        "lat": 41.890278
+      },
+      "labelAnchor": {
+        "x": 1591.02,
+        "y": 52.4,
+        "z": 838.63
+      },
+      "footprintRadius": 98.5,
+      "model": {
+        "section": "landmarks/colosseum.lmr",
+        "bounds": {
+          "min": [
+            -77.5,
+            0,
+            -93
+          ],
+          "max": [
+            119.5,
+            48.4,
+            71
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-6b8f7a5c814a",
+        "sourceSha256": "6b8f7a5c814a3c6f4fbb1eb0b22e44798cb8e0a0677dd307160a6b4d6883fa66",
+        "validated": true,
+        "yaw": -0.3915
+      },
+      "image": {
+        "section": "images/colosseum.webp",
+        "alt": "Photograph of Colosseum in rome-historic-centre showing the landmark's real architecture",
+        "author": "FeaturedPics",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          1591.02,
+          22.3,
+          838.63
+        ],
+        "yaw": 0.75,
+        "zoomIndex": -2,
+        "orbitSeconds": 20,
+        "minZoomIndex": -3,
+        "maxZoomIndex": 0,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          1591.02,
+          22.3,
+          838.63
+        ],
+        "yaw": 1.1,
+        "zoomIndex": -2
+      },
+      "summary": "Standing just east of the Roman Forum in central Rome, this elliptical amphitheatre was begun in AD 72 under Vespasian and completed in AD 80 under Titus as the Flavian Amphitheatre. Its travertine facade originally rose in three superimposed arcades framed by Doric, Ionic and Corinthian half-columns beneath a tall attic storey. Despite earthquakes and stone robbing, its surviving arches and northern outer wall still define the skyline of Imperial Rome.",
+      "fact": "Its silhouette is depicted on the Italian version of the five-cent euro coin.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Colosseum",
+          "title": "Colosseum",
+          "language": "en",
+          "revision": "1392680605",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q10285",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
       "id": "columbus-monument-barcelona",
       "cityId": "barcelona-gotic",
       "name": "Columbus Monument, Barcelona",
@@ -1871,6 +2712,221 @@
     },
     {
       "schemaVersion": 1,
+      "id": "elbe-philharmonie",
+      "cityId": "hamburg-hafencity",
+      "name": "Elbphilharmonie",
+      "localName": "Elbphilharmonie",
+      "aliases": [
+        "Elphi",
+        "Elbe Philharmonic Hall",
+        "Hamburg Elbphilharmonie"
+      ],
+      "countryCode": "DE",
+      "category": "concert-hall",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 96,
+      "position": {
+        "x": 2.85,
+        "y": 0,
+        "z": -2.74
+      },
+      "wgs84": {
+        "lon": 9.984194,
+        "lat": 53.541417
+      },
+      "labelAnchor": {
+        "x": 2.85,
+        "y": 113.8,
+        "z": -2.74
+      },
+      "footprintRadius": 57.1,
+      "model": {
+        "section": "landmarks/elbe-philharmonie.lmr",
+        "bounds": {
+          "min": [
+            -57.1,
+            0,
+            -43.6
+          ],
+          "max": [
+            57.1,
+            109.841,
+            43.6
+          ]
+        },
+        "sourceRevision": "atlas-germany-expansion-v1.0.0-ae5971f3db97",
+        "sourceSha256": "ae5971f3db9797f22a4f94a8ea340ce8716b9ab760dc308f4c06550ce89fc59c",
+        "validated": true,
+        "yaw": -0.1198
+      },
+      "image": {
+        "section": "images/elbe-philharmonie.webp",
+        "alt": "Photograph of Elbphilharmonie in hamburg-hafencity showing the landmark's real architecture",
+        "author": "Evgenii Salganik",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elbphilharmonie_2025.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          2.85,
+          50.5,
+          -2.74
+        ],
+        "yaw": 0.85,
+        "zoomIndex": 0,
+        "orbitSeconds": 20,
+        "minZoomIndex": -1,
+        "maxZoomIndex": 2,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          2.85,
+          50.5,
+          -2.74
+        ],
+        "yaw": 0.85,
+        "zoomIndex": -1
+      },
+      "summary": "On the Grasbrook peninsula in Hamburg's HafenCity district, beside the Elbe River and near the historic Speicherstadt, the Elbphilharmonie is a concert hall designed by Herzog & de Meuron. Its curved glass superstructure, recalling a hoisted sail, wave, or iceberg, rises atop the brick Kaispeicher A warehouse built in 1963. Reaching 108 metres, it is Hamburg's tallest inhabited building and the landmark of the HafenCity development.",
+      "fact": "It was officially inaugurated on 11 January 2017 with concerts by the NDR Elbphilharmonie Orchestra and a light show. Its Grand Concert Hall seats 2,100 spectators around centrally placed performers in a vineyard-style layout, with acoustics designed by Yasuhisa Toyota.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Elbphilharmonie",
+          "title": "Elbphilharmonie",
+          "language": "en",
+          "revision": "1390101474",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q673223",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "erechtheion",
+      "cityId": "athens-historic-centre",
+      "name": "Erechtheion",
+      "localName": "Ερέχθειο",
+      "aliases": [
+        "Erechtheum",
+        "Temple of Athena Polias",
+        "Erechtheion of Athens"
+      ],
+      "countryCode": "GR",
+      "category": "temple",
+      "status": "quiz-ready",
+      "difficulty": 3,
+      "importance": 94,
+      "position": {
+        "x": -574.98,
+        "y": 0,
+        "z": -209.4
+      },
+      "wgs84": {
+        "lon": 23.726528,
+        "lat": 37.972083
+      },
+      "labelAnchor": {
+        "x": -574.98,
+        "y": 21.9,
+        "z": -209.4
+      },
+      "footprintRadius": 15.5,
+      "suppressionRadius": 35,
+      "model": {
+        "section": "landmarks/erechtheion.lmr",
+        "bounds": {
+          "min": [
+            -15.5,
+            0,
+            -16.275
+          ],
+          "max": [
+            15.5,
+            17.952,
+            12.75
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-8318bdb7f70b",
+        "sourceSha256": "8318bdb7f70bc9bba77eec7d0bf5a3fa262a0a236710842ef6aeaae935c2f9df",
+        "validated": true,
+        "yaw": 0.3248
+      },
+      "image": {
+        "section": "images/erechtheion.webp",
+        "alt": "Photograph of Erechtheion in athens-historic-centre showing the landmark's real architecture",
+        "author": "Jebulon",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erechtheum_Acropolis_Athens.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -574.98,
+          8.3,
+          -209.4
+        ],
+        "yaw": 1.0748,
+        "zoomIndex": 3,
+        "orbitSeconds": 20,
+        "minZoomIndex": 2,
+        "maxZoomIndex": 5,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -574.98,
+          8.3,
+          -209.4
+        ],
+        "yaw": 1.3248,
+        "zoomIndex": 2
+      },
+      "summary": "Set on the north side of the Acropolis of Athens, the Erechtheion is a smaller Ionic temple traditionally dated to about 421–406 BC, though some scholars place its start in the 430s. Its asymmetrical, multi-level massing breaks the temple grid: a six-column Ionic porch faces east, a tall portico projects on the north, and the south-facing Porch of the Maidens replaces columns with six sculpted female caryatids standing on a low wall.",
+      "fact": "Its entablature frieze combined dark blue Eleusinian limestone with attached white Pentelic marble figures, producing a rare cameo-like colour contrast among Ionic temples.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Erechtheion",
+          "title": "Erechtheion",
+          "language": "en",
+          "revision": "1390010314",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q242741",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
       "id": "estates-theatre",
       "cityId": "prague-old-town",
       "name": "Estates Theatre",
@@ -1977,6 +3033,327 @@
     },
     {
       "schemaVersion": 1,
+      "id": "fishermans-bastion",
+      "cityId": "budapest-danube-centre",
+      "name": "Fisherman's Bastion",
+      "localName": "Halászbástya",
+      "aliases": [
+        "Fisherman's Bastion Budapest",
+        "Halászbástya Budapest",
+        "Fishermen's Bastion"
+      ],
+      "countryCode": "HU",
+      "category": "monument",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 92,
+      "position": {
+        "x": -699.22,
+        "y": 0,
+        "z": -77
+      },
+      "wgs84": {
+        "lon": 19.03472,
+        "lat": 47.50222
+      },
+      "labelAnchor": {
+        "x": -699.22,
+        "y": 47,
+        "z": -77
+      },
+      "footprintRadius": 61,
+      "model": {
+        "section": "landmarks/fishermans-bastion.lmr",
+        "bounds": {
+          "min": [
+            -61,
+            0,
+            -19.3
+          ],
+          "max": [
+            61,
+            42.95,
+            4.3
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-9fa85261cbd8",
+        "sourceSha256": "9fa85261cbd812c1dda7b30ce62e5b56a7a4786124112f3211ec4ad35b7594f9",
+        "validated": true,
+        "yaw": -1.2081
+      },
+      "image": {
+        "section": "images/fishermans-bastion.webp",
+        "alt": "Photograph of Fisherman's Bastion in budapest-danube-centre showing the landmark's real architecture",
+        "author": "Brian Adamson",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hal%C3%A1szb%C3%A1stya_2017.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -699.22,
+          14,
+          -77
+        ],
+        "yaw": 2.4,
+        "zoomIndex": -1,
+        "orbitSeconds": 20,
+        "minZoomIndex": -1,
+        "maxZoomIndex": 2,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -699.22,
+          14,
+          -77
+        ],
+        "yaw": 2.4,
+        "zoomIndex": -1
+      },
+      "summary": "Near Buda Castle in Budapest's Castle District, the Fisherman's Bastion is a celebrated Neo-Romanesque lookout monument overlooking the Danube. Designed by Frigyes Schulek and built between 1895 and 1902 on old castle ramparts, its pale stone structure features broad viewing terraces, ornate parapets, and seven high-pitched stone towers. Its main facade runs parallel to the river, offering sweeping panoramas of Budapest, and it belongs to the Castle Quarter listed by UNESCO since 1987.",
+      "fact": "The bastion's seven high-pitched stone towers symbolize the seven chieftains credited with founding Hungary in 895. Its name recalls a tradition that fishermen's guilds guarded this stretch of castle wall in the Middle Ages, though Schulek's Neo-Romanesque structure itself was only built between 1895 and 1902.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fisherman%27s_Bastion",
+          "title": "Fisherman's Bastion",
+          "language": "en",
+          "revision": "1390041621",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q493117",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frauenkirche-dresden",
+      "cityId": "dresden-altstadt",
+      "name": "Frauenkirche, Dresden",
+      "localName": "Frauenkirche Dresden",
+      "aliases": [
+        "Frauenkirche, Dresden",
+        "Dresdner Frauenkirche",
+        "Church of Our Lady Dresden"
+      ],
+      "countryCode": "DE",
+      "category": "church",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 96,
+      "position": {
+        "x": 270.62,
+        "y": 0,
+        "z": 63.27
+      },
+      "wgs84": {
+        "lon": 13.741667,
+        "lat": 51.051944
+      },
+      "labelAnchor": {
+        "x": 270.62,
+        "y": 95,
+        "z": 63.27
+      },
+      "footprintRadius": 30.4,
+      "model": {
+        "section": "landmarks/frauenkirche-dresden.lmr",
+        "bounds": {
+          "min": [
+            -30.4,
+            0,
+            -30.4
+          ],
+          "max": [
+            30.4,
+            91,
+            30.4
+          ]
+        },
+        "sourceRevision": "atlas-germany-expansion-v1.0.0-6f3419a69187",
+        "sourceSha256": "6f3419a69187486d58beabe0acbe260eeecf917cb186f3584fd891cf0d30828c",
+        "validated": true,
+        "yaw": -0.2832
+      },
+      "image": {
+        "section": "images/frauenkirche-dresden.webp",
+        "alt": "Photograph of Frauenkirche, Dresden in dresden-altstadt showing the landmark's real architecture",
+        "author": "Netopyr",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          270.62,
+          41.9,
+          63.27
+        ],
+        "yaw": 0.1368,
+        "zoomIndex": 1,
+        "orbitSeconds": 20,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 3,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          270.62,
+          41.9,
+          63.27
+        ],
+        "yaw": 0.3868,
+        "zoomIndex": 0
+      },
+      "summary": "Frauenkirche Dresden is a Baroque Lutheran church on Neumarkt square in Dresden, Saxony, distinct from Munich's Frauenkirche. Designed by George Bähr as a statement of civic Protestantism, its exterior combines an octagonal central body, four corner towers and a bell-shaped sandstone dome nicknamed the 'stone bell.' Destroyed in the 1945 bombing and reconstructed between 1994 and 2005, its light new sandstone facade is interspersed with dark original stones as a visible symbol of reconciliation.",
+      "fact": "Built entirely of sandstone, its dome weighs over 12,000 tons and is considered the largest stone dome north of the Alps; the cross atop its lantern was donated and made in the spirit of reconciliation.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Frauenkirche,_Dresden",
+          "title": "Frauenkirche, Dresden",
+          "language": "en",
+          "revision": "1390191262",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q157229",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "frauenkirche-munich",
+      "cityId": "munich-centre",
+      "name": "Frauenkirche, Munich",
+      "localName": "Dom zu Unserer Lieben Frau",
+      "aliases": [
+        "Frauenkirche München",
+        "Münchner Dom",
+        "Munich Frauenkirche"
+      ],
+      "countryCode": "DE",
+      "category": "church",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 96,
+      "position": {
+        "x": -96.36,
+        "y": 0,
+        "z": -46.4
+      },
+      "wgs84": {
+        "lon": 11.573616,
+        "lat": 48.138579
+      },
+      "labelAnchor": {
+        "x": -96.36,
+        "y": 102.6,
+        "z": -46.4
+      },
+      "footprintRadius": 53.3,
+      "model": {
+        "section": "landmarks/frauenkirche-munich.lmr",
+        "bounds": {
+          "min": [
+            -44.58,
+            0,
+            -21.5
+          ],
+          "max": [
+            62.092,
+            98.6,
+            24.1
+          ]
+        },
+        "sourceRevision": "atlas-germany-expansion-v1.0.0-861f1e0e0def",
+        "sourceSha256": "861f1e0e0def23eae029e0510d7ddc4d35759aabddf6d14c6da16d541854e366",
+        "validated": true,
+        "yaw": 0.092
+      },
+      "image": {
+        "section": "images/frauenkirche-munich.webp",
+        "alt": "Photograph of Frauenkirche, Munich in munich-centre showing the landmark's real architecture",
+        "author": "Diliff",
+        "license": "CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frauenkirche_Munich_-_View_from_Peterskirche_Tower2.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -96.36,
+          45.4,
+          -46.4
+        ],
+        "yaw": 1.1,
+        "zoomIndex": -1,
+        "orbitSeconds": 20,
+        "minZoomIndex": -1,
+        "maxZoomIndex": 2,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -96.36,
+          45.4,
+          -46.4
+        ],
+        "yaw": 1.092,
+        "zoomIndex": -1
+      },
+      "summary": "Munich's Frauenkirche, formally the Dom zu Unserer Lieben Frau, stands on Frauenplatz in the Bavarian capital's Old Town and serves as cathedral of the Archdiocese of Munich and Freising. This late Gothic red-brick hall church, designed by Jörg von Halsbach and consecrated in 1494, is the world's largest hall church. Its massive brick towers, crowned with Renaissance domes rather than Gothic spires, are Munich's unmistakable landmark.",
+      "fact": "Contrary to a widespread legend that its towers differ in height by a full metre, the north tower measures 98.57 metres and the south tower 98.45 metres — a difference of just 12 centimetres.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Frauenkirche,_Munich",
+          "title": "Frauenkirche, Munich",
+          "language": "en",
+          "revision": "1390054321",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q167193",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
       "id": "french-cathedral-berlin",
       "cityId": "berlin-mitte",
       "name": "French Cathedral",
@@ -2080,6 +3457,114 @@
         "maxZoomIndex": 4,
         "validated": true
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "heidelberg-castle",
+      "cityId": "heidelberg-old-town",
+      "name": "Heidelberg Castle",
+      "localName": "Heidelberger Schloss",
+      "aliases": [
+        "Heidelberger Schloss",
+        "Schloss Heidelberg",
+        "Heidelberg Castle Ruins"
+      ],
+      "countryCode": "DE",
+      "category": "castle",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 97,
+      "position": {
+        "x": -59.8,
+        "y": 0,
+        "z": -21
+      },
+      "wgs84": {
+        "lon": 8.715833,
+        "lat": 49.410556
+      },
+      "labelAnchor": {
+        "x": -59.8,
+        "y": 67,
+        "z": -21
+      },
+      "footprintRadius": 72.5,
+      "suppressionRadius": 35,
+      "model": {
+        "section": "landmarks/heidelberg-castle.lmr",
+        "bounds": {
+          "min": [
+            -73,
+            0,
+            -44
+          ],
+          "max": [
+            72,
+            63,
+            43.5
+          ]
+        },
+        "sourceRevision": "atlas-germany-expansion-v1.0.0-6dff440864c0",
+        "sourceSha256": "6dff440864c0bc48d687563c9a633bcaeaf2c229ebd79f7a12c38d2a447248e8",
+        "validated": true,
+        "yaw": 0.1401
+      },
+      "image": {
+        "section": "images/heidelberg-castle.webp",
+        "alt": "Photograph of Heidelberg Castle in heidelberg-old-town showing the landmark's real architecture",
+        "author": "Motatcho",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heidelberg-2726936.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -59.8,
+          29,
+          -21
+        ],
+        "yaw": 0.75,
+        "zoomIndex": -1,
+        "orbitSeconds": 20,
+        "minZoomIndex": -2,
+        "maxZoomIndex": 1,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -59.8,
+          29,
+          -21
+        ],
+        "yaw": 1,
+        "zoomIndex": -2
+      },
+      "summary": "Heidelberg Castle is a famous ruined palace complex on the Königstuhl hillside, towering over the old town and Neckar valley of Heidelberg in southwestern Germany. Once the residence of the counts palatine and prince-electors, it ranks among the most important Renaissance structures north of the Alps. Its red sandstone ruins frame a courtyard with ornate façades, notably the Ottheinrich and Friedrich wings, left unrestored after wartime demolition and lightning fires.",
+      "fact": "The third and current Great Heidelberg Tun in the castle's Barrel Building, commissioned by Prince-Elector Carl Theodor, held 220,000 litres of wine and featured a staircase leading to an upper platform likely used as a dance floor.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Heidelberg_Castle",
+          "title": "Heidelberg Castle",
+          "language": "en",
+          "revision": "1391335129",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q327265",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
     },
     {
       "schemaVersion": 1,
@@ -2280,6 +3765,219 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q640968",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "hungarian-parliament",
+      "cityId": "budapest-danube-centre",
+      "name": "Hungarian Parliament Building",
+      "localName": "Országház",
+      "aliases": [
+        "Parliament of Budapest",
+        "Budapest Parliament Building"
+      ],
+      "countryCode": "HU",
+      "category": "parliament",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 100,
+      "position": {
+        "x": 114.78,
+        "y": 0,
+        "z": -602.29
+      },
+      "wgs84": {
+        "lon": 19.045556,
+        "lat": 47.506944
+      },
+      "labelAnchor": {
+        "x": 114.78,
+        "y": 100,
+        "z": -602.29
+      },
+      "footprintRadius": 135.5,
+      "model": {
+        "section": "landmarks/hungarian-parliament.lmr",
+        "bounds": {
+          "min": [
+            -118.3,
+            0,
+            -36.5
+          ],
+          "max": [
+            152.7,
+            96,
+            40.433
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-aea4d0f5aea5",
+        "sourceSha256": "aea4d0f5aea5d741624687c9a366ecab4f0f34d7333bc1fe72dc32596e6cfecc",
+        "validated": true,
+        "yaw": 1.46
+      },
+      "image": {
+        "section": "images/hungarian-parliament.webp",
+        "alt": "Photograph of Hungarian Parliament Building in budapest-danube-centre showing the landmark's real architecture",
+        "author": "Kilyann Le Hen",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hungarian_Parliament_Building_from_across_the_Danube,_2025-01-11.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          114.78,
+          44.2,
+          -602.29
+        ],
+        "yaw": 4.6,
+        "zoomIndex": -2,
+        "orbitSeconds": 20,
+        "minZoomIndex": -3,
+        "maxZoomIndex": 0,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          114.78,
+          44.2,
+          -602.29
+        ],
+        "yaw": 4.63,
+        "zoomIndex": -2
+      },
+      "summary": "Standing on Kossuth Square on the Pest bank of the Danube in Budapest, the Hungarian Parliament Building is the seat of Hungary's National Assembly and has been the country's largest building since completion. Designed by Imre Steindl in Gothic Revival style and opened in 1902, it presents symmetrical neo-Gothic facades toward the Danube, rich sculptural ornament, and a grand central Renaissance Revival cupola. Its Hungarian name, Országház, means 'House of the Country'.",
+      "fact": "Its height of 96 metres alludes to 896, the traditional date of the Hungarian conquest of the Carpathian Basin, and deliberately equals that of St. Stephen's Basilica. Building it consumed roughly 40 million bricks, half a million precious stones, and 40 kilograms of gold.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hungarian_Parliament_Building",
+          "title": "Hungarian Parliament Building",
+          "language": "en",
+          "revision": "1388186689",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11819",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "jeronimos-monastery",
+      "cityId": "lisbon-tagus-centre",
+      "name": "Jerónimos Monastery",
+      "localName": "Mosteiro dos Jerónimos",
+      "aliases": [
+        "Hieronymites Monastery",
+        "Monastery of the Hieronymites",
+        "Jerónimos Monastery Lisbon"
+      ],
+      "countryCode": "PT",
+      "category": "monastery",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 96,
+      "position": {
+        "x": -2706.83,
+        "y": 0,
+        "z": 533.01
+      },
+      "wgs84": {
+        "lon": -9.205601,
+        "lat": 38.697846
+      },
+      "labelAnchor": {
+        "x": -2706.83,
+        "y": 48,
+        "z": 533.01
+      },
+      "footprintRadius": 93.4,
+      "model": {
+        "section": "landmarks/jeronimos-monastery.lmr",
+        "bounds": {
+          "min": [
+            -93,
+            0,
+            -26.8
+          ],
+          "max": [
+            93.725,
+            44,
+            21.5
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-062467ab6275",
+        "sourceSha256": "062467ab6275808a2773ee74cf302af2609ec2250cd1a9cebc375b4a1dab43d1",
+        "validated": true,
+        "yaw": 0
+      },
+      "image": {
+        "section": "images/jeronimos-monastery.webp",
+        "alt": "Photograph of Jerónimos Monastery in lisbon-tagus-centre showing the landmark's real architecture",
+        "author": "Holger Uwe Schmitt",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:1502_legte_K%C3%B6nig_Manuel_I._den_Grundstein_f%C3%BCr_das_Hieronymus_Kloster_in_Lissabon._06.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -2706.83,
+          20.2,
+          533.01
+        ],
+        "yaw": -0.08,
+        "zoomIndex": -1,
+        "orbitSeconds": 20,
+        "minZoomIndex": -2,
+        "maxZoomIndex": 1,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -2706.83,
+          20.2,
+          533.01
+        ],
+        "yaw": 1,
+        "zoomIndex": -2
+      },
+      "summary": "Beside the Tagus in Lisbon's Belém district, Jerónimos Monastery is a former Hieronymite monastery and a masterpiece of Portuguese Late Gothic Manueline architecture. Erected in the early 1500s near Vasco da Gama's departure point for India, its long limestone facade features intricately carved portals, pinnacles, and a celebrated two-storey cloister. Funded by overseas trade taxes and later the necropolis of the Aviz dynasty, it became a UNESCO World Heritage Site in 1983.",
+      "fact": "Construction was financed by a tax on the profits of Portugal's yearly India fleets. In 1880, the remains of explorer Vasco da Gama and poet Luís de Camões were moved into newly carved tombs in the church nave, close to the tombs of Kings Manuel I and John III, whom da Gama had served.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jer%C3%B3nimos_Monastery",
+          "title": "Jerónimos Monastery",
+          "language": "en",
+          "revision": "1382821025",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q272781",
           "accessedAt": "2026-12-25",
           "license": "CC0-1.0"
         },
@@ -2719,6 +4417,113 @@
     },
     {
       "schemaVersion": 1,
+      "id": "lisbon-cathedral",
+      "cityId": "lisbon-tagus-centre",
+      "name": "Lisbon Cathedral",
+      "localName": "Sé de Lisboa",
+      "aliases": [
+        "Cathedral of Saint Mary Major Lisbon",
+        "Santa Maria Maior de Lisboa",
+        "Sé Cathedral Lisbon"
+      ],
+      "countryCode": "PT",
+      "category": "cathedral",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 89,
+      "position": {
+        "x": 3594.73,
+        "y": 0,
+        "z": -801.77
+      },
+      "wgs84": {
+        "lon": -9.132983,
+        "lat": 38.70985
+      },
+      "labelAnchor": {
+        "x": 3594.73,
+        "y": 37.9,
+        "z": -801.77
+      },
+      "footprintRadius": 29.5,
+      "model": {
+        "section": "landmarks/lisbon-cathedral.lmr",
+        "bounds": {
+          "min": [
+            -25.55,
+            0,
+            -20.5
+          ],
+          "max": [
+            33.44,
+            33.9,
+            15.24
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-bef038f9b443",
+        "sourceSha256": "bef038f9b443705554079379dee0856850aea1f6b8f0c2e41df4ed7f9bd8b517",
+        "validated": true,
+        "yaw": 0
+      },
+      "image": {
+        "section": "images/lisbon-cathedral.webp",
+        "alt": "Photograph of Lisbon Cathedral in lisbon-tagus-centre showing the landmark's real architecture",
+        "author": "Diego Delso",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_facade_of_Lisbon_Cathedral_(retouched).jpg"
+      },
+      "quizCamera": {
+        "target": [
+          3594.73,
+          15.6,
+          -801.77
+        ],
+        "yaw": -1.5708,
+        "zoomIndex": 2,
+        "orbitSeconds": 20,
+        "minZoomIndex": 1,
+        "maxZoomIndex": 4,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          3594.73,
+          15.6,
+          -801.77
+        ],
+        "yaw": -0.8,
+        "zoomIndex": 1
+      },
+      "summary": "In Lisbon, Portugal, Lisbon Cathedral — formally the Cathedral of Saint Mary Major and popularly called the Sé — is the city's oldest church, first built in 1147 on the site of the former main mosque. Shaped by repeated earthquakes and restorations, it mixes Romanesque, Gothic, and later styles, fronted by a fortress-like facade with two towers, battlements, and a rose window. It is the seat of the Patriarchate of Lisbon.",
+      "fact": "During the Portuguese succession crisis of 1383–1385, an angry crowd suspecting Bishop Dom Martinho Annes of plotting with Castile threw him out of a window of the cathedral's northern tower. The 1755 earthquake later destroyed the Gothic main chapel and its royal pantheon, though the Romanesque nave survived.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lisbon_Cathedral",
+          "title": "Lisbon Cathedral",
+          "language": "en",
+          "revision": "1391249853",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q432290",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
       "id": "london-eye",
       "cityId": "london-westminster",
       "name": "London Eye",
@@ -3022,6 +4827,220 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q1321231",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "matthias-church-budapest",
+      "cityId": "budapest-danube-centre",
+      "name": "Matthias Church",
+      "localName": "Mátyás-templom",
+      "aliases": [
+        "Church of the Assumption of the Buda Castle",
+        "Coronation Church of Buda",
+        "Church of Our Lady of Buda"
+      ],
+      "countryCode": "HU",
+      "category": "church",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 90,
+      "position": {
+        "x": -733.04,
+        "y": 0,
+        "z": -54.12
+      },
+      "wgs84": {
+        "lon": 19.034167,
+        "lat": 47.501944
+      },
+      "labelAnchor": {
+        "x": -733.04,
+        "y": 85.3,
+        "z": -54.12
+      },
+      "footprintRadius": 28,
+      "model": {
+        "section": "landmarks/matthias-church-budapest.lmr",
+        "bounds": {
+          "min": [
+            -28,
+            0,
+            -13.5
+          ],
+          "max": [
+            28,
+            81.35,
+            13.5
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-e3922bae49d9",
+        "sourceSha256": "e3922bae49d93218c771047c9d5748dbeebcfa627d417262f6bc6c6c4962b11e",
+        "validated": true,
+        "yaw": 0.516
+      },
+      "image": {
+        "section": "images/matthias-church-budapest.webp",
+        "alt": "Photograph of Matthias Church in budapest-danube-centre showing the landmark's real architecture",
+        "author": "Thaler Tamas",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:MatyasTemplomFotoThalerTamas20162.JPG"
+      },
+      "quizCamera": {
+        "target": [
+          -733.04,
+          37.4,
+          -54.12
+        ],
+        "yaw": -1.05,
+        "zoomIndex": 1,
+        "orbitSeconds": 20,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 3,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -733.04,
+          37.4,
+          -54.12
+        ],
+        "yaw": -0.53,
+        "zoomIndex": 0
+      },
+      "summary": "In Holy Trinity Square at the heart of Budapest's Buda Castle District, opposite Fisherman's Bastion, Matthias Church is a Catholic church formally named the Church of the Assumption of the Buda Castle. Its florid late-Gothic fabric was extensively restored by Frigyes Schulek in the late nineteenth century, giving it a carved Gothic bell tower and a steep roof patterned with diamond-shaped tiles. This coronation church hosted Hungary's last two royal coronations.",
+      "fact": "Hungary's last two kings were crowned inside these walls: Franz Joseph I in 1867 — an event featuring the first performance of Franz Liszt's Coronation Mass — and Charles IV on 30 December 1916. During Ottoman rule, from 1541 to 1686, the church had been converted into Buda's main mosque.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Matthias_Church",
+          "title": "Matthias Church",
+          "language": "en",
+          "revision": "1365737398",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q493133",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "monument-to-the-discoveries",
+      "cityId": "lisbon-tagus-centre",
+      "name": "Monument to the Discoveries",
+      "localName": "Padrão dos Descobrimentos",
+      "aliases": [
+        "Monument of the Discoveries",
+        "Discoveries Monument Lisbon",
+        "Padrão dos Descobrimentos Lisbon"
+      ],
+      "countryCode": "PT",
+      "category": "monument",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 91,
+      "position": {
+        "x": -2717.01,
+        "y": 0,
+        "z": 999.36
+      },
+      "wgs84": {
+        "lon": -9.20569,
+        "lat": 38.693676
+      },
+      "labelAnchor": {
+        "x": -2717.01,
+        "y": 59.8,
+        "z": 999.36
+      },
+      "footprintRadius": 28.4,
+      "model": {
+        "section": "landmarks/monument-to-the-discoveries.lmr",
+        "bounds": {
+          "min": [
+            -20,
+            0,
+            -13.5
+          ],
+          "max": [
+            36.9,
+            55.8,
+            13.5
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-ea92fa303f91",
+        "sourceSha256": "ea92fa303f91ce94c39bcf7291f84528e165558666230175f011ab1114404dd7",
+        "validated": true,
+        "yaw": -1.3082
+      },
+      "image": {
+        "section": "images/monument-to-the-discoveries.webp",
+        "alt": "Photograph of Monument to the Discoveries in lisbon-tagus-centre showing the landmark's real architecture",
+        "author": "Alvesgaspar",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Padr%C3%A3o_Descobrimentos_April_2009-3c.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -2717.01,
+          25,
+          999.36
+        ],
+        "yaw": -0.4,
+        "zoomIndex": 1,
+        "orbitSeconds": 20,
+        "minZoomIndex": 1,
+        "maxZoomIndex": 5,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -2717.01,
+          25,
+          999.36
+        ],
+        "yaw": -0.4,
+        "zoomIndex": 1
+      },
+      "summary": "On the northern bank of the Tagus estuary in Lisbon's Belém parish, the Monument to the Discoveries celebrates Portugal's fifteenth- and sixteenth-century Age of Discovery near where expedition ships departed for India. Shaped as a towering slab like a caravel's prow, its two converging ramps carry a total of 33 statues led by Henry the Navigator at the point. A large compass rose and world map of sea routes decorate the square in front.",
+      "fact": "An original temporary monument was erected for the Portuguese World Exhibition of 1940 and demolished in 1943. The present permanent version, built in cement and rose-tinted stone, was inaugurated on 9 August 1960 to mark the 500th anniversary of Henry the Navigator's death.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Monument_of_the_Discoveries",
+          "title": "Monument of the Discoveries",
+          "language": "en",
+          "revision": "1387892100",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1133712",
           "accessedAt": "2026-12-25",
           "license": "CC0-1.0"
         },
@@ -3407,6 +5426,221 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q842089",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "neuschwanstein-castle",
+      "cityId": "schwangau-castles",
+      "name": "Neuschwanstein Castle",
+      "localName": "Schloss Neuschwanstein",
+      "aliases": [
+        "Neuschwanstein Castle",
+        "Neuschwanstein",
+        "New Swan Stone Castle"
+      ],
+      "countryCode": "DE",
+      "category": "castle",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 100,
+      "position": {
+        "x": 16.1,
+        "y": 0,
+        "z": -5.86
+      },
+      "wgs84": {
+        "lon": 10.749442,
+        "lat": 47.557489
+      },
+      "labelAnchor": {
+        "x": 16.1,
+        "y": 90.1,
+        "z": -5.86
+      },
+      "footprintRadius": 55.8,
+      "suppressionRadius": 110,
+      "model": {
+        "section": "landmarks/neuschwanstein-castle.lmr",
+        "bounds": {
+          "min": [
+            -60,
+            0,
+            -33.064
+          ],
+          "max": [
+            51.553,
+            86.1,
+            32.609
+          ]
+        },
+        "sourceRevision": "atlas-germany-expansion-v1.0.0-52c6c746738c",
+        "sourceSha256": "52c6c746738c4f466c29fb4f081bef56bbcf99851a94baa6fc0f76532bccb123",
+        "validated": true,
+        "yaw": 0.3336
+      },
+      "image": {
+        "section": "images/neuschwanstein-castle.webp",
+        "alt": "Photograph of Neuschwanstein Castle in schwangau-castles showing the landmark's real architecture",
+        "author": "AuHaidhausen",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg"
+      },
+      "quizCamera": {
+        "target": [
+          16.1,
+          39.6,
+          -5.86
+        ],
+        "yaw": -0.1164,
+        "zoomIndex": 0,
+        "orbitSeconds": 20,
+        "minZoomIndex": -1,
+        "maxZoomIndex": 2,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          16.1,
+          39.6,
+          -5.86
+        ],
+        "yaw": 0.1336,
+        "zoomIndex": -1
+      },
+      "summary": "Neuschwanstein Castle stands on a rugged hill above Hohenschwangau in Schwangau, Bavaria, near Füssen and the Austrian border. Commissioned by King Ludwig II of Bavaria as a private retreat honouring Richard Wagner, it joined a UNESCO World Heritage Site in 2025. Built between 1869 and 1892, its three-winged Neo-Romanesque complex was modelled on medieval knights' castles, with light limestone-clad walls and towers rising above the narrow Pöllat gorge.",
+      "fact": "Despite its medieval appearance, Neuschwanstein's walls were built of modern brick merely clad in light-coloured limestone. Ludwig II never saw it finished: for years he stayed in the upper floor of the Gateway Building as provisional accommodation while visiting the construction site.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Neuschwanstein_Castle",
+          "title": "Neuschwanstein Castle",
+          "language": "en",
+          "revision": "1392867480",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4152",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "new-town-hall-munich",
+      "cityId": "munich-centre",
+      "name": "New Town Hall, Munich",
+      "localName": "Neues Rathaus",
+      "aliases": [
+        "Neues Rathaus München",
+        "New Town Hall Munich",
+        "Munich New Town Hall"
+      ],
+      "countryCode": "DE",
+      "category": "town-hall",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 95,
+      "position": {
+        "x": 82.26,
+        "y": 0,
+        "z": 44.53
+      },
+      "wgs84": {
+        "lon": 11.575833,
+        "lat": 48.137778
+      },
+      "labelAnchor": {
+        "x": 82.26,
+        "y": 97.8,
+        "z": 44.53
+      },
+      "footprintRadius": 61,
+      "model": {
+        "section": "landmarks/new-town-hall-munich.lmr",
+        "bounds": {
+          "min": [
+            -56.466,
+            0,
+            -54.734
+          ],
+          "max": [
+            65.477,
+            93.8,
+            59.937
+          ]
+        },
+        "sourceRevision": "atlas-germany-expansion-v1.0.0-2cabc432b653",
+        "sourceSha256": "2cabc432b6539a4af4f8c91b2ebd1c40ce5eca5bcdd540886420495ff4a5be1c",
+        "validated": true,
+        "yaw": 0
+      },
+      "image": {
+        "section": "images/new-town-hall-munich.webp",
+        "alt": "Photograph of New Town Hall, Munich in munich-centre showing the landmark's real architecture",
+        "author": "Steffen Flor",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neues_Rathaus_M%C3%BCnchen_2018.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          82.26,
+          45,
+          44.53
+        ],
+        "yaw": -0.9,
+        "zoomIndex": -1,
+        "orbitSeconds": 20,
+        "minZoomIndex": -2,
+        "maxZoomIndex": 1,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          82.26,
+          45,
+          44.53
+        ],
+        "yaw": -0.9,
+        "zoomIndex": -1
+      },
+      "summary": "Forming the northern edge of Marienplatz in Munich's Old Town, the New Town Hall houses the city's mayor and council. Designed by Georg von Hauberrisser and built from 1867 to 1905 in the Gothic Revival style, its richly carved brick-and-limestone façade is nearly 100 metres long and lined with statues of Bavarian rulers. An 85-metre central tower topped by the Münchner Kindl statue rises above the Glockenspiel.",
+      "fact": "The tower's Glockenspiel has 43 bells with a combined weight of about seven tonnes, and its 32 moving figures re-enact a jousting tournament from the 1568 wedding of Duke William V above and the cooper's dance (Schäfflertanz) below.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/New_Town_Hall_(Munich)",
+          "title": "New Town Hall (Munich)",
+          "language": "en",
+          "revision": "1388098909",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q152979",
           "accessedAt": "2026-12-25",
           "license": "CC0-1.0"
         },
@@ -3912,6 +6146,113 @@
     },
     {
       "schemaVersion": 1,
+      "id": "old-town-market-place-warsaw",
+      "cityId": "warsaw-old-town",
+      "name": "Old Town Market Place",
+      "localName": "Rynek Starego Miasta w Warszawie",
+      "aliases": [
+        "Old Town Market Square",
+        "Warsaw Old Town Market Square",
+        "Rynek Starego Miasta"
+      ],
+      "countryCode": "PL",
+      "category": "market-square",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 93,
+      "position": {
+        "x": 119.57,
+        "y": 0,
+        "z": -968.57
+      },
+      "wgs84": {
+        "lon": 21.0122,
+        "lat": 52.2497
+      },
+      "labelAnchor": {
+        "x": 119.57,
+        "y": 30.8,
+        "z": -968.57
+      },
+      "footprintRadius": 59.5,
+      "model": {
+        "section": "landmarks/old-town-market-place-warsaw.lmr",
+        "bounds": {
+          "min": [
+            -48.46,
+            0,
+            -50.46
+          ],
+          "max": [
+            70.46,
+            26.8,
+            44.46
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-64b73a137179",
+        "sourceSha256": "64b73a1371794a499b9add3c5122bc3ba45de86cd0b7d61fdcc43849ddab707e",
+        "validated": true,
+        "yaw": -0.8198
+      },
+      "image": {
+        "section": "images/old-town-market-place-warsaw.webp",
+        "alt": "Photograph of Old Town Market Place in warsaw-old-town showing the landmark's real architecture",
+        "author": "Adrian Grycuk",
+        "license": "CC BY-SA 3.0 pl",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Warsaw_Old_Town_Market_Square_10.JPG"
+      },
+      "quizCamera": {
+        "target": [
+          119.57,
+          12.3,
+          -968.57
+        ],
+        "yaw": -0.0698,
+        "zoomIndex": 0,
+        "orbitSeconds": 20,
+        "minZoomIndex": -1,
+        "maxZoomIndex": 2,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          119.57,
+          12.3,
+          -968.57
+        ],
+        "yaw": 0.1802,
+        "zoomIndex": -1
+      },
+      "summary": "The rectangular heart of Warsaw's Old Town, this medieval market square is enclosed by narrow burgher townhouses with steep roofs, ornamental Renaissance and Baroque gables and colourful polychrome or sgraffito facades. Rebuilt after the Second World War to its prewar appearance, its cobbled expanse centres on the fountain setting of the Warsaw Mermaid, the sword-and-shield symbol of the city.",
+      "fact": "The Mermaid standing on the square today is a copy: Konstanty Hegel's 1855 original, cast in tin and subsequently bronzed, suffered repeated wartime and postwar damage and was transferred to the Museum of Warsaw in 2008 to protect it from vandalism.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Old_Town_Market_Square",
+          "title": "Old Town Market Square",
+          "language": "en",
+          "revision": "1391425015",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2712497",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
       "id": "oude-kerk-amsterdam",
       "cityId": "amsterdam-centrum",
       "name": "Oude Kerk, Amsterdam",
@@ -4003,6 +6344,113 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q623558",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "palace-of-culture-and-science",
+      "cityId": "warsaw-old-town",
+      "name": "Palace of Culture and Science",
+      "localName": "Pałac Kultury i Nauki",
+      "aliases": [
+        "PKiN",
+        "Palace of Culture and Science, Warsaw",
+        "Pekin"
+      ],
+      "countryCode": "PL",
+      "category": "tower",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 97,
+      "position": {
+        "x": -264.8,
+        "y": 0,
+        "z": 1052.63
+      },
+      "wgs84": {
+        "lon": 21.006389,
+        "lat": 52.231667
+      },
+      "labelAnchor": {
+        "x": -264.8,
+        "y": 241.2,
+        "z": 1052.63
+      },
+      "footprintRadius": 65.3,
+      "model": {
+        "section": "landmarks/palace-of-culture-and-science.lmr",
+        "bounds": {
+          "min": [
+            -79.374,
+            0,
+            -75.774
+          ],
+          "max": [
+            51.174,
+            237.2,
+            54.774
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-a9b047a6c941",
+        "sourceSha256": "a9b047a6c9413e2a2b5fb0f47f7da110482f728942f713858bd9d7ee659a2ee8",
+        "validated": true,
+        "yaw": 0
+      },
+      "image": {
+        "section": "images/palace-of-culture-and-science.webp",
+        "alt": "Photograph of Palace of Culture and Science in warsaw-old-town showing the landmark's real architecture",
+        "author": "Adrian Grycuk",
+        "license": "CC BY-SA 3.0 pl",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Kultury_i_Nauki_2019.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -264.8,
+          109.1,
+          1052.63
+        ],
+        "yaw": 0.75,
+        "zoomIndex": -2,
+        "orbitSeconds": 20,
+        "minZoomIndex": -3,
+        "maxZoomIndex": 0,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -264.8,
+          109.1,
+          1052.63
+        ],
+        "yaw": 1,
+        "zoomIndex": -2
+      },
+      "summary": "Dominating central Warsaw's skyline from Parade Square, the Palace of Culture and Science is a 237-metre cultural and office skyscraper completed in 1955. Designed by Soviet architect Lev Rudnev in the spirit of the Seven Sisters, its stepped Art Deco-inspired mass rises through tiered setbacks to a slender spire, its elevations detailed with Polish-inspired parapets, relief sculptures and high-level clock faces.",
+      "fact": "Completed in 1955 and designed by Soviet architect Lev Rudnev, the 237-metre tower held an unexpected record between 2000 and 2002: it was then the world's tallest clock tower.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Palace_of_Culture_and_Science",
+          "title": "Palace of Culture and Science",
+          "language": "en",
+          "revision": "1392591844",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q167566",
           "accessedAt": "2026-12-25",
           "license": "CC0-1.0"
         },
@@ -4442,6 +6890,328 @@
     },
     {
       "schemaVersion": 1,
+      "id": "panathenaic-stadium",
+      "cityId": "athens-historic-centre",
+      "name": "Panathenaic Stadium",
+      "localName": "Παναθηναϊκό Στάδιο",
+      "aliases": [
+        "Kallimarmaro",
+        "Panathinaiko Stadium",
+        "Panathenaic Stadium of Athens"
+      ],
+      "countryCode": "GR",
+      "category": "stadium",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 92,
+      "position": {
+        "x": 710.52,
+        "y": 0,
+        "z": 208.49
+      },
+      "wgs84": {
+        "lon": 23.741111,
+        "lat": 37.968333
+      },
+      "labelAnchor": {
+        "x": 710.52,
+        "y": 26.2,
+        "z": 208.49
+      },
+      "footprintRadius": 129.2,
+      "model": {
+        "section": "landmarks/panathenaic-stadium.lmr",
+        "bounds": {
+          "min": [
+            -61.9,
+            0,
+            -132.65
+          ],
+          "max": [
+            61.9,
+            22.22,
+            125.8
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-e724801ee2c7",
+        "sourceSha256": "e724801ee2c747ecd8c55d1e4f39e1e5eee009844160c33ca4ba1eb97dfee9b7",
+        "validated": true,
+        "yaw": 0.5492
+      },
+      "image": {
+        "section": "images/panathenaic-stadium.webp",
+        "alt": "Photograph of Panathenaic Stadium in athens-historic-centre showing the landmark's real architecture",
+        "author": "Mister No",
+        "license": "CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panathenaic_Stadium_-_panoramio_(1).jpg"
+      },
+      "quizCamera": {
+        "target": [
+          710.52,
+          10.2,
+          208.49
+        ],
+        "yaw": 1.2992,
+        "zoomIndex": -2,
+        "orbitSeconds": 20,
+        "minZoomIndex": -3,
+        "maxZoomIndex": 0,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          710.52,
+          10.2,
+          208.49
+        ],
+        "yaw": 1.5492,
+        "zoomIndex": -2
+      },
+      "summary": "Set in a natural valley in Athens, the Panathenaic Stadium forms a horseshoe-shaped bowl of white marble seating tiers around an open track. First built around 330 BC for the Panathenaic Games under Lykourgos and rebuilt in marble by Herodes Atticus by AD 144, it hosted the opening and closing ceremonies of the first modern Olympics in 1896 after nineteenth-century excavation and refurbishment, and served again as an Olympic venue in 2004.",
+      "fact": "It serves as the finish line of the annual Athens Classic Marathon and as the last venue in Greece for the Olympic flame handover to a host nation.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Panathenaic_Stadium",
+          "title": "Panathenaic Stadium",
+          "language": "en",
+          "revision": "1372204889",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q208811",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "pantheon-rome",
+      "cityId": "rome-historic-centre",
+      "name": "Pantheon",
+      "localName": "Pantheon",
+      "aliases": [
+        "Pantheon of Rome",
+        "Santa Maria ad Martyres",
+        "Santa Maria Rotonda"
+      ],
+      "countryCode": "IT",
+      "category": "basilica",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 99,
+      "position": {
+        "x": 326.51,
+        "y": 0,
+        "z": -87.96
+      },
+      "wgs84": {
+        "lon": 12.476944,
+        "lat": 41.898611
+      },
+      "labelAnchor": {
+        "x": 326.51,
+        "y": 47.4,
+        "z": -87.96
+      },
+      "footprintRadius": 41.4,
+      "model": {
+        "section": "landmarks/pantheon-rome.lmr",
+        "bounds": {
+          "min": [
+            -19.36,
+            0,
+            -34.1
+          ],
+          "max": [
+            37.64,
+            43.4,
+            48.6
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-9a81d87e5fe3",
+        "sourceSha256": "9a81d87e5fe340d47bf62dbc103c14802caf5c976805dddc5d589992e03a4a6f",
+        "validated": true,
+        "yaw": 3.14159
+      },
+      "image": {
+        "section": "images/pantheon-rome.webp",
+        "alt": "Photograph of Pantheon in rome-historic-centre showing the landmark's real architecture",
+        "author": "NikonZ7II",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          326.51,
+          20,
+          -87.96
+        ],
+        "yaw": 2.75,
+        "zoomIndex": 1,
+        "orbitSeconds": 20,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 3,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          326.51,
+          20,
+          -87.96
+        ],
+        "yaw": 2.85,
+        "zoomIndex": 0
+      },
+      "summary": "Facing Piazza della Rotonda in central Rome, the Pantheon was rebuilt by Hadrian around AD 126 on the site of Agrippa's Augustan temple and has served as the Christian basilica of Santa Maria ad Martyres since 609. Its exterior pairs a granite Corinthian portico of eight front columns and a triangular pediment with a vast cylindrical rotunda and broad concrete dome. An open central oculus pierces the dome's crown.",
+      "fact": "Hadrian's rebuilt temple retained Agrippa's original inscription on its facade, which is why its precise construction date long remained uncertain.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+          "title": "Pantheon, Rome",
+          "language": "en",
+          "revision": "1393013413",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q99309",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "parthenon",
+      "cityId": "athens-historic-centre",
+      "name": "Parthenon",
+      "localName": "Παρθενώνας",
+      "aliases": [
+        "Parthenon of Athens",
+        "Temple of Athena Parthenos",
+        "Parthenōn"
+      ],
+      "countryCode": "GR",
+      "category": "temple",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 100,
+      "position": {
+        "x": -553.64,
+        "y": 0,
+        "z": -148.96
+      },
+      "wgs84": {
+        "lon": 23.726601,
+        "lat": 37.971527
+      },
+      "labelAnchor": {
+        "x": -553.64,
+        "y": 25.9,
+        "z": -148.96
+      },
+      "footprintRadius": 40.1,
+      "suppressionRadius": 35,
+      "model": {
+        "section": "landmarks/parthenon.lmr",
+        "bounds": {
+          "min": [
+            -40.295,
+            0,
+            -21.25
+          ],
+          "max": [
+            40,
+            21.873,
+            22.149
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-f68fcf38d5d0",
+        "sourceSha256": "f68fcf38d5d058c26d1e6752d4487ee78fd9898f2e9117cdde2102df5a9e1c75",
+        "validated": true,
+        "yaw": 0.3248
+      },
+      "image": {
+        "section": "images/parthenon.webp",
+        "alt": "Photograph of Parthenon in athens-historic-centre showing the landmark's real architecture",
+        "author": "Steve Swayne",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -553.64,
+          10.1,
+          -148.96
+        ],
+        "yaw": 1.0748,
+        "zoomIndex": 1,
+        "orbitSeconds": 20,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 3,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -553.64,
+          10.1,
+          -148.96
+        ],
+        "yaw": 1.3248,
+        "zoomIndex": 0
+      },
+      "summary": "Standing on the rocky plateau of the Athenian Acropolis, the Parthenon is a Doric temple dedicated to Athena, built from 447 to 438 BC with decoration continuing until 432 BC. Unlike the smaller Ionic shrines nearby, it is a broad rectangular structure ringed by a continuous Pentelic marble colonnade, with eight columns on its gable ends and seventeen along each flank. Triangular pediments crown its ends above the partially ruined cella.",
+      "fact": "A Venetian bomb struck the building during the 1687 siege of the Acropolis, when the Ottomans were using it as a munitions dump, causing an explosion that severely damaged it.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Parthenon",
+          "title": "Parthenon",
+          "language": "en",
+          "revision": "1391929980",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q10288",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
       "id": "paulinum-leipzig",
       "cityId": "leipzig-center",
       "name": "Paulinum",
@@ -4653,6 +7423,221 @@
     },
     {
       "schemaVersion": 1,
+      "id": "praca-do-comercio",
+      "cityId": "lisbon-tagus-centre",
+      "name": "Praça do Comércio",
+      "localName": "Praça do Comércio",
+      "aliases": [
+        "Terreiro do Paço",
+        "Commerce Square Lisbon",
+        "Terreiro do Paço Lisbon"
+      ],
+      "countryCode": "PT",
+      "category": "square",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 91,
+      "position": {
+        "x": 3288.77,
+        "y": 0,
+        "z": -558.74
+      },
+      "wgs84": {
+        "lon": -9.136389,
+        "lat": 38.7075
+      },
+      "labelAnchor": {
+        "x": 3288.77,
+        "y": 35.7,
+        "z": -558.74
+      },
+      "footprintRadius": 87.4,
+      "model": {
+        "section": "landmarks/praca-do-comercio.lmr",
+        "bounds": {
+          "min": [
+            -85.025,
+            0,
+            -87.4
+          ],
+          "max": [
+            44.4,
+            31.69,
+            87.4
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-15ff059c0c2f",
+        "sourceSha256": "15ff059c0c2f317e6b20a30e587ce7cbebb5a8469b7fb79f8bbcd4c547b1f1e4",
+        "validated": true,
+        "yaw": -1.4675
+      },
+      "image": {
+        "section": "images/praca-do-comercio.webp",
+        "alt": "Photograph of Praça do Comércio in lisbon-tagus-centre showing the landmark's real architecture",
+        "author": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaza_del_Comercio,_Lisboa,_Portugal,_2012-05-12,_DD_01-03_PAN.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          3288.77,
+          14.6,
+          -558.74
+        ],
+        "yaw": 0.1033,
+        "zoomIndex": -1,
+        "orbitSeconds": 20,
+        "minZoomIndex": -2,
+        "maxZoomIndex": 1,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          3288.77,
+          14.6,
+          -558.74
+        ],
+        "yaw": -0.4675,
+        "zoomIndex": -2
+      },
+      "summary": "Opening south to the Tagus waterfront in Lisbon's Pombaline Downtown, Praça do Comércio is a vast U-shaped square remodelled after the 1755 earthquake on the site of the destroyed Ribeira Palace. Symmetrical neoclassical buildings with ground-floor arcades line three sides and end in two towers. At the centre stands the bronze equestrian statue of King José I, while the ornate triumphal Rua Augusta Arch forms the monumental northern entrance toward Rua Augusta and Rossio.",
+      "fact": "Inaugurated in the square's centre in 1775, Joaquim Machado de Castro's equestrian statue of King José I was the first monumental statue dedicated to a king in Lisbon, and its horse is shown symbolically crushing snakes. The ensemble's Rua Augusta Arch took much longer to finish, only being completed in the 1870s.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pra%C3%A7a_do_Com%C3%A9rcio",
+          "title": "Praça do Comércio",
+          "language": "en",
+          "revision": "1379254525",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q999002",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "propylaea-athens",
+      "cityId": "athens-historic-centre",
+      "name": "Propylaea",
+      "localName": "Προπύλαια",
+      "aliases": [
+        "Propylaia",
+        "Propylaea of Athens",
+        "Acropolis Gateway"
+      ],
+      "countryCode": "GR",
+      "category": "monument",
+      "status": "quiz-ready",
+      "difficulty": 3,
+      "importance": 90,
+      "position": {
+        "x": -692.02,
+        "y": 0,
+        "z": -165.24
+      },
+      "wgs84": {
+        "lon": 23.725111,
+        "lat": 37.971694
+      },
+      "labelAnchor": {
+        "x": -692.02,
+        "y": 22.4,
+        "z": -165.24
+      },
+      "footprintRadius": 23.2,
+      "suppressionRadius": 35,
+      "model": {
+        "section": "landmarks/propylaea-athens.lmr",
+        "bounds": {
+          "min": [
+            -25,
+            0,
+            -14.25
+          ],
+          "max": [
+            21.475,
+            18.446,
+            11.35
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-eef64639c005",
+        "sourceSha256": "eef64639c005368ad5e5c6040ce0f1c8f72246a28d963892ccfdadae3d8bcf92",
+        "validated": true,
+        "yaw": -1.3522
+      },
+      "image": {
+        "section": "images/propylaea-athens.webp",
+        "alt": "Photograph of Propylaea in athens-historic-centre showing the landmark's real architecture",
+        "author": "Jsalatas",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acropolis_in_Athens,_Propylaea.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -692.02,
+          8.5,
+          -165.24
+        ],
+        "yaw": -0.6022,
+        "zoomIndex": 3,
+        "orbitSeconds": 20,
+        "minZoomIndex": 2,
+        "maxZoomIndex": 5,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -692.02,
+          8.5,
+          -165.24
+        ],
+        "yaw": -0.3522,
+        "zoomIndex": 2
+      },
+      "summary": "Marking the western entrance to the Acropolis of Athens, the Propylaea is a monumental Classical gateway complex designed by Mnesikles and built from 437 to 432 BC as part of the Periklean building programme. Its broad Doric facade of six columns, projecting lateral wings and deep central hall announce an entrance rather than a self-contained temple. Inside, a processional passage lined with Ionic columns and divided by five doorways leads upward onto the citadel plateau.",
+      "fact": "The project was abandoned unfinished in 432 BC; lifting bosses left protruding from stone blocks and undressed masonry surfaces remain visible as traces of that interrupted work.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Propylaea_(Acropolis_of_Athens)",
+          "title": "Propylaea (Acropolis of Athens)",
+          "language": "en",
+          "revision": "1391918955",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3407649",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
       "id": "reichstag-berlin",
       "cityId": "berlin-mitte",
       "name": "Reichstag Building",
@@ -4756,6 +7741,219 @@
         "maxZoomIndex": 4,
         "validated": true
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "riddarholmen-church",
+      "cityId": "stockholm-gamla-stan",
+      "name": "Riddarholmen Church",
+      "localName": "Riddarholmskyrkan",
+      "aliases": [
+        "Riddarholmen Church, Stockholm",
+        "Riddarholm Church",
+        "Sweden's Royal Burial Church"
+      ],
+      "countryCode": "SE",
+      "category": "church",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 88,
+      "position": {
+        "x": -475.45,
+        "y": 0,
+        "z": 194.19
+      },
+      "wgs84": {
+        "lon": 18.064722,
+        "lat": 59.324722
+      },
+      "labelAnchor": {
+        "x": -475.45,
+        "y": 84.5,
+        "z": 194.19
+      },
+      "footprintRadius": 36.4,
+      "model": {
+        "section": "landmarks/riddarholmen-church.lmr",
+        "bounds": {
+          "min": [
+            -36.5,
+            0,
+            -18.35
+          ],
+          "max": [
+            36.3,
+            80.5,
+            16.55
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-f715ef23e7d3",
+        "sourceSha256": "f715ef23e7d3bbaedd36175eb87683e040189d0a9ea53e2c14cb754b4ca9cef4",
+        "validated": true,
+        "yaw": 0.1386
+      },
+      "image": {
+        "section": "images/riddarholmen-church.webp",
+        "alt": "Photograph of Riddarholmen Church in stockholm-gamla-stan showing the landmark's real architecture",
+        "author": "Alexandru Baboş Albabos",
+        "license": "CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rhkyrkan_fr_staden.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -475.45,
+          37,
+          194.19
+        ],
+        "yaw": 1.1504,
+        "zoomIndex": 1,
+        "orbitSeconds": 20,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 3,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -475.45,
+          37,
+          194.19
+        ],
+        "yaw": 1.1386,
+        "zoomIndex": 0
+      },
+      "summary": "Standing on Riddarholmen island close to Stockholm's Royal Palace, this medieval Brick Gothic church belonged to a Franciscan Greyfriars friary and is now used for royal burials and commemoration rather than regular parish services. Its brick Gothic walls and pointed-arch details are crowned by a remarkably slender 42-metre latticework cast-iron spire, a striking feature of the Stockholm skyline.",
+      "fact": "Its earlier wooden, copper-clad spire was destroyed by fire in 1835. The neo-Gothic replacement raised in 1838–1840 is a latticework cast-iron structure—42 metres tall, 125 tonnes in weight and assembled from 2,000 iron pieces.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Riddarholmen_Church",
+          "title": "Riddarholmen Church",
+          "language": "en",
+          "revision": "1388220942",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q657118",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "roman-forum",
+      "cityId": "rome-historic-centre",
+      "name": "Roman Forum",
+      "localName": "Foro Romano",
+      "aliases": [
+        "Forum Romanum",
+        "Forum Magnum"
+      ],
+      "countryCode": "IT",
+      "category": "ruins",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 98,
+      "position": {
+        "x": 1009.84,
+        "y": 0,
+        "z": 624.92
+      },
+      "wgs84": {
+        "lon": 12.4852,
+        "lat": 41.8922
+      },
+      "labelAnchor": {
+        "x": 1009.84,
+        "y": 31.8,
+        "z": 624.92
+      },
+      "footprintRadius": 84.8,
+      "model": {
+        "section": "landmarks/roman-forum.lmr",
+        "bounds": {
+          "min": [
+            -79.5,
+            0,
+            -63.6
+          ],
+          "max": [
+            89.996,
+            27.8,
+            40
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-ff114060f983",
+        "sourceSha256": "ff114060f983a5bf05b015d6220e1ddbf44eccefa8f27d86f7bc83681f6b85f1",
+        "validated": true,
+        "yaw": 0
+      },
+      "image": {
+        "section": "images/roman-forum.webp",
+        "alt": "Photograph of Roman Forum in rome-historic-centre showing the landmark's real architecture",
+        "author": "This Photo was taken by Wolfgang Moroder . Feel free to use my photos, but please mention me as the author and send me a message . This image is not in the publ",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          1009.84,
+          12.8,
+          624.92
+        ],
+        "yaw": 0.75,
+        "zoomIndex": -1,
+        "orbitSeconds": 20,
+        "minZoomIndex": -2,
+        "maxZoomIndex": 1,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          1009.84,
+          12.8,
+          624.92
+        ],
+        "yaw": 0.9,
+        "zoomIndex": -2
+      },
+      "summary": "Lying between Rome's Palatine and Capitoline Hills, the Roman Forum began as a marketplace and became the political, legal, religious and commercial heart of ancient Rome. Its rectangular open plaza is framed today by temple podiums, broken colonnades, basilica foundations, the Curia Julia and triumphal arches. Monuments ranging from the archaic Regia and Temple of Vesta to Constantine's Basilica of Maxentius reflect centuries of rebuilding rather than a single planned complex.",
+      "fact": "The Basilica of Maxentius, completed under Constantine in 312 AD, was the last major expansion of the Forum complex and returned the political centre there.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Roman_Forum",
+          "title": "Roman Forum",
+          "language": "en",
+          "revision": "1391548614",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q180212",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
     },
     {
       "schemaVersion": 1,
@@ -4865,6 +8063,113 @@
     },
     {
       "schemaVersion": 1,
+      "id": "royal-castle-warsaw",
+      "cityId": "warsaw-old-town",
+      "name": "Royal Castle",
+      "localName": "Zamek Królewski w Warszawie",
+      "aliases": [
+        "Royal Castle, Warsaw",
+        "Warsaw Royal Castle",
+        "Zamek Królewski"
+      ],
+      "countryCode": "PL",
+      "category": "castle",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 97,
+      "position": {
+        "x": 264.8,
+        "y": 0,
+        "z": -738.84
+      },
+      "wgs84": {
+        "lon": 21.014167,
+        "lat": 52.247778
+      },
+      "labelAnchor": {
+        "x": 264.8,
+        "y": 55.3,
+        "z": -738.84
+      },
+      "footprintRadius": 50.5,
+      "model": {
+        "section": "landmarks/royal-castle-warsaw.lmr",
+        "bounds": {
+          "min": [
+            -17.13,
+            0,
+            -37.8
+          ],
+          "max": [
+            83.9,
+            51.3,
+            25.8
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-21816a867b58",
+        "sourceSha256": "21816a867b580c2145797dc8231d5c8964c33b6fc493f43719826d188b1d0789",
+        "validated": true,
+        "yaw": 0
+      },
+      "image": {
+        "section": "images/royal-castle-warsaw.webp",
+        "alt": "Photograph of Royal Castle in warsaw-old-town showing the landmark's real architecture",
+        "author": "Chris Olszewski",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Castle_in_Warsaw,_Poland,_2022,_03.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          264.8,
+          25,
+          -738.84
+        ],
+        "yaw": -2.4,
+        "zoomIndex": 0,
+        "orbitSeconds": 20,
+        "minZoomIndex": -1,
+        "maxZoomIndex": 2,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          264.8,
+          25,
+          -738.84
+        ],
+        "yaw": -2.4,
+        "zoomIndex": -1
+      },
+      "summary": "Standing on Castle Square at the entrance to Warsaw's Old Town, the Royal Castle is the former seat of Poland's monarchs and parliament and now houses a state museum. Its reconstructed red-brick Mannerist-Baroque front is dominated by the central Sigismund's Tower clock tower, with square corner towers and bulbous spires punctuating its long brick elevations.",
+      "fact": "The Great Sejm adopted Poland's Constitution of 3 May 1791 within these walls. After German forces deliberately demolished the castle in September 1944, reconstruction was approved in 1971 using surviving fragments, historical records and rescued artworks, and the restored interiors opened to the public in 1984.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Royal_Castle,_Warsaw",
+          "title": "Royal Castle, Warsaw",
+          "language": "en",
+          "revision": "1391418765",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q756098",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
       "id": "royal-palace-amsterdam",
       "cityId": "amsterdam-centrum",
       "name": "Royal Palace of Amsterdam",
@@ -4956,6 +8261,113 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q1056152",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "royal-palace-stockholm",
+      "cityId": "stockholm-gamla-stan",
+      "name": "Royal Palace",
+      "localName": "Stockholms slott",
+      "aliases": [
+        "Stockholm Palace",
+        "Kungliga slottet",
+        "Stockholm Royal Palace"
+      ],
+      "countryCode": "SE",
+      "category": "palace",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 97,
+      "position": {
+        "x": -78.79,
+        "y": 0,
+        "z": -30.13
+      },
+      "wgs84": {
+        "lon": 18.071667,
+        "lat": 59.326667
+      },
+      "labelAnchor": {
+        "x": -78.79,
+        "y": 36.7,
+        "z": -30.13
+      },
+      "footprintRadius": 115.4,
+      "model": {
+        "section": "landmarks/royal-palace-stockholm.lmr",
+        "bounds": {
+          "min": [
+            -114.85,
+            0,
+            -61.85
+          ],
+          "max": [
+            115.89,
+            32.7,
+            61.88
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-730c15ce706d",
+        "sourceSha256": "730c15ce706dd21fdec3c444b592504a8d3430ad0b1bdf4ffbc7bee01708cd0b",
+        "validated": true,
+        "yaw": 0
+      },
+      "image": {
+        "section": "images/royal-palace-stockholm.webp",
+        "alt": "Photograph of Royal Palace in stockholm-gamla-stan showing the landmark's real architecture",
+        "author": "Magnus Johansson",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Royal_Palace_(15891592359).jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -78.79,
+          15,
+          -30.13
+        ],
+        "yaw": 0.75,
+        "zoomIndex": -2,
+        "orbitSeconds": 20,
+        "minZoomIndex": -3,
+        "maxZoomIndex": 0,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -78.79,
+          15,
+          -30.13
+        ],
+        "yaw": 1,
+        "zoomIndex": -2
+      },
+      "summary": "On Stadsholmen in northern Gamla stan, Stockholm's Royal Palace stands by the Norrström waterfront as the Swedish monarch's official residence and the seat of the Royal Court. Nicodemus Tessin the Younger's vast Baroque quadrangle groups four sandstone-and-brick wings around an inner courtyard, with regular window rows, copper roofs, stone balustrades, a stern Roman Baroque north front and an ornate triumphal-arch south facade.",
+      "fact": "It rises on the site of the medieval Tre Kronor Castle, destroyed by fire on 7 May 1697. Construction of Tessin's new palace was halted from 1709 to 1727 during the Great Northern War, and King Adolf Frederick and Queen Louisa Ulrika did not move in until 1754.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Stockholm_Palace",
+          "title": "Stockholm Palace",
+          "language": "en",
+          "revision": "1381320246",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q750444",
           "accessedAt": "2026-12-25",
           "license": "CC0-1.0"
         },
@@ -5144,6 +8556,114 @@
     },
     {
       "schemaVersion": 1,
+      "id": "sanssouci-palace",
+      "cityId": "potsdam-sanssouci",
+      "name": "Sanssouci Palace",
+      "localName": "Schloss Sanssouci",
+      "aliases": [
+        "Schloss Sanssouci",
+        "Sanssouci",
+        "Sanssouci Palace Potsdam"
+      ],
+      "countryCode": "DE",
+      "category": "palace",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 97,
+      "position": {
+        "x": -14.6,
+        "y": 0,
+        "z": -120.2
+      },
+      "wgs84": {
+        "lon": 13.038626,
+        "lat": 52.403257
+      },
+      "labelAnchor": {
+        "x": -14.6,
+        "y": 22.5,
+        "z": -120.2
+      },
+      "footprintRadius": 67.7,
+      "suppressionRadius": 35,
+      "model": {
+        "section": "landmarks/sanssouci-palace.lmr",
+        "bounds": {
+          "min": [
+            -67.67,
+            0,
+            -14.775
+          ],
+          "max": [
+            67.67,
+            18.48,
+            36.1
+          ]
+        },
+        "sourceRevision": "atlas-germany-expansion-v1.0.0-b6766cb2a84c",
+        "sourceSha256": "b6766cb2a84cb64323ed49ec39e1f59d0a26205f68d79f46306778171d17abad",
+        "validated": true,
+        "yaw": 0.0682
+      },
+      "image": {
+        "section": "images/sanssouci-palace.webp",
+        "alt": "Photograph of Sanssouci Palace in potsdam-sanssouci showing the landmark's real architecture",
+        "author": "ernstol",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schloss_Sanssouci_2014.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -14.6,
+          8.5,
+          -120.2
+        ],
+        "yaw": 0.3482,
+        "zoomIndex": 0,
+        "orbitSeconds": 20,
+        "minZoomIndex": -1,
+        "maxZoomIndex": 2,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -14.6,
+          8.5,
+          -120.2
+        ],
+        "yaw": 0.5982,
+        "zoomIndex": -1
+      },
+      "summary": "Sanssouci Palace is the intimate Rococo summer residence of Prussian King Frederick the Great in Potsdam, near Berlin, built between 1745 and 1747 as a private retreat from court ceremony. Its style is known as Frederician Rococo, shaped by the king's personal taste. Rather than a vast baroque palace, it is a single-storey villa with just ten principal rooms, crowning a terraced hill above a park of temples and follies.",
+      "fact": "Architect Georg Wenzeslaus von Knobelsdorff was dismissed in 1746 over a disagreement about the palace's site within the park, and Dutch architect Jan Bouman was brought in to complete Sanssouci.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sanssouci",
+          "title": "Sanssouci",
+          "language": "en",
+          "revision": "1391424586",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q151330",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
       "id": "santa-maria-del-mar",
       "cityId": "barcelona-gotic",
       "name": "Basílica de Santa Maria del Mar",
@@ -5235,6 +8755,327 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q908802",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sao-jorge-castle",
+      "cityId": "lisbon-tagus-centre",
+      "name": "São Jorge Castle",
+      "localName": "Castelo de São Jorge",
+      "aliases": [
+        "Saint George's Castle Lisbon",
+        "St. George's Castle Lisbon",
+        "Castle of São Jorge"
+      ],
+      "countryCode": "PT",
+      "category": "castle",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 95,
+      "position": {
+        "x": 3542.06,
+        "y": 0,
+        "z": -1257.95
+      },
+      "wgs84": {
+        "lon": -9.13333,
+        "lat": 38.71389
+      },
+      "labelAnchor": {
+        "x": 3542.06,
+        "y": 38.3,
+        "z": -1257.95
+      },
+      "footprintRadius": 85.3,
+      "model": {
+        "section": "landmarks/sao-jorge-castle.lmr",
+        "bounds": {
+          "min": [
+            -86.535,
+            0,
+            -76.351
+          ],
+          "max": [
+            84.065,
+            34.25,
+            74.044
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-7d316e3af149",
+        "sourceSha256": "7d316e3af14972816166f5b8473e60a6361466d458d6a321f039d8d6bf52614f",
+        "validated": true,
+        "yaw": 0.9968
+      },
+      "image": {
+        "section": "images/sao-jorge-castle.webp",
+        "alt": "Photograph of São Jorge Castle in lisbon-tagus-centre showing the landmark's real architecture",
+        "author": "Wikimedia Commons contributor",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castelo_Sao_Jorge_Lisboa_1.JPG"
+      },
+      "quizCamera": {
+        "target": [
+          3542.06,
+          15.8,
+          -1257.95
+        ],
+        "yaw": 1.7468,
+        "zoomIndex": -2,
+        "orbitSeconds": 20,
+        "minZoomIndex": -3,
+        "maxZoomIndex": 0,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          3542.06,
+          15.8,
+          -1257.95
+        ],
+        "yaw": 1.9968,
+        "zoomIndex": -2
+      },
+      "summary": "Crowning a hilltop in Lisbon's Santa Maria Maior district, São Jorge Castle is a historic citadel commanding views over the city and the Tagus. Occupied successively by Phoenicians, Carthaginians, Romans, and Moors before Portuguese forces took it in the 1147 Siege of Lisbon, the hill later housed a royal palace, barracks, and royal archive. Today its rectangular keep with ten stone towers, crenellated curtain walls, dry moat, and terraced courtyard preserve a medieval fortress atmosphere.",
+      "fact": "From 1378, Portugal's royal records were kept in the castle's Torre do Tombo — literally 'Tower of the Archive' — giving the national archive a name it kept long after relocating. Today that tower, known as the Tower of Ulysses, contains a camera obscura installed in 1998 that gives a 360-degree view of Lisbon and the Tagus.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/S%C3%A3o_Jorge_Castle",
+          "title": "São Jorge Castle",
+          "language": "en",
+          "revision": "1379583700",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q636780",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "sigismunds-column",
+      "cityId": "warsaw-old-town",
+      "name": "Sigismund's Column",
+      "localName": "Kolumna Zygmunta III Wazy",
+      "aliases": [
+        "Sigismund's Column, Warsaw",
+        "Kolumna Zygmunta",
+        "Sigismund III Vasa Column"
+      ],
+      "countryCode": "PL",
+      "category": "monument",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 93,
+      "position": {
+        "x": 211,
+        "y": 0,
+        "z": -680.54
+      },
+      "wgs84": {
+        "lon": 21.013389,
+        "lat": 52.24725
+      },
+      "labelAnchor": {
+        "x": 211,
+        "y": 26.8,
+        "z": -680.54
+      },
+      "footprintRadius": 8,
+      "model": {
+        "section": "landmarks/sigismunds-column.lmr",
+        "bounds": {
+          "min": [
+            -3.15,
+            0,
+            -3.15
+          ],
+          "max": [
+            3.15,
+            22.78,
+            3.15
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-4674ce110f14",
+        "sourceSha256": "4674ce110f1411debccea4f6a224d16e8e4e6394ba7fbf49f9737560c6c9fbf4",
+        "validated": true,
+        "yaw": -0.7629
+      },
+      "image": {
+        "section": "images/sigismunds-column.webp",
+        "alt": "Photograph of Sigismund's Column in warsaw-old-town showing the landmark's real architecture",
+        "author": "Voyager747",
+        "license": "CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kolumna_Zygmunta_III_Wazy,Warszawa.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          211,
+          10.5,
+          -680.54
+        ],
+        "yaw": -0.0129,
+        "zoomIndex": 3,
+        "orbitSeconds": 20,
+        "minZoomIndex": 2,
+        "maxZoomIndex": 5,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          211,
+          10.5,
+          -680.54
+        ],
+        "yaw": 0.2371,
+        "zoomIndex": 2
+      },
+      "summary": "Rising on Castle Square before the Royal Castle in Warsaw, this monument honours King Sigismund III Vasa, who moved Poland's capital from Kraków to Warsaw. A 2.75-metre bronze figure of the armoured, crowned king stands above a granite Corinthian column and eagles-adorned socle, holding a cross and sabre in a dignified, vertical silhouette.",
+      "fact": "Erected in 1644, it is regarded as the first secular monument in column form of the modern era. Its 2.75-metre bronze figure holds a Latin cross in his left hand and a sabre in his right, above a Corinthian column now of granite though formerly of red marble.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sigismund%27s_Column",
+          "title": "Sigismund's Column",
+          "language": "en",
+          "revision": "1391419505",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q958585",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "spanish-steps",
+      "cityId": "rome-historic-centre",
+      "name": "Spanish Steps",
+      "localName": "Scalinata di Trinità dei Monti",
+      "aliases": [
+        "Spanish Staircase",
+        "Steps of Trinità dei Monti",
+        "Piazza di Spagna Steps"
+      ],
+      "countryCode": "IT",
+      "category": "monument",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 94,
+      "position": {
+        "x": 815.06,
+        "y": 0,
+        "z": -913.66
+      },
+      "wgs84": {
+        "lon": 12.48278,
+        "lat": 41.90611
+      },
+      "labelAnchor": {
+        "x": 815.06,
+        "y": 64.5,
+        "z": -913.66
+      },
+      "footprintRadius": 76.1,
+      "model": {
+        "section": "landmarks/spanish-steps.lmr",
+        "bounds": {
+          "min": [
+            -67.2,
+            0,
+            -27.1
+          ],
+          "max": [
+            85,
+            60.5,
+            27.1
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-95597e60c6dc",
+        "sourceSha256": "95597e60c6dcccebccda8311a5140b5bd1ec21c83aab3b81571a6fcc12129a5a",
+        "validated": true,
+        "yaw": 0.4507
+      },
+      "image": {
+        "section": "images/spanish-steps.webp",
+        "alt": "Photograph of Spanish Steps in rome-historic-centre showing the landmark's real architecture",
+        "author": "Arnaud 25",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_di_Spagna_(Rome)_0004.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          815.06,
+          27.8,
+          -913.66
+        ],
+        "yaw": -1.05,
+        "zoomIndex": 0,
+        "orbitSeconds": 20,
+        "minZoomIndex": -1,
+        "maxZoomIndex": 2,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          815.06,
+          27.8,
+          -913.66
+        ],
+        "yaw": -0.6,
+        "zoomIndex": -1
+      },
+      "summary": "In central Rome, this monumental eighteenth-century stairway climbs a steep Pincian slope between Piazza di Spagna at its foot and Piazza Trinità dei Monti before the French church of Trinità dei Monti above. Designed by Francesco de Sanctis and Alessandro Specchi, its 135 travertine steps fan outward and fold back through curved flights, terraces and balustraded landings. At the bottom of the square sits the boat-shaped Baroque Fontana della Barcaccia.",
+      "fact": "The stairway was built in 1723–1725, financed from a bequest left in 1660 by the French diplomat Étienne Gueffier.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Spanish_Steps",
+          "title": "Spanish Steps",
+          "language": "en",
+          "revision": "1390360599",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q848072",
           "accessedAt": "2026-12-25",
           "license": "CC0-1.0"
         },
@@ -5568,6 +9409,113 @@
     },
     {
       "schemaVersion": 1,
+      "id": "st-johns-archcathedral-warsaw",
+      "cityId": "warsaw-old-town",
+      "name": "St. John's Archcathedral",
+      "localName": "Archikatedra św. Jana w Warszawie",
+      "aliases": [
+        "St John's Archcathedral, Warsaw",
+        "St. John the Baptist Archcathedral",
+        "Archikatedra św. Jana Chrzciciela"
+      ],
+      "countryCode": "PL",
+      "category": "cathedral",
+      "status": "quiz-ready",
+      "difficulty": 3,
+      "importance": 90,
+      "position": {
+        "x": 230.93,
+        "y": 0,
+        "z": -860.27
+      },
+      "wgs84": {
+        "lon": 21.013611,
+        "lat": 52.248889
+      },
+      "labelAnchor": {
+        "x": 230.93,
+        "y": 64.7,
+        "z": -860.27
+      },
+      "footprintRadius": 37.7,
+      "model": {
+        "section": "landmarks/st-johns-archcathedral-warsaw.lmr",
+        "bounds": {
+          "min": [
+            -37.45,
+            0,
+            -18.75
+          ],
+          "max": [
+            37.9,
+            60.7,
+            18.75
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-ae62386f40dc",
+        "sourceSha256": "ae62386f40dc586a40c25b4a9a767a16422bcc0b0c94f8995b55a94318ff063a",
+        "validated": true,
+        "yaw": 0.7281
+      },
+      "image": {
+        "section": "images/st-johns-archcathedral-warsaw.webp",
+        "alt": "Photograph of St. John's Archcathedral in warsaw-old-town showing the landmark's real architecture",
+        "author": "Marcelus",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:StJohnsCathedralWarsawFacade.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          230.93,
+          27.9,
+          -860.27
+        ],
+        "yaw": 1.4781,
+        "zoomIndex": 1,
+        "orbitSeconds": 20,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 3,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          230.93,
+          27.9,
+          -860.27
+        ],
+        "yaw": 1.7281,
+        "zoomIndex": 0
+      },
+      "summary": "Set along Świętojańska Street in Warsaw's Old Town beside the Jesuit Church, St John's is the mother church of the Archdiocese of Warsaw and one of Poland's national pantheons. Its red-brick Gothic elevations and profiled-brick pointed-arch portal were recreated after the war in Masovian Gothic form, restoring the original roof height, with a belfry beside the front entrance.",
+      "fact": "During the 1944 Warsaw Uprising an explosive-laden tank was driven into the church and its remains were later blown up with TNT, destroying 90% of its walls. Rebuilt in Masovian Gothic style to Jan Zachwatowicz's design, it was reconsecrated on 9 June 1960.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/St._John%27s_Archcathedral,_Warsaw",
+          "title": "St. John's Archcathedral, Warsaw",
+          "language": "en",
+          "revision": "1391422847",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q648754",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
       "id": "st-nicholas-church-leipzig",
       "cityId": "leipzig-center",
       "name": "St. Nicholas Church",
@@ -5777,6 +9725,220 @@
         "maxZoomIndex": 4,
         "validated": true
       }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "st-peters-basilica",
+      "cityId": "rome-historic-centre",
+      "name": "St. Peter's Basilica",
+      "localName": "Basilica di San Pietro in Vaticano",
+      "aliases": [
+        "Saint Peter's Basilica",
+        "Basilica of Saint Peter",
+        "Papal Basilica of Saint Peter in the Vatican"
+      ],
+      "countryCode": "VA",
+      "category": "basilica",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 100,
+      "position": {
+        "x": -1613.55,
+        "y": 0,
+        "z": -489.03
+      },
+      "wgs84": {
+        "lon": 12.453417,
+        "lat": 41.902222
+      },
+      "labelAnchor": {
+        "x": -1613.55,
+        "y": 140.5,
+        "z": -489.03
+      },
+      "footprintRadius": 217.8,
+      "model": {
+        "section": "landmarks/st-peters-basilica.lmr",
+        "bounds": {
+          "min": [
+            -116.428,
+            0,
+            -93
+          ],
+          "max": [
+            104.428,
+            136.5,
+            342.511
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-fffc6dba45a1",
+        "sourceSha256": "fffc6dba45a12e0e5f20431c3d1033e1081a3957971ab6f683826596410ec362",
+        "validated": true,
+        "yaw": 1.5777
+      },
+      "image": {
+        "section": "images/st-peters-basilica.webp",
+        "alt": "Photograph of St. Peter's Basilica in rome-historic-centre showing the landmark's real architecture",
+        "author": "Alvesgaspar",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -1613.55,
+          62.8,
+          -489.03
+        ],
+        "yaw": -1.4298,
+        "zoomIndex": -3,
+        "orbitSeconds": 20,
+        "minZoomIndex": -3,
+        "maxZoomIndex": 0,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -1613.55,
+          62.8,
+          -489.03
+        ],
+        "yaw": 1.55,
+        "zoomIndex": -2
+      },
+      "summary": "Standing in Vatican City, the independent microstate enclaved within Rome, St. Peter's Basilica is a Renaissance church built between 1506 and 1626 to replace Constantine's fourth-century basilica. Designed principally by Bramante, Michelangelo and Maderno, its monumental facade and attic are crowned by statues, while Michelangelo's towering dome dominates the skyline. Bernini's sweeping elliptical colonnades embrace the adjoining St. Peter's Square, framing one of the grandest ceremonial approaches in Europe.",
+      "fact": "Although St. Peter's is the world's largest church by interior measure, it is not a cathedral because it is not a bishop's seat; Rome's cathedral is Saint John Lateran.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica",
+          "title": "St. Peter's Basilica",
+          "language": "en",
+          "revision": "1391415341",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12512",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "st-stephens-basilica-budapest",
+      "cityId": "budapest-danube-centre",
+      "name": "St. Stephen's Basilica",
+      "localName": "Szent István-bazilika",
+      "aliases": [
+        "St. Stephen's Basilica Budapest",
+        "Budapest Basilica of St. Stephen",
+        "Szent István-bazilika Budapest"
+      ],
+      "countryCode": "HU",
+      "category": "basilica",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 91,
+      "position": {
+        "x": 750.26,
+        "y": 0,
+        "z": 79.22
+      },
+      "wgs84": {
+        "lon": 19.053889,
+        "lat": 47.500833
+      },
+      "labelAnchor": {
+        "x": 750.26,
+        "y": 99.9,
+        "z": 79.22
+      },
+      "footprintRadius": 47.2,
+      "model": {
+        "section": "landmarks/st-stephens-basilica-budapest.lmr",
+        "bounds": {
+          "min": [
+            -50.2,
+            0,
+            -31.7
+          ],
+          "max": [
+            44.2,
+            95.9,
+            31.7
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-66cd7bce6524",
+        "sourceSha256": "66cd7bce65248b9c9c843d880d342b1c64aec416026febe0a32cf5842e818ad1",
+        "validated": true,
+        "yaw": 0.1685
+      },
+      "image": {
+        "section": "images/st-stephens-basilica-budapest.webp",
+        "alt": "Photograph of St. Stephen's Basilica in budapest-danube-centre showing the landmark's real architecture",
+        "author": "Marc Ryckaert ( MJJR )",
+        "license": "CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Budapest_Szent_Istvan_Bazilika_R01.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          750.26,
+          44.1,
+          79.22
+        ],
+        "yaw": -1.4,
+        "zoomIndex": 0,
+        "orbitSeconds": 20,
+        "minZoomIndex": -1,
+        "maxZoomIndex": 2,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          750.26,
+          44.1,
+          79.22
+        ],
+        "yaw": -0.93,
+        "zoomIndex": -1
+      },
+      "summary": "In the Lipótváros district of central Budapest on the Pest side, St. Stephen's Basilica is the largest church in Budapest and a Catholic co-cathedral honouring Hungary's first king, Stephen. Begun in 1851 and completed in the early twentieth century, its classical exterior blends neoclassical and neo-Renaissance forms with a columned entrance front, mosaic tympanum, two large bell towers, and a central dome. At 96 metres tall, its dome matches the Hungarian Parliament.",
+      "fact": "The basilica's southern bell tower holds Hungary's largest bell, the bourdon known as the Great St. Stephen Bell, weighing over nine tonnes. Meanwhile, its 96-metre height matches the Parliament to symbolize the equal importance of spiritual and worldly thought, and regulations long barred taller buildings in Budapest.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/St._Stephen%27s_Basilica",
+          "title": "St. Stephen's Basilica",
+          "language": "en",
+          "revision": "1392660795",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q338665",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
     },
     {
       "schemaVersion": 1,
@@ -5992,6 +10154,862 @@
     },
     {
       "schemaVersion": 1,
+      "id": "stockholm-cathedral",
+      "cityId": "stockholm-gamla-stan",
+      "name": "Stockholm Cathedral",
+      "localName": "Storkyrkan",
+      "aliases": [
+        "Stockholms domkyrka",
+        "Sankt Nikolai kyrka",
+        "Church of Saint Nicholas, Stockholm"
+      ],
+      "countryCode": "SE",
+      "category": "cathedral",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 90,
+      "position": {
+        "x": -154.38,
+        "y": 0,
+        "z": 73.78
+      },
+      "wgs84": {
+        "lon": 18.070556,
+        "lat": 59.325833
+      },
+      "labelAnchor": {
+        "x": -154.38,
+        "y": 67.2,
+        "z": 73.78
+      },
+      "footprintRadius": 35.7,
+      "model": {
+        "section": "landmarks/stockholm-cathedral.lmr",
+        "bounds": {
+          "min": [
+            -31.6,
+            0,
+            -20.6
+          ],
+          "max": [
+            39.762,
+            63.2,
+            19.95
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-ff94e287c9bb",
+        "sourceSha256": "ff94e287c9bb2e9756d4fb0b51b5ca40b68a5e0717d44766646b1f02ad995146",
+        "validated": true,
+        "yaw": 0.3626
+      },
+      "image": {
+        "section": "images/stockholm-cathedral.webp",
+        "alt": "Photograph of Stockholm Cathedral in stockholm-gamla-stan showing the landmark's real architecture",
+        "author": "ArildV",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Storkyrkan_2025_01.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -154.38,
+          29.1,
+          73.78
+        ],
+        "yaw": 1.5708,
+        "zoomIndex": 1,
+        "orbitSeconds": 20,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 3,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -154.38,
+          29.1,
+          73.78
+        ],
+        "yaw": 1.3626,
+        "zoomIndex": 0
+      },
+      "summary": "Stockholm Cathedral, or Storkyrkan, stands in Gamla stan between the Royal Palace and Stortorget as the city's oldest church and the seat of the Bishop of Stockholm within the Church of Sweden. Its uniformly Baroque brick exterior, shaped by eighteenth-century rebuilding, uses buttresses treated as pilasters, moulded gables and a western tower housing the main entrance, concealing a medieval hall church.",
+      "fact": "Mass was first celebrated in Swedish here during the Reformation, and for centuries Storkyrkan served as a coronation church. Despite its medieval origins, its exterior now looks uniformly Baroque after eighteenth-century changes, and Crown Princess Victoria married Daniel Westling inside in 2010.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Storkyrkan",
+          "title": "Storkyrkan",
+          "language": "en",
+          "revision": "1380779136",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1133075",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "stockholm-city-hall",
+      "cityId": "stockholm-gamla-stan",
+      "name": "Stockholm City Hall",
+      "localName": "Stockholms stadshus",
+      "aliases": [
+        "Stadshuset",
+        "City Hall, Stockholm",
+        "Stockholm Stadshus"
+      ],
+      "countryCode": "SE",
+      "category": "town-hall",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 98,
+      "position": {
+        "x": -1040.01,
+        "y": 0,
+        "z": -122.76
+      },
+      "wgs84": {
+        "lon": 18.054722,
+        "lat": 59.3275
+      },
+      "labelAnchor": {
+        "x": -1040.01,
+        "y": 110,
+        "z": -122.76
+      },
+      "footprintRadius": 61.2,
+      "model": {
+        "section": "landmarks/stockholm-city-hall.lmr",
+        "bounds": {
+          "min": [
+            -61.2,
+            0,
+            -41.2
+          ],
+          "max": [
+            61.2,
+            106,
+            42
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-352a157abe36",
+        "sourceSha256": "352a157abe36f51c934f84a5517cb850fce041aeaedb60aa492725320d978718",
+        "validated": true,
+        "yaw": 0
+      },
+      "image": {
+        "section": "images/stockholm-city-hall.webp",
+        "alt": "Photograph of Stockholm City Hall in stockholm-gamla-stan showing the landmark's real architecture",
+        "author": "ArildV",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholms_stadshus_February_2026_02.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -1040.01,
+          48.8,
+          -122.76
+        ],
+        "yaw": 0.2264,
+        "zoomIndex": 0,
+        "orbitSeconds": 20,
+        "minZoomIndex": -1,
+        "maxZoomIndex": 2,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -1040.01,
+          48.8,
+          -122.76
+        ],
+        "yaw": 1,
+        "zoomIndex": -1
+      },
+      "summary": "Rising on the eastern tip of Kungsholmen beside Riddarfjärden, Stockholm City Hall is Ragnar Östberg's monumental National Romantic seat of the municipality. Massive dark-red brick walls, patterned window openings, courtyard-inspired arcades and small turrets give it a rugged yet ornate character, dominated at its southeast corner by a 106-metre tower topped by the Three Crowns, Sweden's national symbol.",
+      "fact": "Alongside its role as venue of the Nobel Prize banquet, its 106-metre tower is a landmark in its own right, reached by roughly 365 steps above Riddarfjärden.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Stockholm_City_Hall",
+          "title": "Stockholm City Hall",
+          "language": "en",
+          "revision": "1380162343",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q648483",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "swedish-parliament-house",
+      "cityId": "stockholm-gamla-stan",
+      "name": "Swedish Parliament House",
+      "localName": "Riksdagshuset",
+      "aliases": [
+        "Parliament House, Stockholm",
+        "Swedish Riksdag Building",
+        "Riksdag House, Stockholm"
+      ],
+      "countryCode": "SE",
+      "category": "parliament",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 90,
+      "position": {
+        "x": -315.17,
+        "y": 0,
+        "z": -122.76
+      },
+      "wgs84": {
+        "lon": 18.0675,
+        "lat": 59.3275
+      },
+      "labelAnchor": {
+        "x": -315.17,
+        "y": 40.7,
+        "z": -122.76
+      },
+      "footprintRadius": 55.7,
+      "model": {
+        "section": "landmarks/swedish-parliament-house.lmr",
+        "bounds": {
+          "min": [
+            -55.665,
+            0,
+            -37.04
+          ],
+          "max": [
+            55.665,
+            36.7,
+            35.275
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-1f0cdd81ab80",
+        "sourceSha256": "1f0cdd81ab8090d0dcbc9a8f5a93bb68026b430a31ef75e30399acd3b28802c1",
+        "validated": true,
+        "yaw": 0
+      },
+      "image": {
+        "section": "images/swedish-parliament-house.webp",
+        "alt": "Photograph of Swedish Parliament House in stockholm-gamla-stan showing the landmark's real architecture",
+        "author": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_Sweden_Exterior-view-of-Riksdag-02.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -315.17,
+          16.9,
+          -122.76
+        ],
+        "yaw": 0.75,
+        "zoomIndex": 0,
+        "orbitSeconds": 20,
+        "minZoomIndex": -1,
+        "maxZoomIndex": 2,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -315.17,
+          16.9,
+          -122.76
+        ],
+        "yaw": 1,
+        "zoomIndex": -1
+      },
+      "summary": "Occupying nearly half of Helgeandsholmen island just north of the Royal Palace, this is the seat of Sweden's Riksdag. Built in 1897–1905 to Aron Johansson's design, its neo-Baroque East Wing is articulated by colossal Corinthian columns and pilasters, open colonnades linking projecting bays, and a classical cornice topped by a sculpted attic with a Mother Svea group.",
+      "fact": "During renovations in 1938–1942, the roof lost most of its rich ornaments, including obelisks and several 'apples of the Realm', partly so that Aron Johansson's neo-Baroque building would not outshine neighbouring Stockholm Palace.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Parliament_House,_Stockholm",
+          "title": "Parliament House, Stockholm",
+          "language": "en",
+          "revision": "1373566907",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1101073",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "szechenyi-chain-bridge",
+      "cityId": "budapest-danube-centre",
+      "name": "Széchenyi Chain Bridge",
+      "localName": "Széchenyi lánchíd",
+      "aliases": [
+        "Chain Bridge Budapest",
+        "Budapest Chain Bridge",
+        "Lánchíd"
+      ],
+      "countryCode": "HU",
+      "category": "bridge",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 97,
+      "position": {
+        "x": -38.84,
+        "y": 0,
+        "z": 286.69
+      },
+      "wgs84": {
+        "lon": 19.043611,
+        "lat": 47.498889
+      },
+      "labelAnchor": {
+        "x": -38.84,
+        "y": 44.3,
+        "z": 286.69
+      },
+      "footprintRadius": 191,
+      "model": {
+        "section": "landmarks/szechenyi-chain-bridge.lmr",
+        "bounds": {
+          "min": [
+            -179.64,
+            0,
+            -12.36
+          ],
+          "max": [
+            202.36,
+            40.3,
+            14.64
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-b2ee03654bee",
+        "sourceSha256": "b2ee03654bee065e9dc5c534c56f62cb41de0f7d47e42869e2b7398987f09715",
+        "validated": true,
+        "yaw": 0.2835
+      },
+      "image": {
+        "section": "images/szechenyi-chain-bridge.webp",
+        "alt": "Photograph of Széchenyi Chain Bridge in budapest-danube-centre showing the landmark's real architecture",
+        "author": "Wilfredo Rodríguez (Wilfredor)",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -38.84,
+          18.5,
+          286.69
+        ],
+        "yaw": 0.5453,
+        "zoomIndex": -2,
+        "orbitSeconds": 20,
+        "minZoomIndex": -3,
+        "maxZoomIndex": 0,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -38.84,
+          18.5,
+          286.69
+        ],
+        "yaw": 0.8,
+        "zoomIndex": -2
+      },
+      "summary": "Spanning the Danube in central Budapest, the Széchenyi Chain Bridge is a chain-suspension bridge whose iron chains pass over two massive stone towers between Pest's Széchenyi Square and Buda's Adam Clark Square. Designed by English engineer William Tierney Clark and built under Scottish engineer Adam Clark, this 375-metre bridge opened in 1849 as Hungary's first permanent crossing of the Danube. Cast-iron ornament and stone lions at its abutments complete its imposing structure.",
+      "fact": "According to a Hungarian legend, the bridge's stone lions have no tongues — but their tongues are really there, just not visible from below. Sculpted by János Marschalkó and installed at the abutments in 1852, the lions appeared three years after the bridge itself opened.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sz%C3%A9chenyi_Chain_Bridge",
+          "title": "Széchenyi Chain Bridge",
+          "language": "en",
+          "revision": "1384726575",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q465534",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "temple-of-athena-nike",
+      "cityId": "athens-historic-centre",
+      "name": "Temple of Athena Nike",
+      "localName": "Ναός Αθηνάς Νίκης",
+      "aliases": [
+        "Athena Nike Temple",
+        "Nike Temple of Athens",
+        "Naos Athinas Nikis"
+      ],
+      "countryCode": "GR",
+      "category": "temple",
+      "status": "quiz-ready",
+      "difficulty": 3,
+      "importance": 88,
+      "position": {
+        "x": -710.52,
+        "y": 0,
+        "z": -143.66
+      },
+      "wgs84": {
+        "lon": 23.7249,
+        "lat": 37.9715
+      },
+      "labelAnchor": {
+        "x": -710.52,
+        "y": 19.7,
+        "z": -143.66
+      },
+      "footprintRadius": 8,
+      "suppressionRadius": 35,
+      "model": {
+        "section": "landmarks/temple-of-athena-nike.lmr",
+        "bounds": {
+          "min": [
+            -5.4,
+            0,
+            -3.8
+          ],
+          "max": [
+            5.4,
+            15.7,
+            3.8
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-53ae63e43aa8",
+        "sourceSha256": "53ae63e43aa866d566427ed8695c81af468a6785cec244abdef50a6fb1721553",
+        "validated": true,
+        "yaw": -0.0841
+      },
+      "image": {
+        "section": "images/temple-of-athena-nike.webp",
+        "alt": "Photograph of Temple of Athena Nike in athens-historic-centre showing the landmark's real architecture",
+        "author": "Jebulon",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Temple_of_Athena_Nik%C3%A8_from_Propylaea,_Acropolis,_Athens,_Greece.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -720.3,
+          11.5,
+          -132.2
+        ],
+        "yaw": 0.6,
+        "zoomIndex": 5,
+        "orbitSeconds": 20,
+        "minZoomIndex": 2,
+        "maxZoomIndex": 5,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -720.3,
+          11.5,
+          -132.2
+        ],
+        "yaw": 0.9,
+        "zoomIndex": 5
+      },
+      "summary": "Perched on a steep bastion at the southwest corner of the Acropolis, immediately to the right of the Propylaea entrance, this tiny white-marble Ionic temple was completed around 420 BC to a design by Kallikrates. It is an amphiprostyle building with four monolithic columns on its east and west fronts and no surrounding colonnade along the sides. Its compact, jewel-like cella rises behind a parapet decorated with reliefs of winged Victories.",
+      "fact": "Its ancient cult image of Athena held a pomegranate in her right hand and a helmet in her left, pairing a symbol of peace with an emblem of war.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Temple_of_Athena_Nike",
+          "title": "Temple of Athena Nike",
+          "language": "en",
+          "revision": "1381533184",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q384813",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "temple-of-olympian-zeus",
+      "cityId": "athens-historic-centre",
+      "name": "Temple of Olympian Zeus",
+      "localName": "Ναός του Ολυμπίου Διός",
+      "aliases": [
+        "Olympieion",
+        "Columns of the Olympian Zeus",
+        "Temple of Zeus Olympios"
+      ],
+      "countryCode": "GR",
+      "category": "temple",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 92,
+      "position": {
+        "x": 16.08,
+        "y": 0,
+        "z": 95.22
+      },
+      "wgs84": {
+        "lon": 23.733078,
+        "lat": 37.969372
+      },
+      "labelAnchor": {
+        "x": 16.08,
+        "y": 25.6,
+        "z": 95.22
+      },
+      "footprintRadius": 56,
+      "model": {
+        "section": "landmarks/temple-of-olympian-zeus.lmr",
+        "bounds": {
+          "min": [
+            -61.5,
+            0,
+            -25.536
+          ],
+          "max": [
+            50.5,
+            21.57,
+            23.5
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-3e13e6d91765",
+        "sourceSha256": "3e13e6d917652964e67f1f1fd0024177cda9ddb04e0ea441c2eae7306e6841cf",
+        "validated": true,
+        "yaw": -0.1205
+      },
+      "image": {
+        "section": "images/temple-of-olympian-zeus.webp",
+        "alt": "Photograph of Temple of Olympian Zeus in athens-historic-centre showing the landmark's real architecture",
+        "author": "Jean-Pierre Dalbéra from Paris, France",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%27Olympieion_(Ath%C3%A8nes)_(30776483926).jpg"
+      },
+      "quizCamera": {
+        "target": [
+          16.08,
+          9.9,
+          95.22
+        ],
+        "yaw": 0.6295,
+        "zoomIndex": 0,
+        "orbitSeconds": 20,
+        "minZoomIndex": -1,
+        "maxZoomIndex": 2,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          16.08,
+          9.9,
+          95.22
+        ],
+        "yaw": 0.8795,
+        "zoomIndex": -1
+      },
+      "summary": "Southeast of the Acropolis in central Athens, this colossal temple precinct was begun in the sixth century BC under the Athenian tyrants and completed under Hadrian in the second century AD. Originally the largest temple in Greece, it was built as a monumental Corinthian colonnade of 104 columns. Today its open site is defined by sixteen standing columns whose fluted shafts and ornate capitals dwarf visitors below.",
+      "fact": "After being pillaged during a Germanic invasion in 267 AD, roughly a century after its completion, it probably never recovered and was later extensively quarried for building material.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Temple_of_Olympian_Zeus,_Athens",
+          "title": "Temple of Olympian Zeus, Athens",
+          "language": "en",
+          "revision": "1387436723",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1123019",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "trevi-fountain",
+      "cityId": "rome-historic-centre",
+      "name": "Trevi Fountain",
+      "localName": "Fontana di Trevi",
+      "aliases": [
+        "Fountain of Trevi",
+        "Trevi Fountain of Rome"
+      ],
+      "countryCode": "IT",
+      "category": "fountain",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 96,
+      "position": {
+        "x": 853.65,
+        "y": 0,
+        "z": -346.04
+      },
+      "wgs84": {
+        "lon": 12.483313,
+        "lat": 41.900932
+      },
+      "labelAnchor": {
+        "x": 853.65,
+        "y": 37.4,
+        "z": -346.04
+      },
+      "footprintRadius": 29,
+      "model": {
+        "section": "landmarks/trevi-fountain.lmr",
+        "bounds": {
+          "min": [
+            -31.5,
+            0,
+            -26
+          ],
+          "max": [
+            26.5,
+            33.4,
+            18
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-4c0e2acad279",
+        "sourceSha256": "4c0e2acad2790188b7c68fa98813b2c8628b9e48193087a9e1728b52b8ffa759",
+        "validated": true,
+        "yaw": 0
+      },
+      "image": {
+        "section": "images/trevi-fountain.webp",
+        "alt": "Photograph of Trevi Fountain in rome-historic-centre showing the landmark's real architecture",
+        "author": "NikonZ7II",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_-_Roma_cropped.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          853.65,
+          15.4,
+          -346.04
+        ],
+        "yaw": 0.15,
+        "zoomIndex": 2,
+        "orbitSeconds": 20,
+        "minZoomIndex": 1,
+        "maxZoomIndex": 4,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          853.65,
+          15.4,
+          -346.04
+        ],
+        "yaw": 0.67,
+        "zoomIndex": 1
+      },
+      "summary": "Set at the junction of three streets in Rome's Trevi district, this monumental Baroque fountain was designed by Nicola Salvi and completed by Giuseppe Pannini in 1762. Backed by the giant Corinthian pilasters and central triumphal arch of Palazzo Poli, it stages a sculptural rockwork cascade around Pietro Bracci's statue of Oceanus standing on a shell chariot drawn by hippocamps and guided by tritons. Water spills from multiple levels into a wide basin below.",
+      "fact": "It marks the terminal point of the Acqua Vergine, the modern revival of the Aqua Virgo aqueduct whose water source was located in 19 BC.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Trevi_Fountain",
+          "title": "Trevi Fountain",
+          "language": "en",
+          "revision": "1392443181",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q185382",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "vasa-museum",
+      "cityId": "stockholm-gamla-stan",
+      "name": "Vasa Museum",
+      "localName": "Vasamuseet",
+      "aliases": [
+        "Vasa Ship Museum",
+        "The Vasa Museum, Stockholm",
+        "Vasamuseet Stockholm"
+      ],
+      "countryCode": "SE",
+      "category": "museum",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 96,
+      "position": {
+        "x": 1036.06,
+        "y": 0,
+        "z": -175.99
+      },
+      "wgs84": {
+        "lon": 18.09139,
+        "lat": 59.32807
+      },
+      "labelAnchor": {
+        "x": 1036.06,
+        "y": 73,
+        "z": -175.99
+      },
+      "footprintRadius": 44,
+      "model": {
+        "section": "landmarks/vasa-museum.lmr",
+        "bounds": {
+          "min": [
+            -44,
+            0,
+            -30
+          ],
+          "max": [
+            44,
+            69,
+            34
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-5f9114d9b3a5",
+        "sourceSha256": "5f9114d9b3a5a9f65f468530f4d82ed6aa3d32c3d7938dd89eafacffdc51e167",
+        "validated": true,
+        "yaw": -1.545
+      },
+      "image": {
+        "section": "images/vasa-museum.webp",
+        "alt": "Photograph of Vasa Museum in stockholm-gamla-stan showing the landmark's real architecture",
+        "author": "Ad Meskens",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholm_Vasa_Museum_and_Nordic_Museum_09.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          1036.06,
+          31.7,
+          -175.99
+        ],
+        "yaw": -0.795,
+        "zoomIndex": 0,
+        "orbitSeconds": 20,
+        "minZoomIndex": -1,
+        "maxZoomIndex": 2,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          1036.06,
+          31.7,
+          -175.99
+        ],
+        "yaw": -0.545,
+        "zoomIndex": -1
+      },
+      "summary": "On Djurgården island in Stockholm, the Vasa Museum is a maritime museum purpose-built to enclose a salvaged seventeenth-century warship and opened in 1990. Its imposing silhouette is defined by a huge copper roof surmounted by stylised masts representing the ship's full rig height, above wooden-panel walls painted dark red, blue, tar black, ochre yellow and dark green beside the harbour.",
+      "fact": "The 64-gun warship Vasa sank on her maiden voyage in 1628 after sailing for only about 20 minutes, taking in water through her open lower gunports. Today she is the only almost fully intact salvaged seventeenth-century ship.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Vasa_Museum",
+          "title": "Vasa Museum",
+          "language": "en",
+          "revision": "1365939198",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q901371",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
       "id": "vienna-state-opera",
       "cityId": "vienna-innere-stadt",
       "name": "Vienna State Opera",
@@ -6083,6 +11101,113 @@
         {
           "type": "wikidata",
           "url": "https://www.wikidata.org/wiki/Q209937",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "warsaw-barbican",
+      "cityId": "warsaw-old-town",
+      "name": "Warsaw Barbican",
+      "localName": "Barbakan Warszawski",
+      "aliases": [
+        "Barbican of Warsaw",
+        "Barbakan w Warszawie",
+        "Warsaw Old Town Walls Barbican"
+      ],
+      "countryCode": "PL",
+      "category": "fortress",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 88,
+      "position": {
+        "x": -11.78,
+        "y": 0,
+        "z": -1052.28
+      },
+      "wgs84": {
+        "lon": 21.01,
+        "lat": 52.2506
+      },
+      "labelAnchor": {
+        "x": -11.78,
+        "y": 28.3,
+        "z": -1052.28
+      },
+      "footprintRadius": 21.5,
+      "model": {
+        "section": "landmarks/warsaw-barbican.lmr",
+        "bounds": {
+          "min": [
+            -17.1,
+            0,
+            -20.65
+          ],
+          "max": [
+            25.965,
+            24.3,
+            20.65
+          ]
+        },
+        "sourceRevision": "atlas-europe-expansion-v1.0.0-2ef44b94004f",
+        "sourceSha256": "2ef44b94004f26657aa069fface79b37baf66489a19035b408b72735fb8587af",
+        "validated": true,
+        "yaw": -0.1652
+      },
+      "image": {
+        "section": "images/warsaw-barbican.webp",
+        "alt": "Photograph of Warsaw Barbican in warsaw-old-town showing the landmark's real architecture",
+        "author": "Carlos Delgado",
+        "license": "CC BY-SA 3.0 pl",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Barbakan_w_Warszawie_-_03.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -11.78,
+          11.2,
+          -1052.28
+        ],
+        "yaw": 0.5848,
+        "zoomIndex": 3,
+        "orbitSeconds": 20,
+        "minZoomIndex": 2,
+        "maxZoomIndex": 5,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -11.78,
+          11.2,
+          -1052.28
+        ],
+        "yaw": 0.8348,
+        "zoomIndex": 2
+      },
+      "summary": "Straddling the former city wall line between Warsaw's Old and New Towns, this semicircular brick bastion projects outward beyond the old fortifications. Its thick red-brick walls, arched gateway passage, crenellated parapets and rounded towers form a three-level artillery outpost. Rebuilt after wartime devastation around surviving fragments, it preserves one of the clearest stretches of Warsaw's former defences.",
+      "fact": "The bastion originated in the mid-sixteenth century as an elongated extension of the northern town gate projecting beyond the wall line. Over the nineteenth century its fortifications were hidden behind new tenement houses, and only in the 1930s did the municipality begin buying up and demolishing those buildings to uncover them.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Warsaw_Barbican",
+          "title": "Warsaw Barbican",
+          "language": "en",
+          "revision": "1364546284",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1108269",
           "accessedAt": "2026-12-25",
           "license": "CC0-1.0"
         },
@@ -6306,6 +11431,144 @@
       ],
       "reviewedBy": "atlas-quest-content-review",
       "reviewedAt": "2026-12-25"
+    },
+    {
+      "schemaVersion": 1,
+      "id": "zwinger-dresden",
+      "cityId": "dresden-altstadt",
+      "name": "Zwinger",
+      "localName": "Dresdner Zwinger",
+      "aliases": [
+        "Zwinger",
+        "Zwinger (Dresden)",
+        "Zwinger Palace Dresden"
+      ],
+      "countryCode": "DE",
+      "category": "palace",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 93,
+      "position": {
+        "x": -295.8,
+        "y": 0,
+        "z": -39.4
+      },
+      "wgs84": {
+        "lon": 13.733889,
+        "lat": 51.053056
+      },
+      "labelAnchor": {
+        "x": -295.8,
+        "y": 42,
+        "z": -39.4
+      },
+      "footprintRadius": 75,
+      "suppressionRadius": 35,
+      "model": {
+        "section": "landmarks/zwinger-dresden.lmr",
+        "bounds": {
+          "min": [
+            -75,
+            0,
+            -71
+          ],
+          "max": [
+            75,
+            38,
+            77
+          ]
+        },
+        "sourceRevision": "atlas-germany-expansion-v1.0.0-69bb451f4fc8",
+        "sourceSha256": "69bb451f4fc8367099beb438b3126fe3437d6649822698ba46caea18510fed67",
+        "validated": true,
+        "yaw": -0.985
+      },
+      "image": {
+        "section": "images/zwinger-dresden.webp",
+        "alt": "Photograph of Zwinger in dresden-altstadt showing the landmark's real architecture",
+        "author": "Stephan Czuratis ( Jazz-face )",
+        "license": "CC BY-SA 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006-07-30_Zwinger_dresden2.jpg"
+      },
+      "quizCamera": {
+        "target": [
+          -295.8,
+          17.5,
+          -39.4
+        ],
+        "yaw": 0.15,
+        "zoomIndex": -1,
+        "orbitSeconds": 20,
+        "minZoomIndex": -2,
+        "maxZoomIndex": 1,
+        "validated": true
+      },
+      "explorerCamera": {
+        "target": [
+          -295.8,
+          17.5,
+          -39.4
+        ],
+        "yaw": 0.4,
+        "zoomIndex": -2
+      },
+      "summary": "Dresdner Zwinger is a Baroque palace courtyard ensemble with gardens in Dresden, built for Augustus the Strong, Elector of Saxony and elected King of Poland. Designed by Matthäus Daniel Pöppelmann from 1709 as an orangery and festival ground, it ranks among Germany's most important Baroque monuments. Three sculpted pavilions, curved galleries and an Elbe-sandstone Nymphs' Bath surround its green courtyard, which is closed toward the Elbe by Gottfried Semper's gallery wing opened in 1855.",
+      "fact": "Although its name refers to the medieval strip between inner and outer fortress walls, Augustus the Strong conceived the Zwinger as the forecourt of a grand new palace toward the Elbe; after his death that palace was never built, and the Elbe side remained provisionally closed by a wall until Semper's gallery.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zwinger_(Dresden)",
+          "title": "Zwinger (Dresden)",
+          "language": "en",
+          "revision": "1388467230",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q155107",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25"
+    }
+  ],
+  "tourPacks": [
+    {
+      "id": "europe",
+      "name": "Europe",
+      "kind": "continent",
+      "continentId": "europe",
+      "excludedCityIds": [
+        "leipzig-center"
+      ]
+    },
+    {
+      "id": "germany",
+      "name": "Germany",
+      "kind": "country",
+      "continentId": "europe",
+      "countryCode": "DE",
+      "cityIds": [
+        "berlin-mitte",
+        "leipzig-center",
+        "munich-centre",
+        "cologne-centre",
+        "hamburg-hafencity",
+        "schwangau-castles",
+        "dresden-altstadt",
+        "heidelberg-old-town",
+        "potsdam-sanssouci",
+        "aachen-centre"
+      ]
     }
   ]
 }

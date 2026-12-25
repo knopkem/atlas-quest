@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026.12.25.2",
+  "contentVersion": "2026.12.25.3",
   "cities": [
     {
       "id": "berlin-mitte",
@@ -7,7 +7,8 @@
       "countryCode": "DE",
       "mapDir": ".cache/maps/berlin-mitte",
       "bundlePath": "cities/berlin-mitte.pack",
-      "previewPath": "previews/berlin-mitte.png"
+      "previewPath": "previews/berlin-mitte.png",
+      "continentId": "europe"
     },
     {
       "id": "vienna-innere-stadt",
@@ -15,7 +16,8 @@
       "countryCode": "AT",
       "mapDir": ".cache/maps/vienna-innere-stadt",
       "bundlePath": "cities/vienna-innere-stadt.pack",
-      "previewPath": "previews/vienna-innere-stadt.png"
+      "previewPath": "previews/vienna-innere-stadt.png",
+      "continentId": "europe"
     },
     {
       "id": "paris-ile-louvre",
@@ -23,7 +25,8 @@
       "countryCode": "FR",
       "mapDir": ".cache/maps/paris-ile-louvre",
       "bundlePath": "cities/paris-ile-louvre.pack",
-      "previewPath": "previews/paris-ile-louvre.png"
+      "previewPath": "previews/paris-ile-louvre.png",
+      "continentId": "europe"
     },
     {
       "id": "amsterdam-centrum",
@@ -31,7 +34,8 @@
       "countryCode": "NL",
       "mapDir": ".cache/maps/amsterdam-centrum",
       "bundlePath": "cities/amsterdam-centrum.pack",
-      "previewPath": "previews/amsterdam-centrum.png"
+      "previewPath": "previews/amsterdam-centrum.png",
+      "continentId": "europe"
     },
     {
       "id": "barcelona-gotic",
@@ -39,7 +43,8 @@
       "countryCode": "ES",
       "mapDir": ".cache/maps/barcelona-gotic",
       "bundlePath": "cities/barcelona-gotic.pack",
-      "previewPath": "previews/barcelona-gotic.png"
+      "previewPath": "previews/barcelona-gotic.png",
+      "continentId": "europe"
     },
     {
       "id": "copenhagen-indre-by",
@@ -47,7 +52,8 @@
       "countryCode": "DK",
       "mapDir": ".cache/maps/copenhagen-indre-by",
       "bundlePath": "cities/copenhagen-indre-by.pack",
-      "previewPath": "previews/copenhagen-indre-by.png"
+      "previewPath": "previews/copenhagen-indre-by.png",
+      "continentId": "europe"
     },
     {
       "id": "prague-old-town",
@@ -55,7 +61,8 @@
       "countryCode": "CZ",
       "mapDir": "public/maps/prague-old-town",
       "bundlePath": "cities/prague-old-town.pack",
-      "previewPath": "previews/prague-old-town.png"
+      "previewPath": "previews/prague-old-town.png",
+      "continentId": "europe"
     },
     {
       "id": "london-westminster",
@@ -63,7 +70,8 @@
       "countryCode": "GB",
       "mapDir": ".cache/maps/london-westminster",
       "bundlePath": "cities/london-westminster.pack",
-      "previewPath": "previews/london-westminster.png"
+      "previewPath": "previews/london-westminster.png",
+      "continentId": "europe"
     },
     {
       "id": "leipzig-center",
@@ -71,7 +79,163 @@
       "countryCode": "DE",
       "mapDir": "public/maps/leipzig-center",
       "bundlePath": "cities/leipzig-center.pack",
-      "previewPath": "previews/leipzig-center.png"
+      "previewPath": "previews/leipzig-center.png",
+      "continentId": "europe"
+    },
+    {
+      "id": "rome-historic-centre",
+      "name": "Rome",
+      "countryCode": "IT",
+      "continentId": "europe",
+      "mapDir": ".cache/maps/rome-historic-centre",
+      "bundlePath": "cities/rome-historic-centre.pack",
+      "previewPath": "previews/rome-historic-centre.png",
+      "additionalCountryCodes": ["VA"]
+    },
+    {
+      "id": "athens-historic-centre",
+      "name": "Athens",
+      "countryCode": "GR",
+      "continentId": "europe",
+      "mapDir": ".cache/maps/athens-historic-centre",
+      "bundlePath": "cities/athens-historic-centre.pack",
+      "previewPath": "previews/athens-historic-centre.png"
+    },
+    {
+      "id": "lisbon-tagus-centre",
+      "name": "Lisbon",
+      "countryCode": "PT",
+      "continentId": "europe",
+      "mapDir": ".cache/maps/lisbon-tagus-centre",
+      "bundlePath": "cities/lisbon-tagus-centre.pack",
+      "previewPath": "previews/lisbon-tagus-centre.png"
+    },
+    {
+      "id": "budapest-danube-centre",
+      "name": "Budapest",
+      "countryCode": "HU",
+      "continentId": "europe",
+      "mapDir": ".cache/maps/budapest-danube-centre",
+      "bundlePath": "cities/budapest-danube-centre.pack",
+      "previewPath": "previews/budapest-danube-centre.png"
+    },
+    {
+      "id": "warsaw-old-town",
+      "name": "Warsaw",
+      "countryCode": "PL",
+      "continentId": "europe",
+      "mapDir": ".cache/maps/warsaw-old-town",
+      "bundlePath": "cities/warsaw-old-town.pack",
+      "previewPath": "previews/warsaw-old-town.png"
+    },
+    {
+      "id": "stockholm-gamla-stan",
+      "name": "Stockholm",
+      "countryCode": "SE",
+      "continentId": "europe",
+      "mapDir": ".cache/maps/stockholm-gamla-stan",
+      "bundlePath": "cities/stockholm-gamla-stan.pack",
+      "previewPath": "previews/stockholm-gamla-stan.png"
+    },
+    {
+      "id": "munich-centre",
+      "name": "Munich",
+      "countryCode": "DE",
+      "continentId": "europe",
+      "mapDir": ".cache/maps/munich-centre",
+      "bundlePath": "cities/munich-centre.pack",
+      "previewPath": "previews/munich-centre.png"
+    },
+    {
+      "id": "cologne-centre",
+      "name": "Cologne",
+      "countryCode": "DE",
+      "continentId": "europe",
+      "mapDir": ".cache/maps/cologne-centre",
+      "bundlePath": "cities/cologne-centre.pack",
+      "previewPath": "previews/cologne-centre.png"
+    },
+    {
+      "id": "hamburg-hafencity",
+      "name": "Hamburg",
+      "countryCode": "DE",
+      "continentId": "europe",
+      "mapDir": ".cache/maps/hamburg-hafencity",
+      "bundlePath": "cities/hamburg-hafencity.pack",
+      "previewPath": "previews/hamburg-hafencity.png"
+    },
+    {
+      "id": "schwangau-castles",
+      "name": "Neuschwanstein",
+      "countryCode": "DE",
+      "continentId": "europe",
+      "mapDir": ".cache/maps/schwangau-castles",
+      "bundlePath": "cities/schwangau-castles.pack",
+      "previewPath": "previews/schwangau-castles.png"
+    },
+    {
+      "id": "dresden-altstadt",
+      "name": "Dresden",
+      "countryCode": "DE",
+      "continentId": "europe",
+      "mapDir": ".cache/maps/dresden-altstadt",
+      "bundlePath": "cities/dresden-altstadt.pack",
+      "previewPath": "previews/dresden-altstadt.png"
+    },
+    {
+      "id": "heidelberg-old-town",
+      "name": "Heidelberg",
+      "countryCode": "DE",
+      "continentId": "europe",
+      "mapDir": ".cache/maps/heidelberg-old-town",
+      "bundlePath": "cities/heidelberg-old-town.pack",
+      "previewPath": "previews/heidelberg-old-town.png"
+    },
+    {
+      "id": "potsdam-sanssouci",
+      "name": "Potsdam",
+      "countryCode": "DE",
+      "continentId": "europe",
+      "mapDir": ".cache/maps/potsdam-sanssouci",
+      "bundlePath": "cities/potsdam-sanssouci.pack",
+      "previewPath": "previews/potsdam-sanssouci.png"
+    },
+    {
+      "id": "aachen-centre",
+      "name": "Aachen",
+      "countryCode": "DE",
+      "continentId": "europe",
+      "mapDir": ".cache/maps/aachen-centre",
+      "bundlePath": "cities/aachen-centre.pack",
+      "previewPath": "previews/aachen-centre.png"
+    }
+  ],
+  "tourPacks": [
+    {
+      "id": "europe",
+      "name": "Europe",
+      "kind": "continent",
+      "continentId": "europe",
+      "excludedCityIds": ["leipzig-center"]
+    },
+    {
+      "id": "germany",
+      "name": "Germany",
+      "kind": "country",
+      "continentId": "europe",
+      "countryCode": "DE",
+      "cityIds": [
+        "berlin-mitte",
+        "leipzig-center",
+        "munich-centre",
+        "cologne-centre",
+        "hamburg-hafencity",
+        "schwangau-castles",
+        "dresden-altstadt",
+        "heidelberg-old-town",
+        "potsdam-sanssouci",
+        "aachen-centre"
+      ]
     }
   ]
 }

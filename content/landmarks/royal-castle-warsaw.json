@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "royal-castle-warsaw",
+  "cityId": "warsaw-old-town",
+  "name": "Royal Castle",
+  "localName": "Zamek Królewski w Warszawie",
+  "aliases": [
+    "Royal Castle, Warsaw",
+    "Warsaw Royal Castle",
+    "Zamek Królewski"
+  ],
+  "countryCode": "PL",
+  "category": "castle",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 97,
+  "position": {
+    "x": 264.8,
+    "y": 0,
+    "z": -738.84
+  },
+  "wgs84": {
+    "lon": 21.014167,
+    "lat": 52.247778
+  },
+  "labelAnchor": {
+    "x": 264.8,
+    "y": 55.3,
+    "z": -738.84
+  },
+  "footprintRadius": 50.5,
+  "model": {
+    "section": "landmarks/royal-castle-warsaw.lmr",
+    "bounds": {
+      "min": [
+        -17.13,
+        0,
+        -37.8
+      ],
+      "max": [
+        83.9,
+        51.3,
+        25.8
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-21816a867b58",
+    "sourceSha256": "21816a867b580c2145797dc8231d5c8964c33b6fc493f43719826d188b1d0789",
+    "validated": true,
+    "yaw": 0
+  },
+  "image": {
+    "section": "images/royal-castle-warsaw.webp",
+    "alt": "Photograph of Royal Castle in warsaw-old-town showing the landmark's real architecture",
+    "author": "Chris Olszewski",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Royal_Castle_in_Warsaw,_Poland,_2022,_03.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      264.8,
+      25,
+      -738.84
+    ],
+    "yaw": -2.4,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      264.8,
+      25,
+      -738.84
+    ],
+    "yaw": -2.4,
+    "zoomIndex": -1
+  },
+  "summary": "Standing on Castle Square at the entrance to Warsaw's Old Town, the Royal Castle is the former seat of Poland's monarchs and parliament and now houses a state museum. Its reconstructed red-brick Mannerist-Baroque front is dominated by the central Sigismund's Tower clock tower, with square corner towers and bulbous spires punctuating its long brick elevations.",
+  "fact": "The Great Sejm adopted Poland's Constitution of 3 May 1791 within these walls. After German forces deliberately demolished the castle in September 1944, reconstruction was approved in 1971 using surviving fragments, historical records and rescued artworks, and the restored interiors opened to the public in 1984.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Royal_Castle,_Warsaw",
+      "title": "Royal Castle, Warsaw",
+      "language": "en",
+      "revision": "1391418765",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q756098",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

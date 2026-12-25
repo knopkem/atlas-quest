@@ -1,0 +1,45 @@
+{
+  "landmarkId": "cologne-cathedral",
+  "cityId": "cologne-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-germany-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Germany tour-pack satellite expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.0209,
+  "positionLocal": {
+    "x": -26.52,
+    "z": 7.72
+  },
+  "scaleNote": "Cologne Cathedral (Kölner Dom), High Gothic in weathered grey-brown stone with charcoal openwork spires: ~145.2 m overall length (local x from west parvis to apse buttresses), ~86.5 m transept width across north/south end turrets, ~60 m west facade width. Twin west towers rise to 157.38 m with square belfry storeys, four steep Wimperg gables, corner turret spirelets and dark filigree diamond-lattice spires crowned by gilded crosses. Ornate west front has five pointed archivolt portals with crocketed gables, Gallery of Kings arcade, 11.5 m rose window and 67 m central gable. High nave/choir slate roofs reach 61.1 m over 45.6 m clerestories, with two-tier flying buttresses, pointed pinnacles, rose-window transept facades, seven-facet radiating chevet and a ~105 m crossing flèche. Local +x points east along the nave axis (yaw 0.0209 from OSM area principal axis); origin at placement [-26.52, 7.72].",
+  "triangleCount": 40272,
+  "boundsLocal": {
+    "min": [
+      -61.4,
+      0,
+      -41.435
+    ],
+    "max": [
+      83.767,
+      157.38,
+      45.065
+    ]
+  },
+  "references": [
+    {
+      "title": "Cologne Cathedral (Kölner Dom) — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cologne_Cathedral"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg",
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "localAsset": "images/cologne-cathedral.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

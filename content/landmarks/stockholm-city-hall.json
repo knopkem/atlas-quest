@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "stockholm-city-hall",
+  "cityId": "stockholm-gamla-stan",
+  "name": "Stockholm City Hall",
+  "localName": "Stockholms stadshus",
+  "aliases": [
+    "Stadshuset",
+    "City Hall, Stockholm",
+    "Stockholm Stadshus"
+  ],
+  "countryCode": "SE",
+  "category": "town-hall",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 98,
+  "position": {
+    "x": -1040.01,
+    "y": 0,
+    "z": -122.76
+  },
+  "wgs84": {
+    "lon": 18.054722,
+    "lat": 59.3275
+  },
+  "labelAnchor": {
+    "x": -1040.01,
+    "y": 110,
+    "z": -122.76
+  },
+  "footprintRadius": 61.2,
+  "model": {
+    "section": "landmarks/stockholm-city-hall.lmr",
+    "bounds": {
+      "min": [
+        -61.2,
+        0,
+        -41.2
+      ],
+      "max": [
+        61.2,
+        106,
+        42
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-352a157abe36",
+    "sourceSha256": "352a157abe36f51c934f84a5517cb850fce041aeaedb60aa492725320d978718",
+    "validated": true,
+    "yaw": 0
+  },
+  "image": {
+    "section": "images/stockholm-city-hall.webp",
+    "alt": "Photograph of Stockholm City Hall in stockholm-gamla-stan showing the landmark's real architecture",
+    "author": "ArildV",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stockholms_stadshus_February_2026_02.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -1040.01,
+      48.8,
+      -122.76
+    ],
+    "yaw": 0.2264,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -1040.01,
+      48.8,
+      -122.76
+    ],
+    "yaw": 1,
+    "zoomIndex": -1
+  },
+  "summary": "Rising on the eastern tip of Kungsholmen beside Riddarfjärden, Stockholm City Hall is Ragnar Östberg's monumental National Romantic seat of the municipality. Massive dark-red brick walls, patterned window openings, courtyard-inspired arcades and small turrets give it a rugged yet ornate character, dominated at its southeast corner by a 106-metre tower topped by the Three Crowns, Sweden's national symbol.",
+  "fact": "Alongside its role as venue of the Nobel Prize banquet, its 106-metre tower is a landmark in its own right, reached by roughly 365 steps above Riddarfjärden.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Stockholm_City_Hall",
+      "title": "Stockholm City Hall",
+      "language": "en",
+      "revision": "1380162343",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q648483",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

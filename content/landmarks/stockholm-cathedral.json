@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "stockholm-cathedral",
+  "cityId": "stockholm-gamla-stan",
+  "name": "Stockholm Cathedral",
+  "localName": "Storkyrkan",
+  "aliases": [
+    "Stockholms domkyrka",
+    "Sankt Nikolai kyrka",
+    "Church of Saint Nicholas, Stockholm"
+  ],
+  "countryCode": "SE",
+  "category": "cathedral",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 90,
+  "position": {
+    "x": -154.38,
+    "y": 0,
+    "z": 73.78
+  },
+  "wgs84": {
+    "lon": 18.070556,
+    "lat": 59.325833
+  },
+  "labelAnchor": {
+    "x": -154.38,
+    "y": 67.2,
+    "z": 73.78
+  },
+  "footprintRadius": 35.7,
+  "model": {
+    "section": "landmarks/stockholm-cathedral.lmr",
+    "bounds": {
+      "min": [
+        -31.6,
+        0,
+        -20.6
+      ],
+      "max": [
+        39.762,
+        63.2,
+        19.95
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-ff94e287c9bb",
+    "sourceSha256": "ff94e287c9bb2e9756d4fb0b51b5ca40b68a5e0717d44766646b1f02ad995146",
+    "validated": true,
+    "yaw": 0.3626
+  },
+  "image": {
+    "section": "images/stockholm-cathedral.webp",
+    "alt": "Photograph of Stockholm Cathedral in stockholm-gamla-stan showing the landmark's real architecture",
+    "author": "ArildV",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Storkyrkan_2025_01.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -154.38,
+      29.1,
+      73.78
+    ],
+    "yaw": 1.5708,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -154.38,
+      29.1,
+      73.78
+    ],
+    "yaw": 1.3626,
+    "zoomIndex": 0
+  },
+  "summary": "Stockholm Cathedral, or Storkyrkan, stands in Gamla stan between the Royal Palace and Stortorget as the city's oldest church and the seat of the Bishop of Stockholm within the Church of Sweden. Its uniformly Baroque brick exterior, shaped by eighteenth-century rebuilding, uses buttresses treated as pilasters, moulded gables and a western tower housing the main entrance, concealing a medieval hall church.",
+  "fact": "Mass was first celebrated in Swedish here during the Reformation, and for centuries Storkyrkan served as a coronation church. Despite its medieval origins, its exterior now looks uniformly Baroque after eighteenth-century changes, and Crown Princess Victoria married Daniel Westling inside in 2010.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Storkyrkan",
+      "title": "Storkyrkan",
+      "language": "en",
+      "revision": "1380779136",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1133075",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

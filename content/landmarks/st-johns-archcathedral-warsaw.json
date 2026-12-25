@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "st-johns-archcathedral-warsaw",
+  "cityId": "warsaw-old-town",
+  "name": "St. John's Archcathedral",
+  "localName": "Archikatedra św. Jana w Warszawie",
+  "aliases": [
+    "St John's Archcathedral, Warsaw",
+    "St. John the Baptist Archcathedral",
+    "Archikatedra św. Jana Chrzciciela"
+  ],
+  "countryCode": "PL",
+  "category": "cathedral",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 90,
+  "position": {
+    "x": 230.93,
+    "y": 0,
+    "z": -860.27
+  },
+  "wgs84": {
+    "lon": 21.013611,
+    "lat": 52.248889
+  },
+  "labelAnchor": {
+    "x": 230.93,
+    "y": 64.7,
+    "z": -860.27
+  },
+  "footprintRadius": 37.7,
+  "model": {
+    "section": "landmarks/st-johns-archcathedral-warsaw.lmr",
+    "bounds": {
+      "min": [
+        -37.45,
+        0,
+        -18.75
+      ],
+      "max": [
+        37.9,
+        60.7,
+        18.75
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-ae62386f40dc",
+    "sourceSha256": "ae62386f40dc586a40c25b4a9a767a16422bcc0b0c94f8995b55a94318ff063a",
+    "validated": true,
+    "yaw": 0.7281
+  },
+  "image": {
+    "section": "images/st-johns-archcathedral-warsaw.webp",
+    "alt": "Photograph of St. John's Archcathedral in warsaw-old-town showing the landmark's real architecture",
+    "author": "Marcelus",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:StJohnsCathedralWarsawFacade.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      230.93,
+      27.9,
+      -860.27
+    ],
+    "yaw": 1.4781,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      230.93,
+      27.9,
+      -860.27
+    ],
+    "yaw": 1.7281,
+    "zoomIndex": 0
+  },
+  "summary": "Set along Świętojańska Street in Warsaw's Old Town beside the Jesuit Church, St John's is the mother church of the Archdiocese of Warsaw and one of Poland's national pantheons. Its red-brick Gothic elevations and profiled-brick pointed-arch portal were recreated after the war in Masovian Gothic form, restoring the original roof height, with a belfry beside the front entrance.",
+  "fact": "During the 1944 Warsaw Uprising an explosive-laden tank was driven into the church and its remains were later blown up with TNT, destroying 90% of its walls. Rebuilt in Masovian Gothic style to Jan Zachwatowicz's design, it was reconsecrated on 9 June 1960.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/St._John%27s_Archcathedral,_Warsaw",
+      "title": "St. John's Archcathedral, Warsaw",
+      "language": "en",
+      "revision": "1391422847",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q648754",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

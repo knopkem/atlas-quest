@@ -13,6 +13,20 @@ export const LANDMARK_STATUSES = [
 ] as const;
 export type LandmarkStatus = (typeof LANDMARK_STATUSES)[number];
 
+export const CONTINENT_IDS = [
+  'europe',
+  'asia',
+  'africa',
+  'north-america',
+  'south-america',
+  'oceania',
+  'antarctica',
+] as const;
+export type ContinentId = (typeof CONTINENT_IDS)[number];
+
+export const TOUR_PACK_KINDS = ['continent', 'country'] as const;
+export type TourPackKind = (typeof TOUR_PACK_KINDS)[number];
+
 export interface Vec3Record {
   x: number;
   y: number;
@@ -90,6 +104,8 @@ export interface LandmarkContent {
   explorerCamera: ExplorerCameraPreset;
   /** Radius in metres used to suppress overlapping generic OSM building envelopes and frame hints. */
   footprintRadius?: number;
+  /** Extra metres added around model bounds when suppressing nearby generic OSM envelopes. */
+  suppressionRadius?: number;
   summary: string;
   fact: string;
   sources: SourceRecord[];
@@ -103,6 +119,9 @@ export interface CityContent {
   /** Short city name used in city-recognition answers (e.g. "Prague"). */
   name: string;
   countryCode: string;
+  continentId: ContinentId;
+  /** Extra ISO country codes (for cross-border landmarks); defaults to []. */
+  additionalCountryCodes?: string[];
   /** Relative static bundle URL, e.g. "cities/prague-old-town.pack". */
   bundlePath: string;
   mapManifestId: string;
@@ -113,11 +132,26 @@ export interface CityContent {
   byteLength?: number;
 }
 
+export interface TourPackContent {
+  id: string;
+  name: string;
+  kind: TourPackKind;
+  continentId: ContinentId;
+  countryCode?: string;
+  cityIds?: string[];
+  excludedCityIds?: string[];
+}
+
 export interface RootContentIndex {
   formatVersion: 1;
   contentVersion: string;
   cities: CityContent[];
   landmarks: LandmarkContent[];
+  tourPacks: TourPackContent[];
+}
+
+export function isContinentId(value: unknown): value is ContinentId {
+  return typeof value === 'string' && (CONTINENT_IDS as readonly string[]).includes(value);
 }
 
 export function isLandmarkStatus(value: unknown): value is LandmarkStatus {
@@ -167,6 +201,24 @@ export function parseCityContent(value: unknown): CityContent {
   if (typeof value.id !== 'string') throw new Error('City.id must be a string');
   const cityIdLabel = value.id;
   if (!isKebabId(value.id)) throw new Error(`City id "${cityIdLabel}" must be lowercase kebab-case`);
+  if (!isContinentId(value.continentId))
+    throw new Error(`City ${cityIdLabel}: invalid or missing continentId`);
+  const primaryCountry = (value.countryCode as string).toUpperCase();
+  const additionalCountryCodes: string[] = [];
+  if (value.additionalCountryCodes !== undefined) {
+    if (!Array.isArray(value.additionalCountryCodes))
+      throw new Error(`City ${cityIdLabel}: additionalCountryCodes must be an array`);
+    for (const code of value.additionalCountryCodes) {
+      if (typeof code !== 'string' || !/^[A-Za-z]{2}$/.test(code))
+        throw new Error(`City ${cityIdLabel}: invalid additionalCountryCode`);
+      const upper = code.toUpperCase();
+      if (upper === primaryCountry)
+        throw new Error(`City ${cityIdLabel}: additionalCountryCode matches primary countryCode`);
+      if (additionalCountryCodes.includes(upper))
+        throw new Error(`City ${cityIdLabel}: duplicate additionalCountryCode ${upper}`);
+      additionalCountryCodes.push(upper);
+    }
+  }
   const center = value.center;
   if (!isRecord(center) || !isFiniteNumber(center.lon) || !isFiniteNumber(center.lat))
     throw new Error(`City ${cityIdLabel}: invalid center`);
@@ -184,7 +236,9 @@ export function parseCityContent(value: unknown): CityContent {
   const city: CityContent = {
     id: cityIdLabel,
     name: value.name as string,
-    countryCode: (value.countryCode as string).toUpperCase(),
+    countryCode: primaryCountry,
+    continentId: value.continentId,
+    additionalCountryCodes,
     bundlePath: value.bundlePath as string,
     mapManifestId: value.mapManifestId as string,
     center: { lon: center.lon, lat: center.lat },
@@ -266,6 +320,15 @@ export function parseLandmarkContent(value: unknown): LandmarkContent {
     if (!isFiniteNumber(value.footprintRadius) || value.footprintRadius <= 0 || value.footprintRadius > 250)
       throw new Error(`${id}: invalid footprintRadius`);
     landmark.footprintRadius = value.footprintRadius;
+  }
+  if (value.suppressionRadius !== undefined) {
+    if (
+      !isFiniteNumber(value.suppressionRadius) ||
+      value.suppressionRadius < 0 ||
+      value.suppressionRadius > 200
+    )
+      throw new Error(`${id}: invalid suppressionRadius`);
+    landmark.suppressionRadius = value.suppressionRadius;
   }
 
   if (value.model !== undefined) {
@@ -366,6 +429,45 @@ export function parseLandmarkContent(value: unknown): LandmarkContent {
   return landmark;
 }
 
+export function parseTourPackContent(value: unknown): TourPackContent {
+  if (!isRecord(value)) throw new Error('Tour pack entry must be an object');
+  if (typeof value.id !== 'string' || !isKebabId(value.id))
+    throw new Error('Tour pack id must be lowercase kebab-case');
+  if (typeof value.name !== 'string' || !value.name.trim())
+    throw new Error(`Tour pack ${value.id}: name must be a non-empty string`);
+  if (typeof value.kind !== 'string' || !(TOUR_PACK_KINDS as readonly string[]).includes(value.kind))
+    throw new Error(`Tour pack ${value.id}: invalid kind ${String(value.kind)}`);
+  if (!isContinentId(value.continentId))
+    throw new Error(`Tour pack ${value.id}: invalid or missing continentId`);
+
+  const pack: TourPackContent = {
+    id: value.id,
+    name: value.name.trim(),
+    kind: value.kind as TourPackKind,
+    continentId: value.continentId,
+  };
+
+  if (value.countryCode !== undefined) {
+    if (typeof value.countryCode !== 'string' || !/^[A-Za-z]{2}$/.test(value.countryCode))
+      throw new Error(`Tour pack ${value.id}: invalid countryCode`);
+    pack.countryCode = value.countryCode.toUpperCase();
+  }
+  if (pack.kind === 'country' && !pack.countryCode)
+    throw new Error(`Tour pack ${value.id}: country packs require countryCode`);
+
+  for (const key of ['cityIds', 'excludedCityIds'] as const) {
+    const list = value[key];
+    if (list === undefined) continue;
+    if (!Array.isArray(list) || !list.every((id) => typeof id === 'string' && id.length > 0))
+      throw new Error(`Tour pack ${value.id}: ${key} must be an array of city ids`);
+    pack[key] = list.map((id) => String(id));
+  }
+  if (pack.kind === 'country' && (!pack.cityIds || pack.cityIds.length === 0))
+    throw new Error(`Tour pack ${value.id}: country packs require a non-empty cityIds array`);
+
+  return pack;
+}
+
 export function parseContentIndex(value: unknown): RootContentIndex {
   if (!isRecord(value)) throw new Error('Content index must be an object');
   if (value.formatVersion !== 1) throw new Error('Content index formatVersion must be 1');
@@ -373,11 +475,13 @@ export function parseContentIndex(value: unknown): RootContentIndex {
     throw new Error('Content index contentVersion is required');
   if (!Array.isArray(value.cities) || !Array.isArray(value.landmarks))
     throw new Error('Content index requires cities and landmarks arrays');
+  if (!Array.isArray(value.tourPacks)) throw new Error('Content index requires a tourPacks array');
   return {
     formatVersion: 1,
     contentVersion: value.contentVersion,
     cities: value.cities.map(parseCityContent),
     landmarks: value.landmarks.map(parseLandmarkContent),
+    tourPacks: value.tourPacks.map(parseTourPackContent),
   };
 }
 
@@ -416,6 +520,7 @@ export interface ContentValidationResult {
   errors: string[];
   warnings: string[];
   quizReadyByCity: Record<string, number>;
+  quizReadyByPack: Record<string, number>;
 }
 
 export function validateContentIndex(
@@ -438,6 +543,22 @@ export function validateContentIndex(
     if (!isSafeRelativeUrl(city.bundlePath, '.pack'))
       errors.push(`City ${city.id}: bundlePath must be a relative .pack path without parent traversal`);
     if (!/^[A-Z]{2}$/.test(city.countryCode)) errors.push(`City ${city.id}: invalid countryCode`);
+    if (!isContinentId(city.continentId)) errors.push(`City ${city.id}: invalid continentId`);
+    if (city.additionalCountryCodes !== undefined) {
+      if (!Array.isArray(city.additionalCountryCodes)) {
+        errors.push(`City ${city.id}: additionalCountryCodes must be an array`);
+      } else {
+        const seenAdditional = new Set<string>();
+        for (const code of city.additionalCountryCodes) {
+          if (!/^[A-Z]{2}$/.test(code)) errors.push(`City ${city.id}: invalid additionalCountryCode`);
+          if (code === city.countryCode)
+            errors.push(`City ${city.id}: additionalCountryCode matches primary countryCode`);
+          if (seenAdditional.has(code))
+            errors.push(`City ${city.id}: duplicate additionalCountryCode ${code}`);
+          seenAdditional.add(code);
+        }
+      }
+    }
     if (
       !Number.isFinite(city.worldBounds.minX) ||
       city.worldBounds.minX >= city.worldBounds.maxX ||
@@ -461,8 +582,14 @@ export function validateContentIndex(
     if (!city) errors.push(`Landmark ${lm.id}: missing city reference "${lm.cityId}"`);
     if (!isLandmarkStatus(lm.status)) errors.push(`Landmark ${lm.id}: invalid status "${String(lm.status)}"`);
     if (!/^[A-Z]{2}$/.test(lm.countryCode)) errors.push(`Landmark ${lm.id}: invalid countryCode`);
-    if (city && city.countryCode !== lm.countryCode)
-      errors.push(`Landmark ${lm.id}: countryCode ${lm.countryCode} differs from city ${city.countryCode}`);
+    if (
+      city &&
+      city.countryCode !== lm.countryCode &&
+      !(city.additionalCountryCodes ?? []).includes(lm.countryCode)
+    )
+      errors.push(
+        `Landmark ${lm.id}: countryCode ${lm.countryCode} is neither city ${city.countryCode} nor an additionalCountryCode`,
+      );
 
     const numbers: Array<[string, number]> = [
       ['position.x', lm.position.x],
@@ -605,7 +732,76 @@ export function validateContentIndex(
       errors.push(`Landmark ${lm.id}: no unambiguous distractors available`);
   }
 
+  const packs = Array.isArray(index.tourPacks) ? index.tourPacks : [];
+  if (!Array.isArray(index.tourPacks)) errors.push('Root content index requires a tourPacks array');
+  const quizReadyByPack: Record<string, number> = {};
+  const seenPackIds = new Set<string>();
+  const countryPackCityIds = new Set<string>();
+
+  for (const pack of packs) {
+    if (!isKebabId(pack.id)) errors.push(`Tour pack "${pack.id}" id must be lowercase kebab-case`);
+    if (seenPackIds.has(pack.id)) errors.push(`Duplicate tour pack id "${pack.id}"`);
+    seenPackIds.add(pack.id);
+    if (typeof pack.name !== 'string' || !pack.name.trim())
+      errors.push(`Tour pack ${pack.id}: name must be a non-empty string`);
+    if (pack.kind !== 'continent' && pack.kind !== 'country')
+      errors.push(`Tour pack ${pack.id}: invalid kind "${String(pack.kind)}"`);
+    if (!isContinentId(pack.continentId))
+      errors.push(`Tour pack ${pack.id}: invalid continentId "${String(pack.continentId)}"`);
+    if (pack.countryCode !== undefined && !/^[A-Z]{2}$/.test(pack.countryCode))
+      errors.push(`Tour pack ${pack.id}: invalid countryCode`);
+    if (pack.kind === 'country' && !pack.countryCode)
+      errors.push(`Tour pack ${pack.id}: country packs require countryCode`);
+
+    const cityIds = Array.isArray(pack.cityIds) ? pack.cityIds : [];
+    const excludedCityIds = Array.isArray(pack.excludedCityIds) ? pack.excludedCityIds : [];
+    if (pack.cityIds !== undefined && !Array.isArray(pack.cityIds))
+      errors.push(`Tour pack ${pack.id}: cityIds must be an array`);
+    if (pack.excludedCityIds !== undefined && !Array.isArray(pack.excludedCityIds))
+      errors.push(`Tour pack ${pack.id}: excludedCityIds must be an array`);
+    if (pack.kind === 'country' && cityIds.length === 0)
+      errors.push(`Tour pack ${pack.id}: country packs require a non-empty cityIds array`);
+
+    for (const [label, list] of [
+      ['cityIds', cityIds],
+      ['excludedCityIds', excludedCityIds],
+    ] as const) {
+      const seen = new Set<string>();
+      for (const id of list) {
+        if (seen.has(id)) errors.push(`Tour pack ${pack.id}: duplicate ${label} entry "${id}"`);
+        seen.add(id);
+        if (!cityById.has(id)) errors.push(`Tour pack ${pack.id}: unknown city id "${id}" in ${label}`);
+      }
+    }
+    const excludedSet = new Set(excludedCityIds);
+    for (const id of cityIds)
+      if (excludedSet.has(id))
+        errors.push(`Tour pack ${pack.id}: city "${id}" is in both cityIds and excludedCityIds`);
+
+    if (pack.kind === 'country') {
+      for (const id of cityIds) countryPackCityIds.add(id);
+    }
+
+    const packLandmarks = landmarksForTourPack(index, pack);
+    quizReadyByPack[pack.id] = packLandmarks.length;
+    if (packLandmarks.length === 0)
+      errors.push(`Tour pack ${pack.id} has no quiz-ready landmarks (pack must not be empty)`);
+    if (pack.kind === 'country' && packLandmarks.length < 6)
+      errors.push(
+        `Tour pack ${pack.id} has ${packLandmarks.length} quiz-ready landmarks; country packs require at least 6`,
+      );
+    if (pack.kind === 'country') {
+      for (const id of new Set(cityIds)) {
+        const cityCount = packLandmarks.filter((lm) => lm.cityId === id).length;
+        if (cityCount < 1)
+          errors.push(`Tour pack ${pack.id}: city ${id} has fewer than 1 quiz-ready landmark in the pack`);
+      }
+    }
+  }
+
   for (const city of index.cities) {
+    // Membership in a country pack replaces the per-city minimum; continent packs never waive it.
+    if (countryPackCityIds.has(city.id)) continue;
     const count = quizReadyByCity[city.id] ?? 0;
     if (count < minPerCity)
       errors.push(
@@ -613,7 +809,7 @@ export function validateContentIndex(
       );
   }
 
-  return { errors, warnings, quizReadyByCity };
+  return { errors, warnings, quizReadyByCity, quizReadyByPack };
 }
 
 function assertSafeImageSection(errors: string[], id: string, section: string): void {
@@ -624,16 +820,31 @@ function assertSafeImageSection(errors: string[], id: string, section: string): 
   }
 }
 
+export function landmarksForTourPack(index: RootContentIndex, pack: TourPackContent): LandmarkContent[] {
+  const cityById = new Map(index.cities.map((city) => [city.id, city]));
+  const excluded = new Set(pack.excludedCityIds ?? []);
+  const included = new Set(pack.cityIds ?? []);
+  return index.landmarks.filter((lm) => {
+    if (lm.status !== 'quiz-ready') return false;
+    const city = cityById.get(lm.cityId);
+    if (!city || excluded.has(city.id)) return false;
+    if (pack.kind === 'continent') return city.continentId === pack.continentId;
+    if (pack.kind === 'country') return included.has(city.id) && lm.countryCode === pack.countryCode;
+    return false;
+  });
+}
+
 export function quizReadyPool(index: RootContentIndex, cityId?: string): LandmarkContent[] {
   return index.landmarks.filter((lm) => lm.status === 'quiz-ready' && (!cityId || lm.cityId === cityId));
 }
 
 /** Converts full records into the lightweight question-pool shape consumed by `@atlas/quiz`. */
-export function toQuizLandmark(lm: LandmarkContent, cityName: string) {
+export function toQuizLandmark(lm: LandmarkContent, cityName: string, continentId = 'europe') {
   return {
     id: lm.id,
     cityId: lm.cityId,
     cityName,
+    continentId,
     countryCode: lm.countryCode,
     name: lm.name,
     localName: lm.localName,

@@ -78,7 +78,7 @@ function collectCityDistractors(
   // When the playable map pool has fewer cities than the choice-count setting (e.g. 5 choices over
   // 3 installed cities), fill remaining slots with plausible curated European cities. Their IDs are
   // prefixed so they can never equal the correct cityId.
-  if (picked.length < count) {
+  if (picked.length < count && (target.continentId ?? 'europe') === 'europe') {
     const extras: CityCandidate[] = EUROPEAN_CITY_DISTRACTORS.map(([name, countryCode, difficulty]) => ({
       cityId: `external-city:${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`,
       cityName: name,
@@ -102,7 +102,7 @@ function collectCityDistractors(
   return picked;
 }
 
-/** Curated plausible European cities used only as extra answer text when the map pool is small. */
+/** Curated plausible European cities used only as extra answer text for Europe-scoped targets. */
 const EUROPEAN_CITY_DISTRACTORS: ReadonlyArray<readonly [string, string, number]> = [
   ['Vienna', 'AT', 1],
   ['Paris', 'FR', 1],

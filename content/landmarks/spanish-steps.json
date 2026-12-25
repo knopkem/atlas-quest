@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "spanish-steps",
+  "cityId": "rome-historic-centre",
+  "name": "Spanish Steps",
+  "localName": "Scalinata di Trinità dei Monti",
+  "aliases": [
+    "Spanish Staircase",
+    "Steps of Trinità dei Monti",
+    "Piazza di Spagna Steps"
+  ],
+  "countryCode": "IT",
+  "category": "monument",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 94,
+  "position": {
+    "x": 815.06,
+    "y": 0,
+    "z": -913.66
+  },
+  "wgs84": {
+    "lon": 12.48278,
+    "lat": 41.90611
+  },
+  "labelAnchor": {
+    "x": 815.06,
+    "y": 64.5,
+    "z": -913.66
+  },
+  "footprintRadius": 76.1,
+  "model": {
+    "section": "landmarks/spanish-steps.lmr",
+    "bounds": {
+      "min": [
+        -67.2,
+        0,
+        -27.1
+      ],
+      "max": [
+        85,
+        60.5,
+        27.1
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-95597e60c6dc",
+    "sourceSha256": "95597e60c6dcccebccda8311a5140b5bd1ec21c83aab3b81571a6fcc12129a5a",
+    "validated": true,
+    "yaw": 0.4507
+  },
+  "image": {
+    "section": "images/spanish-steps.webp",
+    "alt": "Photograph of Spanish Steps in rome-historic-centre showing the landmark's real architecture",
+    "author": "Arnaud 25",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_di_Spagna_(Rome)_0004.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      815.06,
+      27.8,
+      -913.66
+    ],
+    "yaw": -1.05,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      815.06,
+      27.8,
+      -913.66
+    ],
+    "yaw": -0.6,
+    "zoomIndex": -1
+  },
+  "summary": "In central Rome, this monumental eighteenth-century stairway climbs a steep Pincian slope between Piazza di Spagna at its foot and Piazza Trinità dei Monti before the French church of Trinità dei Monti above. Designed by Francesco de Sanctis and Alessandro Specchi, its 135 travertine steps fan outward and fold back through curved flights, terraces and balustraded landings. At the bottom of the square sits the boat-shaped Baroque Fontana della Barcaccia.",
+  "fact": "The stairway was built in 1723–1725, financed from a bequest left in 1660 by the French diplomat Étienne Gueffier.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Spanish_Steps",
+      "title": "Spanish Steps",
+      "language": "en",
+      "revision": "1390360599",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q848072",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

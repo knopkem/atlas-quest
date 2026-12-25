@@ -1,0 +1,45 @@
+{
+  "landmarkId": "swedish-parliament-house",
+  "cityId": "stockholm-gamla-stan",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0,
+  "positionLocal": {
+    "x": -315.17,
+    "z": -122.76
+  },
+  "scaleNote": "Riksdagshuset neo-Baroque complex on Helgeandsholmen (~110×72 m span) with two splayed main wings, central columned portico entrance and triangular pediment, pale limestone pilasters and patina mansard roofs with dormers.",
+  "triangleCount": 13610,
+  "boundsLocal": {
+    "min": [
+      -55.665,
+      0,
+      -37.04
+    ],
+    "max": [
+      55.665,
+      36.7,
+      35.275
+    ]
+  },
+  "references": [
+    {
+      "title": "Parliament House, Stockholm (Riksdagshuset) — neo-Baroque wings and columned central entrance",
+      "url": "https://en.wikipedia.org/wiki/Parliament_House,_Stockholm"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Stockholm_Sweden_Exterior-view-of-Riksdag-02.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/swedish-parliament-house.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

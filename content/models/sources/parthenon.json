@@ -1,0 +1,45 @@
+{
+  "landmarkId": "parthenon",
+  "cityId": "athens-historic-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.3248,
+  "positionLocal": {
+    "x": -553.64,
+    "z": -148.96
+  },
+  "scaleNote": "Peripteral Doric octastyle temple ruin on a three-step crepidoma (~69.5×31 m stylobate over ~80×42 m limestone terrace), 46 outer columns at 10.4 m with missing/stubbed shafts, surviving north triglyph entablature, fragmented pediments and partial roof patch.",
+  "triangleCount": 6095,
+  "boundsLocal": {
+    "min": [
+      -40.295,
+      0,
+      -21.25
+    ],
+    "max": [
+      40,
+      21.873,
+      22.149
+    ]
+  },
+  "references": [
+    {
+      "title": "Parthenon",
+      "url": "https://en.wikipedia.org/wiki/Parthenon"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg",
+      "author": "Steve Swayne",
+      "license": "CC BY 2.0",
+      "localAsset": "images/parthenon.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

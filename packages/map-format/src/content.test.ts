@@ -1,21 +1,28 @@
 import { describe, expect, it } from 'vitest';
 import {
+  CONTINENT_IDS,
+  landmarksForTourPack,
+  parseCityContent,
   parseContentIndex,
+  parseTourPackContent,
   validateContentIndex,
   type CityContent,
   type LandmarkContent,
   type RootContentIndex,
+  type TourPackContent,
 } from './content';
 
-function city(id = 'berlin-mitte'): CityContent {
+function city(id = 'berlin-mitte', overrides: Partial<CityContent> = {}): CityContent {
   return {
     id,
     name: 'Berlin',
     countryCode: 'DE',
+    continentId: 'europe',
     bundlePath: `cities/${id}.pack`,
     mapManifestId: id,
     center: { lon: 13.39, lat: 52.517 },
     worldBounds: { minX: -500, maxX: 500, minZ: -500, maxZ: 500 },
+    ...overrides,
   };
 }
 
@@ -74,6 +81,7 @@ function baseIndex(count = 6): RootContentIndex {
     contentVersion: 'test-1',
     cities: [city()],
     landmarks: Array.from({ length: count }, (_, i) => landmark(`place-${i + 1}`)),
+    tourPacks: [],
   };
 }
 
@@ -190,5 +198,269 @@ describe('landmark content schema and validation', () => {
     const result = validateContentIndex(idx, { profile: 'release' });
     expect(result.quizReadyByCity['berlin-mitte']).toBe(3);
     expect(result.errors.some((e) => e.includes('requires at least 6'))).toBe(true);
+  });
+});
+
+describe('city continent and additional country codes', () => {
+  it('requires a valid continentId and defaults additionalCountryCodes to []', () => {
+    const parsed = parseContentIndex(JSON.parse(JSON.stringify(baseIndex())));
+    expect(parsed.cities[0]!.continentId).toBe('europe');
+    expect(parsed.cities[0]!.additionalCountryCodes).toEqual([]);
+
+    for (const continentId of CONTINENT_IDS) {
+      expect(parseCityContent({ ...city(), continentId }).continentId).toBe(continentId);
+    }
+
+    const missing = baseIndex() as unknown as Record<string, unknown>;
+    const missingCity = { ...(missing.cities as CityContent[])[0] } as Record<string, unknown>;
+    delete missingCity.continentId;
+    missing.cities = [missingCity];
+    expect(() => parseContentIndex(missing)).toThrow(/continentId/);
+    expect(() => parseCityContent({ ...city(), continentId: 'atlantis' })).toThrow(/continentId/);
+    expect(
+      validateContentIndex({
+        ...baseIndex(),
+        cities: [city('berlin-mitte', { continentId: 'mars' as never })],
+      }).errors.some((e) => e.includes('invalid continentId')),
+    ).toBe(true);
+  });
+
+  it('normalizes and validates additionalCountryCodes on parse and validation', () => {
+    const parsed = parseCityContent({
+      ...city('basel', { countryCode: 'CH' }),
+      additionalCountryCodes: ['de'],
+    });
+    expect(parsed.additionalCountryCodes).toEqual(['DE']);
+
+    expect(() =>
+      parseCityContent({ ...city('basel', { countryCode: 'CH' }), additionalCountryCodes: ['DE', 'de'] }),
+    ).toThrow(/duplicate/i);
+    expect(() => parseCityContent({ ...city(), additionalCountryCodes: ['de'] })).toThrow(/primary/i);
+    expect(() => parseCityContent({ ...city(), additionalCountryCodes: ['DEU'] })).toThrow(
+      /additionalCountryCode/,
+    );
+    expect(() => parseCityContent({ ...city(), additionalCountryCodes: 'DE' })).toThrow(/array/);
+
+    const good = baseIndex();
+    good.cities[0] = city('berlin-mitte', { countryCode: 'CH', additionalCountryCodes: ['DE'] });
+    expect(validateContentIndex(good).errors).toEqual([]);
+
+    const wrongLandmarkCountry = baseIndex();
+    wrongLandmarkCountry.cities[0] = city('berlin-mitte', {
+      countryCode: 'CH',
+      additionalCountryCodes: ['FR'],
+    });
+    expect(
+      validateContentIndex(wrongLandmarkCountry).errors.some((e) => e.includes('additionalCountryCode')),
+    ).toBe(true);
+
+    const dupAdditional = baseIndex();
+    dupAdditional.cities[0]!.additionalCountryCodes = ['FR', 'FR'];
+    expect(
+      validateContentIndex(dupAdditional).errors.some((e) => e.includes('duplicate additionalCountryCode')),
+    ).toBe(true);
+  });
+});
+
+describe('tour packs', () => {
+  function twoCityIndex(): RootContentIndex {
+    return {
+      formatVersion: 1,
+      contentVersion: 'test-tours',
+      cities: [city('berlin-mitte', { name: 'Berlin' }), city('leipzig-center', { name: 'Leipzig' })],
+      landmarks: [
+        ...Array.from({ length: 6 }, (_, i) => landmark(`berlin-place-${i + 1}`, { cityId: 'berlin-mitte' })),
+        ...Array.from({ length: 6 }, (_, i) =>
+          landmark(`leipzig-place-${i + 1}`, { cityId: 'leipzig-center' }),
+        ),
+      ],
+      tourPacks: [],
+    };
+  }
+
+  function countryPack(overrides: Partial<TourPackContent> = {}): TourPackContent {
+    return {
+      id: 'germany',
+      name: 'Germany',
+      kind: 'country',
+      continentId: 'europe',
+      countryCode: 'DE',
+      cityIds: ['berlin-mitte'],
+      ...overrides,
+    };
+  }
+
+  it('requires tourPacks array and parses valid packs', () => {
+    const raw = JSON.parse(JSON.stringify(twoCityIndex())) as Record<string, unknown>;
+    delete raw.tourPacks;
+    expect(() => parseContentIndex(raw)).toThrow(/tourPacks/);
+
+    raw.tourPacks = [
+      {
+        id: 'europe-tour',
+        name: 'Europe',
+        kind: 'continent',
+        continentId: 'europe',
+        excludedCityIds: ['leipzig-center'],
+      },
+      {
+        id: 'germany',
+        name: 'Germany',
+        kind: 'country',
+        continentId: 'europe',
+        countryCode: 'de',
+        cityIds: ['berlin-mitte'],
+      },
+    ];
+    const parsed = parseContentIndex(raw);
+    expect(parsed.formatVersion).toBe(1);
+    expect(parsed.tourPacks[1]!.countryCode).toBe('DE');
+  });
+
+  it('selects quiz-ready landmarks for continent and country packs with exclusions and country filtering', () => {
+    const idx = twoCityIndex();
+    idx.landmarks[0]!.status = 'candidate';
+    const europe: TourPackContent = {
+      id: 'europe-tour',
+      name: 'Europe',
+      kind: 'continent',
+      continentId: 'europe',
+      excludedCityIds: ['leipzig-center'],
+    };
+    const europeLandmarks = landmarksForTourPack(idx, europe);
+    expect(europeLandmarks.every((lm) => lm.cityId === 'berlin-mitte' && lm.status === 'quiz-ready')).toBe(
+      true,
+    );
+    expect(europeLandmarks).toHaveLength(5);
+
+    const asia = landmarksForTourPack(idx, {
+      ...europe,
+      id: 'asia-tour',
+      continentId: 'asia',
+      excludedCityIds: [],
+    });
+    expect(asia).toEqual([]);
+
+    // Cross-border city: primary CH, additional DE; German pack only gets DE landmarks.
+    idx.cities.push(city('basel', { name: 'Basel', countryCode: 'CH', additionalCountryCodes: ['DE'] }));
+    idx.landmarks.push(
+      landmark('basel-de-1', { cityId: 'basel', countryCode: 'DE' }),
+      landmark('basel-ch-2', { cityId: 'basel', countryCode: 'CH' }),
+    );
+    const swissGerman = landmarksForTourPack(idx, countryPack({ id: 'germany-border', cityIds: ['basel'] }));
+    expect(swissGerman.map((lm) => lm.id)).toEqual(['basel-de-1']);
+  });
+
+  it('rejects invalid pack definitions during parsing', () => {
+    const badPacks: unknown[] = [
+      countryPack({ id: 'Not-Kebab' }),
+      countryPack({ kind: 'region' as never }),
+      countryPack({ continentId: 'nowhere' as never }),
+      countryPack({ countryCode: 'DEU' }),
+      { id: 'germany', name: 'Germany', kind: 'country', continentId: 'europe', cityIds: ['berlin-mitte'] },
+      countryPack({ cityIds: [] }),
+      { id: 'germany', name: 'Germany', kind: 'country', continentId: 'europe', countryCode: 'DE' },
+      countryPack({ cityIds: [123 as never] }),
+      { id: 'europe', name: 'Europe', kind: 'continent', continentId: 'europe', cityIds: 'berlin-mitte' },
+    ];
+    for (const pack of badPacks) {
+      expect(() => parseTourPackContent(pack)).toThrow();
+      expect(() => parseContentIndex({ ...twoCityIndex(), tourPacks: [pack] })).toThrow();
+    }
+  });
+
+  it('reports duplicate pack ids, duplicate/unknown city ids, and inclusion/exclusion overlap', () => {
+    const cases: Array<{ packs: TourPackContent[]; fragment: string }> = [
+      { packs: [countryPack(), countryPack()], fragment: 'Duplicate tour pack id' },
+      { packs: [countryPack({ id: 'Bad_Id' })], fragment: 'lowercase kebab-case' },
+      { packs: [countryPack({ cityIds: ['berlin-mitte', 'berlin-mitte'] })], fragment: 'duplicate cityIds' },
+      { packs: [countryPack({ cityIds: ['berlin-mitte', 'unknown-city'] })], fragment: 'unknown city id' },
+      {
+        packs: [countryPack({ excludedCityIds: ['leipzig-center', 'leipzig-center'] })],
+        fragment: 'duplicate excludedCityIds',
+      },
+      { packs: [countryPack({ excludedCityIds: ['unknown-city'] })], fragment: 'unknown city id' },
+      {
+        packs: [countryPack({ cityIds: ['berlin-mitte'], excludedCityIds: ['berlin-mitte'] })],
+        fragment: 'both cityIds and excludedCityIds',
+      },
+      {
+        packs: [
+          {
+            id: 'germany',
+            name: 'Germany',
+            kind: 'country',
+            continentId: 'europe',
+            cityIds: ['berlin-mitte'],
+          },
+        ],
+        fragment: 'require countryCode',
+      },
+    ];
+    for (const { packs, fragment } of cases) {
+      const result = validateContentIndex({ ...twoCityIndex(), tourPacks: packs });
+      expect(result.errors.some((e) => e.includes(fragment))).toBe(true);
+    }
+  });
+
+  it('uses min 1 for country pack member cities with pack min 6, while standalone cities keep minPerCity', () => {
+    const idx = twoCityIndex();
+    // Berlin keeps 6; Leipzig (country member) has just 1. Total quiz-ready is 7 (>= global 5).
+    idx.landmarks = [
+      ...idx.landmarks.filter((lm) => lm.cityId === 'berlin-mitte'),
+      landmark('leipzig-only-1', { cityId: 'leipzig-center' }),
+    ];
+    idx.tourPacks = [countryPack({ cityIds: ['berlin-mitte', 'leipzig-center'] })];
+    const result = validateContentIndex(idx, { profile: 'release' });
+    expect(result.errors).toEqual([]);
+    expect(result.quizReadyByPack.germany).toBe(7);
+    expect(result.quizReadyByCity['leipzig-center']).toBe(1);
+
+    // Standalone Leipzig (not in any country pack) fails release min 6.
+    idx.tourPacks = [countryPack({ cityIds: ['berlin-mitte'] })];
+    const standalone = validateContentIndex(idx, { profile: 'release' });
+    expect(
+      standalone.errors.some((e) => e.includes('City leipzig-center') && e.includes('requires at least 6')),
+    ).toBe(true);
+    expect(validateContentIndex(idx, { profile: 'vertical-slice' }).errors).toEqual([]);
+  });
+
+  it('enforces country pack min 6 even in vertical profile and rejects empty packs', () => {
+    const idx = baseIndex(5);
+    idx.tourPacks = [countryPack()];
+    const vertical = validateContentIndex(idx, { profile: 'vertical-slice' });
+    expect(vertical.quizReadyByPack.germany).toBe(5);
+    expect(vertical.errors.some((e) => e.includes('country packs require at least 6'))).toBe(true);
+
+    idx.tourPacks = [
+      {
+        id: 'antarctica-tour',
+        name: 'Antarctica',
+        kind: 'continent',
+        continentId: 'antarctica',
+      },
+    ];
+    expect(validateContentIndex(idx).errors.some((e) => e.includes('pack must not be empty'))).toBe(true);
+  });
+
+  it('never lets a continent pack waive standalone per-city minimums', () => {
+    const idx = twoCityIndex();
+    idx.landmarks = idx.landmarks.filter((lm) => lm.cityId === 'berlin-mitte' || lm.id === 'leipzig-place-1');
+    idx.tourPacks = [
+      {
+        id: 'europe-tour',
+        name: 'Europe',
+        kind: 'continent',
+        continentId: 'europe',
+      },
+    ];
+    expect(landmarksForTourPack(idx, idx.tourPacks[0]!)).toHaveLength(7);
+    const release = validateContentIndex(idx, { profile: 'release' });
+    expect(
+      release.errors.some((e) => e.includes('City leipzig-center') && e.includes('requires at least 6')),
+    ).toBe(true);
+    expect(
+      release.errors.some((e) => e.includes('City berlin-mitte') && e.includes('requires at least 6')),
+    ).toBe(false);
   });
 });

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "royal-palace-stockholm",
+  "cityId": "stockholm-gamla-stan",
+  "name": "Royal Palace",
+  "localName": "Stockholms slott",
+  "aliases": [
+    "Stockholm Palace",
+    "Kungliga slottet",
+    "Stockholm Royal Palace"
+  ],
+  "countryCode": "SE",
+  "category": "palace",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 97,
+  "position": {
+    "x": -78.79,
+    "y": 0,
+    "z": -30.13
+  },
+  "wgs84": {
+    "lon": 18.071667,
+    "lat": 59.326667
+  },
+  "labelAnchor": {
+    "x": -78.79,
+    "y": 36.7,
+    "z": -30.13
+  },
+  "footprintRadius": 115.4,
+  "model": {
+    "section": "landmarks/royal-palace-stockholm.lmr",
+    "bounds": {
+      "min": [
+        -114.85,
+        0,
+        -61.85
+      ],
+      "max": [
+        115.89,
+        32.7,
+        61.88
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-730c15ce706d",
+    "sourceSha256": "730c15ce706dd21fdec3c444b592504a8d3430ad0b1bdf4ffbc7bee01708cd0b",
+    "validated": true,
+    "yaw": 0
+  },
+  "image": {
+    "section": "images/royal-palace-stockholm.webp",
+    "alt": "Photograph of Royal Palace in stockholm-gamla-stan showing the landmark's real architecture",
+    "author": "Magnus Johansson",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Royal_Palace_(15891592359).jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -78.79,
+      15,
+      -30.13
+    ],
+    "yaw": 0.75,
+    "zoomIndex": -2,
+    "orbitSeconds": 20,
+    "minZoomIndex": -3,
+    "maxZoomIndex": 0,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -78.79,
+      15,
+      -30.13
+    ],
+    "yaw": 1,
+    "zoomIndex": -2
+  },
+  "summary": "On Stadsholmen in northern Gamla stan, Stockholm's Royal Palace stands by the Norrström waterfront as the Swedish monarch's official residence and the seat of the Royal Court. Nicodemus Tessin the Younger's vast Baroque quadrangle groups four sandstone-and-brick wings around an inner courtyard, with regular window rows, copper roofs, stone balustrades, a stern Roman Baroque north front and an ornate triumphal-arch south facade.",
+  "fact": "It rises on the site of the medieval Tre Kronor Castle, destroyed by fire on 7 May 1697. Construction of Tessin's new palace was halted from 1709 to 1727 during the Great Northern War, and King Adolf Frederick and Queen Louisa Ulrika did not move in until 1754.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Stockholm_Palace",
+      "title": "Stockholm Palace",
+      "language": "en",
+      "revision": "1381320246",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q750444",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

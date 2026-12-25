@@ -1,0 +1,45 @@
+{
+  "landmarkId": "elbe-philharmonie",
+  "cityId": "hamburg-hafencity",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-germany-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Germany tour-pack satellite expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -0.1198,
+  "positionLocal": {
+    "x": 2.85,
+    "z": -2.74
+  },
+  "scaleNote": "Elbphilharmonie (Herzog & de Meuron, 2017): 112 × 85 m red-brick Kaispeicher A base (~34 m) with six tiers of small windows, open-air Plaza terrace at ~35 m, and dark curved-glass wave superstructure rising to a ~110 m crest over an ~82 m saddle.",
+  "triangleCount": 19872,
+  "boundsLocal": {
+    "min": [
+      -57.1,
+      0,
+      -43.6
+    ],
+    "max": [
+      57.1,
+      109.841,
+      43.6
+    ]
+  },
+  "references": [
+    {
+      "title": "Elbphilharmonie — Kaispeicher A brick base, glass wave roof, 110 m peak, Herzog & de Meuron",
+      "url": "https://en.wikipedia.org/wiki/Elbphilharmonie"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Elbphilharmonie_2025.jpg",
+      "author": "Evgenii Salganik",
+      "license": "CC BY 4.0",
+      "localAsset": "images/elbe-philharmonie.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

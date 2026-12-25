@@ -1,0 +1,17 @@
+[
+  {
+    "id": "sanssouci-palace",
+    "localName": "Schloss Sanssouci",
+    "aliases": ["Schloss Sanssouci", "Sanssouci", "Sanssouci Palace Potsdam"],
+    "category": "palace",
+    "difficulty": 1,
+    "importance": 97,
+    "summary": "Sanssouci Palace is the intimate Rococo summer residence of Prussian King Frederick the Great in Potsdam, near Berlin, built between 1745 and 1747 as a private retreat from court ceremony. Its style is known as Frederician Rococo, shaped by the king's personal taste. Rather than a vast baroque palace, it is a single-storey villa with just ten principal rooms, crowning a terraced hill above a park of temples and follies.",
+    "fact": "Architect Georg Wenzeslaus von Knobelsdorff was dismissed in 1746 over a disagreement about the palace's site within the park, and Dutch architect Jan Bouman was brought in to complete Sanssouci.",
+    "referenceUrls": [
+      "https://en.wikipedia.org/wiki/Sanssouci",
+      "https://www.spsg.de/en/palaces-gardens/object/sanssouci-palace/",
+      "https://whc.unesco.org/en/list/532/"
+    ]
+  }
+]

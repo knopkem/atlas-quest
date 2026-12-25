@@ -1,0 +1,45 @@
+{
+  "landmarkId": "frauenkirche-dresden",
+  "cityId": "dresden-altstadt",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-germany-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Germany tour-pack satellite expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -0.2832,
+  "positionLocal": {
+    "x": 270.6,
+    "z": 63.27
+  },
+  "scaleNote": "Baroque sandstone Frauenkirche Dresden at real scale: stepped octagonal body with four convex pilastered facades on a ~60.8×60.8 m (~62×62 m) footprint, tall dark arched windows over two main tiers plus the tambour ring, four ornate corner Baroque spire turrets to ~56.8 m, and the broad stone-bell sandstone dome (r≈24 m at y=34 m curving to r≈9.2 m neck at y=63 m) with 12 stone ribs, colonnaded lantern, dark cupola cap and gilded cross reaching 91 m (real height 91 m).",
+  "triangleCount": 35058,
+  "boundsLocal": {
+    "min": [
+      -30.4,
+      0,
+      -30.4
+    ],
+    "max": [
+      30.4,
+      91,
+      30.4
+    ]
+  },
+  "references": [
+    {
+      "title": "Frauenkirche Dresden — Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Frauenkirche_Dresden"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:100130_150006_Dresden_Frauenkirche_winter_blue_sky-2.jpg",
+      "author": "Netopyr",
+      "license": "CC BY-SA 3.0",
+      "localAsset": "images/frauenkirche-dresden.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

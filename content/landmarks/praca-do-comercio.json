@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "praca-do-comercio",
+  "cityId": "lisbon-tagus-centre",
+  "name": "Praça do Comércio",
+  "localName": "Praça do Comércio",
+  "aliases": [
+    "Terreiro do Paço",
+    "Commerce Square Lisbon",
+    "Terreiro do Paço Lisbon"
+  ],
+  "countryCode": "PT",
+  "category": "square",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 91,
+  "position": {
+    "x": 3288.77,
+    "y": 0,
+    "z": -558.74
+  },
+  "wgs84": {
+    "lon": -9.136389,
+    "lat": 38.7075
+  },
+  "labelAnchor": {
+    "x": 3288.77,
+    "y": 35.7,
+    "z": -558.74
+  },
+  "footprintRadius": 87.4,
+  "model": {
+    "section": "landmarks/praca-do-comercio.lmr",
+    "bounds": {
+      "min": [
+        -85.025,
+        0,
+        -87.4
+      ],
+      "max": [
+        44.4,
+        31.69,
+        87.4
+      ]
+    },
+    "sourceRevision": "atlas-europe-expansion-v1.0.0-15ff059c0c2f",
+    "sourceSha256": "15ff059c0c2f317e6b20a30e587ce7cbebb5a8469b7fb79f8bbcd4c547b1f1e4",
+    "validated": true,
+    "yaw": -1.4675
+  },
+  "image": {
+    "section": "images/praca-do-comercio.webp",
+    "alt": "Photograph of Praça do Comércio in lisbon-tagus-centre showing the landmark's real architecture",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaza_del_Comercio,_Lisboa,_Portugal,_2012-05-12,_DD_01-03_PAN.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      3288.77,
+      14.6,
+      -558.74
+    ],
+    "yaw": 0.1033,
+    "zoomIndex": -1,
+    "orbitSeconds": 20,
+    "minZoomIndex": -2,
+    "maxZoomIndex": 1,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      3288.77,
+      14.6,
+      -558.74
+    ],
+    "yaw": -0.4675,
+    "zoomIndex": -2
+  },
+  "summary": "Opening south to the Tagus waterfront in Lisbon's Pombaline Downtown, Praça do Comércio is a vast U-shaped square remodelled after the 1755 earthquake on the site of the destroyed Ribeira Palace. Symmetrical neoclassical buildings with ground-floor arcades line three sides and end in two towers. At the centre stands the bronze equestrian statue of King José I, while the ornate triumphal Rua Augusta Arch forms the monumental northern entrance toward Rua Augusta and Rossio.",
+  "fact": "Inaugurated in the square's centre in 1775, Joaquim Machado de Castro's equestrian statue of King José I was the first monumental statue dedicated to a king in Lisbon, and its horse is shown symbolically crushing snakes. The ensemble's Rua Augusta Arch took much longer to finish, only being completed in the 1870s.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Pra%C3%A7a_do_Com%C3%A9rcio",
+      "title": "Praça do Comércio",
+      "language": "en",
+      "revision": "1379254525",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q999002",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

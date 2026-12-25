@@ -1,0 +1,45 @@
+{
+  "landmarkId": "szechenyi-chain-bridge",
+  "cityId": "budapest-danube-centre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-europe-expansion-v1.0.0",
+  "generator": "tools/models/*.mjs (Europe standalone-city curated expansion)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.2835,
+  "positionLocal": {
+    "x": -38.84,
+    "z": 286.69
+  },
+  "scaleNote": "Széchenyi Chain Bridge full 380 m span along OSM bridge axis yaw 0.2835 between two classical twin-arch stone portal towers (~40 m), parabolic suspension chains, vertical hangers and approach piers.",
+  "triangleCount": 5968,
+  "boundsLocal": {
+    "min": [
+      -179.64,
+      0,
+      -12.36
+    ],
+    "max": [
+      202.36,
+      40.3,
+      14.64
+    ]
+  },
+  "references": [
+    {
+      "title": "Széchenyi Chain Bridge",
+      "url": "https://en.wikipedia.org/wiki/Sz%C3%A9chenyi_Chain_Bridge"
+    },
+    {
+      "title": "Bundled architectural reference photograph used for silhouette and facade review",
+      "url": "https://commons.wikimedia.org/wiki/File:Sz%C3%A9chenyi_Chain_Bridge_in_Budapest_at_night.jpg",
+      "author": "Wilfredo Rodríguez (Wilfredor)",
+      "license": "CC0",
+      "localAsset": "images/szechenyi-chain-bridge.webp"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

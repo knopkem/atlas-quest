@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "cologne-cathedral",
+  "cityId": "cologne-centre",
+  "name": "Cologne Cathedral",
+  "localName": "Kölner Dom",
+  "aliases": [
+    "Dom zu Köln",
+    "Hohe Domkirche St. Petrus",
+    "Cathedral of Cologne"
+  ],
+  "countryCode": "DE",
+  "category": "cathedral",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 100,
+  "position": {
+    "x": -26.52,
+    "y": 0,
+    "z": 7.72
+  },
+  "wgs84": {
+    "lon": 6.958333,
+    "lat": 50.941389
+  },
+  "labelAnchor": {
+    "x": -26.52,
+    "y": 161.4,
+    "z": 7.72
+  },
+  "footprintRadius": 72.6,
+  "model": {
+    "section": "landmarks/cologne-cathedral.lmr",
+    "bounds": {
+      "min": [
+        -61.4,
+        0,
+        -41.435
+      ],
+      "max": [
+        83.767,
+        157.38,
+        45.065
+      ]
+    },
+    "sourceRevision": "atlas-germany-expansion-v1.0.0-bcbe11d2bf4d",
+    "sourceSha256": "bcbe11d2bf4d4ce39c9d6c553da4f5d36928a2a823ffc82eafc38dfbcc339d9b",
+    "validated": true,
+    "yaw": 0.0209
+  },
+  "image": {
+    "section": "images/cologne-cathedral.webp",
+    "alt": "Photograph of Cologne Cathedral in cologne-centre showing the landmark's real architecture",
+    "author": "Raimond Spekking",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg"
+  },
+  "quizCamera": {
+    "target": [
+      -26.52,
+      72.4,
+      7.72
+    ],
+    "yaw": 0.86,
+    "zoomIndex": -1,
+    "orbitSeconds": 20,
+    "minZoomIndex": -2,
+    "maxZoomIndex": 1,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -26.52,
+      72.4,
+      7.72
+    ],
+    "yaw": 0.86,
+    "zoomIndex": -1
+  },
+  "summary": "Cologne Cathedral rises beside the Rhine in central Cologne, North Rhine-Westphalia, close to the city's main station, and serves as seat of the Archbishop of Cologne. This monumental Gothic cathedral, begun in 1248 and completed in 1880, is a UNESCO World Heritage Site and Germany's most visited landmark. Its twin spires reach 157 metres, making it the world's tallest cathedral, and their towers give it the largest façade of any church worldwide.",
+  "fact": "Work on the cathedral began in 1248 but was largely halted around 1560; after revival attempts from about 1814 and proper funding from the 1840s, it was finally completed to its original medieval plan in 1880 — more than six centuries later.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cologne_Cathedral",
+      "title": "Cologne Cathedral",
+      "language": "en",
+      "revision": "1388217519",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4176",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}
