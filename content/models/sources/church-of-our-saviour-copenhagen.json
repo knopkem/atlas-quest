@@ -1,0 +1,42 @@
+{
+  "landmarkId": "church-of-our-saviour-copenhagen",
+  "cityId": "copenhagen-indre-by",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.0388,
+  "positionLocal": {
+    "x": 833.9,
+    "z": 577.3
+  },
+  "scaleNote": "Baroque church (~42×40 m nave) with 90 m tower and external spiral staircase (OSM spire parts to 90 m, verified external staircase description).",
+  "triangleCount": 2822,
+  "boundsLocal": {
+    "min": [
+      -19.961,
+      0,
+      -20.5
+    ],
+    "max": [
+      23.5,
+      92,
+      20.063
+    ]
+  },
+  "references": [
+    {
+      "title": "Church of Our Saviour, Copenhagen (famous for external spiral winding staircase)",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Our_Saviour,_Copenhagen"
+    },
+    {
+      "title": "OSM tower part at (821.6, 590.7) with height tags up to 90 m",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

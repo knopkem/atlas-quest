@@ -1,0 +1,42 @@
+{
+  "landmarkId": "national-gallery-london",
+  "cityId": "london-westminster",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -1.57,
+  "positionLocal": {
+    "x": -312,
+    "z": -580
+  },
+  "scaleNote": "Neoclassical Trafalgar Square gallery (~116×66 m main facade) with raised columned portico, pediment and central dome flanked by smaller domes.",
+  "triangleCount": 1890,
+  "boundsLocal": {
+    "min": [
+      -60,
+      0,
+      -34
+    ],
+    "max": [
+      60,
+      41.5,
+      37
+    ]
+  },
+  "references": [
+    {
+      "title": "National Gallery (founded 1824, Trafalgar Square)",
+      "url": "https://en.wikipedia.org/wiki/National_Gallery"
+    },
+    {
+      "title": "OSM National Gallery way 4372002 footprint near (-312, -580)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

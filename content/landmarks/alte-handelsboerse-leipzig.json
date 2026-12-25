@@ -4,7 +4,10 @@
   "cityId": "leipzig-center",
   "name": "Old Stock Exchange, Leipzig",
   "localName": "Alte Handelsbörse",
-  "aliases": ["Alte Börse Leipzig", "Old Stock Exchange Leipzig"],
+  "aliases": [
+    "Alte Börse Leipzig",
+    "Old Stock Exchange Leipzig"
+  ],
   "countryCode": "DE",
   "category": "historic-building",
   "status": "exploration-only",
@@ -25,7 +28,11 @@
     "z": -88.96
   },
   "explorerCamera": {
-    "target": [-55.57, 21.5, -88.96],
+    "target": [
+      -55.57,
+      21.5,
+      -88.96
+    ],
     "yaw": 0.7,
     "zoomIndex": 1
   },

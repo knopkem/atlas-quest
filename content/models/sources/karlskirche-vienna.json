@@ -1,0 +1,42 @@
+{
+  "landmarkId": "karlskirche-vienna",
+  "cityId": "vienna-innere-stadt",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.4614,
+  "positionLocal": {
+    "x": 383.9,
+    "z": 725.7
+  },
+  "scaleNote": "Baroque domed church (~68 m) with Greek temple portico, flanking Trajan-inspired columns and two side pavilions (matches verified architectural description and OSM heights).",
+  "triangleCount": 3400,
+  "boundsLocal": {
+    "min": [
+      -30.5,
+      0,
+      -23
+    ],
+    "max": [
+      30.5,
+      67.7,
+      32
+    ]
+  },
+  "references": [
+    {
+      "title": "Karlskirche (Greek temple portico, Trajan-inspired columns by Mattielli, Baroque dome)",
+      "url": "https://en.wikipedia.org/wiki/Karlskirche"
+    },
+    {
+      "title": "OSM Karlskirche way 8097149 and height parts (73–76 m)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

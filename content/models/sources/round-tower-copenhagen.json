@@ -1,0 +1,42 @@
+{
+  "landmarkId": "round-tower-copenhagen",
+  "cityId": "copenhagen-indre-by",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0,
+  "positionLocal": {
+    "x": -323.3,
+    "z": -362.7
+  },
+  "scaleNote": "Cylindrical Round Tower with observation platform at 34.8 m (verified Wikipedia platform height) and attached Trinitatis hall block.",
+  "triangleCount": 932,
+  "boundsLocal": {
+    "min": [
+      -9.5,
+      0,
+      -9
+    ],
+    "max": [
+      9.5,
+      42.1,
+      27
+    ]
+  },
+  "references": [
+    {
+      "title": "Rundetaarn / Round Tower (17th-century observatory, platform 34.8 m above ground, 7.5-turn ramp)",
+      "url": "https://en.wikipedia.org/wiki/Rundetaarn"
+    },
+    {
+      "title": "OSM Rundetårn way 1011492033 footprint (~16 m diameter)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

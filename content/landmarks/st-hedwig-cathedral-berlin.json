@@ -4,7 +4,10 @@
   "cityId": "berlin-mitte",
   "name": "St. Hedwig's Cathedral",
   "localName": "St.-Hedwigs-Kathedrale",
-  "aliases": ["St. Hedwig Kathedrale", "St Hedwig's Cathedral Berlin"],
+  "aliases": [
+    "St. Hedwig Kathedrale",
+    "St Hedwig's Cathedral Berlin"
+  ],
   "countryCode": "DE",
   "category": "cathedral",
   "status": "quiz-ready",
@@ -25,7 +28,11 @@
     "z": 191.8
   },
   "explorerCamera": {
-    "target": [328, 19, 191.8],
+    "target": [
+      328,
+      19,
+      191.8
+    ],
     "yaw": -0.4,
     "zoomIndex": 1
   },
@@ -56,12 +63,20 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 46,
+  "footprintRadius": 23,
   "model": {
     "section": "landmarks/st-hedwig-cathedral-berlin.lmr",
     "bounds": {
-      "min": [-20.575, 0, -18.2],
-      "max": [20.575, 44.2, 24.893]
+      "min": [
+        -20.575,
+        0,
+        -18.2
+      ],
+      "max": [
+        20.575,
+        44.2,
+        24.893
+      ]
     },
     "sourceRevision": "atlas-landmarks-v1.0.0-dd253f14f03c",
     "sourceSha256": "dd253f14f03ca76a12316e5725044d80d17889e85c262fa34b4974571eaace62",
@@ -69,7 +84,11 @@
     "yaw": 0
   },
   "quizCamera": {
-    "target": [328, 19, 191.8],
+    "target": [
+      328,
+      19,
+      191.8
+    ],
     "yaw": 0.35,
     "zoomIndex": 2,
     "orbitSeconds": 20,

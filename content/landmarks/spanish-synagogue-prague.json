@@ -4,7 +4,10 @@
   "cityId": "prague-old-town",
   "name": "Spanish Synagogue",
   "localName": "Španělská synagoga",
-  "aliases": ["Španělská synagoga", "Spanish Synagogue (Prague)"],
+  "aliases": [
+    "Španělská synagoga",
+    "Spanish Synagogue (Prague)"
+  ],
   "countryCode": "CZ",
   "category": "synagogue",
   "status": "quiz-ready",
@@ -25,7 +28,11 @@
     "z": -285.9
   },
   "explorerCamera": {
-    "target": [1.4, 15, -285.9],
+    "target": [
+      1.4,
+      15,
+      -285.9
+    ],
     "yaw": 0.1,
     "zoomIndex": 1
   },
@@ -56,12 +63,20 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 29,
+  "footprintRadius": 14.5,
   "model": {
     "section": "landmarks/spanish-synagogue-prague.lmr",
     "bounds": {
-      "min": [-14.3, 0, -13.325],
-      "max": [14.3, 36.6, 22.2]
+      "min": [
+        -14.3,
+        0,
+        -13.325
+      ],
+      "max": [
+        14.3,
+        36.6,
+        22.2
+      ]
     },
     "sourceRevision": "atlas-landmarks-v1.0.0-f576c0b1031e",
     "sourceSha256": "f576c0b1031e227d852ff06838e4f2aef0ebd2f7d4b6899bbecb17c5a10e2208",
@@ -69,7 +84,11 @@
     "yaw": 0
   },
   "quizCamera": {
-    "target": [1.4, 15, -285.9],
+    "target": [
+      1.4,
+      15,
+      -285.9
+    ],
     "yaw": 0.65,
     "zoomIndex": 2,
     "orbitSeconds": 20,

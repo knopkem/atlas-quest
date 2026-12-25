@@ -4,7 +4,7 @@
  * compiles them to LMR1 through `mapforge landmark --batch`, and records provenance/bounds.
  */
 import { execFileSync } from 'node:child_process';
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { C, ModelBuilder } from './model-primitives.mjs';
 import { repoRoot } from './content-lib.mjs';
@@ -1439,7 +1439,10 @@ function main() {
   mkdirSync(srcDir, { recursive: true });
   mkdirSync(sourcesDir, { recursive: true });
   const lmrRoot = join(repoRoot, '.cache', 'lmr');
-  rmSync(lmrRoot, { recursive: true, force: true });
+  // Clean only the cities authored by this script so additional city packs keep their compiled LMR1s.
+  for (const cityId of ['prague-old-town', 'leipzig-center', 'berlin-mitte']) {
+    rmSync(join(lmrRoot, cityId), { recursive: true, force: true });
+  }
   const items = [];
 
   const compiledMeta = {};
@@ -1516,10 +1519,10 @@ function main() {
       yaw: Number(spec.yaw.toFixed(5)),
     };
   }
-  writeFileSync(
-    join(repoRoot, 'content', 'models', 'compiled-manifest.json'),
-    `${JSON.stringify(compiledMetaToJson(compiledMeta), null, 2)}\n`,
-  );
+  const manifestPath = join(repoRoot, 'content', 'models', 'compiled-manifest.json');
+  const merged = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {};
+  Object.assign(merged, compiledMetaToJson(compiledMeta));
+  writeFileSync(manifestPath, `${JSON.stringify(merged, null, 2)}\n`);
   console.log(`Authored and compiled ${models.length} landmark models into LMR1.`);
 }
 

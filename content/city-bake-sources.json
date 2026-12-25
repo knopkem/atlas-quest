@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "note": "Build-time OSM extracts for cities bundled outside public/maps fixtures. .osm inputs are cached in .cache/osm and never accessed at runtime.",
+  "bakes": [
+    {
+      "id": "berlin-mitte",
+      "name": "Berlin Mitte",
+      "bbox": "13.374500,52.508004,13.405500,52.526996",
+      "resolution": 1.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "osmInput": ".cache/osm/berlin-mitte.osm",
+      "mapOutput": ".cache/maps/berlin-mitte"
+    },
+    {
+      "id": "vienna-innere-stadt",
+      "name": "Vienna Centre",
+      "bbox": "16.359343,48.196953,16.374057,48.212647",
+      "resolution": 1.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "osmInput": ".cache/osm/vienna-innere-stadt.osm",
+      "mapOutput": ".cache/maps/vienna-innere-stadt"
+    },
+    {
+      "id": "paris-ile-louvre",
+      "name": "Paris Centre",
+      "bbox": "2.335415,48.851553,2.354585,48.862447",
+      "resolution": 1.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "osmInput": ".cache/osm/paris-ile-louvre.osm",
+      "mapOutput": ".cache/maps/paris-ile-louvre"
+    },
+    {
+      "id": "amsterdam-centrum",
+      "name": "Amsterdam Centre",
+      "bbox": "4.881446,52.365000,4.902654,52.380547",
+      "resolution": 1.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "osmInput": ".cache/osm/amsterdam-centrum.osm",
+      "mapOutput": ".cache/maps/amsterdam-centrum"
+    },
+    {
+      "id": "barcelona-gotic",
+      "name": "Barcelona Centre",
+      "bbox": "2.171284,41.374353,2.183416,41.388847",
+      "resolution": 1.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "osmInput": ".cache/osm/barcelona-gotic.osm",
+      "mapOutput": ".cache/maps/barcelona-gotic"
+    },
+    {
+      "id": "copenhagen-indre-by",
+      "name": "Copenhagen Centre",
+      "bbox": "12.565851,55.669953,12.596049,55.686247",
+      "resolution": 1.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "osmInput": ".cache/osm/copenhagen-indre-by.osm",
+      "mapOutput": ".cache/maps/copenhagen-indre-by"
+    },
+    {
+      "id": "london-westminster",
+      "name": "London Centre",
+      "bbox": "-0.131209,51.497353,-0.117191,51.510347",
+      "resolution": 1.0,
+      "seed": 42,
+      "generatedAt": "2026-12-25T00:00:00Z",
+      "osmInput": ".cache/osm/london-westminster.osm",
+      "mapOutput": ".cache/maps/london-westminster"
+    }
+  ]
+}

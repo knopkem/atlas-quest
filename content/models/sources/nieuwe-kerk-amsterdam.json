@@ -1,0 +1,42 @@
+{
+  "landmarkId": "nieuwe-kerk-amsterdam",
+  "cityId": "amsterdam-centrum",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -0.96,
+  "positionLocal": {
+    "x": -20.75,
+    "z": -128.73
+  },
+  "scaleNote": "Towerless 15th-century Gothic cruciform basilica (Nieuwe Kerk has no tall tower) with steep dark slate roof and Gothic buttresses.",
+  "triangleCount": 620,
+  "boundsLocal": {
+    "min": [
+      -42,
+      0,
+      -23.5
+    ],
+    "max": [
+      31.5,
+      42,
+      23.5
+    ]
+  },
+  "references": [
+    {
+      "title": "Nieuwe Kerk, Amsterdam (15th-century church on Dam Square next to the Royal Palace)",
+      "url": "https://en.wikipedia.org/wiki/Nieuwe_Kerk,_Amsterdam"
+    },
+    {
+      "title": "OSM Nieuwe Kerk way 220749328 footprint",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

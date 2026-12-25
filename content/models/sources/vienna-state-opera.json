@@ -1,0 +1,42 @@
+{
+  "landmarkId": "vienna-state-opera",
+  "cityId": "vienna-innere-stadt",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 2.816,
+  "positionLocal": {
+    "x": 178.3,
+    "z": 172.7
+  },
+  "scaleNote": "Renaissance Revival opera house (~86×74 m core block) with arched front loggia, side pavilions and copper-grey pitched roof.",
+  "triangleCount": 1748,
+  "boundsLocal": {
+    "min": [
+      -44,
+      0,
+      -39
+    ],
+    "max": [
+      44,
+      46.5,
+      39
+    ]
+  },
+  "references": [
+    {
+      "title": "Vienna State Opera (built 1861–1869, first major building on the Ring Road)",
+      "url": "https://en.wikipedia.org/wiki/Vienna_State_Opera"
+    },
+    {
+      "title": "OSM Wiener Staatsoper way 8097595 footprint",
+      "url": "https://www.openstreetmap.org/way/8097595"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

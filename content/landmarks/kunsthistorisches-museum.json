@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "kunsthistorisches-museum",
+  "cityId": "vienna-innere-stadt",
+  "name": "Kunsthistorisches Museum",
+  "localName": "Kunsthistorisches Museum",
+  "aliases": [
+    "Museum of Fine Arts Vienna",
+    "Kunsthistorisches Museum Wien"
+  ],
+  "countryCode": "AT",
+  "category": "museum",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 86,
+  "position": {
+    "x": -377.7,
+    "y": 0,
+    "z": 102.5
+  },
+  "wgs84": {
+    "lon": 16.3616,
+    "lat": 48.203881
+  },
+  "labelAnchor": {
+    "x": -377.7,
+    "y": 63.4,
+    "z": 102.5
+  },
+  "footprintRadius": 40,
+  "model": {
+    "section": "landmarks/kunsthistorisches-museum.lmr",
+    "bounds": {
+      "min": [
+        -40,
+        0,
+        -32
+      ],
+      "max": [
+        40,
+        59.4,
+        32
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-7baf3d75e344",
+    "sourceSha256": "7baf3d75e344eaec0f02441c0d39b0c6b0d82f4d4ada22658c8af57d7271fad6",
+    "validated": true,
+    "yaw": 0.73
+  },
+  "quizCamera": {
+    "target": [
+      -377.7,
+      27.3,
+      102.5
+    ],
+    "yaw": 0.5,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -377.7,
+      27.3,
+      102.5
+    ],
+    "yaw": 0.75,
+    "zoomIndex": 0
+  },
+  "summary": "The Kunsthistorisches Museum Wien is Austria’s largest art museum, housed in a palatial sandstone building on the Vienna Ring Road. Opened by Emperor Franz Joseph I around 1891 at the same time as the Natural History Museum directly across Maria-Theresien-Platz, it was designed as its architectural twin. Its symmetrical Renaissance Revival facades are lined with large arched windows and crowned by octagonal domes 60 metres high. Both the museum institution and its main building share the name Kunsthistorisches Museum.",
+  "fact": "Its octagonal domes stand 60 metres high, and its twin Natural History Museum sits directly across Maria-Theresien-Platz.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kunsthistorisches_Museum",
+      "title": "Kunsthistorisches Museum",
+      "language": "en",
+      "revision": "1381301412",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q95569",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

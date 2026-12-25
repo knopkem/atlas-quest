@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "vienna-state-opera",
+  "cityId": "vienna-innere-stadt",
+  "name": "Vienna State Opera",
+  "localName": "Wiener Staatsoper",
+  "aliases": [
+    "Wiener Staatsoper",
+    "Vienna Court Opera"
+  ],
+  "countryCode": "AT",
+  "category": "theatre",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 90,
+  "position": {
+    "x": 178.3,
+    "y": 0,
+    "z": 172.7
+  },
+  "wgs84": {
+    "lon": 16.369167,
+    "lat": 48.203333
+  },
+  "labelAnchor": {
+    "x": 178.3,
+    "y": 50.5,
+    "z": 172.7
+  },
+  "footprintRadius": 44,
+  "model": {
+    "section": "landmarks/vienna-state-opera.lmr",
+    "bounds": {
+      "min": [
+        -44,
+        0,
+        -39
+      ],
+      "max": [
+        44,
+        46.5,
+        39
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-1f8158cd6a61",
+    "sourceSha256": "1f8158cd6a616d53aacfc723f57bbfbfe89b4ac7f59b905829c9a97b337a0446",
+    "validated": true,
+    "yaw": 2.816
+  },
+  "quizCamera": {
+    "target": [
+      178.3,
+      21.4,
+      172.7
+    ],
+    "yaw": 2.75,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      178.3,
+      21.4,
+      172.7
+    ],
+    "yaw": 3,
+    "zoomIndex": -1
+  },
+  "summary": "The Vienna State Opera is a 1,709-seat Renaissance Revival opera house and company in Vienna and was the first major building erected on the Vienna Ring Road. Built from 1861 to 1869 to plans by August Sicard von Sicardsburg and Eduard van der Nüll, it was inaugurated as the Vienna Court Opera in the presence of Emperor Franz Joseph I and Empress Elisabeth. Its stone facade with rounded-arched front loggia and broad pitched roof faces the Ring; it took its present name after the First Austrian Republic was established.",
+  "fact": "It was the first major building on Vienna’s Ring Road, inaugurated in 1869 as the Vienna Court Opera.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Vienna_State_Opera",
+      "title": "Vienna State Opera",
+      "language": "en",
+      "revision": "1392294069",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q209937",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

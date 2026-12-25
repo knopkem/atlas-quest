@@ -4,7 +4,10 @@
   "cityId": "leipzig-center",
   "name": "St. Thomas Church",
   "localName": "Thomaskirche",
-  "aliases": ["Thomaskirche Leipzig", "St. Thomas Church (Leipzig)"],
+  "aliases": [
+    "Thomaskirche Leipzig",
+    "St. Thomas Church (Leipzig)"
+  ],
   "countryCode": "DE",
   "category": "church",
   "status": "quiz-ready",
@@ -25,7 +28,11 @@
     "z": 52.5
   },
   "explorerCamera": {
-    "target": [-272, 32.5, 52.5],
+    "target": [
+      -272,
+      32.5,
+      52.5
+    ],
     "yaw": -2.8,
     "zoomIndex": 0
   },
@@ -56,12 +63,20 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 76,
+  "footprintRadius": 38,
   "model": {
     "section": "landmarks/st-thomas-church-leipzig.lmr",
     "bounds": {
-      "min": [-33.6, 0, -13.25],
-      "max": [49, 68.3, 13.25]
+      "min": [
+        -33.6,
+        0,
+        -13.25
+      ],
+      "max": [
+        49,
+        68.3,
+        13.25
+      ]
     },
     "sourceRevision": "atlas-landmarks-v1.0.0-f0c85b0cf151",
     "sourceSha256": "f0c85b0cf1517e8ab08029624140387d2d86f9dc7b3fc2f4d3e489e5b4ee7455",
@@ -69,7 +84,11 @@
     "yaw": 0.12
   },
   "quizCamera": {
-    "target": [-272, 33.5, 52.5],
+    "target": [
+      -272,
+      33.5,
+      52.5
+    ],
     "yaw": 2.95,
     "zoomIndex": 1,
     "orbitSeconds": 20,

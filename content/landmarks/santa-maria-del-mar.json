@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "santa-maria-del-mar",
+  "cityId": "barcelona-gotic",
+  "name": "Basílica de Santa Maria del Mar",
+  "localName": "Santa Maria del Mar",
+  "aliases": [
+    "Santa Maria del Mar Barcelona",
+    "Saint Mary of the Sea Basilica"
+  ],
+  "countryCode": "ES",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 86,
+  "position": {
+    "x": 391.8,
+    "y": 0,
+    "z": -247.8
+  },
+  "wgs84": {
+    "lon": 2.181944,
+    "lat": 41.383611
+  },
+  "labelAnchor": {
+    "x": 391.8,
+    "y": 49.6,
+    "z": -247.8
+  },
+  "footprintRadius": 36.3,
+  "model": {
+    "section": "landmarks/santa-maria-del-mar.lmr",
+    "bounds": {
+      "min": [
+        -17.2,
+        0,
+        -34
+      ],
+      "max": [
+        17.2,
+        45.6,
+        38.6
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-a4d5aa6add73",
+    "sourceSha256": "a4d5aa6add73a6c9d5ed5dff4d87e9af8a85c73f7768b83431ab9d4464cbf0a5",
+    "validated": true,
+    "yaw": 2.6223
+  },
+  "quizCamera": {
+    "target": [
+      391.8,
+      21,
+      -247.8
+    ],
+    "yaw": 2.2,
+    "zoomIndex": 2,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 4,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      391.8,
+      21,
+      -247.8
+    ],
+    "yaw": 2.45,
+    "zoomIndex": 1
+  },
+  "summary": "Santa Maria del Mar, meaning Saint Mary of the Sea, is a church in Barcelona’s Ribera district built between 1329 and 1383 at the height of the Principality of Catalonia’s maritime and mercantile preeminence. It is an outstanding example of Catalan Gothic architecture, noted for a purity and unity of style unusual among large medieval buildings. Its broad rectangular nave, regular buttresses, large rose window and twin flat-topped towers create a calm, fortress-like silhouette in the old town.",
+  "fact": "It was built between 1329 and 1383, at the height of Catalonia’s medieval maritime power.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Santa_Maria_del_Mar,_Barcelona",
+      "title": "Santa Maria del Mar, Barcelona",
+      "language": "en",
+      "revision": "1392456238",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q908802",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

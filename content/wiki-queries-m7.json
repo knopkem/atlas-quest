@@ -1,0 +1,364 @@
+{
+  "queries": [
+    {
+      "id": "stephansdom",
+      "name": "St. Stephen's Cathedral",
+      "enTitle": "St. Stephen's Cathedral, Vienna",
+      "localName": "Stephansdom",
+      "category": "cathedral",
+      "difficulty": 1,
+      "importance": 100,
+      "qid": "Q5943"
+    },
+    {
+      "id": "hofburg-vienna",
+      "name": "Hofburg Palace",
+      "enTitle": "Hofburg",
+      "localName": "Hofburg",
+      "category": "palace",
+      "difficulty": 2,
+      "importance": 92,
+      "qid": "Q46242"
+    },
+    {
+      "id": "vienna-state-opera",
+      "name": "Vienna State Opera",
+      "enTitle": "Vienna State Opera",
+      "localName": "Wiener Staatsoper",
+      "category": "theatre",
+      "difficulty": 2,
+      "importance": 90,
+      "qid": "Q209937"
+    },
+    {
+      "id": "peterskirche-vienna",
+      "name": "St. Peter's Church, Vienna",
+      "enTitle": "Peterskirche, Vienna",
+      "localName": "Peterskirche",
+      "category": "church",
+      "difficulty": 3,
+      "importance": 80,
+      "qid": "Q693884"
+    },
+    {
+      "id": "karlskirche-vienna",
+      "name": "Karlskirche",
+      "enTitle": "Karlskirche",
+      "localName": "Karlskirche",
+      "category": "church",
+      "difficulty": 2,
+      "importance": 90,
+      "qid": "Q408847"
+    },
+    {
+      "id": "kunsthistorisches-museum",
+      "name": "Kunsthistorisches Museum",
+      "enTitle": "Kunsthistorisches Museum",
+      "localName": "Kunsthistorisches Museum",
+      "category": "museum",
+      "difficulty": 3,
+      "importance": 86,
+      "qid": "Q95569"
+    },
+    {
+      "id": "notre-dame-paris",
+      "name": "Notre-Dame Cathedral",
+      "enTitle": "Notre-Dame de Paris",
+      "localName": "Cathédrale Notre-Dame de Paris",
+      "category": "cathedral",
+      "difficulty": 1,
+      "importance": 100,
+      "qid": "Q2981"
+    },
+    {
+      "id": "sainte-chapelle",
+      "name": "Sainte-Chapelle",
+      "enTitle": "Sainte-Chapelle",
+      "localName": "Sainte-Chapelle",
+      "category": "chapel",
+      "difficulty": 2,
+      "importance": 86,
+      "qid": "Q193193"
+    },
+    {
+      "id": "conciergerie",
+      "name": "Conciergerie",
+      "enTitle": "Conciergerie",
+      "localName": "Conciergerie",
+      "category": "palace",
+      "difficulty": 3,
+      "importance": 82,
+      "qid": "Q138101"
+    },
+    {
+      "id": "louvre-pyramid",
+      "name": "Louvre Pyramid",
+      "enTitle": "Louvre Pyramid",
+      "localName": "Pyramide du Louvre",
+      "category": "museum",
+      "difficulty": 1,
+      "importance": 98,
+      "qid": "Q13397"
+    },
+    {
+      "id": "centre-pompidou",
+      "name": "Centre Pompidou",
+      "enTitle": "Centre Pompidou",
+      "localName": "Centre Pompidou",
+      "category": "museum",
+      "difficulty": 3,
+      "importance": 88,
+      "qid": "Q178065"
+    },
+    {
+      "id": "hotel-de-ville-paris",
+      "name": "Hôtel de Ville, Paris",
+      "enTitle": "Hôtel de Ville, Paris",
+      "localName": "Hôtel de Ville",
+      "category": "town-hall",
+      "difficulty": 3,
+      "importance": 84,
+      "qid": "Q640968"
+    },
+    {
+      "id": "royal-palace-amsterdam",
+      "name": "Royal Palace of Amsterdam",
+      "enTitle": "Royal Palace of Amsterdam",
+      "localName": "Koninklijk Paleis Amsterdam",
+      "category": "palace",
+      "difficulty": 2,
+      "importance": 92,
+      "qid": "Q1056152"
+    },
+    {
+      "id": "nieuwe-kerk-amsterdam",
+      "name": "Nieuwe Kerk, Amsterdam",
+      "enTitle": "Nieuwe Kerk, Amsterdam",
+      "localName": "Nieuwe Kerk",
+      "category": "church",
+      "difficulty": 4,
+      "importance": 78,
+      "qid": "Q1419675"
+    },
+    {
+      "id": "oude-kerk-amsterdam",
+      "name": "Oude Kerk, Amsterdam",
+      "enTitle": "Oude Kerk, Amsterdam",
+      "localName": "Oude Kerk",
+      "category": "church",
+      "difficulty": 3,
+      "importance": 80,
+      "qid": "Q623558"
+    },
+    {
+      "id": "amsterdam-centraal",
+      "name": "Amsterdam Centraal station",
+      "enTitle": "Amsterdam Centraal station",
+      "localName": "Amsterdam Centraal",
+      "category": "station",
+      "difficulty": 2,
+      "importance": 88,
+      "qid": "Q50719"
+    },
+    {
+      "id": "westerkerk-amsterdam",
+      "name": "Westerkerk",
+      "enTitle": "Westerkerk",
+      "localName": "Westerkerk",
+      "category": "church",
+      "difficulty": 3,
+      "importance": 84,
+      "qid": "Q1130722"
+    },
+    {
+      "id": "munttoren-amsterdam",
+      "name": "Munttoren",
+      "enTitle": "Munttoren",
+      "localName": "Munttoren",
+      "category": "tower",
+      "difficulty": 3,
+      "importance": 82,
+      "qid": "Q1429748"
+    },
+    {
+      "id": "barcelona-cathedral",
+      "name": "Barcelona Cathedral",
+      "enTitle": "Barcelona Cathedral",
+      "localName": "Catedral de Barcelona",
+      "category": "cathedral",
+      "difficulty": 2,
+      "importance": 90,
+      "qid": "Q17155"
+    },
+    {
+      "id": "santa-maria-del-mar",
+      "name": "Basílica de Santa Maria del Mar",
+      "enTitle": "Santa Maria del Mar, Barcelona",
+      "localName": "Santa Maria del Mar",
+      "category": "church",
+      "difficulty": 3,
+      "importance": 86,
+      "qid": "Q908802"
+    },
+    {
+      "id": "palau-generalitat-barcelona",
+      "name": "Palau de la Generalitat de Catalunya",
+      "enTitle": "Palace of the Generalitat of Catalonia",
+      "localName": "Palau de la Generalitat",
+      "category": "palace",
+      "difficulty": 4,
+      "importance": 80,
+      "qid": "Q599118"
+    },
+    {
+      "id": "palau-guell",
+      "name": "Palau Güell",
+      "enTitle": "Palau Güell",
+      "localName": "Palau Güell",
+      "category": "palace",
+      "difficulty": 3,
+      "importance": 82,
+      "qid": "Q597051"
+    },
+    {
+      "id": "columbus-monument-barcelona",
+      "name": "Columbus Monument, Barcelona",
+      "enTitle": "Columbus Monument, Barcelona",
+      "localName": "Monument a Colom",
+      "category": "monument",
+      "difficulty": 2,
+      "importance": 85,
+      "qid": "Q2288815"
+    },
+    {
+      "id": "palau-de-la-musica",
+      "name": "Palau de la Música Catalana",
+      "enTitle": "Palau de la Música Catalana",
+      "localName": "Palau de la Música Catalana",
+      "category": "concert-hall",
+      "difficulty": 3,
+      "importance": 88,
+      "qid": "Q327940"
+    },
+    {
+      "id": "round-tower-copenhagen",
+      "name": "Round Tower",
+      "enTitle": "Rundetaarn",
+      "localName": "Rundetårn",
+      "category": "tower",
+      "difficulty": 2,
+      "importance": 90,
+      "qid": "Q1140534"
+    },
+    {
+      "id": "borsen-copenhagen",
+      "name": "Børsen",
+      "enTitle": "Børsen",
+      "localName": "Børsen",
+      "category": "historic-building",
+      "difficulty": 2,
+      "importance": 88,
+      "qid": "Q326528"
+    },
+    {
+      "id": "christiansborg-palace",
+      "name": "Christiansborg Palace",
+      "enTitle": "Christiansborg Palace",
+      "localName": "Christiansborg Slot",
+      "category": "palace",
+      "difficulty": 2,
+      "importance": 88,
+      "qid": "Q940733"
+    },
+    {
+      "id": "church-of-our-saviour-copenhagen",
+      "name": "Church of Our Saviour",
+      "enTitle": "Church of Our Saviour, Copenhagen",
+      "localName": "Vor Frelsers Kirke",
+      "category": "church",
+      "difficulty": 2,
+      "importance": 92,
+      "qid": "Q29157"
+    },
+    {
+      "id": "marble-church-copenhagen",
+      "name": "Marble Church",
+      "enTitle": "Frederik's Church",
+      "localName": "Marmorkirken",
+      "category": "church",
+      "difficulty": 2,
+      "importance": 86,
+      "qid": "Q1321231"
+    },
+    {
+      "id": "copenhagen-city-hall",
+      "name": "Copenhagen City Hall",
+      "enTitle": "Copenhagen City Hall",
+      "localName": "Københavns Rådhus",
+      "category": "town-hall",
+      "difficulty": 3,
+      "importance": 84,
+      "qid": "Q2010247"
+    },
+    {
+      "id": "big-ben-elizabeth-tower",
+      "name": "Big Ben",
+      "enTitle": "Big Ben",
+      "localName": "Elizabeth Tower",
+      "category": "tower",
+      "difficulty": 1,
+      "importance": 100,
+      "qid": "Q41225"
+    },
+    {
+      "id": "palace-of-westminster",
+      "name": "Palace of Westminster",
+      "enTitle": "Palace of Westminster",
+      "localName": "Houses of Parliament",
+      "category": "parliament",
+      "difficulty": 1,
+      "importance": 95,
+      "qid": "Q62408"
+    },
+    {
+      "id": "westminster-abbey",
+      "name": "Westminster Abbey",
+      "enTitle": "Westminster Abbey",
+      "localName": "Westminster Abbey",
+      "category": "church",
+      "difficulty": 1,
+      "importance": 96,
+      "qid": "Q5933"
+    },
+    {
+      "id": "london-eye",
+      "name": "London Eye",
+      "enTitle": "London Eye",
+      "localName": "London Eye",
+      "category": "observation-wheel",
+      "difficulty": 1,
+      "importance": 97,
+      "qid": "Q160659"
+    },
+    {
+      "id": "nelsons-column",
+      "name": "Nelson's Column",
+      "enTitle": "Nelson's Column",
+      "localName": "Nelson's Column",
+      "category": "monument",
+      "difficulty": 2,
+      "importance": 88,
+      "qid": "Q842089"
+    },
+    {
+      "id": "national-gallery-london",
+      "name": "National Gallery, London",
+      "enTitle": "National Gallery",
+      "localName": "National Gallery",
+      "category": "museum",
+      "difficulty": 2,
+      "importance": 88,
+      "qid": "Q180788"
+    }
+  ]
+}

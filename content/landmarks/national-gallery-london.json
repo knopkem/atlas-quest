@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "national-gallery-london",
+  "cityId": "london-westminster",
+  "name": "National Gallery, London",
+  "localName": "National Gallery",
+  "aliases": [
+    "National Gallery London",
+    "The National Gallery"
+  ],
+  "countryCode": "GB",
+  "category": "museum",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 88,
+  "position": {
+    "x": -312,
+    "y": 0,
+    "z": -580
+  },
+  "wgs84": {
+    "lon": -0.128333,
+    "lat": 51.508889
+  },
+  "labelAnchor": {
+    "x": -312,
+    "y": 45.5,
+    "z": -580
+  },
+  "footprintRadius": 60,
+  "model": {
+    "section": "landmarks/national-gallery-london.lmr",
+    "bounds": {
+      "min": [
+        -60,
+        0,
+        -34
+      ],
+      "max": [
+        60,
+        41.5,
+        37
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-f79fac22efdf",
+    "sourceSha256": "f79fac22efdfd5e67edd0a39eeabf41828da18c6b011f4c7d010c0d7b89d7d4e",
+    "validated": true,
+    "yaw": -1.57
+  },
+  "quizCamera": {
+    "target": [
+      -312,
+      19.1,
+      -580
+    ],
+    "yaw": 0.9,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -312,
+      19.1,
+      -580
+    ],
+    "yaw": 1.15,
+    "zoomIndex": -1
+  },
+  "summary": "The National Gallery is an art museum on Trafalgar Square in the City of Westminster in central London. Founded in 1824, it holds more than 2,300 paintings dating from the middle of the 13th century to 1900. Its collection is held in trust on behalf of the public, and entry to the main collection is free of charge. Facing Trafalgar Square with a classical stone facade, a columned entrance portico and a central dome, it forms part of one of London’s grandest cultural settings.",
+  "fact": "Founded in 1824, it holds more than 2,300 paintings and offers free entry to its main collection.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/National_Gallery",
+      "title": "National Gallery",
+      "language": "en",
+      "revision": "1393181997",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q180788",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

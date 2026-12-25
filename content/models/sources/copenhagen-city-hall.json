@@ -1,0 +1,42 @@
+{
+  "landmarkId": "copenhagen-city-hall",
+  "cityId": "copenhagen-indre-by",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.8463,
+  "positionLocal": {
+    "x": -666.2,
+    "z": 314.2
+  },
+  "scaleNote": "National Romantic red-brick city hall wings (~68×52 m) with tall clock tower to 105.6 m (OSM Rådhustårnet height tag 105.6 m) at measured offset.",
+  "triangleCount": 1486,
+  "boundsLocal": {
+    "min": [
+      -34,
+      0,
+      -25
+    ],
+    "max": [
+      40.448,
+      106.1,
+      25
+    ]
+  },
+  "references": [
+    {
+      "title": "Copenhagen City Hall (Martin Nyrop, 1892–1905, National Romantic style, sixth incarnation)",
+      "url": "https://en.wikipedia.org/wiki/Copenhagen_City_Hall"
+    },
+    {
+      "title": "OSM Rådhustårnet part at (-654.6, 280.0) height tag 105.6 m",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

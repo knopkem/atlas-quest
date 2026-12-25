@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "nieuwe-kerk-amsterdam",
+  "cityId": "amsterdam-centrum",
+  "name": "Nieuwe Kerk, Amsterdam",
+  "localName": "Nieuwe Kerk",
+  "aliases": [
+    "New Church Amsterdam"
+  ],
+  "countryCode": "NL",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 4,
+  "importance": 78,
+  "position": {
+    "x": -20.75,
+    "y": 0,
+    "z": -128.73
+  },
+  "wgs84": {
+    "lon": 4.891944,
+    "lat": 52.373889
+  },
+  "labelAnchor": {
+    "x": -20.75,
+    "y": 46,
+    "z": -128.73
+  },
+  "footprintRadius": 36.8,
+  "model": {
+    "section": "landmarks/nieuwe-kerk-amsterdam.lmr",
+    "bounds": {
+      "min": [
+        -42,
+        0,
+        -23.5
+      ],
+      "max": [
+        31.5,
+        42,
+        23.5
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-538a0ab98d13",
+    "sourceSha256": "538a0ab98d132442cebf1f906eaffd7f39e01ebe4f49b4271e2649b9e31dc574",
+    "validated": true,
+    "yaw": -0.96
+  },
+  "quizCamera": {
+    "target": [
+      -20.75,
+      19.3,
+      -128.73
+    ],
+    "yaw": 2.8,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -20.75,
+      19.3,
+      -128.73
+    ],
+    "yaw": 3.05,
+    "zoomIndex": 0
+  },
+  "summary": "The Nieuwe Kerk, or New Church, is a 15th-century church on Dam Square in Amsterdam, located immediately next to the Royal Palace. Originally a Catholic church, it became a Dutch Reformed church in 1578 and now belongs to the Protestant Church in the Netherlands. Despite its name, it predates the seventeenth-century Royal Palace beside it by more than a century. Its steep dark roofs, Gothic buttresses and cruciform plan — notably without a towering spire — form a historic ensemble with the palace on Dam Square.",
+  "fact": "Despite its name (“New Church”), it is a 15th-century building and became a Dutch Reformed church in 1578.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nieuwe_Kerk,_Amsterdam",
+      "title": "Nieuwe Kerk, Amsterdam",
+      "language": "en",
+      "revision": "1370317603",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1419675",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

@@ -1,0 +1,42 @@
+{
+  "landmarkId": "stephansdom",
+  "cityId": "vienna-innere-stadt",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -0.6134,
+  "positionLocal": {
+    "x": 481.1,
+    "z": -407.2
+  },
+  "scaleNote": "Gothic cathedral 109 m long with patterned tile roof; asymmetric south tower 138 m (OSM height tag 138 m) and shorter north tower ~67 m (OSM tag 66.3 m); tower offsets from OSM parts.",
+  "triangleCount": 1462,
+  "boundsLocal": {
+    "min": [
+      -58,
+      0,
+      -19
+    ],
+    "max": [
+      49,
+      139.5,
+      33.746
+    ]
+  },
+  "references": [
+    {
+      "title": "St. Stephen's Cathedral, Vienna",
+      "url": "https://en.wikipedia.org/wiki/St._Stephen%27s_Cathedral,_Vienna"
+    },
+    {
+      "title": "OSM Stephansdom way 212496461 and tower building parts (height tags 138 m and 66.3 m)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

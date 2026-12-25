@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "westminster-abbey",
+  "cityId": "london-westminster",
+  "name": "Westminster Abbey",
+  "localName": "Westminster Abbey",
+  "aliases": [
+    "Collegiate Church of Saint Peter at Westminster"
+  ],
+  "countryCode": "GB",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 96,
+  "position": {
+    "x": -220.67,
+    "y": 0,
+    "z": 494.55
+  },
+  "wgs84": {
+    "lon": -0.127367,
+    "lat": 51.4994
+  },
+  "labelAnchor": {
+    "x": -220.67,
+    "y": 72.9,
+    "z": 494.55
+  },
+  "footprintRadius": 63.9,
+  "model": {
+    "section": "landmarks/westminster-abbey.lmr",
+    "bounds": {
+      "min": [
+        -49.5,
+        0,
+        -16.715
+      ],
+      "max": [
+        78.231,
+        68.9,
+        17.274
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-e7bad92704c7",
+    "sourceSha256": "e7bad92704c7f51deca00cf4513195ba10248a393f17a765aadc62629292c12e",
+    "validated": true,
+    "yaw": 3.05
+  },
+  "quizCamera": {
+    "target": [
+      -220.67,
+      31.7,
+      494.55
+    ],
+    "yaw": 3.4,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -220.67,
+      31.7,
+      494.55
+    ],
+    "yaw": 3.65,
+    "zoomIndex": -1
+  },
+  "summary": "Westminster Abbey — formally the Collegiate Church of Saint Peter at Westminster — is an Anglican Gothic church in the City of Westminster, London. Since 1066 it has witnessed the coronations of 40 English and British monarchs and serves as a burial place for 18 monarchs from England, Scotland and Britain. At least 16 royal weddings have taken place here since 1100. Its soaring nave, flying buttresses and twin western towers give London one of its most iconic medieval silhouettes.",
+  "fact": "It has hosted 40 monarchs’ coronations since 1066 and at least 16 royal weddings since 1100.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Westminster_Abbey",
+      "title": "Westminster Abbey",
+      "language": "en",
+      "revision": "1393211908",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5933",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

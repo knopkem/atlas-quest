@@ -4,7 +4,10 @@
   "cityId": "leipzig-center",
   "name": "City-Hochhaus Leipzig",
   "localName": "City-Hochhaus Leipzig",
-  "aliases": ["Uniriese", "Weisheitszahn"],
+  "aliases": [
+    "Uniriese",
+    "Weisheitszahn"
+  ],
   "countryCode": "DE",
   "category": "tower",
   "status": "quiz-ready",
@@ -25,7 +28,11 @@
     "z": 210
   },
   "explorerCamera": {
-    "target": [190, 79.75, 210],
+    "target": [
+      190,
+      79.75,
+      210
+    ],
     "yaw": 0.5,
     "zoomIndex": 0
   },
@@ -56,12 +63,20 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 40,
+  "footprintRadius": 20,
   "model": {
     "section": "landmarks/city-hochhaus-leipzig.lmr",
     "bounds": {
-      "min": [-18.102, 0, -14.567],
-      "max": [18.102, 142.5, 11.954]
+      "min": [
+        -18.102,
+        0,
+        -14.567
+      ],
+      "max": [
+        18.102,
+        142.5,
+        11.954
+      ]
     },
     "sourceRevision": "atlas-landmarks-v1.0.0-93d40c9218a5",
     "sourceSha256": "93d40c9218a5f00977a7e4620f3b80c334052031fc1ff0fcdf7eaac1e2c2f0f8",
@@ -69,7 +84,11 @@
     "yaw": 0.18
   },
   "quizCamera": {
-    "target": [190, 73.8, 210],
+    "target": [
+      190,
+      73.8,
+      210
+    ],
     "yaw": 0.72,
     "zoomIndex": 0,
     "orbitSeconds": 20,

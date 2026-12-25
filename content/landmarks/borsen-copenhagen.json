@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "borsen-copenhagen",
+  "cityId": "copenhagen-indre-by",
+  "name": "Børsen",
+  "localName": "Børsen",
+  "aliases": [
+    "Old Stock Exchange Copenhagen",
+    "Copenhagen Stock Exchange"
+  ],
+  "countryCode": "DK",
+  "category": "historic-building",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 88,
+  "position": {
+    "x": 192.8,
+    "y": 0,
+    "z": 287.2
+  },
+  "wgs84": {
+    "lon": 12.58412,
+    "lat": 55.67549
+  },
+  "labelAnchor": {
+    "x": 192.8,
+    "y": 60.6,
+    "z": 287.2
+  },
+  "footprintRadius": 62,
+  "model": {
+    "section": "landmarks/borsen-copenhagen.lmr",
+    "bounds": {
+      "min": [
+        -62,
+        0,
+        -12
+      ],
+      "max": [
+        62,
+        56.626,
+        12
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-5ada4c1b27fc",
+    "sourceSha256": "5ada4c1b27fc910265565824977ff57426bbaa84355b3a619f1a9b4fed0daa50",
+    "validated": true,
+    "yaw": -0.3939
+  },
+  "quizCamera": {
+    "target": [
+      192.8,
+      26,
+      287.2
+    ],
+    "yaw": 2.75,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      192.8,
+      26,
+      287.2
+    ],
+    "yaw": 3,
+    "zoomIndex": -1
+  },
+  "summary": "Børsen is a 17th-century commodity bourse and later stock exchange on Slotsholmen in Copenhagen, next to Christiansborg Palace. Built under Christian IV from 1619 to 1640, it is a leading Danish example of Dutch Renaissance architecture. It is best known for its 56-metre spire shaped like four dragon tails twined together. On 16 April 2024 a fire destroyed the building and toppled that spire; this model preserves the historic silhouette so you can still learn to recognise its celebrated form.",
+  "fact": "Its 56-metre dragon-tail spire was toppled when a fire struck Børsen on 16 April 2024.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/B%C3%B8rsen",
+      "title": "Børsen",
+      "language": "en",
+      "revision": "1375603983",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q326528",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

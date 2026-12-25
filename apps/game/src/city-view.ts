@@ -64,6 +64,7 @@ export class CityView {
   private selectedLandmarkId: string | null = null;
   private readonly labelItems: LandmarkLabelItem[];
   private readonly footprints: LandmarkFootprint[];
+  private readonly landmarkSampleVertices = new Map<string, Vec3[]>();
   private lastMeasuredFps = 60;
   private lastErrorText = '';
 
@@ -107,6 +108,21 @@ export class CityView {
       let pickMax: Vec3;
       if (lm.model) {
         const lmr = decodeLmr1(bundle.section(lm.model.section));
+        const samples: Vec3[] = [];
+        const stride = Math.max(1, Math.floor(lmr.vertices.length / 12 / 350));
+        const cos = Math.cos(lm.model.yaw ?? 0);
+        const sin = Math.sin(lm.model.yaw ?? 0);
+        for (let v = 0; v < lmr.vertices.length / 12; v += stride) {
+          const lx = lmr.vertices[v * 12]!;
+          const ly = lmr.vertices[v * 12 + 1]!;
+          const lz = lmr.vertices[v * 12 + 2]!;
+          samples.push([
+            lm.position.x + lx * cos + lz * sin,
+            lm.position.y + ly,
+            lm.position.z - lx * sin + lz * cos,
+          ]);
+        }
+        this.landmarkSampleVertices.set(lm.id, samples);
         this.renderer.registerLandmarkMesh(
           lm.id,
           lmr,
@@ -667,6 +683,54 @@ export class CityView {
       maxX: Math.round(Math.max(...xs)),
       minY: Math.round(Math.min(...ys)),
       maxY: Math.round(Math.max(...ys)),
+      drawCalls: this.renderer.stats.drawCalls,
+      glError: this.renderer.gl.getError(),
+    };
+  }
+
+  /** Evaluates a candidate quiz yaw for a landmark by projecting and line-of-sight testing its mesh vertices. */
+  evaluateQuizYaw(landmark: LandmarkContent, yaw: number, zoomIndex?: number) {
+    const q = landmark.quizCamera;
+    if (!q) throw new Error(`Landmark ${landmark.id} has no quiz camera`);
+    this.setReducedMotion(true);
+    this.setQuizPreset(
+      {
+        ...q,
+        yaw,
+        ...(zoomIndex !== undefined ? { zoomIndex } : {}),
+      },
+      { autoOrbit: false },
+    );
+    this.setLabelsOptions({ labels: false });
+    this.renderer.prewarmMeshes(30);
+    this.stepAndRender(0.01);
+    this.renderer.gl.finish();
+
+    const st = this.camera.getRenderState();
+    const eye: Vec3 = [
+      st.cameraTarget[0] + Math.sin(st.cameraYaw) * Math.cos(st.cameraPitch) * 380,
+      st.cameraTarget[1] + Math.sin(st.cameraPitch) * 380,
+      st.cameraTarget[2] + Math.cos(st.cameraYaw) * Math.cos(st.cameraPitch) * 380,
+    ];
+    const w = this.renderer.canvas.clientWidth || window.innerWidth;
+    const h = this.renderer.canvas.clientHeight || window.innerHeight;
+    const samples = this.landmarkSampleVertices.get(landmark.id) ?? [];
+    let inFrame = 0;
+    let visibleInFrame = 0;
+    for (const p of samples) {
+      const [px, py] = this.renderer.project(p);
+      if (px >= 24 && px <= w - 24 && py >= 18 && py <= h - 18) {
+        inFrame++;
+        if (this.world.lineOfSight(eye, p, 2.6)) visibleInFrame++;
+      }
+    }
+    const total = Math.max(1, samples.length);
+    return {
+      yaw,
+      zoomIndex: st.zoomIndex,
+      inFrameFraction: inFrame / total,
+      visibleInFrameFraction: visibleInFrame / total,
+      visibleFractionOfTotal: visibleInFrame / total,
       drawCalls: this.renderer.stats.drawCalls,
       glError: this.renderer.gl.getError(),
     };

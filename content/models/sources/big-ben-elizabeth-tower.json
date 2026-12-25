@@ -1,0 +1,42 @@
+{
+  "landmarkId": "big-ben-elizabeth-tower",
+  "cityId": "london-westminster",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -0.1109,
+  "positionLocal": {
+    "x": -25.82,
+    "z": 350.14
+  },
+  "scaleNote": "Elizabeth Tower to 96 m (verified Wikipedia height), square 12 m base (verified) and 6.9 m clock dials (verified).",
+  "triangleCount": 970,
+  "boundsLocal": {
+    "min": [
+      -6.85,
+      0,
+      -6.85
+    ],
+    "max": [
+      6.85,
+      96.4,
+      6.85
+    ]
+  },
+  "references": [
+    {
+      "title": "Big Ben / Elizabeth Tower (96 m tall, 12 m square base, 6.9 m clock dials, completed 1859, renamed 2012)",
+      "url": "https://en.wikipedia.org/wiki/Big_Ben"
+    },
+    {
+      "title": "OSM Elizabeth Tower way 123557148 footprint",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

@@ -1,0 +1,42 @@
+{
+  "landmarkId": "columbus-monument-barcelona",
+  "cityId": "barcelona-gotic",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0,
+  "positionLocal": {
+    "x": 35.34,
+    "z": 644.76
+  },
+  "scaleNote": "60 m monument (verified Wikipedia height 60 m) with octagonal stepped plinth, granite column shaft and bronze Columbus statue.",
+  "triangleCount": 622,
+  "boundsLocal": {
+    "min": [
+      -11,
+      0,
+      -11
+    ],
+    "max": [
+      11,
+      59.96,
+      11
+    ]
+  },
+  "references": [
+    {
+      "title": "Columbus Monument, Barcelona (60 m monument built for 1888 Exposición Universal)",
+      "url": "https://en.wikipedia.org/wiki/Columbus_Monument,_Barcelona"
+    },
+    {
+      "title": "OSM Monument a Colom way 126451774 footprint centre",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

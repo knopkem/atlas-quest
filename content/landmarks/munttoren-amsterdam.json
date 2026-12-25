@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "munttoren-amsterdam",
+  "cityId": "amsterdam-centrum",
+  "name": "Munttoren",
+  "localName": "Munttoren",
+  "aliases": [
+    "Mint Tower Amsterdam",
+    "Munttoren Amsterdam"
+  ],
+  "countryCode": "NL",
+  "category": "tower",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 82,
+  "position": {
+    "x": 87.1,
+    "y": 0,
+    "z": 648.2
+  },
+  "wgs84": {
+    "lon": 4.893333,
+    "lat": 52.366944
+  },
+  "labelAnchor": {
+    "x": 87.1,
+    "y": 49,
+    "z": 648.2
+  },
+  "footprintRadius": 6.5,
+  "model": {
+    "section": "landmarks/munttoren-amsterdam.lmr",
+    "bounds": {
+      "min": [
+        -6.5,
+        0,
+        -6.5
+      ],
+      "max": [
+        6.5,
+        45,
+        6.5
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-021dff9b220b",
+    "sourceSha256": "021dff9b220ba8a0a538938f4916c51ccdfb75e8718ff348e0dc86368e549ac5",
+    "validated": true,
+    "yaw": 0.2
+  },
+  "quizCamera": {
+    "target": [
+      87.1,
+      20.7,
+      648.2
+    ],
+    "yaw": 0.5,
+    "zoomIndex": 3,
+    "orbitSeconds": 20,
+    "minZoomIndex": 2,
+    "maxZoomIndex": 5,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      87.1,
+      20.7,
+      648.2
+    ],
+    "yaw": 0.75,
+    "zoomIndex": 2
+  },
+  "summary": "The Munttoren, or Mint Tower, stands on Muntplein square where the Amstel river and the Singel canal meet in Amsterdam, near the flower market and Kalverstraat. It began around 1480 as part of the Regulierspoort, a gate in the medieval city wall with two towers and a guardhouse. After a fire in 1618 it was rebuilt in 1620 in Amsterdam Renaissance style with an octagonal top half and open spire by Hendrick de Keyser. Its name recalls coin minting in its adjoining guardhouse.",
+  "fact": "Its name (“Mint Tower”) comes from coins minted in the guardhouse beside the tower in the 17th century.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Munttoren",
+      "title": "Munttoren",
+      "language": "en",
+      "revision": "1299087208",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1429748",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

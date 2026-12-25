@@ -1,0 +1,42 @@
+{
+  "landmarkId": "hofburg-vienna",
+  "cityId": "vienna-innere-stadt",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 1.52,
+  "positionLocal": {
+    "x": -102,
+    "z": -178
+  },
+  "scaleNote": "Michaelertrakt / Hofburg wing model (~86×60 m block) crowned by the green Michaeler baroque dome and lantern.",
+  "triangleCount": 3604,
+  "boundsLocal": {
+    "min": [
+      -43,
+      0,
+      -30.5
+    ],
+    "max": [
+      43,
+      69.9,
+      48.76
+    ]
+  },
+  "references": [
+    {
+      "title": "Hofburg imperial palace, former Habsburg residence",
+      "url": "https://en.wikipedia.org/wiki/Hofburg"
+    },
+    {
+      "title": "OSM Hofburg building parts near Michaelerplatz (-102, -185)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

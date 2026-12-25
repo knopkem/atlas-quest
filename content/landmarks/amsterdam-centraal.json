@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "amsterdam-centraal",
+  "cityId": "amsterdam-centrum",
+  "name": "Amsterdam Centraal station",
+  "localName": "Amsterdam Centraal",
+  "aliases": [
+    "Station Amsterdam Centraal",
+    "Amsterdam Central Station"
+  ],
+  "countryCode": "NL",
+  "category": "station",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 88,
+  "position": {
+    "x": 543.9,
+    "y": 0,
+    "z": -617.75
+  },
+  "wgs84": {
+    "lon": 4.90016,
+    "lat": 52.37895
+  },
+  "labelAnchor": {
+    "x": 543.9,
+    "y": 62.8,
+    "z": -617.75
+  },
+  "footprintRadius": 34,
+  "model": {
+    "section": "landmarks/amsterdam-centraal.lmr",
+    "bounds": {
+      "min": [
+        -34,
+        0,
+        -12
+      ],
+      "max": [
+        34,
+        58.8,
+        46.4
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-fec95c67182d",
+    "sourceSha256": "fec95c67182d7d76437cb91bfd9c921a4961514298febe88edea945b431dd4ee",
+    "validated": true,
+    "yaw": -0.53907
+  },
+  "quizCamera": {
+    "target": [
+      543.9,
+      27,
+      -617.75
+    ],
+    "yaw": 2.6,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      543.9,
+      27,
+      -617.75
+    ],
+    "yaw": 2.75,
+    "zoomIndex": 0
+  },
+  "summary": "Amsterdam Centraal is Amsterdam’s largest railway station and a major international hub in North Holland. Its Gothic and Renaissance Revival red-brick station building, with tower accents and a cast-iron platform roof spanning about 40 metres, faces the city side. Used by around 192,000 passengers a day, it is the second busiest station in the Netherlands after Utrecht Centraal and the country’s most visited Rijksmonument. Its long platform sheds extend behind the facade, including one of the longest railway platforms in the country at 695 metres.",
+  "fact": "It serves about 192,000 passengers daily and is the most visited Rijksmonument in the Netherlands.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Amsterdam_Centraal_station",
+      "title": "Amsterdam Centraal station",
+      "language": "en",
+      "revision": "1390782721",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q50719",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

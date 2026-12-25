@@ -1,0 +1,42 @@
+{
+  "landmarkId": "kunsthistorisches-museum",
+  "cityId": "vienna-innere-stadt",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.73,
+  "positionLocal": {
+    "x": -377.7,
+    "z": 102.5
+  },
+  "scaleNote": "Sandstone Renaissance Revival museum block (~78×62 m core) with octagonal central dome to 60 m (verified Wikipedia dome height 60 m).",
+  "triangleCount": 1436,
+  "boundsLocal": {
+    "min": [
+      -40,
+      0,
+      -32
+    ],
+    "max": [
+      40,
+      59.4,
+      32
+    ]
+  },
+  "references": [
+    {
+      "title": "Kunsthistorisches Museum (sandstone Renaissance Revival facades, octagonal domes 60 m high)",
+      "url": "https://en.wikipedia.org/wiki/Kunsthistorisches_Museum"
+    },
+    {
+      "title": "OSM building part at (-377.7, 102.5) height 61 m",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

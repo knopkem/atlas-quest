@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "centre-pompidou",
+  "cityId": "paris-ile-louvre",
+  "name": "Centre Pompidou",
+  "localName": "Centre Pompidou",
+  "aliases": [
+    "Beaubourg",
+    "Pompidou Centre"
+  ],
+  "countryCode": "FR",
+  "category": "museum",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 88,
+  "position": {
+    "x": 542.1,
+    "y": 0,
+    "z": -393.4
+  },
+  "wgs84": {
+    "lon": 2.352245,
+    "lat": 48.860642
+  },
+  "labelAnchor": {
+    "x": 542.1,
+    "y": 44.8,
+    "z": -393.4
+  },
+  "footprintRadius": 31,
+  "model": {
+    "section": "landmarks/centre-pompidou.lmr",
+    "bounds": {
+      "min": [
+        -31,
+        0,
+        -21
+      ],
+      "max": [
+        31,
+        40.8,
+        23.8
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-e826982d8933",
+    "sourceSha256": "e826982d8933b46578fa57ff3c09510f1dc55770d1f4a0d3f7bc8b1f26a58bce",
+    "validated": true,
+    "yaw": -1.9143
+  },
+  "quizCamera": {
+    "target": [
+      542.1,
+      18.8,
+      -393.4
+    ],
+    "yaw": 3,
+    "zoomIndex": 2,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 4,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      542.1,
+      18.8,
+      -393.4
+    ],
+    "yaw": 3.25,
+    "zoomIndex": 1
+  },
+  "summary": "The Centre Pompidou — officially the Centre national d’art et de culture Georges-Pompidou and nicknamed Beaubourg — is a cultural complex in Paris named after President Georges Pompidou, who served from 1969 to 1974 and commissioned it. Designed in high-tech architecture by Richard Rogers, Su Rogers, Renzo Piano and Gianfranco Franchini, its structural frame, services and circulation are expressed on the outside in colour-coded pipes and escalators. It was officially opened on 31 January 1977.",
+  "fact": "It was officially opened on 31 January 1977 and is popularly nicknamed “Beaubourg”.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Centre_Pompidou",
+      "title": "Centre Pompidou",
+      "language": "en",
+      "revision": "1388053378",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q178065",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

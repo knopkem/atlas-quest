@@ -30,7 +30,7 @@ let lastRequestAt = 0;
 
 async function rateLimitedFetch(url, { timeoutMs = 20_000, retries = 3 } = {}) {
   for (let attempt = 0; attempt <= retries; attempt++) {
-    const wait = Math.max(0, 1150 - (Date.now() - lastRequestAt));
+    const wait = Math.max(0, 2000 - (Date.now() - lastRequestAt));
     if (wait > 0) await new Promise((r) => setTimeout(r, wait));
     lastRequestAt = Date.now();
     try {

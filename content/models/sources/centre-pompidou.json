@@ -1,0 +1,42 @@
+{
+  "landmarkId": "centre-pompidou",
+  "cityId": "paris-ile-louvre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -1.9143,
+  "positionLocal": {
+    "x": 542.1,
+    "z": -393.4
+  },
+  "scaleNote": "High-tech modernist cultural centre block (~64×46 m) with external colour-coded pipework and escalator tubes on its main facade.",
+  "triangleCount": 918,
+  "boundsLocal": {
+    "min": [
+      -31,
+      0,
+      -21
+    ],
+    "max": [
+      31,
+      40.8,
+      23.8
+    ]
+  },
+  "references": [
+    {
+      "title": "Centre Pompidou (high-tech architecture by Rogers, Piano and Franchini, opened 1977)",
+      "url": "https://en.wikipedia.org/wiki/Centre_Pompidou"
+    },
+    {
+      "title": "OSM Centre Georges Pompidou way footprint and height 42 m",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

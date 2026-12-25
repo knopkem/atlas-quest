@@ -4,7 +4,10 @@
   "cityId": "leipzig-center",
   "name": "St. Nicholas Church",
   "localName": "Nikolaikirche",
-  "aliases": ["Nikolaikirche Leipzig", "St. Nicholas Church (Leipzig)"],
+  "aliases": [
+    "Nikolaikirche Leipzig",
+    "St. Nicholas Church (Leipzig)"
+  ],
   "countryCode": "DE",
   "category": "church",
   "status": "quiz-ready",
@@ -25,7 +28,11 @@
     "z": -57.5
   },
   "explorerCamera": {
-    "target": [132, 35.25, -57.5],
+    "target": [
+      132,
+      35.25,
+      -57.5
+    ],
     "yaw": 2.4,
     "zoomIndex": 0
   },
@@ -56,12 +63,20 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 58,
+  "footprintRadius": 29,
   "model": {
     "section": "landmarks/st-nicholas-church-leipzig.lmr",
     "bounds": {
-      "min": [-20.2, 0, -14.25],
-      "max": [30.5, 78.3, 14.25]
+      "min": [
+        -20.2,
+        0,
+        -14.25
+      ],
+      "max": [
+        30.5,
+        78.3,
+        14.25
+      ]
     },
     "sourceRevision": "atlas-landmarks-v1.0.0-2b4efe9db121",
     "sourceSha256": "2b4efe9db1212935bb2a97ad22b279fb9081007898243ddf670eecf89921659b",
@@ -69,7 +84,11 @@
     "yaw": 0.12
   },
   "quizCamera": {
-    "target": [132, 39.3, -57.5],
+    "target": [
+      132,
+      39.3,
+      -57.5
+    ],
     "yaw": -2.85,
     "zoomIndex": 1,
     "orbitSeconds": 20,

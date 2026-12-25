@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "palau-generalitat-barcelona",
+  "cityId": "barcelona-gotic",
+  "name": "Palau de la Generalitat de Catalunya",
+  "localName": "Palau de la Generalitat",
+  "aliases": [
+    "Palacio de la Generalidad",
+    "Palau de la Generalitat de Catalunya"
+  ],
+  "countryCode": "ES",
+  "category": "palace",
+  "status": "quiz-ready",
+  "difficulty": 4,
+  "importance": 80,
+  "position": {
+    "x": -59.9,
+    "y": 0,
+    "z": -145.8
+  },
+  "wgs84": {
+    "lon": 2.176667,
+    "lat": 41.382778
+  },
+  "labelAnchor": {
+    "x": -59.9,
+    "y": 41.5,
+    "z": -145.8
+  },
+  "footprintRadius": 17.5,
+  "model": {
+    "section": "landmarks/palau-generalitat-barcelona.lmr",
+    "bounds": {
+      "min": [
+        -17.5,
+        0,
+        -15.5
+      ],
+      "max": [
+        17.5,
+        37.5,
+        15.5
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-5ac42639e4e2",
+    "sourceSha256": "5ac42639e4e299586493d2e224c6527d92e865343da52b9210283501e8e412fe",
+    "validated": true,
+    "yaw": 0.844
+  },
+  "quizCamera": {
+    "target": [
+      -59.9,
+      17.3,
+      -145.8
+    ],
+    "yaw": 0.85,
+    "zoomIndex": 3,
+    "orbitSeconds": 20,
+    "minZoomIndex": 2,
+    "maxZoomIndex": 5,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -59.9,
+      17.3,
+      -145.8
+    ],
+    "yaw": 1.1,
+    "zoomIndex": 2
+  },
+  "summary": "The Palace of the Generalitat of Catalonia — Palau de la Generalitat de Catalunya — is a historic palace in Barcelona’s Ciutat Vella district that houses the offices of the Presidency of the Generalitat of Catalonia. It stands in the dense medieval street fabric near Plaça Sant Jaume alongside other civic landmarks. Its significance goes beyond its stone facades and arched galleries: it is one of the few buildings of medieval origin in Europe that still functions as a seat of government for the very institution that originally built it.",
+  "fact": "It is one of the few medieval buildings in Europe that still serves as a seat of government for the institution that built it.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palace_of_the_Generalitat_of_Catalonia",
+      "title": "Palace of the Generalitat of Catalonia",
+      "language": "en",
+      "revision": "1369136160",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q599118",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

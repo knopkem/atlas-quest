@@ -1,0 +1,42 @@
+{
+  "landmarkId": "borsen-copenhagen",
+  "cityId": "copenhagen-indre-by",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -0.3939,
+  "positionLocal": {
+    "x": 192.8,
+    "z": 287.2
+  },
+  "scaleNote": "Dutch Renaissance bourse hall (~124×26 m) with stepped-gable skyline and historic four-dragon-tail twisted spire to 56 m (depicts pre-2024-fire silhouette).",
+  "triangleCount": 2720,
+  "boundsLocal": {
+    "min": [
+      -62,
+      0,
+      -12
+    ],
+    "max": [
+      62,
+      56.626,
+      12
+    ]
+  },
+  "references": [
+    {
+      "title": "Børsen (built 1619–1640, four-dragon-tail spire 56 m, 2024 fire noted in metadata summary)",
+      "url": "https://en.wikipedia.org/wiki/B%C3%B8rsen"
+    },
+    {
+      "title": "OSM Børsen way 25466204 footprint (127×21 m)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

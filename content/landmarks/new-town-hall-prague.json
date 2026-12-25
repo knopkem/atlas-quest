@@ -4,7 +4,10 @@
   "cityId": "prague-old-town",
   "name": "New Town Hall, Prague",
   "localName": "Nová radnice",
-  "aliases": ["Nová radnice (Praha)", "Prague New City Hall"],
+  "aliases": [
+    "Nová radnice (Praha)",
+    "Prague New City Hall"
+  ],
   "countryCode": "CZ",
   "category": "town-hall",
   "status": "exploration-only",
@@ -25,7 +28,11 @@
     "z": 66.72
   },
   "explorerCamera": {
-    "target": [-206.9, 14, 66.72],
+    "target": [
+      -206.9,
+      14,
+      66.72
+    ],
     "yaw": 0.7,
     "zoomIndex": 1
   },

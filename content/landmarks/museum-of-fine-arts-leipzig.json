@@ -4,7 +4,10 @@
   "cityId": "leipzig-center",
   "name": "Museum of Fine Arts, Leipzig",
   "localName": "Museum der bildenden Künste",
-  "aliases": ["Museum der Bildenden Künste Leipzig", "Leipzig Fine Arts Museum"],
+  "aliases": [
+    "Museum der Bildenden Künste Leipzig",
+    "Leipzig Fine Arts Museum"
+  ],
   "countryCode": "DE",
   "category": "museum",
   "status": "exploration-only",
@@ -25,7 +28,11 @@
     "z": -294.67
   },
   "explorerCamera": {
-    "target": [-58.21, 18.75, -294.67],
+    "target": [
+      -58.21,
+      18.75,
+      -294.67
+    ],
     "yaw": 0.7,
     "zoomIndex": 1
   },

@@ -1,0 +1,42 @@
+{
+  "landmarkId": "amsterdam-centraal",
+  "cityId": "amsterdam-centrum",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -0.53907,
+  "positionLocal": {
+    "x": 543.9,
+    "z": -617.75
+  },
+  "scaleNote": "Gothic/Renaissance Revival red-brick station facade with two measured entrance towers and arched glass train-shed roofs toward the platforms.",
+  "triangleCount": 1812,
+  "boundsLocal": {
+    "min": [
+      -34,
+      0,
+      -12
+    ],
+    "max": [
+      34,
+      58.8,
+      46.4
+    ]
+  },
+  "references": [
+    {
+      "title": "Amsterdam Centraal station (Gothic, Renaissance Revival station building)",
+      "url": "https://en.wikipedia.org/wiki/Amsterdam_Centraal_station"
+    },
+    {
+      "title": "OSM station tower parts at (527.6, -627.5) and (560.2, -608.0)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

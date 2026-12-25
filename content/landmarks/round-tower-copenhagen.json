@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "round-tower-copenhagen",
+  "cityId": "copenhagen-indre-by",
+  "name": "Round Tower",
+  "localName": "Rundetårn",
+  "aliases": [
+    "Rundetaarn",
+    "The Round Tower"
+  ],
+  "countryCode": "DK",
+  "category": "tower",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 90,
+  "position": {
+    "x": -323.3,
+    "y": 0,
+    "z": -362.7
+  },
+  "wgs84": {
+    "lon": 12.57579,
+    "lat": 55.68137
+  },
+  "labelAnchor": {
+    "x": -323.3,
+    "y": 46.1,
+    "z": -362.7
+  },
+  "footprintRadius": 18,
+  "model": {
+    "section": "landmarks/round-tower-copenhagen.lmr",
+    "bounds": {
+      "min": [
+        -9.5,
+        0,
+        -9
+      ],
+      "max": [
+        9.5,
+        42.1,
+        27
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-c1b9f1c5c423",
+    "sourceSha256": "c1b9f1c5c4237976f9f401bcd1e2fbe5e37896c82f4cd3d721416b1d028a229e",
+    "validated": true,
+    "yaw": 0
+  },
+  "quizCamera": {
+    "target": [
+      -323.3,
+      19.4,
+      -362.7
+    ],
+    "yaw": 5.4,
+    "zoomIndex": 3,
+    "orbitSeconds": 20,
+    "minZoomIndex": 2,
+    "maxZoomIndex": 5,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -323.3,
+      19.4,
+      -362.7
+    ],
+    "yaw": 5.65,
+    "zoomIndex": 2
+  },
+  "summary": "The Round Tower (Rundetårn) is a seventeenth-century tower in central Copenhagen and one of the architectural projects of Christian IV. Built as an astronomical observatory, it is famous for its equestrian staircase — a helical corridor winding 7.5 turns up to an observation platform 34.8 metres above ground — instead of an ordinary straight staircase. From the platform visitors enjoy wide views over central Copenhagen. The tower forms part of the Trinitatis Complex together with a church and an academic library.",
+  "fact": "A 7.5-turn helical “equestrian staircase” winds up to the platform 34.8 metres above ground.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rundetaarn",
+      "title": "Rundetaarn",
+      "language": "en",
+      "revision": "1387032654",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1140534",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

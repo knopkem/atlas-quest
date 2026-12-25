@@ -4,7 +4,10 @@
   "cityId": "prague-old-town",
   "name": "Church of Saint James the Greater",
   "localName": "Bazilika svatého Jakuba Většího",
-  "aliases": ["Kostel svatého Jakuba Většího", "St. James Basilica Prague"],
+  "aliases": [
+    "Kostel svatého Jakuba Většího",
+    "St. James Basilica Prague"
+  ],
   "countryCode": "CZ",
   "category": "church",
   "status": "quiz-ready",
@@ -25,7 +28,11 @@
     "z": -60.5
   },
   "explorerCamera": {
-    "target": [307.7, 28, -60.5],
+    "target": [
+      307.7,
+      28,
+      -60.5
+    ],
     "yaw": 2.1,
     "zoomIndex": 0
   },
@@ -56,12 +63,20 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 72,
+  "footprintRadius": 36,
   "model": {
     "section": "landmarks/st-james-church-prague.lmr",
     "bounds": {
-      "min": [-35.1, 0, -12],
-      "max": [35, 75.3, 12]
+      "min": [
+        -35.1,
+        0,
+        -12
+      ],
+      "max": [
+        35,
+        75.3,
+        12
+      ]
     },
     "sourceRevision": "atlas-landmarks-v1.0.0-0d3de4454732",
     "sourceSha256": "0d3de445473201389b589504296ab68a05d0b50f68758922f21028663c24ed05",
@@ -69,8 +84,12 @@
     "yaw": 0.0937
   },
   "quizCamera": {
-    "target": [307.7, 35, -60.5],
-    "yaw": 1.52,
+    "target": [
+      307.7,
+      35,
+      -60.5
+    ],
+    "yaw": 0.9964,
     "zoomIndex": 1,
     "orbitSeconds": 20,
     "minZoomIndex": 0,

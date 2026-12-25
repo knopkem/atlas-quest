@@ -4,7 +4,10 @@
   "cityId": "berlin-mitte",
   "name": "Brandenburg Gate",
   "localName": "Brandenburger Tor",
-  "aliases": ["Brandenburger Tor", "Brandenburg Gate Berlin"],
+  "aliases": [
+    "Brandenburger Tor",
+    "Brandenburg Gate Berlin"
+  ],
   "countryCode": "DE",
   "category": "city-gate",
   "status": "quiz-ready",
@@ -25,7 +28,11 @@
     "z": 136.2
   },
   "explorerCamera": {
-    "target": [-832.1, 12, 136.2],
+    "target": [
+      -832.1,
+      12,
+      136.2
+    ],
     "yaw": 1.25,
     "zoomIndex": 2
   },
@@ -56,12 +63,20 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 74,
+  "footprintRadius": 37,
   "model": {
     "section": "landmarks/brandenburg-gate.lmr",
     "bounds": {
-      "min": [-45.6, 0, -8.9],
-      "max": [45.6, 26.1, 6.9]
+      "min": [
+        -45.6,
+        0,
+        -8.9
+      ],
+      "max": [
+        45.6,
+        26.1,
+        6.9
+      ]
     },
     "sourceRevision": "atlas-landmarks-v1.0.0-0f6520fc6bc0",
     "sourceSha256": "0f6520fc6bc0ca7e8d3ef0bd504134338de087b447be769fef4ac3525b7ed29c",
@@ -69,7 +84,11 @@
     "yaw": 1.5708
   },
   "quizCamera": {
-    "target": [-832.1, 12, 136.2],
+    "target": [
+      -832.1,
+      12,
+      136.2
+    ],
     "yaw": 1.44,
     "zoomIndex": 2,
     "orbitSeconds": 20,

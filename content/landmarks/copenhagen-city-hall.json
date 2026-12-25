@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "copenhagen-city-hall",
+  "cityId": "copenhagen-indre-by",
+  "name": "Copenhagen City Hall",
+  "localName": "Københavns Rådhus",
+  "aliases": [
+    "Københavns Rådhus",
+    "Kobenhavns Radhus"
+  ],
+  "countryCode": "DK",
+  "category": "town-hall",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 84,
+  "position": {
+    "x": -666.2,
+    "y": 0,
+    "z": 314.2
+  },
+  "wgs84": {
+    "lon": 12.570278,
+    "lat": 55.675278
+  },
+  "labelAnchor": {
+    "x": -666.2,
+    "y": 110.1,
+    "z": 314.2
+  },
+  "footprintRadius": 37.2,
+  "model": {
+    "section": "landmarks/copenhagen-city-hall.lmr",
+    "bounds": {
+      "min": [
+        -34,
+        0,
+        -25
+      ],
+      "max": [
+        40.448,
+        106.1,
+        25
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-aedb7d397530",
+    "sourceSha256": "aedb7d39753021fcaef3d65ec57eeb54723b54c5995a3a7b6141c25d77a310d8",
+    "validated": true,
+    "yaw": 0.8463
+  },
+  "quizCamera": {
+    "target": [
+      -666.2,
+      48.8,
+      314.2
+    ],
+    "yaw": 1.5708,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -666.2,
+      48.8,
+      314.2
+    ],
+    "yaw": 1.45,
+    "zoomIndex": -1
+  },
+  "summary": "Copenhagen City Hall (Københavns Rådhus) stands on City Hall Square in central Copenhagen and houses the headquarters of the Copenhagen City Council and the office of the Lord Mayor. It is the sixth incarnation of Copenhagen’s city hall and was designed by Danish architect Martin Nyrop in National Romantic Renaissance Revival style. Constructed between 1892 and 1905, it pairs red-brick facades and steep tiled roofs with a commanding square clock tower reaching about 105.6 metres above the city centre.",
+  "fact": "Designed by Martin Nyrop and built from 1892 to 1905, it is the sixth incarnation of Copenhagen’s city hall.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Copenhagen_City_Hall",
+      "title": "Copenhagen City Hall",
+      "language": "en",
+      "revision": "1364961255",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2010247",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

@@ -4,7 +4,10 @@
   "cityId": "berlin-mitte",
   "name": "Berlin Cathedral",
   "localName": "Berliner Dom",
-  "aliases": ["Berliner Dom", "Cathedral of Berlin"],
+  "aliases": [
+    "Berliner Dom",
+    "Cathedral of Berlin"
+  ],
   "countryCode": "DE",
   "category": "cathedral",
   "status": "quiz-ready",
@@ -25,7 +28,11 @@
     "z": -178
   },
   "explorerCamera": {
-    "target": [748, 44, -178],
+    "target": [
+      748,
+      44,
+      -178
+    ],
     "yaw": -1.05,
     "zoomIndex": 0
   },
@@ -56,12 +63,20 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 94,
+  "footprintRadius": 47,
   "model": {
     "section": "landmarks/berlin-cathedral.lmr",
     "bounds": {
-      "min": [-42, 0, -42],
-      "max": [42, 102.2, 45.22]
+      "min": [
+        -42,
+        0,
+        -42
+      ],
+      "max": [
+        42,
+        102.2,
+        45.22
+      ]
     },
     "sourceRevision": "atlas-landmarks-v1.0.0-30545acea78a",
     "sourceSha256": "30545acea78a4b19d23ba17d25da4f81450f83c3b22a019b023d709c56364f6d",
@@ -69,8 +84,12 @@
     "yaw": -1.5708
   },
   "quizCamera": {
-    "target": [748, 30, -178],
-    "yaw": -1.38,
+    "target": [
+      748,
+      30,
+      -178
+    ],
+    "yaw": -1.9036,
     "zoomIndex": 1,
     "orbitSeconds": 20,
     "minZoomIndex": 0,

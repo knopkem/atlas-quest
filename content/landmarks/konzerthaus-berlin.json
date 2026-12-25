@@ -4,7 +4,10 @@
   "cityId": "berlin-mitte",
   "name": "Konzerthaus Berlin",
   "localName": "Konzerthaus Berlin",
-  "aliases": ["Schauspielhaus Berlin", "Konzerthaus am Gendarmenmarkt"],
+  "aliases": [
+    "Schauspielhaus Berlin",
+    "Konzerthaus am Gendarmenmarkt"
+  ],
   "countryCode": "DE",
   "category": "concert-hall",
   "status": "quiz-ready",
@@ -25,7 +28,11 @@
     "z": 435.8
   },
   "explorerCamera": {
-    "target": [125.5, 13, 435.8],
+    "target": [
+      125.5,
+      13,
+      435.8
+    ],
     "yaw": -1.5,
     "zoomIndex": 1
   },
@@ -56,12 +63,20 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 62,
+  "footprintRadius": 31,
   "model": {
     "section": "landmarks/konzerthaus-berlin.lmr",
     "bounds": {
-      "min": [-40.1, 0, -26],
-      "max": [40.1, 32.22, 25.5]
+      "min": [
+        -40.1,
+        0,
+        -26
+      ],
+      "max": [
+        40.1,
+        32.22,
+        25.5
+      ]
     },
     "sourceRevision": "atlas-landmarks-v1.0.0-d64ea0135162",
     "sourceSha256": "d64ea01351626be9c33c6142e4631f0e05a998e2525f808f6ad795d40fe5243d",
@@ -69,7 +84,11 @@
     "yaw": -1.5708
   },
   "quizCamera": {
-    "target": [125.5, 13, 435.8],
+    "target": [
+      125.5,
+      13,
+      435.8
+    ],
     "yaw": -1.18,
     "zoomIndex": 2,
     "orbitSeconds": 20,

@@ -1,0 +1,42 @@
+{
+  "landmarkId": "sainte-chapelle",
+  "cityId": "paris-ile-louvre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0,
+  "positionLocal": {
+    "x": 1,
+    "z": 178.3
+  },
+  "scaleNote": "Two-storey Rayonnant Gothic royal chapel (~20×40 m upper chapel, steep slate roof to ~52 m) with tall stained-glass lancets and slender central flèche spire to ~72 m.",
+  "triangleCount": 542,
+  "boundsLocal": {
+    "min": [
+      -12,
+      0,
+      -28.5
+    ],
+    "max": [
+      12,
+      75.8,
+      20
+    ]
+  },
+  "references": [
+    {
+      "title": "Sainte-Chapelle (royal chapel built 1238–1248 on Île de la Cité)",
+      "url": "https://en.wikipedia.org/wiki/Sainte-Chapelle"
+    },
+    {
+      "title": "OSM Sainte-Chapelle relation 3344870 outer footprint and part heights",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

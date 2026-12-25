@@ -4,7 +4,10 @@
   "cityId": "prague-old-town",
   "name": "Rudolfinum",
   "localName": "Rudolfinum",
-  "aliases": ["Rudolfinum Praha", "Dvořák Hall building"],
+  "aliases": [
+    "Rudolfinum Praha",
+    "Dvořák Hall building"
+  ],
   "countryCode": "CZ",
   "category": "concert-hall",
   "status": "exploration-only",
@@ -25,7 +28,11 @@
     "z": -244.63
   },
   "explorerCamera": {
-    "target": [-370.99, 14, -244.63],
+    "target": [
+      -370.99,
+      14,
+      -244.63
+    ],
     "yaw": 0.7,
     "zoomIndex": 1
   },

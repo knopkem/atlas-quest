@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "marble-church-copenhagen",
+  "cityId": "copenhagen-indre-by",
+  "name": "Marble Church",
+  "localName": "Marmorkirken",
+  "aliases": [
+    "Frederik's Church",
+    "Frederiks Kirke"
+  ],
+  "countryCode": "DK",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 86,
+  "position": {
+    "x": 539.2,
+    "y": 0,
+    "z": -764.1
+  },
+  "wgs84": {
+    "lon": 12.589444,
+    "lat": 55.685
+  },
+  "labelAnchor": {
+    "x": 539.2,
+    "y": 77.5,
+    "z": -764.1
+  },
+  "footprintRadius": 24.6,
+  "model": {
+    "section": "landmarks/marble-church-copenhagen.lmr",
+    "bounds": {
+      "min": [
+        -23,
+        0,
+        -23
+      ],
+      "max": [
+        23,
+        73.5,
+        26.174
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-78b1d9d89946",
+    "sourceSha256": "78b1d9d89946c9b77848a5930eda61f094d12035d0d0e37b49cfbdcda3909983",
+    "validated": true,
+    "yaw": 1.1305
+  },
+  "quizCamera": {
+    "target": [
+      539.2,
+      33.8,
+      -764.1
+    ],
+    "yaw": 1,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      539.2,
+      33.8,
+      -764.1
+    ],
+    "yaw": 1.25,
+    "zoomIndex": 0
+  },
+  "summary": "Frederik’s Church, popularly known as the Marble Church (Marmorkirken), is an Evangelical Lutheran church in Copenhagen and the focal point of the Frederiksstaden district, directly west of Amalienborg Palace. Inspired by St. Peter’s Basilica in Rome, its Roman Baroque dome spans 31 metres — the largest church dome in Scandinavia. Commissioned under Frederick V to commemorate 300 years of the House of Oldenburg, it was designed by Nicolai Eigtved and begun in 1749, before construction was suspended in 1770.",
+  "fact": "Its 31-metre-wide dome is the largest church dome in Scandinavia.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Frederik%27s_Church",
+      "title": "Frederik's Church",
+      "language": "en",
+      "revision": "1392820479",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1321231",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "palau-guell",
+  "cityId": "barcelona-gotic",
+  "name": "Palau Güell",
+  "localName": "Palau Güell",
+  "aliases": [
+    "Güell Palace",
+    "Güell Mansion"
+  ],
+  "countryCode": "ES",
+  "category": "palace",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 82,
+  "position": {
+    "x": -260.45,
+    "y": 0,
+    "z": 309.89
+  },
+  "wgs84": {
+    "lon": 2.17439,
+    "lat": 41.37882
+  },
+  "labelAnchor": {
+    "x": -260.45,
+    "y": 42,
+    "z": 309.89
+  },
+  "footprintRadius": 11.7,
+  "model": {
+    "section": "landmarks/palau-guell.lmr",
+    "bounds": {
+      "min": [
+        -11.5,
+        0,
+        -11.5
+      ],
+      "max": [
+        11.5,
+        38,
+        11.9
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-60211cb3cb81",
+    "sourceSha256": "60211cb3cb81f87974fe82c644b46d7d68a942fa38192b9ff39ab2ff280d39c3",
+    "validated": true,
+    "yaw": -0.6507
+  },
+  "quizCamera": {
+    "target": [
+      -260.45,
+      17.5,
+      309.89
+    ],
+    "yaw": 0.4618,
+    "zoomIndex": 3,
+    "orbitSeconds": 20,
+    "minZoomIndex": 2,
+    "maxZoomIndex": 5,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -260.45,
+      17.5,
+      309.89
+    ],
+    "yaw": 0.45,
+    "zoomIndex": 2
+  },
+  "summary": "The Palau Güell is a mansion in Barcelona’s El Raval neighbourhood designed by Antoni Gaudí for industrial patron Eusebi Güell and built between 1886 and 1888. It forms part of the UNESCO World Heritage Site “Works of Antoni Gaudí”. The house is centred around its main room for entertaining high-society guests; arriving visitors entered through front iron gates beneath a parabolic arch with intricate forged-iron patterns. Its restrained masonry facade contrasts with a whimsical rooftop of sculptural chimneys and a lantern dome.",
+  "fact": "Guests originally arrived through iron gates beneath a parabolic arch designed by Gaudí for Eusebi Güell.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palau_G%C3%BCell",
+      "title": "Palau Güell",
+      "language": "en",
+      "revision": "1338825687",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q597051",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

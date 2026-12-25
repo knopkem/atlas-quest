@@ -1,0 +1,42 @@
+{
+  "landmarkId": "peterskirche-vienna",
+  "cityId": "vienna-innere-stadt",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -0.8948,
+  "positionLocal": {
+    "x": 244.1,
+    "z": -516.1
+  },
+  "scaleNote": "Compact Baroque church (~28×48 m nave) with large central oval dome (~58 m) and two facade bell towers with green onion spires.",
+  "triangleCount": 1504,
+  "boundsLocal": {
+    "min": [
+      -14.4,
+      0,
+      -22
+    ],
+    "max": [
+      14.4,
+      55.8,
+      32
+    ]
+  },
+  "references": [
+    {
+      "title": "Peterskirche, Vienna (Baroque parish church)",
+      "url": "https://en.wikipedia.org/wiki/Peterskirche,_Vienna"
+    },
+    {
+      "title": "OSM Peterskirche way 23329490 and parts (main height 61 m, side towers 45 m)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

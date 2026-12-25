@@ -1,0 +1,42 @@
+{
+  "landmarkId": "marble-church-copenhagen",
+  "cityId": "copenhagen-indre-by",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 1.1305,
+  "positionLocal": {
+    "x": 539.2,
+    "z": -764.1
+  },
+  "scaleNote": "Baroque domed church with 31 m diameter dome span (verified Wikipedia: largest church dome in Scandinavia), colonnaded drum and dome apex around 70 m.",
+  "triangleCount": 2684,
+  "boundsLocal": {
+    "min": [
+      -23,
+      0,
+      -23
+    ],
+    "max": [
+      23,
+      73.5,
+      26.174
+    ]
+  },
+  "references": [
+    {
+      "title": "Frederik's Church / Marble Church (31 m dome span, inspired by St. Peter's Basilica)",
+      "url": "https://en.wikipedia.org/wiki/Frederik%27s_Church"
+    },
+    {
+      "title": "OSM dome part at (539.2, -764.1) (building part height 70–73 m)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

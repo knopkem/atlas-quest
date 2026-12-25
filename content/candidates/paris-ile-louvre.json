@@ -1,0 +1,7486 @@
+{
+  "cityId": "paris-ile-louvre",
+  "generatedAt": "2026-12-25T10:52:46.355Z",
+  "policy": "candidates-only: human review and explicit modelling required",
+  "count": 392,
+  "candidates": [
+    {
+      "id": "osm-node-10026947117",
+      "name": "Jour &amp; Nuit Culture",
+      "status": "candidate",
+      "position": {
+        "x": -101.74,
+        "y": 0,
+        "z": 424.11
+      },
+      "wgs84": {
+        "lon": 2.3436094,
+        "lat": 48.8531859
+      },
+      "tags": {
+        "amenity": "arts_centre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-10153088256",
+      "name": "Golden Comedy Club",
+      "status": "candidate",
+      "position": {
+        "x": 507.3,
+        "y": 0,
+        "z": -598.29
+      },
+      "wgs84": {
+        "lon": 2.3519341,
+        "lat": 48.8623805
+      },
+      "tags": {
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-13142130457",
+      "name": "Maison du geste et de l'image",
+      "status": "candidate",
+      "position": {
+        "x": 264.87,
+        "y": 0,
+        "z": -385.1
+      },
+      "wgs84": {
+        "lon": 2.3486205,
+        "lat": 48.8604633
+      },
+      "tags": {
+        "amenity": "arts_centre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-13723034464",
+      "name": "Dalle Romaine",
+      "status": "candidate",
+      "position": {
+        "x": 196.84,
+        "y": 0,
+        "z": 518.84
+      },
+      "wgs84": {
+        "lon": 2.3476906,
+        "lat": 48.852334
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-1381936923",
+      "name": "Maison de la Poésie",
+      "status": "candidate",
+      "position": {
+        "x": 528.29,
+        "y": 0,
+        "z": -471.61
+      },
+      "wgs84": {
+        "lon": 2.3522211,
+        "lat": 48.8612413
+      },
+      "tags": {
+        "amenity": "arts_centre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-1601500202",
+      "name": "Édicule Guimard",
+      "status": "candidate",
+      "position": {
+        "x": -298.99,
+        "y": 0,
+        "z": -415.3
+      },
+      "wgs84": {
+        "lon": 2.3409132,
+        "lat": 48.8607349
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "fr:Édicule Guimard"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-1656250107",
+      "name": "Tours de Notre-Dame",
+      "status": "candidate",
+      "position": {
+        "x": 314.85,
+        "y": 0,
+        "z": 404.11
+      },
+      "wgs84": {
+        "lon": 2.3493036,
+        "lat": 48.8533658
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-2064779342",
+      "name": "Théâtre de Nesle",
+      "status": "candidate",
+      "position": {
+        "x": -431.15,
+        "y": 0,
+        "z": 194.68
+      },
+      "wgs84": {
+        "lon": 2.3391068,
+        "lat": 48.8552492
+      },
+      "tags": {
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-2137762222",
+      "name": "Cinéma - Spectacle Centre Wallonie-Bruxelles",
+      "status": "candidate",
+      "position": {
+        "x": 414.9,
+        "y": 0,
+        "z": -461.79
+      },
+      "wgs84": {
+        "lon": 2.3506711,
+        "lat": 48.861153
+      },
+      "tags": {
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-2575207493",
+      "name": "Centre Culturel Italien",
+      "status": "candidate",
+      "position": {
+        "x": 9.59,
+        "y": 0,
+        "z": 540.47
+      },
+      "wgs84": {
+        "lon": 2.3451311,
+        "lat": 48.8521394
+      },
+      "tags": {
+        "amenity": "arts_centre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-2839173469",
+      "name": "MPAA/Saint-Germain",
+      "status": "candidate",
+      "position": {
+        "x": -657.57,
+        "y": 0,
+        "z": 587.52
+      },
+      "wgs84": {
+        "lon": 2.3360119,
+        "lat": 48.8517163
+      },
+      "tags": {
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-2839173481",
+      "name": "Conservatoire municipal Jean-Philippe Rameau",
+      "status": "candidate",
+      "position": {
+        "x": -661.54,
+        "y": 0,
+        "z": 575.59
+      },
+      "wgs84": {
+        "lon": 2.3359576,
+        "lat": 48.8518236
+      },
+      "tags": {
+        "amenity": "arts_centre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-3179688875",
+      "name": "Maison de la Recherche",
+      "status": "candidate",
+      "position": {
+        "x": -254.99,
+        "y": 0,
+        "z": 496.05
+      },
+      "wgs84": {
+        "lon": 2.3415146,
+        "lat": 48.8525389
+      },
+      "tags": {
+        "amenity": "university",
+        "wikipedia": "fr:Maison de la recherche"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-4549405179",
+      "name": "Pont des Arts",
+      "status": "candidate",
+      "position": {
+        "x": -395.66,
+        "y": 0,
+        "z": -371.16
+      },
+      "wgs84": {
+        "lon": 2.3395919,
+        "lat": 48.8603379
+      },
+      "tags": {
+        "tourism": "viewpoint"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-5163691221",
+      "name": "Pont Saint-Louis",
+      "status": "candidate",
+      "position": {
+        "x": 567.93,
+        "y": 0,
+        "z": 470.66
+      },
+      "wgs84": {
+        "lon": 2.3527629,
+        "lat": 48.8527673
+      },
+      "tags": {
+        "tourism": "viewpoint"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-5312369721",
+      "name": "Édicule Guimard",
+      "status": "candidate",
+      "position": {
+        "x": -610.72,
+        "y": 0,
+        "z": -599.74
+      },
+      "wgs84": {
+        "lon": 2.3366523,
+        "lat": 48.8623936
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "fr:Édicule Guimard"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-5313856736",
+      "name": "Édicule Guimard",
+      "status": "candidate",
+      "position": {
+        "x": -58.94,
+        "y": 0,
+        "z": 419.13
+      },
+      "wgs84": {
+        "lon": 2.3441943,
+        "lat": 48.8532307
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "fr:Édicule Guimard"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-5313856737",
+      "name": "Édicule Guimard",
+      "status": "candidate",
+      "position": {
+        "x": -39.02,
+        "y": 0,
+        "z": 389.28
+      },
+      "wgs84": {
+        "lon": 2.3444667,
+        "lat": 48.8534991
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "fr:Édicule Guimard"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-7883928585",
+      "name": "Notre Dame",
+      "status": "candidate",
+      "position": {
+        "x": 149.71,
+        "y": 0,
+        "z": 418.3
+      },
+      "wgs84": {
+        "lon": 2.3470464,
+        "lat": 48.8532381
+      },
+      "tags": {
+        "tourism": "viewpoint"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-8960507017",
+      "name": "Rivoli 59",
+      "status": "candidate",
+      "position": {
+        "x": 48.09,
+        "y": 0,
+        "z": -247.6
+      },
+      "wgs84": {
+        "lon": 2.3456573,
+        "lat": 48.8592267
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-1174711048",
+      "name": "Promenade Maurice Carême",
+      "status": "candidate",
+      "position": {
+        "x": 481.05,
+        "y": 0,
+        "z": 569.2
+      },
+      "wgs84": {
+        "lon": 2.3515753,
+        "lat": 48.8518811
+      },
+      "tags": {
+        "wikipedia": "fr:Promenade Maurice-Carême"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q105582654",
+      "name": "Au Vieux Comptoir",
+      "status": "candidate",
+      "position": {
+        "x": 74.94,
+        "y": 0,
+        "z": -203.97
+      },
+      "wgs84": {
+        "lon": 2.3460244,
+        "lat": 48.8588343
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikidata": "Q105582654"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1061959",
+      "name": "Pont Notre-Dame",
+      "status": "candidate",
+      "position": {
+        "x": 287.49,
+        "y": 0,
+        "z": 36.36
+      },
+      "wgs84": {
+        "lon": 2.34892965,
+        "lat": 48.85667305
+      },
+      "tags": {
+        "wikipedia": "fr:Pont Notre-Dame",
+        "wikidata": "Q1061959"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1061959",
+      "name": "Pont Notre-Dame",
+      "status": "candidate",
+      "position": {
+        "x": 270.26,
+        "y": 0,
+        "z": 92.09
+      },
+      "wgs84": {
+        "lon": 2.3486940727272727,
+        "lat": 48.85617178181819
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "fr:Pont Notre-Dame",
+        "wikidata": "Q1061959"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1061959",
+      "name": "Pont Notre-Dame",
+      "status": "candidate",
+      "position": {
+        "x": 266.28,
+        "y": 0,
+        "z": 92.16
+      },
+      "wgs84": {
+        "lon": 2.3486397500000002,
+        "lat": 48.856171149999994
+      },
+      "tags": {
+        "wikipedia": "fr:Pont Notre-Dame",
+        "wikidata": "Q1061959"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q108741922",
+      "name": "Café Richelieu",
+      "status": "candidate",
+      "position": {
+        "x": -647.62,
+        "y": 0,
+        "z": -509.95
+      },
+      "wgs84": {
+        "lon": 2.3361478166666667,
+        "lat": 48.86158608333333
+      },
+      "tags": {
+        "amenity": "cafe",
+        "wikidata": "Q108741922"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q108781645",
+      "name": "Aux Tours de Notre-Dame",
+      "status": "candidate",
+      "position": {
+        "x": 323.27,
+        "y": 0,
+        "z": 374.84
+      },
+      "wgs84": {
+        "lon": 2.3494187,
+        "lat": 48.853629
+      },
+      "tags": {
+        "amenity": "cafe",
+        "wikidata": "Q108781645"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q108781876",
+      "name": "Les Caves du Louvre",
+      "status": "candidate",
+      "position": {
+        "x": 42.13,
+        "y": 0,
+        "z": -499.01
+      },
+      "wgs84": {
+        "lon": 2.3455759,
+        "lat": 48.8614877
+      },
+      "tags": {
+        "wikidata": "Q108781876"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q109228827",
+      "name": "Portail de la Vierge",
+      "status": "candidate",
+      "position": {
+        "x": 322.01,
+        "y": 0,
+        "z": 417.77
+      },
+      "wgs84": {
+        "lon": 2.3494014,
+        "lat": 48.8532429
+      },
+      "tags": {
+        "wikidata": "Q109228827"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q109228846",
+      "name": "Portail Sainte Anne",
+      "status": "candidate",
+      "position": {
+        "x": 284.31,
+        "y": 0,
+        "z": 422.13
+      },
+      "wgs84": {
+        "lon": 2.3488862,
+        "lat": 48.8532037
+      },
+      "tags": {
+        "wikidata": "Q109228846"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1094294",
+      "name": "Cité",
+      "status": "candidate",
+      "position": {
+        "x": 185.97,
+        "y": 0,
+        "z": 186.31
+      },
+      "wgs84": {
+        "lon": 2.347542,
+        "lat": 48.8553245
+      },
+      "tags": {
+        "wikipedia": "fr:Cité (métro de Paris)",
+        "wikidata": "Q1094294"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1094294",
+      "name": "Cité",
+      "status": "candidate",
+      "position": {
+        "x": 187.11,
+        "y": 0,
+        "z": 146.14
+      },
+      "wgs84": {
+        "lon": 2.3475575,
+        "lat": 48.8556857
+      },
+      "tags": {
+        "wikipedia": "fr:Cité (métro de Paris)",
+        "wikidata": "Q1094294"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1094294",
+      "name": "Cité",
+      "status": "candidate",
+      "position": {
+        "x": 184.69,
+        "y": 0,
+        "z": 186.01
+      },
+      "wgs84": {
+        "lon": 2.3475245,
+        "lat": 48.8553272
+      },
+      "tags": {
+        "wikipedia": "fr:Cité (métro de Paris)",
+        "wikidata": "Q1094294"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q109567735",
+      "name": "Cour Puget",
+      "status": "candidate",
+      "position": {
+        "x": -591.11,
+        "y": 0,
+        "z": -526.13
+      },
+      "wgs84": {
+        "lon": 2.336920225,
+        "lat": 48.86173157499999
+      },
+      "tags": {
+        "building": "roof",
+        "wikidata": "Q109567735"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q109812746",
+      "name": "Apple Store",
+      "status": "candidate",
+      "position": {
+        "x": -664.12,
+        "y": 0,
+        "z": 510.13
+      },
+      "wgs84": {
+        "lon": 2.3359224,
+        "lat": 48.8524123
+      },
+      "tags": {
+        "wikidata": "Q109812746"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q110194344",
+      "name": "Martinez Fleurot",
+      "status": "candidate",
+      "position": {
+        "x": -574.38,
+        "y": 0,
+        "z": 590.39
+      },
+      "wgs84": {
+        "lon": 2.3371489,
+        "lat": 48.8516905
+      },
+      "tags": {
+        "wikidata": "Q110194344"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111390670",
+      "name": "Henri IV rive gauche",
+      "status": "candidate",
+      "position": {
+        "x": 92.02,
+        "y": 0,
+        "z": 566.71
+      },
+      "wgs84": {
+        "lon": 2.3462578,
+        "lat": 48.851903500000006
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "hotel",
+        "wikidata": "Q111390670"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111390673",
+      "name": "Hôtel du Levant",
+      "status": "candidate",
+      "position": {
+        "x": -47.01,
+        "y": 0,
+        "z": 529.54
+      },
+      "wgs84": {
+        "lon": 2.344357375,
+        "lat": 48.852237724999995
+      },
+      "tags": {
+        "building": "apartments",
+        "tourism": "hotel",
+        "wikidata": "Q111390673"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111390678",
+      "name": "Europe - St Séverin",
+      "status": "candidate",
+      "position": {
+        "x": -37.08,
+        "y": 0,
+        "z": 482.5
+      },
+      "wgs84": {
+        "lon": 2.344493225,
+        "lat": 48.852660750000005
+      },
+      "tags": {
+        "building": "apartments",
+        "amenity": "bar",
+        "tourism": "hotel",
+        "wikidata": "Q111390678"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111390679",
+      "name": "Royal Saint-Michel",
+      "status": "candidate",
+      "position": {
+        "x": -63.32,
+        "y": 0,
+        "z": 467.35
+      },
+      "wgs84": {
+        "lon": 2.34413445,
+        "lat": 48.852796999999995
+      },
+      "tags": {
+        "building": "apartments",
+        "tourism": "hotel",
+        "wikidata": "Q111390679"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111390684",
+      "name": "Villa d'Estrées",
+      "status": "candidate",
+      "position": {
+        "x": -182.7,
+        "y": 0,
+        "z": 389.83
+      },
+      "wgs84": {
+        "lon": 2.3425027,
+        "lat": 48.8534942
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111390684"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111390687",
+      "name": "Artus Hotel",
+      "status": "candidate",
+      "position": {
+        "x": -652.6,
+        "y": 0,
+        "z": 393.05
+      },
+      "wgs84": {
+        "lon": 2.3360798,
+        "lat": 48.8534652
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111390687"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111390691",
+      "name": "Hôtel de Buci",
+      "status": "candidate",
+      "position": {
+        "x": -608.7,
+        "y": 0,
+        "z": 350.93
+      },
+      "wgs84": {
+        "lon": 2.3366799,
+        "lat": 48.853844
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111390691"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111390694",
+      "name": "Relais Christine",
+      "status": "candidate",
+      "position": {
+        "x": -360.45,
+        "y": 0,
+        "z": 291.86
+      },
+      "wgs84": {
+        "lon": 2.3400731,
+        "lat": 48.8543752
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111390694"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111390695",
+      "name": "Dauphine St. Germain",
+      "status": "candidate",
+      "position": {
+        "x": -438.16,
+        "y": 0,
+        "z": 282.71
+      },
+      "wgs84": {
+        "lon": 2.3390109,
+        "lat": 48.8544575
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111390695"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111390696",
+      "name": "Hôtel d'Aubusson",
+      "status": "candidate",
+      "position": {
+        "x": -513.68,
+        "y": 0,
+        "z": -229.91
+      },
+      "wgs84": {
+        "lon": 2.3379787,
+        "lat": 48.8590676
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111390696"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111390721",
+      "name": "duO",
+      "status": "candidate",
+      "position": {
+        "x": 580.46,
+        "y": 0,
+        "z": -121.12
+      },
+      "wgs84": {
+        "lon": 2.3529342,
+        "lat": 48.85808925714286
+      },
+      "tags": {
+        "building": "apartments",
+        "tourism": "hotel",
+        "wikidata": "Q111390721"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111390726",
+      "name": "Hôtel Britannique",
+      "status": "candidate",
+      "position": {
+        "x": 94.53,
+        "y": 0,
+        "z": -140.49
+      },
+      "wgs84": {
+        "lon": 2.3462921,
+        "lat": 48.8582635
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111390726"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111390737",
+      "name": "Le relais du Louvre",
+      "status": "candidate",
+      "position": {
+        "x": -293.13,
+        "y": 0,
+        "z": -250.2
+      },
+      "wgs84": {
+        "lon": 2.3409933,
+        "lat": 48.8592501
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111390737"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111390738",
+      "name": "Hôtel de la Place du Louvre",
+      "status": "candidate",
+      "position": {
+        "x": -299.98,
+        "y": 0,
+        "z": -249.2
+      },
+      "wgs84": {
+        "lon": 2.3408997,
+        "lat": 48.8592411
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111390738"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111390745",
+      "name": "Hôtel Novotel Paris Les Halles",
+      "status": "candidate",
+      "position": {
+        "x": 96.92,
+        "y": 0,
+        "z": -442.48
+      },
+      "wgs84": {
+        "lon": 2.3463248,
+        "lat": 48.8609793
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111390745"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111390746",
+      "name": "L'Empire Paris",
+      "status": "candidate",
+      "position": {
+        "x": -174.69,
+        "y": 0,
+        "z": -418.38
+      },
+      "wgs84": {
+        "lon": 2.3426122,
+        "lat": 48.8607626
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111390746"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111450347",
+      "name": "Maison Georges Larnicol",
+      "status": "candidate",
+      "position": {
+        "x": -423.5,
+        "y": 0,
+        "z": 497.28
+      },
+      "wgs84": {
+        "lon": 2.3392113,
+        "lat": 48.8525279
+      },
+      "tags": {
+        "wikidata": "Q111450347"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1115753",
+      "name": "Committee on Space Research",
+      "status": "candidate",
+      "position": {
+        "x": 26.33,
+        "y": 0,
+        "z": -471.7
+      },
+      "wgs84": {
+        "lon": 2.3453599,
+        "lat": 48.8612421
+      },
+      "tags": {
+        "wikidata": "Q1115753"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111656636",
+      "name": "Blaise Pascal",
+      "status": "candidate",
+      "position": {
+        "x": 286.64,
+        "y": 0,
+        "z": -111.12
+      },
+      "wgs84": {
+        "lon": 2.348918,
+        "lat": 48.8579993
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q111656636"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111662277",
+      "name": "Résidence des Arts",
+      "status": "candidate",
+      "position": {
+        "x": -194.93,
+        "y": 0,
+        "z": 393.61
+      },
+      "wgs84": {
+        "lon": 2.3423355,
+        "lat": 48.8534602
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111662277"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111877082",
+      "name": "Victoire &amp; Germain",
+      "status": "candidate",
+      "position": {
+        "x": -516.05,
+        "y": 0,
+        "z": 412.72
+      },
+      "wgs84": {
+        "lon": 2.3379463,
+        "lat": 48.8532883
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111877082"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111877114",
+      "name": "Snob Hotel by Elegancia",
+      "status": "candidate",
+      "position": {
+        "x": 330.85,
+        "y": 0,
+        "z": -585.34
+      },
+      "wgs84": {
+        "lon": 2.3495223,
+        "lat": 48.8622641
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111877114"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q112749413",
+      "name": "Librairie des Alpes",
+      "status": "candidate",
+      "position": {
+        "x": -629.84,
+        "y": 0,
+        "z": -21.16
+      },
+      "wgs84": {
+        "lon": 2.3363909,
+        "lat": 48.8571903
+      },
+      "tags": {
+        "wikidata": "Q112749413"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q112939509",
+      "name": "Jardin Mémorial de la Saint-Barthélemy",
+      "status": "candidate",
+      "position": {
+        "x": -330.59,
+        "y": 0,
+        "z": -278.75
+      },
+      "wgs84": {
+        "lon": 2.3404812666666666,
+        "lat": 48.85950686666666
+      },
+      "tags": {
+        "wikidata": "Q112939509"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q113527384",
+      "name": "Galerie Seine 55",
+      "status": "candidate",
+      "position": {
+        "x": -568.16,
+        "y": 0,
+        "z": 256.17
+      },
+      "wgs84": {
+        "lon": 2.337234,
+        "lat": 48.8546962
+      },
+      "tags": {
+        "tourism": "gallery",
+        "wikidata": "Q113527384"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q113558621",
+      "name": "Théâtre du Renard",
+      "status": "candidate",
+      "position": {
+        "x": 541.46,
+        "y": 0,
+        "z": -200.63
+      },
+      "wgs84": {
+        "lon": 2.352401,
+        "lat": 48.8588043
+      },
+      "tags": {
+        "wikidata": "Q113558621"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1140060",
+      "name": "Pont Saint-Louis",
+      "status": "candidate",
+      "position": {
+        "x": 579.58,
+        "y": 0,
+        "z": 469.95
+      },
+      "wgs84": {
+        "lon": 2.352922133333333,
+        "lat": 48.85277368333333
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "fr:Pont Saint-Louis",
+        "wikidata": "Q1140060"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q115030442",
+      "name": "Cheval Blanc",
+      "status": "candidate",
+      "position": {
+        "x": -206.35,
+        "y": 0,
+        "z": -206.51
+      },
+      "wgs84": {
+        "lon": 2.3421794,
+        "lat": 48.8588572
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q115030442"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q115177420",
+      "name": "Les Deux Palais",
+      "status": "candidate",
+      "position": {
+        "x": 63.15,
+        "y": 0,
+        "z": 192.31
+      },
+      "wgs84": {
+        "lon": 2.3458632,
+        "lat": 48.8552705
+      },
+      "tags": {
+        "amenity": "cafe",
+        "wikidata": "Q115177420"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q115180413",
+      "name": "Au Vieux Paris d'Arcole",
+      "status": "candidate",
+      "position": {
+        "x": 368.64,
+        "y": 0,
+        "z": 301.16
+      },
+      "wgs84": {
+        "lon": 2.3500389,
+        "lat": 48.8542916
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikidata": "Q115180413"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1163431",
+      "name": "Université PSL",
+      "status": "candidate",
+      "position": {
+        "x": -517.61,
+        "y": 0,
+        "z": 260.86
+      },
+      "wgs84": {
+        "lon": 2.3379249,
+        "lat": 48.854654
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "university",
+        "wikidata": "Q1163431"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q116796021",
+      "name": "Perrault - Place du Louvre",
+      "status": "candidate",
+      "position": {
+        "x": -253.22,
+        "y": 0,
+        "z": -369.93
+      },
+      "wgs84": {
+        "lon": 2.3415388333333333,
+        "lat": 48.8603269
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q116796021"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q118555833",
+      "name": "Centre sportif Saint-Germain",
+      "status": "candidate",
+      "position": {
+        "x": -663.25,
+        "y": 0,
+        "z": 538.04
+      },
+      "wgs84": {
+        "lon": 2.3359342,
+        "lat": 48.8521613
+      },
+      "tags": {
+        "wikidata": "Q118555833"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1196667",
+      "name": "Pont Louis-Philippe",
+      "status": "candidate",
+      "position": {
+        "x": 684.27,
+        "y": 0,
+        "z": 357.43
+      },
+      "wgs84": {
+        "lon": 2.3543531285714288,
+        "lat": 48.85378557142858
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikidata": "Q1196667"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1201111",
+      "name": "Place Saint-Michel",
+      "status": "candidate",
+      "position": {
+        "x": -90.39,
+        "y": 0,
+        "z": 414.61
+      },
+      "wgs84": {
+        "lon": 2.343764444444444,
+        "lat": 48.853271285185194
+      },
+      "tags": {
+        "wikidata": "Q1201111"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1231009",
+      "name": "Le Sacre de Napoléon",
+      "status": "candidate",
+      "position": {
+        "x": -655.24,
+        "y": 0,
+        "z": -366.81
+      },
+      "wgs84": {
+        "lon": 2.3360437,
+        "lat": 48.8602988
+      },
+      "tags": {
+        "wikipedia": "fr:Le Sacre de Napoléon",
+        "wikidata": "Q1231009"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q123348205",
+      "name": "Bel Canto",
+      "status": "candidate",
+      "position": {
+        "x": 691.51,
+        "y": 0,
+        "z": 249.63
+      },
+      "wgs84": {
+        "lon": 2.3544521,
+        "lat": 48.854755
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikidata": "Q123348205"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q123486353",
+      "name": "Dame des Arts",
+      "status": "candidate",
+      "position": {
+        "x": -204.79,
+        "y": 0,
+        "z": 460.89
+      },
+      "wgs84": {
+        "lon": 2.342200815384615,
+        "lat": 48.852855100000006
+      },
+      "tags": {
+        "building": "hotel",
+        "tourism": "hotel",
+        "wikidata": "Q123486353"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q123937338",
+      "name": "Bibliothèque Serpente",
+      "status": "candidate",
+      "position": {
+        "x": -252.63,
+        "y": 0,
+        "z": 500.17
+      },
+      "wgs84": {
+        "lon": 2.3415469,
+        "lat": 48.8525019
+      },
+      "tags": {
+        "amenity": "library",
+        "wikidata": "Q123937338"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1243760",
+      "name": "Église Saint-Julien-le-Pauvre",
+      "status": "candidate",
+      "position": {
+        "x": 157.87,
+        "y": 0,
+        "z": 553.89
+      },
+      "wgs84": {
+        "lon": 2.347157825,
+        "lat": 48.852018725
+      },
+      "tags": {
+        "building": "church",
+        "amenity": "place_of_worship",
+        "wikipedia": "fr:Église Saint-Julien-le-Pauvre (Paris)",
+        "wikidata": "Q1243760"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q125621487",
+      "name": "Allard",
+      "status": "candidate",
+      "position": {
+        "x": -291.61,
+        "y": 0,
+        "z": 409.06
+      },
+      "wgs84": {
+        "lon": 2.3410141,
+        "lat": 48.8533212
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikidata": "Q125621487"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q125700814",
+      "name": "Yam'Tcha",
+      "status": "candidate",
+      "position": {
+        "x": -232.14,
+        "y": 0,
+        "z": -499.97
+      },
+      "wgs84": {
+        "lon": 2.3418269,
+        "lat": 48.8614963
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikidata": "Q125700814"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q125701044",
+      "name": "Clover Grill",
+      "status": "candidate",
+      "position": {
+        "x": -236.07,
+        "y": 0,
+        "z": -448.78
+      },
+      "wgs84": {
+        "lon": 2.3417732,
+        "lat": 48.861036
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikidata": "Q125701044"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1284688",
+      "name": "Fondation Cartier pour l'art contemporain",
+      "status": "candidate",
+      "position": {
+        "x": -495.12,
+        "y": 0,
+        "z": -569.2
+      },
+      "wgs84": {
+        "lon": 2.3382323,
+        "lat": 48.8621189
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "fr:Fondation Cartier pour l'art contemporain",
+        "wikidata": "Q1284688"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1294736",
+      "name": "Hôtel-Dieu",
+      "status": "candidate",
+      "position": {
+        "x": 278.56,
+        "y": 0,
+        "z": 246.02
+      },
+      "wgs84": {
+        "lon": 2.3488075333333334,
+        "lat": 48.85478745833333
+      },
+      "tags": {
+        "amenity": "hospital",
+        "wikipedia": "fr:Hôtel-Dieu de Paris",
+        "wikidata": "Q1294736"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q131303193",
+      "name": "Mémorial Gilbert Baker",
+      "status": "candidate",
+      "position": {
+        "x": 695.44,
+        "y": 0,
+        "z": -121.91
+      },
+      "wgs84": {
+        "lon": 2.3545058,
+        "lat": 48.8580964
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q131303193"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q131383436",
+      "name": "Milquartz",
+      "status": "candidate",
+      "position": {
+        "x": 637.05,
+        "y": 0,
+        "z": -240.31
+      },
+      "wgs84": {
+        "lon": 2.3537077,
+        "lat": 48.8591612
+      },
+      "tags": {
+        "wikidata": "Q131383436"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1323635",
+      "name": "Petit-Pont - Cardinal Lustiger",
+      "status": "candidate",
+      "position": {
+        "x": 135.59,
+        "y": 0,
+        "z": 428.73
+      },
+      "wgs84": {
+        "lon": 2.3468533,
+        "lat": 48.8531443
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "fr:Petit-Pont",
+        "wikidata": "Q1323635"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1323635",
+      "name": "Petit-Pont - Cardinal Lustiger",
+      "status": "candidate",
+      "position": {
+        "x": 137.02,
+        "y": 0,
+        "z": 426.42
+      },
+      "wgs84": {
+        "lon": 2.34687295,
+        "lat": 48.8531651
+      },
+      "tags": {
+        "wikipedia": "fr:Petit-Pont-Cardinal-Lustiger",
+        "wikidata": "Q1323635"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1323635",
+      "name": "Petit-Pont - Cardinal Lustiger",
+      "status": "candidate",
+      "position": {
+        "x": 145.76,
+        "y": 0,
+        "z": 390.51
+      },
+      "wgs84": {
+        "lon": 2.3469923,
+        "lat": 48.8534881
+      },
+      "tags": {
+        "wikipedia": "fr:Petit-Pont-Cardinal-Lustiger",
+        "wikidata": "Q1323635"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1327827",
+      "name": "Pont au Change",
+      "status": "candidate",
+      "position": {
+        "x": 138.73,
+        "y": 0,
+        "z": 14.79
+      },
+      "wgs84": {
+        "lon": 2.3468963272727272,
+        "lat": 48.856867009090905
+      },
+      "tags": {
+        "tourism": "attraction",
+        "man_made": "bridge",
+        "wikipedia": "fr:Pont au Change",
+        "wikidata": "Q1327827"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1329076",
+      "name": "Pont Saint-Michel",
+      "status": "candidate",
+      "position": {
+        "x": -36.8,
+        "y": 0,
+        "z": 331.87
+      },
+      "wgs84": {
+        "lon": 2.344496930769231,
+        "lat": 48.85401538461538
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "fr:Pont Saint-Michel (Paris)",
+        "wikidata": "Q1329076"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1329141",
+      "name": "Pont des Arts",
+      "status": "candidate",
+      "position": {
+        "x": -542.23,
+        "y": 0,
+        "z": -159.4
+      },
+      "wgs84": {
+        "lon": 2.337588476190476,
+        "lat": 48.858433500000004
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikidata": "Q1329141"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q13397",
+      "name": "Pyramide du Louvre",
+      "status": "candidate",
+      "position": {
+        "x": -686.36,
+        "y": 0,
+        "z": -453.13
+      },
+      "wgs84": {
+        "lon": 2.3356183,
+        "lat": 48.8610751
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "attraction",
+        "wikipedia": "fr:Pyramide du Louvre",
+        "wikidata": "Q13397",
+        "height": "21.65"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q134126237",
+      "name": "Dans cet immeuble habitaient Jean-Louis Carnot et Denis Allain",
+      "status": "candidate",
+      "position": {
+        "x": -365.5,
+        "y": 0,
+        "z": 305.91
+      },
+      "wgs84": {
+        "lon": 2.3400041,
+        "lat": 48.8542489
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q134126237"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q134461559",
+      "name": "Jardin du 13 Novembre 2015",
+      "status": "candidate",
+      "position": {
+        "x": 628.8,
+        "y": 0,
+        "z": 112.23
+      },
+      "wgs84": {
+        "lon": 2.3535949,
+        "lat": 48.8559907
+      },
+      "tags": {
+        "wikipedia": "fr:Jardin du 13 Novembre 2015",
+        "wikidata": "Q134461559"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q136298478",
+      "name": "Jardin Auguste Scheurer-Kestner",
+      "status": "candidate",
+      "position": {
+        "x": -607.68,
+        "y": 0,
+        "z": 263.73
+      },
+      "wgs84": {
+        "lon": 2.3366938375000004,
+        "lat": 48.854628250000005
+      },
+      "tags": {
+        "wikidata": "Q136298478"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q136746889",
+      "name": "La Poule au Pot",
+      "status": "candidate",
+      "position": {
+        "x": -124.06,
+        "y": 0,
+        "z": -531.87
+      },
+      "wgs84": {
+        "lon": 2.3433043,
+        "lat": 48.8617832
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikidata": "Q136746889"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q137646447",
+      "name": "Lofi Café",
+      "status": "candidate",
+      "position": {
+        "x": 292.7,
+        "y": 0,
+        "z": -474.34
+      },
+      "wgs84": {
+        "lon": 2.3490008,
+        "lat": 48.8612658
+      },
+      "tags": {
+        "wikidata": "Q137646447"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q137714384",
+      "name": "Latin Saint-Jacques",
+      "status": "candidate",
+      "position": {
+        "x": 86.67,
+        "y": 0,
+        "z": 525.33
+      },
+      "wgs84": {
+        "lon": 2.3461846,
+        "lat": 48.8522756
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikidata": "Q137714384"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q138101",
+      "name": "Conciergerie",
+      "status": "candidate",
+      "position": {
+        "x": 75.08,
+        "y": 0,
+        "z": 116.84
+      },
+      "wgs84": {
+        "lon": 2.3460263,
+        "lat": 48.8559492
+      },
+      "tags": {
+        "historic": "castle",
+        "tourism": "museum",
+        "wikipedia": "fr:Conciergerie de Paris",
+        "wikidata": "Q138101"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q138632848",
+      "name": "Videomuseum",
+      "status": "candidate",
+      "position": {
+        "x": 615.48,
+        "y": 0,
+        "z": -402.13
+      },
+      "wgs84": {
+        "lon": 2.3534128,
+        "lat": 48.8606164
+      },
+      "tags": {
+        "wikidata": "Q138632848"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q140440876",
+      "name": "Madame Guan",
+      "status": "candidate",
+      "position": {
+        "x": 390.57,
+        "y": 0,
+        "z": -293.11
+      },
+      "wgs84": {
+        "lon": 2.3503386,
+        "lat": 48.859636
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikidata": "Q140440876"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1418458",
+      "name": "Pont d'Arcole",
+      "status": "candidate",
+      "position": {
+        "x": 389.09,
+        "y": 0,
+        "z": 206.58
+      },
+      "wgs84": {
+        "lon": 2.3503184,
+        "lat": 48.8551422
+      },
+      "tags": {
+        "wikipedia": "fr:Pont d'Arcole",
+        "wikidata": "Q1418458"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1418458",
+      "name": "Pont d'Arcole",
+      "status": "candidate",
+      "position": {
+        "x": 413.22,
+        "y": 0,
+        "z": 163.94
+      },
+      "wgs84": {
+        "lon": 2.3506481999999997,
+        "lat": 48.8555256875
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "fr:Pont d'Arcole",
+        "wikidata": "Q1418458"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1418458",
+      "name": "Pont d'Arcole",
+      "status": "candidate",
+      "position": {
+        "x": 401.75,
+        "y": 0,
+        "z": 180.22
+      },
+      "wgs84": {
+        "lon": 2.3504914666666665,
+        "lat": 48.85537923333333
+      },
+      "tags": {
+        "wikipedia": "fr:Pont d'Arcole",
+        "wikidata": "Q1418458"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q141879936",
+      "name": "Pain-o-Rama",
+      "status": "candidate",
+      "position": {
+        "x": -75.4,
+        "y": 0,
+        "z": -445.8
+      },
+      "wgs84": {
+        "lon": 2.3439694,
+        "lat": 48.8610092
+      },
+      "tags": {
+        "wikidata": "Q141879936"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q141879937",
+      "name": "Les Gourmandises de Saint-Honoré",
+      "status": "candidate",
+      "position": {
+        "x": -243.31,
+        "y": 0,
+        "z": -504.17
+      },
+      "wgs84": {
+        "lon": 2.3416742,
+        "lat": 48.8615341
+      },
+      "tags": {
+        "wikidata": "Q141879937"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1429394",
+      "name": "Église Saint-Germain l'Auxerrois",
+      "status": "candidate",
+      "position": {
+        "x": -260.94,
+        "y": 0,
+        "z": -257.88
+      },
+      "wgs84": {
+        "lon": 2.34143326,
+        "lat": 48.8593192
+      },
+      "tags": {
+        "building": "church",
+        "amenity": "place_of_worship",
+        "wikipedia": "fr:Église Saint-Germain-l'Auxerrois (Paris)",
+        "wikidata": "Q1429394",
+        "height": "20"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1431547",
+      "name": "Tour Saint-Jacques",
+      "status": "candidate",
+      "position": {
+        "x": 283.85,
+        "y": 0,
+        "z": -118.34
+      },
+      "wgs84": {
+        "lon": 2.3488799,
+        "lat": 48.8580643
+      },
+      "tags": {
+        "building": "public",
+        "tourism": "attraction",
+        "man_made": "tower",
+        "wikipedia": "fr:Tour Saint-Jacques",
+        "wikidata": "Q1431547",
+        "height": "52"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1458421",
+      "name": "Pont Neuf",
+      "status": "candidate",
+      "position": {
+        "x": -55.65,
+        "y": 0,
+        "z": 312.83
+      },
+      "wgs84": {
+        "lon": 2.3442393,
+        "lat": 48.8541867
+      },
+      "tags": {
+        "wikipedia": "fr:Pont Neuf (métro de Paris)",
+        "wikidata": "Q1458421"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1458421",
+      "name": "Pont Neuf",
+      "status": "candidate",
+      "position": {
+        "x": -210.04,
+        "y": 0,
+        "z": -173.85
+      },
+      "wgs84": {
+        "lon": 2.342129,
+        "lat": 48.8585635
+      },
+      "tags": {
+        "wikipedia": "fr:Pont Neuf (métro de Paris)",
+        "wikidata": "Q1458421"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1458421",
+      "name": "Pont Neuf",
+      "status": "candidate",
+      "position": {
+        "x": -243.99,
+        "y": 0,
+        "z": -179.15
+      },
+      "wgs84": {
+        "lon": 2.341665,
+        "lat": 48.8586111
+      },
+      "tags": {
+        "wikipedia": "fr:Pont Neuf (métro de Paris)",
+        "wikidata": "Q1458421"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1461794",
+      "name": "Louvre - Rivoli",
+      "status": "candidate",
+      "position": {
+        "x": -185.02,
+        "y": 0,
+        "z": -403.36
+      },
+      "wgs84": {
+        "lon": 2.342471,
+        "lat": 48.8606275
+      },
+      "tags": {
+        "wikipedia": "fr:Louvre - Rivoli (métro de Paris)",
+        "wikidata": "Q1461794"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q14629239",
+      "name": "Place Mahmoud Darwich",
+      "status": "candidate",
+      "position": {
+        "x": -657.39,
+        "y": 0,
+        "z": -84.16
+      },
+      "wgs84": {
+        "lon": 2.33601438,
+        "lat": 48.8577569
+      },
+      "tags": {
+        "wikidata": "Q14629239"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1467113",
+      "name": "Musée du Louvre (Musée du Louvre)",
+      "status": "candidate",
+      "position": {
+        "x": -610.76,
+        "y": 0,
+        "z": -599.62
+      },
+      "wgs84": {
+        "lon": 2.3366517,
+        "lat": 48.8623925
+      },
+      "tags": {
+        "wikidata": "Q1467113"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1467113",
+      "name": "Palais Royal - Musée du Louvre",
+      "status": "candidate",
+      "position": {
+        "x": -669,
+        "y": 0,
+        "z": -445.45
+      },
+      "wgs84": {
+        "lon": 2.3358556,
+        "lat": 48.861006
+      },
+      "tags": {
+        "wikidata": "Q1467113"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1467113",
+      "name": "Palais Royal - Musée du Louvre",
+      "status": "candidate",
+      "position": {
+        "x": -538.92,
+        "y": 0,
+        "z": -555.5
+      },
+      "wgs84": {
+        "lon": 2.3376337,
+        "lat": 48.8619957
+      },
+      "tags": {
+        "wikipedia": "fr:Palais Royal - Musée du Louvre (métro de Paris)",
+        "wikidata": "Q1467113"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1467113",
+      "name": "Palais Royal - Musée du Louvre",
+      "status": "candidate",
+      "position": {
+        "x": -630.32,
+        "y": 0,
+        "z": -600.58
+      },
+      "wgs84": {
+        "lon": 2.3363844,
+        "lat": 48.8624011
+      },
+      "tags": {
+        "wikidata": "Q1467113"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1469250",
+      "name": "Pont au Double",
+      "status": "candidate",
+      "position": {
+        "x": 243.82,
+        "y": 0,
+        "z": 506.39
+      },
+      "wgs84": {
+        "lon": 2.3483327,
+        "lat": 48.8524459
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "fr:Pont au Double",
+        "wikidata": "Q1469250"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1469315",
+      "name": "Théâtre du Châtelet",
+      "status": "candidate",
+      "position": {
+        "x": 86.24,
+        "y": 0,
+        "z": -96.75
+      },
+      "wgs84": {
+        "lon": 2.34617876,
+        "lat": 48.857870070000004
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "theatre",
+        "wikipedia": "fr:Théâtre du Châtelet",
+        "wikidata": "Q1469315",
+        "height": "25"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q15104247",
+      "name": "Applicat-Prazan",
+      "status": "candidate",
+      "position": {
+        "x": -619.58,
+        "y": 0,
+        "z": 97.33
+      },
+      "wgs84": {
+        "lon": 2.3365312,
+        "lat": 48.8561247
+      },
+      "tags": {
+        "wikidata": "Q15104247"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1511318",
+      "name": "Odéon",
+      "status": "candidate",
+      "position": {
+        "x": -411.85,
+        "y": 0,
+        "z": 522.14
+      },
+      "wgs84": {
+        "lon": 2.3393706,
+        "lat": 48.8523043
+      },
+      "tags": {
+        "wikipedia": "fr:Odéon (métro de Paris)",
+        "wikidata": "Q1511318"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1517408",
+      "name": "Vagenende",
+      "status": "candidate",
+      "position": {
+        "x": -553.75,
+        "y": 0,
+        "z": 449.73
+      },
+      "wgs84": {
+        "lon": 2.3374309,
+        "lat": 48.8529555
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikipedia": "fr:Bouillon Chartier",
+        "wikidata": "Q1517408"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1576810",
+      "name": "Les Halles",
+      "status": "candidate",
+      "position": {
+        "x": 34.55,
+        "y": 0,
+        "z": -566.26
+      },
+      "wgs84": {
+        "lon": 2.3454723,
+        "lat": 48.8620925
+      },
+      "tags": {
+        "wikipedia": "fr:Les Halles (métro de Paris)",
+        "wikidata": "Q1576810"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1583780",
+      "name": "La Samaritaine",
+      "status": "candidate",
+      "position": {
+        "x": -190.39,
+        "y": 0,
+        "z": -259.71
+      },
+      "wgs84": {
+        "lon": 2.3423976,
+        "lat": 48.8593356
+      },
+      "tags": {
+        "wikipedia": "fr:La Samaritaine",
+        "wikidata": "Q1583780"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q15950433",
+      "name": "Hôtel Feydeau de Montholon",
+      "status": "candidate",
+      "position": {
+        "x": -191.69,
+        "y": 0,
+        "z": 278.94
+      },
+      "wgs84": {
+        "lon": 2.3423798,
+        "lat": 48.8544914
+      },
+      "tags": {
+        "building": "apartments",
+        "wikidata": "Q15950433"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1598555",
+      "name": "Saint-Michel",
+      "status": "candidate",
+      "position": {
+        "x": -109.15,
+        "y": 0,
+        "z": 412.93
+      },
+      "wgs84": {
+        "lon": 2.3435081,
+        "lat": 48.8532864
+      },
+      "tags": {
+        "wikipedia": "fr:Saint-Michel (métro de Paris)",
+        "wikidata": "Q1598555"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q16303789",
+      "name": "La République",
+      "status": "candidate",
+      "position": {
+        "x": -663.76,
+        "y": 0,
+        "z": -84.1
+      },
+      "wgs84": {
+        "lon": 2.3359273,
+        "lat": 48.8577563
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q16303789"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q16536894",
+      "name": "Centre culturel de Serbie",
+      "status": "candidate",
+      "position": {
+        "x": 480.64,
+        "y": 0,
+        "z": -517.58
+      },
+      "wgs84": {
+        "lon": 2.3515698,
+        "lat": 48.8616547
+      },
+      "tags": {
+        "amenity": "arts_centre",
+        "wikidata": "Q16536894"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1710376",
+      "name": "Église Saint-Séverin",
+      "status": "candidate",
+      "position": {
+        "x": 49.56,
+        "y": 0,
+        "z": 536.8
+      },
+      "wgs84": {
+        "lon": 2.345677425,
+        "lat": 48.852172425
+      },
+      "tags": {
+        "building": "church",
+        "amenity": "place_of_worship",
+        "wikipedia": "fr:Église Saint-Séverin",
+        "wikidata": "Q1710376"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17303726",
+      "name": "Au Chien qui Fume",
+      "status": "candidate",
+      "position": {
+        "x": -7.97,
+        "y": 0,
+        "z": -482
+      },
+      "wgs84": {
+        "lon": 2.344891,
+        "lat": 48.8613347
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikidata": "Q17303726"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17346987",
+      "name": "Charlemagne et ses leudes",
+      "status": "candidate",
+      "position": {
+        "x": 233.48,
+        "y": 0,
+        "z": 431.73
+      },
+      "wgs84": {
+        "lon": 2.3481914,
+        "lat": 48.8531174
+      },
+      "tags": {
+        "historic": "memorial",
+        "tourism": "artwork",
+        "wikipedia": "fr:Charlemagne et ses Leudes",
+        "wikidata": "Q17346987"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1763620",
+      "name": "Le Défenseur du temps",
+      "status": "candidate",
+      "position": {
+        "x": 199.76,
+        "y": 0,
+        "z": -376.86
+      },
+      "wgs84": {
+        "lon": 2.3477305,
+        "lat": 48.8603892
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "fr:Le Défenseur du Temps",
+        "wikidata": "Q1763620"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q178065",
+      "name": "Centre Georges Pompidou",
+      "status": "candidate",
+      "position": {
+        "x": 521.27,
+        "y": 0,
+        "z": -379.58
+      },
+      "wgs84": {
+        "lon": 2.35212504,
+        "lat": 48.860413619999996
+      },
+      "tags": {
+        "building": "civic",
+        "amenity": "arts_centre",
+        "tourism": "museum",
+        "wikipedia": "fr:Centre national d'art et de culture Georges-Pompidou",
+        "wikidata": "Q178065",
+        "height": "42"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18146646",
+      "name": "Aile Turgot",
+      "status": "candidate",
+      "position": {
+        "x": -603.33,
+        "y": 0,
+        "z": -509.17
+      },
+      "wgs84": {
+        "lon": 2.3367532,
+        "lat": 48.8615791
+      },
+      "tags": {
+        "wikidata": "Q18146646"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q185392",
+      "name": "Guerrier combattant",
+      "status": "candidate",
+      "position": {
+        "x": -620.93,
+        "y": 0,
+        "z": -356.2
+      },
+      "wgs84": {
+        "lon": 2.3365127,
+        "lat": 48.8602034
+      },
+      "tags": {
+        "wikipedia": "fr:Gladiateur Borghèse",
+        "wikidata": "Q185392"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18627583",
+      "name": "Beffroi de Saint-Germain l'Auxerrois",
+      "status": "candidate",
+      "position": {
+        "x": -293.48,
+        "y": 0,
+        "z": -316.18
+      },
+      "wgs84": {
+        "lon": 2.3409885,
+        "lat": 48.8598435
+      },
+      "tags": {
+        "building": "yes",
+        "man_made": "tower",
+        "wikidata": "Q18627583",
+        "height": "50"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1895953",
+      "name": "Musée National d'Art Moderne",
+      "status": "candidate",
+      "position": {
+        "x": 531.13,
+        "y": 0,
+        "z": -369.61
+      },
+      "wgs84": {
+        "lon": 2.3522598,
+        "lat": 48.860324
+      },
+      "tags": {
+        "wikipedia": "en:Musée National d'Art Moderne",
+        "wikidata": "Q1895953"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q190063",
+      "name": "Île de la Cité",
+      "status": "candidate",
+      "position": {
+        "x": 217.06,
+        "y": 0,
+        "z": 260.59
+      },
+      "wgs84": {
+        "lon": 2.3479669874999995,
+        "lat": 48.85465643333333
+      },
+      "tags": {
+        "wikipedia": "fr:Île de la Cité",
+        "wikidata": "Q190063"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19753109",
+      "name": "Milon de Crotone",
+      "status": "candidate",
+      "position": {
+        "x": -626.52,
+        "y": 0,
+        "z": -525.23
+      },
+      "wgs84": {
+        "lon": 2.3364363,
+        "lat": 48.8617235
+      },
+      "tags": {
+        "wikidata": "Q19753109"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19945094",
+      "name": "Jardin des Combattants-de-la-Nueve",
+      "status": "candidate",
+      "position": {
+        "x": 546.13,
+        "y": 0,
+        "z": 150.57
+      },
+      "wgs84": {
+        "lon": 2.3524648999999993,
+        "lat": 48.85564587777778
+      },
+      "tags": {
+        "wikidata": "Q19945094"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q20127594",
+      "name": "Observatoire de l’Espace",
+      "status": "candidate",
+      "position": {
+        "x": 2.17,
+        "y": 0,
+        "z": -481.77
+      },
+      "wgs84": {
+        "lon": 2.3450296,
+        "lat": 48.8613327
+      },
+      "tags": {
+        "amenity": "arts_centre",
+        "wikidata": "Q20127594"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q20203644",
+      "name": "Parc Rives de Seine - Georges Pompidou",
+      "status": "candidate",
+      "position": {
+        "x": -198.77,
+        "y": 0,
+        "z": -140.26
+      },
+      "wgs84": {
+        "lon": 2.3422830285714284,
+        "lat": 48.85826134285715
+      },
+      "tags": {
+        "wikipedia": "en:Promenade des Berges de la Seine",
+        "wikidata": "Q20203644"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q20203644",
+      "name": "Parc Rives de Seine - Georges Pompidou",
+      "status": "candidate",
+      "position": {
+        "x": 310.78,
+        "y": 0,
+        "z": 67.32
+      },
+      "wgs84": {
+        "lon": 2.34924795,
+        "lat": 48.856394550000005
+      },
+      "tags": {
+        "wikipedia": "en:Promenade des Berges de la Seine",
+        "wikidata": "Q20203644"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q20203644",
+      "name": "Parc Rives de Seine - Georges Pompidou",
+      "status": "candidate",
+      "position": {
+        "x": 691.88,
+        "y": 0,
+        "z": 302.94
+      },
+      "wgs84": {
+        "lon": 2.3544571,
+        "lat": 48.8542756
+      },
+      "tags": {
+        "wikipedia": "en:Promenade des Berges de la Seine",
+        "wikidata": "Q20203644"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q20203644",
+      "name": "Parc Rives de Seine - Georges Pompidou",
+      "status": "candidate",
+      "position": {
+        "x": 519.02,
+        "y": 0,
+        "z": 192.89
+      },
+      "wgs84": {
+        "lon": 2.3520943,
+        "lat": 48.8552653
+      },
+      "tags": {
+        "wikipedia": "en:Promenade des Berges de la Seine",
+        "wikidata": "Q20203644"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2073308",
+      "name": "Pont de l'Archevêché",
+      "status": "candidate",
+      "position": {
+        "x": 489.09,
+        "y": 0,
+        "z": 597.67
+      },
+      "wgs84": {
+        "lon": 2.3516853,
+        "lat": 48.851625
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikidata": "Q2073308"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21043432",
+      "name": "Le Dernier Bar avant la Fin du Monde",
+      "status": "candidate",
+      "position": {
+        "x": 99.57,
+        "y": 0,
+        "z": -102.73
+      },
+      "wgs84": {
+        "lon": 2.346361,
+        "lat": 48.8579239
+      },
+      "tags": {
+        "amenity": "pub",
+        "wikidata": "Q21043432"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21098112",
+      "name": "Place de l'Institut",
+      "status": "candidate",
+      "position": {
+        "x": -581.59,
+        "y": 0,
+        "z": -59.03
+      },
+      "wgs84": {
+        "lon": 2.3370504625000006,
+        "lat": 48.857530862500006
+      },
+      "tags": {
+        "wikidata": "Q21098112"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21281829",
+      "name": "Faune endormi",
+      "status": "candidate",
+      "position": {
+        "x": -609.82,
+        "y": 0,
+        "z": -536.89
+      },
+      "wgs84": {
+        "lon": 2.3366646,
+        "lat": 48.8618284
+      },
+      "tags": {
+        "wikidata": "Q21281829"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q216402",
+      "name": "Victoire de Samothrace",
+      "status": "candidate",
+      "position": {
+        "x": -600.09,
+        "y": 0,
+        "z": -339.03
+      },
+      "wgs84": {
+        "lon": 2.3367976,
+        "lat": 48.860049
+      },
+      "tags": {
+        "wikipedia": "fr:Victoire de Samothrace",
+        "wikidata": "Q216402"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22921028",
+      "name": "Maison du Barreau",
+      "status": "candidate",
+      "position": {
+        "x": -136.44,
+        "y": 0,
+        "z": 27.25
+      },
+      "wgs84": {
+        "lon": 2.3431350799999997,
+        "lat": 48.85675496
+      },
+      "tags": {
+        "building": "apartments",
+        "wikidata": "Q22921028"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22921420",
+      "name": "Hôtel Pottier de Blancmesnil",
+      "status": "candidate",
+      "position": {
+        "x": 584.31,
+        "y": 0,
+        "z": -252.14
+      },
+      "wgs84": {
+        "lon": 2.352986833333333,
+        "lat": 48.85926756666667
+      },
+      "tags": {
+        "building": "apartments",
+        "wikidata": "Q22921420"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22921525",
+      "name": "L'Usine Beaubourg",
+      "status": "candidate",
+      "position": {
+        "x": 384.63,
+        "y": 0,
+        "z": -251.92
+      },
+      "wgs84": {
+        "lon": 2.3502574,
+        "lat": 48.8592656
+      },
+      "tags": {
+        "wikidata": "Q22921525"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22921528",
+      "name": "Oculto",
+      "status": "candidate",
+      "position": {
+        "x": 363.88,
+        "y": 0,
+        "z": -347.14
+      },
+      "wgs84": {
+        "lon": 2.3499738,
+        "lat": 48.8601219
+      },
+      "tags": {
+        "amenity": "bar",
+        "wikidata": "Q22921528"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22921578",
+      "name": "Le Presbytère",
+      "status": "candidate",
+      "position": {
+        "x": 394.06,
+        "y": 0,
+        "z": -222.12
+      },
+      "wgs84": {
+        "lon": 2.350386266666667,
+        "lat": 48.8589976
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "hotel",
+        "wikidata": "Q22921578"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22924449",
+      "name": "Le Grand Amalfi",
+      "status": "candidate",
+      "position": {
+        "x": 172.94,
+        "y": 0,
+        "z": 544.21
+      },
+      "wgs84": {
+        "lon": 2.3473638,
+        "lat": 48.8521058
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikidata": "Q22924449"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22924491",
+      "name": "Enceinte de Philippe-Auguste",
+      "status": "candidate",
+      "position": {
+        "x": -420.26,
+        "y": 0,
+        "z": -291.48
+      },
+      "wgs84": {
+        "lon": 2.3392556,
+        "lat": 48.8596213
+      },
+      "tags": {
+        "historic": "citywalls",
+        "wikipedia": "fr:Enceinte de Philippe Auguste",
+        "wikidata": "Q22924491"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22924496",
+      "name": "Hôtel de Beligny",
+      "status": "candidate",
+      "position": {
+        "x": -493.76,
+        "y": 0,
+        "z": 158.61
+      },
+      "wgs84": {
+        "lon": 2.338251,
+        "lat": 48.8555736
+      },
+      "tags": {
+        "building": "yes",
+        "wikidata": "Q22924496"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22924498",
+      "name": "Hôtel des Comédiens Ordinaires du Roi",
+      "status": "candidate",
+      "position": {
+        "x": -473.5,
+        "y": 0,
+        "z": 434.73
+      },
+      "wgs84": {
+        "lon": 2.3385278,
+        "lat": 48.8530904
+      },
+      "tags": {
+        "building": "apartments",
+        "wikidata": "Q22924498"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22924500",
+      "name": "Hôtel de Garsaulan",
+      "status": "candidate",
+      "position": {
+        "x": -676.98,
+        "y": 0,
+        "z": -66.12
+      },
+      "wgs84": {
+        "lon": 2.3357465,
+        "lat": 48.8575946
+      },
+      "tags": {
+        "building": "apartments",
+        "wikidata": "Q22924500"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22924582",
+      "name": "Institut d'Études Politiques",
+      "status": "candidate",
+      "position": {
+        "x": -531.08,
+        "y": 0,
+        "z": 503.3
+      },
+      "wgs84": {
+        "lon": 2.33774088,
+        "lat": 48.85247374000001
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "university",
+        "wikidata": "Q22924582"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22924604",
+      "name": "Fontaine Saint-Michel",
+      "status": "candidate",
+      "position": {
+        "x": -356.87,
+        "y": 0,
+        "z": 400.79
+      },
+      "wgs84": {
+        "lon": 2.3401221,
+        "lat": 48.8533956
+      },
+      "tags": {
+        "wikipedia": "fr:Saint-Michel (métro de Paris)",
+        "wikidata": "Q22924604"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22924604",
+      "name": "Place Saint-André-des-Arts",
+      "status": "candidate",
+      "position": {
+        "x": -167.99,
+        "y": 0,
+        "z": 428.52
+      },
+      "wgs84": {
+        "lon": 2.3427038,
+        "lat": 48.8531462
+      },
+      "tags": {
+        "wikidata": "Q22924604"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22980206",
+      "name": "Hôtel de Luynes",
+      "status": "candidate",
+      "position": {
+        "x": -146.63,
+        "y": 0,
+        "z": 329.42
+      },
+      "wgs84": {
+        "lon": 2.3429957,
+        "lat": 48.8540375
+      },
+      "tags": {
+        "building": "yes",
+        "wikidata": "Q22980206"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2352779",
+      "name": "Théâtre de la Ville",
+      "status": "candidate",
+      "position": {
+        "x": 226.72,
+        "y": 0,
+        "z": -39.34
+      },
+      "wgs84": {
+        "lon": 2.348098933333333,
+        "lat": 48.85735378333333
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "theatre",
+        "wikipedia": "fr:Théâtre de la Ville",
+        "wikidata": "Q2352779",
+        "height": "25"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2467833",
+      "name": "Point zéro des Routes de France",
+      "status": "candidate",
+      "position": {
+        "x": 558.5,
+        "y": 0,
+        "z": 599.44
+      },
+      "wgs84": {
+        "lon": 2.352634,
+        "lat": 48.8516091
+      },
+      "tags": {
+        "historic": "milestone",
+        "tourism": "attraction",
+        "man_made": "survey_point",
+        "wikipedia": "fr:Point zéro des routes de France",
+        "wikidata": "Q2467833"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q25594296",
+      "name": "Chapelle des Huiles Saintes",
+      "status": "candidate",
+      "position": {
+        "x": 373.79,
+        "y": 0,
+        "z": 476.69
+      },
+      "wgs84": {
+        "lon": 2.3501092,
+        "lat": 48.852713
+      },
+      "tags": {
+        "wikidata": "Q25594296"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q26701463",
+      "name": "Mercure attachant ses talonnières",
+      "status": "candidate",
+      "position": {
+        "x": -585.64,
+        "y": 0,
+        "z": -530.02
+      },
+      "wgs84": {
+        "lon": 2.3369951,
+        "lat": 48.8617666
+      },
+      "tags": {
+        "wikidata": "Q26701463"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2744852",
+      "name": "Temple de l'Oratoire du Louvre",
+      "status": "candidate",
+      "position": {
+        "x": -367.91,
+        "y": 0,
+        "z": -518.92
+      },
+      "wgs84": {
+        "lon": 2.3399711305555555,
+        "lat": 48.86166678333334
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "place_of_worship",
+        "wikipedia": "fr:Temple protestant de l'Oratoire du Louvre",
+        "wikidata": "Q2744852"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q27687025",
+      "name": "A2Z",
+      "status": "candidate",
+      "position": {
+        "x": -678.05,
+        "y": 0,
+        "z": 371.65
+      },
+      "wgs84": {
+        "lon": 2.3357319,
+        "lat": 48.8536577
+      },
+      "tags": {
+        "wikidata": "Q27687025"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q28040651",
+      "name": "Centre Wallonie Bruxelles",
+      "status": "candidate",
+      "position": {
+        "x": 450.95,
+        "y": 0,
+        "z": -443.46
+      },
+      "wgs84": {
+        "lon": 2.3511639,
+        "lat": 48.8609881
+      },
+      "tags": {
+        "amenity": "arts_centre",
+        "wikidata": "Q28040651"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q281309",
+      "name": "Fontaine Stravinsky",
+      "status": "candidate",
+      "position": {
+        "x": 475.57,
+        "y": 0,
+        "z": -295.62
+      },
+      "wgs84": {
+        "lon": 2.3515004,
+        "lat": 48.8596586
+      },
+      "tags": {
+        "wikipedia": "fr:Fontaine Stravinski",
+        "wikidata": "Q281309",
+        "height": "0.75"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2823639",
+      "name": "Christine Cinéma Club",
+      "status": "candidate",
+      "position": {
+        "x": -353.08,
+        "y": 0,
+        "z": 278.5
+      },
+      "wgs84": {
+        "lon": 2.3401739,
+        "lat": 48.8544954
+      },
+      "tags": {
+        "amenity": "cinema",
+        "wikidata": "Q2823639"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q282600",
+      "name": "Pont Marie",
+      "status": "candidate",
+      "position": {
+        "x": 608.53,
+        "y": 0,
+        "z": 501.41
+      },
+      "wgs84": {
+        "lon": 2.3533178,
+        "lat": 48.8524907
+      },
+      "tags": {
+        "wikipedia": "fr:Pont Marie (métro de Paris)",
+        "wikidata": "Q282600"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2838791",
+      "name": "Allée Baltard",
+      "status": "candidate",
+      "position": {
+        "x": -79,
+        "y": 0,
+        "z": -605.53
+      },
+      "wgs84": {
+        "lon": 2.3439202000000003,
+        "lat": 48.862445675
+      },
+      "tags": {
+        "wikidata": "Q2838791"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2838791",
+      "name": "Allée Baltard",
+      "status": "candidate",
+      "position": {
+        "x": -3.03,
+        "y": 0,
+        "z": -577.42
+      },
+      "wgs84": {
+        "lon": 2.3449586,
+        "lat": 48.8621929
+      },
+      "tags": {
+        "wikidata": "Q2838791"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2873116",
+      "name": "Aux Trois Mailletz",
+      "status": "candidate",
+      "position": {
+        "x": 117.9,
+        "y": 0,
+        "z": 536
+      },
+      "wgs84": {
+        "lon": 2.3466115,
+        "lat": 48.8521796
+      },
+      "tags": {
+        "amenity": "bar",
+        "wikipedia": "fr:Aux Trois Mailletz",
+        "wikidata": "Q2873116"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2892394",
+      "name": "Le BHV Marais",
+      "status": "candidate",
+      "position": {
+        "x": 598.21,
+        "y": 0,
+        "z": -54.71
+      },
+      "wgs84": {
+        "lon": 2.3531766999999997,
+        "lat": 48.85749205714285
+      },
+      "tags": {
+        "building": "yes",
+        "wikipedia": "fr:Bazar de l'Hôtel de Ville",
+        "wikidata": "Q2892394"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2901369",
+      "name": "Bibliothèque de l'Hôtel de Ville",
+      "status": "candidate",
+      "position": {
+        "x": 600.03,
+        "y": 0,
+        "z": 31.19
+      },
+      "wgs84": {
+        "lon": 2.3532017,
+        "lat": 48.8567195
+      },
+      "tags": {
+        "amenity": "library",
+        "wikipedia": "fr:Bibliothèque de l'hôtel de ville de Paris",
+        "wikidata": "Q2901369"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2901422",
+      "name": "Bibliothèque du cinéma François-Truffaut",
+      "status": "candidate",
+      "position": {
+        "x": -19.21,
+        "y": 0,
+        "z": -602.92
+      },
+      "wgs84": {
+        "lon": 2.3447374,
+        "lat": 48.8624222
+      },
+      "tags": {
+        "amenity": "library",
+        "wikipedia": "fr:Bibliothèque du cinéma François-Truffaut",
+        "wikidata": "Q2901422"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2932974",
+      "name": "Le Buci",
+      "status": "candidate",
+      "position": {
+        "x": -401.98,
+        "y": 0,
+        "z": -33.01
+      },
+      "wgs84": {
+        "lon": 2.3395054,
+        "lat": 48.8572969
+      },
+      "tags": {
+        "amenity": "cafe",
+        "wikipedia": "fr:Café de Buci",
+        "wikidata": "Q2932974"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2939929",
+      "name": "Carolina",
+      "status": "candidate",
+      "position": {
+        "x": -609.42,
+        "y": 0,
+        "z": -1.33
+      },
+      "wgs84": {
+        "lon": 2.33667,
+        "lat": 48.857012
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q2939929"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2945495",
+      "name": "Centre de Secours La Monnaie",
+      "status": "candidate",
+      "position": {
+        "x": -428.45,
+        "y": 0,
+        "z": -24.45
+      },
+      "wgs84": {
+        "lon": 2.3391437,
+        "lat": 48.857219900000004
+      },
+      "tags": {
+        "building": "boat",
+        "amenity": "fire_station",
+        "wikipedia": "fr:Centre de secours La Monnaie",
+        "wikidata": "Q2945495"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2981",
+      "name": "Cathédrale Notre-Dame de Paris",
+      "status": "candidate",
+      "position": {
+        "x": 347.61,
+        "y": 0,
+        "z": 432.16
+      },
+      "wgs84": {
+        "lon": 2.34975135,
+        "lat": 48.853113525
+      },
+      "tags": {
+        "historic": "church",
+        "building": "cathedral",
+        "amenity": "place_of_worship",
+        "tourism": "attraction",
+        "wikipedia": "fr:Cathédrale Notre-Dame de Paris",
+        "wikidata": "Q2981",
+        "height": "10.5"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3005760",
+      "name": "Crypte archéologique du parvis Notre-Dame",
+      "status": "candidate",
+      "position": {
+        "x": 200.56,
+        "y": 0,
+        "z": 373.17
+      },
+      "wgs84": {
+        "lon": 2.3477413499999997,
+        "lat": 48.85364405
+      },
+      "tags": {
+        "historic": "archaeological_site",
+        "wikipedia": "fr:Crypte archéologique du parvis Notre-Dame",
+        "wikidata": "Q3005760"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3058157",
+      "name": "Espace Saint-Michel",
+      "status": "candidate",
+      "position": {
+        "x": -51.96,
+        "y": 0,
+        "z": 436.86
+      },
+      "wgs84": {
+        "lon": 2.3442898,
+        "lat": 48.8530712
+      },
+      "tags": {
+        "amenity": "cinema",
+        "wikidata": "Q3058157"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q30593894",
+      "name": "Hôtel La Louisiane",
+      "status": "candidate",
+      "position": {
+        "x": -597.45,
+        "y": 0,
+        "z": 378.66
+      },
+      "wgs84": {
+        "lon": 2.3368336,
+        "lat": 48.8535946
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q30593894"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q30739442",
+      "name": "Orme de Saint-Gervais",
+      "status": "candidate",
+      "position": {
+        "x": 657.85,
+        "y": 0,
+        "z": 137.87
+      },
+      "wgs84": {
+        "lon": 2.353992,
+        "lat": 48.8557601
+      },
+      "tags": {
+        "historic": "tree",
+        "wikidata": "Q30739442",
+        "height": "12"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3076193",
+      "name": "Fontaine de la Croix du Trahoir",
+      "status": "candidate",
+      "position": {
+        "x": -189.77,
+        "y": 0,
+        "z": -487.2
+      },
+      "wgs84": {
+        "lon": 2.3424061,
+        "lat": 48.8613815
+      },
+      "tags": {
+        "amenity": "fountain",
+        "wikipedia": "fr:Fontaine de la Croix du Trahoir",
+        "wikidata": "Q3076193"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3076281",
+      "name": "Fontaine du Palmier",
+      "status": "candidate",
+      "position": {
+        "x": 445.65,
+        "y": 0,
+        "z": 93.15
+      },
+      "wgs84": {
+        "lon": 2.3510914,
+        "lat": 48.8561623
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "fr:Fontaine du Palmier",
+        "wikidata": "Q3076281",
+        "height": "26"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3094599",
+      "name": "Galerie kreo",
+      "status": "candidate",
+      "position": {
+        "x": -398.03,
+        "y": 0,
+        "z": 239.23
+      },
+      "wgs84": {
+        "lon": 2.3395595,
+        "lat": 48.8548486
+      },
+      "tags": {
+        "wikipedia": "fr:Galerie kreo",
+        "wikidata": "Q3094599"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3094600",
+      "name": "Galerie Kamel Mennour",
+      "status": "candidate",
+      "position": {
+        "x": -377.38,
+        "y": 0,
+        "z": 421.21
+      },
+      "wgs84": {
+        "lon": 2.3398417,
+        "lat": 48.853212
+      },
+      "tags": {
+        "wikidata": "Q3094600"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3128616",
+      "name": "Hautes Herbes",
+      "status": "candidate",
+      "position": {
+        "x": -324,
+        "y": 0,
+        "z": -323.2
+      },
+      "wgs84": {
+        "lon": 2.3405714,
+        "lat": 48.8599066
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "fr:Hautes Herbes",
+        "wikidata": "Q3128616"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3139717",
+      "name": "Hommage au capitaine Dreyfus",
+      "status": "candidate",
+      "position": {
+        "x": -311.46,
+        "y": 0,
+        "z": -354.39
+      },
+      "wgs84": {
+        "lon": 2.3407427,
+        "lat": 48.8601871
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "fr:Hommage au capitaine Dreyfus",
+        "wikidata": "Q3139717"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3139724",
+      "name": "Hommage à Arago",
+      "status": "candidate",
+      "position": {
+        "x": -420,
+        "y": 0,
+        "z": -286.08
+      },
+      "wgs84": {
+        "lon": 2.3392592,
+        "lat": 48.8595728
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "fr:Hommage à Arago",
+        "wikidata": "Q3139724"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3139724",
+      "name": "Hommage à Arago",
+      "status": "candidate",
+      "position": {
+        "x": -610.12,
+        "y": 0,
+        "z": -324.91
+      },
+      "wgs84": {
+        "lon": 2.3366604,
+        "lat": 48.859922
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "fr:Hommage à Arago",
+        "wikidata": "Q3139724"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3139724",
+      "name": "Hommage à Arago",
+      "status": "candidate",
+      "position": {
+        "x": -539.83,
+        "y": 0,
+        "z": -376.07
+      },
+      "wgs84": {
+        "lon": 2.3376212,
+        "lat": 48.8603821
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "fr:Hommage à Arago",
+        "wikidata": "Q3139724"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3139724",
+      "name": "Hommage à Arago",
+      "status": "candidate",
+      "position": {
+        "x": -621.78,
+        "y": 0,
+        "z": -545.33
+      },
+      "wgs84": {
+        "lon": 2.3365011,
+        "lat": 48.8619043
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "fr:Hommage à Arago",
+        "wikidata": "Q3139724"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3139724",
+      "name": "Hommage à Arago",
+      "status": "candidate",
+      "position": {
+        "x": -536.44,
+        "y": 0,
+        "z": -469.87
+      },
+      "wgs84": {
+        "lon": 2.3376675,
+        "lat": 48.8612256
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "fr:Hommage à Arago",
+        "wikidata": "Q3139724"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3140573",
+      "name": "Horizontal",
+      "status": "candidate",
+      "position": {
+        "x": 493.4,
+        "y": 0,
+        "z": -380.58
+      },
+      "wgs84": {
+        "lon": 2.3517441,
+        "lat": 48.8604226
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "fr:Horizontal (Calder)",
+        "wikidata": "Q3140573"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3145456",
+      "name": "Le Philanthro-Lab",
+      "status": "candidate",
+      "position": {
+        "x": 247.26,
+        "y": 0,
+        "z": 585.3
+      },
+      "wgs84": {
+        "lon": 2.3483797,
+        "lat": 48.8517363
+      },
+      "tags": {
+        "wikidata": "Q3145456"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3145456",
+      "name": "Hôtel Colbert",
+      "status": "candidate",
+      "position": {
+        "x": 246.26,
+        "y": 0,
+        "z": 584.97
+      },
+      "wgs84": {
+        "lon": 2.3483660333333334,
+        "lat": 48.85173923333334
+      },
+      "tags": {
+        "historic": "manor",
+        "building": "yes",
+        "wikipedia": "fr:Hôtel Colbert",
+        "wikidata": "Q3145456"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3145701",
+      "name": "Hôtel d'Aguesseau",
+      "status": "candidate",
+      "position": {
+        "x": -245.72,
+        "y": 0,
+        "z": 371.9
+      },
+      "wgs84": {
+        "lon": 2.3416413,
+        "lat": 48.8536554
+      },
+      "tags": {
+        "building": "apartments",
+        "wikipedia": "fr:Hôtel d'Aguesseau",
+        "wikidata": "Q3145701"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3145731",
+      "name": "Hôtel d'Hercule",
+      "status": "candidate",
+      "position": {
+        "x": -291.19,
+        "y": 0,
+        "z": 262.79
+      },
+      "wgs84": {
+        "lon": 2.34101975,
+        "lat": 48.85463665
+      },
+      "tags": {
+        "building": "apartments",
+        "wikidata": "Q3145731"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3149374",
+      "name": "Impasse des Trois Visages",
+      "status": "candidate",
+      "position": {
+        "x": -41.38,
+        "y": 0,
+        "z": -247.75
+      },
+      "wgs84": {
+        "lon": 2.3444344,
+        "lat": 48.8592281
+      },
+      "tags": {
+        "wikidata": "Q3149374"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3162525",
+      "name": "Jardin Alice-Saunier-Seïté",
+      "status": "candidate",
+      "position": {
+        "x": -663.6,
+        "y": 0,
+        "z": 136.45
+      },
+      "wgs84": {
+        "lon": 2.3359294999999998,
+        "lat": 48.85577285
+      },
+      "tags": {
+        "wikipedia": "fr:Jardin Alice-Saunier-Seïté",
+        "wikidata": "Q3162525"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3203491",
+      "name": "Bibliothèque Heure Joyeuse",
+      "status": "candidate",
+      "position": {
+        "x": -2.93,
+        "y": 0,
+        "z": 554.76
+      },
+      "wgs84": {
+        "lon": 2.34496,
+        "lat": 48.8520109
+      },
+      "tags": {
+        "amenity": "library",
+        "wikidata": "Q3203491"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3211300",
+      "name": "La Palette",
+      "status": "candidate",
+      "position": {
+        "x": -588.5,
+        "y": 0,
+        "z": 341.32
+      },
+      "wgs84": {
+        "lon": 2.3369559,
+        "lat": 48.8539304
+      },
+      "tags": {
+        "amenity": "cafe",
+        "wikipedia": "fr:La Palette",
+        "wikidata": "Q3211300"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3220206",
+      "name": "Le Baiser Salé",
+      "status": "candidate",
+      "position": {
+        "x": 205.19,
+        "y": 0,
+        "z": -316.38
+      },
+      "wgs84": {
+        "lon": 2.3478047,
+        "lat": 48.8598453
+      },
+      "tags": {
+        "amenity": "nightclub",
+        "wikidata": "Q3220206"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3220986",
+      "name": "Pierre Séguier, chancelier de France",
+      "status": "candidate",
+      "position": {
+        "x": -442.81,
+        "y": 0,
+        "z": -429.51
+      },
+      "wgs84": {
+        "lon": 2.3389473,
+        "lat": 48.8608627
+      },
+      "tags": {
+        "wikipedia": "fr:Le Chancelier Seguier",
+        "wikidata": "Q3220986"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3222470",
+      "name": "Le Duc des Lombards",
+      "status": "candidate",
+      "position": {
+        "x": 263.73,
+        "y": 0,
+        "z": -299.41
+      },
+      "wgs84": {
+        "lon": 2.3486049,
+        "lat": 48.8596927
+      },
+      "tags": {
+        "amenity": "theatre",
+        "wikidata": "Q3222470"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3223171",
+      "name": "Le Grand assistant",
+      "status": "candidate",
+      "position": {
+        "x": 484.6,
+        "y": 0,
+        "z": -476.57
+      },
+      "wgs84": {
+        "lon": 2.3516239,
+        "lat": 48.8612859
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "fr:Le Grand Assistant",
+        "wikidata": "Q3223171"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3228350",
+      "name": "Le Zimmer",
+      "status": "candidate",
+      "position": {
+        "x": 136.49,
+        "y": 0,
+        "z": -88.58
+      },
+      "wgs84": {
+        "lon": 2.3468656,
+        "lat": 48.8577966
+      },
+      "tags": {
+        "amenity": "cafe",
+        "wikidata": "Q3228350"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3237915",
+      "name": "Librairie Polonaise",
+      "status": "candidate",
+      "position": {
+        "x": -604.59,
+        "y": 0,
+        "z": 467.51
+      },
+      "wgs84": {
+        "lon": 2.336736,
+        "lat": 48.8527956
+      },
+      "tags": {
+        "wikidata": "Q3237915"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3239830",
+      "name": "Ligne de Quai-d'Orsay à Paris-Austerlitz",
+      "status": "candidate",
+      "position": {
+        "x": 6.96,
+        "y": 0,
+        "z": 380.75
+      },
+      "wgs84": {
+        "lon": 2.34509515,
+        "lat": 48.853575825
+      },
+      "tags": {
+        "wikipedia": "fr:Ligne de Quai-d'Orsay à Paris-Austerlitz",
+        "wikidata": "Q3239830"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3239830",
+      "name": "Ligne de Quai-d'Orsay à Paris-Austerlitz",
+      "status": "candidate",
+      "position": {
+        "x": 40.46,
+        "y": 0,
+        "z": 397.26
+      },
+      "wgs84": {
+        "lon": 2.3455529999999998,
+        "lat": 48.853427350000004
+      },
+      "tags": {
+        "wikipedia": "fr:Ligne de Quai-d'Orsay à Paris-Austerlitz",
+        "wikidata": "Q3239830"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3239830",
+      "name": "Ligne de Quai-d'Orsay à Paris-Austerlitz",
+      "status": "candidate",
+      "position": {
+        "x": -24.36,
+        "y": 0,
+        "z": 366.78
+      },
+      "wgs84": {
+        "lon": 2.3446670333333337,
+        "lat": 48.853701433333335
+      },
+      "tags": {
+        "wikipedia": "fr:Ligne de Quai-d'Orsay à Paris-Austerlitz",
+        "wikidata": "Q3239830"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3239830",
+      "name": "Ligne de Quai-d'Orsay à Paris-Austerlitz",
+      "status": "candidate",
+      "position": {
+        "x": -240.17,
+        "y": 0,
+        "z": 182.2
+      },
+      "wgs84": {
+        "lon": 2.3417171999999997,
+        "lat": 48.8553614
+      },
+      "tags": {
+        "wikipedia": "fr:Ligne de Quai-d'Orsay à Paris-Austerlitz",
+        "wikidata": "Q3239830"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3239830",
+      "name": "Ligne de Quai-d'Orsay à Paris-Austerlitz",
+      "status": "candidate",
+      "position": {
+        "x": -585.97,
+        "y": 0,
+        "z": 34.26
+      },
+      "wgs84": {
+        "lon": 2.3369904999999997,
+        "lat": 48.856691850000004
+      },
+      "tags": {
+        "wikipedia": "fr:Ligne de Quai-d'Orsay à Paris-Austerlitz",
+        "wikidata": "Q3239830"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3268681",
+      "name": "Lycée Fénelon",
+      "status": "candidate",
+      "position": {
+        "x": -339.31,
+        "y": 0,
+        "z": 424.25
+      },
+      "wgs84": {
+        "lon": 2.3403621,
+        "lat": 48.853184675
+      },
+      "tags": {
+        "amenity": "school",
+        "wikipedia": "fr:Lycée Fénelon (Paris)",
+        "wikidata": "Q3268681"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3273024",
+      "name": "MK2 Beaubourg",
+      "status": "candidate",
+      "position": {
+        "x": 542.43,
+        "y": 0,
+        "z": -508.58
+      },
+      "wgs84": {
+        "lon": 2.3524143,
+        "lat": 48.8615738
+      },
+      "tags": {
+        "amenity": "cinema",
+        "wikipedia": "fr:MK2 Beaubourg",
+        "wikidata": "Q3273024"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3273028",
+      "name": "MK2 Odéon (côté Saint-Michel)",
+      "status": "candidate",
+      "position": {
+        "x": -162.23,
+        "y": 0,
+        "z": 535.06
+      },
+      "wgs84": {
+        "lon": 2.3427825,
+        "lat": 48.8521881
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "cinema",
+        "wikidata": "Q3273028"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3273030",
+      "name": "MK2 Odéon (côté Saint-Germain)",
+      "status": "candidate",
+      "position": {
+        "x": -492.76,
+        "y": 0,
+        "z": 509.75
+      },
+      "wgs84": {
+        "lon": 2.3382646,
+        "lat": 48.8524157
+      },
+      "tags": {
+        "amenity": "cinema",
+        "wikidata": "Q3273030"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3280855",
+      "name": "Square René Viviani",
+      "status": "candidate",
+      "position": {
+        "x": 184.35,
+        "y": 0,
+        "z": 544.18
+      },
+      "wgs84": {
+        "lon": 2.3475198785714286,
+        "lat": 48.8521060357143
+      },
+      "tags": {
+        "wikipedia": "fr:Square René-Viviani - Montebello",
+        "wikidata": "Q3280855"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3289836",
+      "name": "Marché aux fleurs Reine-Elizabeth-II",
+      "status": "candidate",
+      "position": {
+        "x": 189.5,
+        "y": 0,
+        "z": 185.37
+      },
+      "wgs84": {
+        "lon": 2.347590266666667,
+        "lat": 48.85533291666667
+      },
+      "tags": {
+        "amenity": "marketplace",
+        "wikipedia": "fr:Marché aux fleurs Reine-Elizabeth-II",
+        "wikidata": "Q3289836"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3345032",
+      "name": "Luminor Hôtel de ville",
+      "status": "candidate",
+      "position": {
+        "x": 629.68,
+        "y": 0,
+        "z": -184.13
+      },
+      "wgs84": {
+        "lon": 2.3536069,
+        "lat": 48.8586559
+      },
+      "tags": {
+        "amenity": "cinema",
+        "wikidata": "Q3345032"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q335277",
+      "name": "Pont Neuf",
+      "status": "candidate",
+      "position": {
+        "x": -306.6,
+        "y": 0,
+        "z": 49.69
+      },
+      "wgs84": {
+        "lon": 2.3408091950000003,
+        "lat": 48.856553095
+      },
+      "tags": {
+        "tourism": "attraction",
+        "man_made": "bridge",
+        "wikipedia": "fr:Pont Neuf",
+        "wikidata": "Q335277"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q335277",
+      "name": "Pont Neuf",
+      "status": "candidate",
+      "position": {
+        "x": -226.96,
+        "y": 0,
+        "z": -89.75
+      },
+      "wgs84": {
+        "lon": 2.3418976815789474,
+        "lat": 48.85780710789474
+      },
+      "tags": {
+        "tourism": "attraction",
+        "man_made": "bridge",
+        "wikipedia": "fr:Pont Neuf",
+        "wikidata": "Q335277"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q335277",
+      "name": "Pont Neuf",
+      "status": "candidate",
+      "position": {
+        "x": -292.27,
+        "y": 0,
+        "z": 27.82
+      },
+      "wgs84": {
+        "lon": 2.3410051,
+        "lat": 48.8567498
+      },
+      "tags": {
+        "wikipedia": "fr:Pont Neuf",
+        "wikidata": "Q335277"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q335277",
+      "name": "Pont Neuf",
+      "status": "candidate",
+      "position": {
+        "x": -292.27,
+        "y": 0,
+        "z": 27.82
+      },
+      "wgs84": {
+        "lon": 2.3410051,
+        "lat": 48.8567498
+      },
+      "tags": {
+        "wikipedia": "fr:Pont Neuf",
+        "wikidata": "Q335277"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3387944",
+      "name": "Pierrot",
+      "status": "candidate",
+      "position": {
+        "x": -390.91,
+        "y": 0,
+        "z": -398.69
+      },
+      "wgs84": {
+        "lon": 2.3396567,
+        "lat": 48.8605855
+      },
+      "tags": {
+        "wikidata": "Q3387944"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3389794",
+      "name": "Place Edmond Michelet",
+      "status": "candidate",
+      "position": {
+        "x": 404.15,
+        "y": 0,
+        "z": -327.56
+      },
+      "wgs84": {
+        "lon": 2.350524157142857,
+        "lat": 48.859945857142854
+      },
+      "tags": {
+        "wikidata": "Q3389794"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3389858",
+      "name": "Place Henri Mondor",
+      "status": "candidate",
+      "position": {
+        "x": -388.55,
+        "y": 0,
+        "z": 551.3
+      },
+      "wgs84": {
+        "lon": 2.33968905,
+        "lat": 48.852042049999994
+      },
+      "tags": {
+        "wikidata": "Q3389858"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3389937",
+      "name": "Place Louis-Aragon",
+      "status": "candidate",
+      "position": {
+        "x": 595.43,
+        "y": 0,
+        "z": 374.4
+      },
+      "wgs84": {
+        "lon": 2.3531388166666667,
+        "lat": 48.85363296666667
+      },
+      "tags": {
+        "wikidata": "Q3389937"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3389977",
+      "name": "Square de l'Île-de-France",
+      "status": "candidate",
+      "position": {
+        "x": 531.58,
+        "y": 0,
+        "z": 539.94
+      },
+      "wgs84": {
+        "lon": 2.3522659833333335,
+        "lat": 48.852144216666666
+      },
+      "tags": {
+        "wikipedia": "fr:Square de l'Île-de-France",
+        "wikidata": "Q3389977"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3390073",
+      "name": "Place Saint-André des Arts",
+      "status": "candidate",
+      "position": {
+        "x": -161.29,
+        "y": 0,
+        "z": 425.79
+      },
+      "wgs84": {
+        "lon": 2.3427954375,
+        "lat": 48.85317082500001
+      },
+      "tags": {
+        "wikidata": "Q3390073"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3390190",
+      "name": "Place d'Acadie",
+      "status": "candidate",
+      "position": {
+        "x": -678.85,
+        "y": 0,
+        "z": 435.82
+      },
+      "wgs84": {
+        "lon": 2.335721,
+        "lat": 48.8530806
+      },
+      "tags": {
+        "wikidata": "Q3390190"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3390686",
+      "name": "Pont Neuf",
+      "status": "candidate",
+      "position": {
+        "x": -254.57,
+        "y": 0,
+        "z": -35.33
+      },
+      "wgs84": {
+        "lon": 2.3415203,
+        "lat": 48.8573177
+      },
+      "tags": {
+        "wikidata": "Q3390686"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3398893",
+      "name": "Porte Berger",
+      "status": "candidate",
+      "position": {
+        "x": 541,
+        "y": 0,
+        "z": -468.9
+      },
+      "wgs84": {
+        "lon": 2.3523948,
+        "lat": 48.8612169
+      },
+      "tags": {
+        "wikidata": "Q3398893"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3398893",
+      "name": "Porte Berger",
+      "status": "candidate",
+      "position": {
+        "x": 107.11,
+        "y": 0,
+        "z": -480.99
+      },
+      "wgs84": {
+        "lon": 2.346464,
+        "lat": 48.8613256
+      },
+      "tags": {
+        "wikidata": "Q3398893"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3398924",
+      "name": "Porte Lescot",
+      "status": "candidate",
+      "position": {
+        "x": 176.24,
+        "y": 0,
+        "z": -394.29
+      },
+      "wgs84": {
+        "lon": 2.347409,
+        "lat": 48.8605459
+      },
+      "tags": {
+        "wikidata": "Q3398924"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3398924",
+      "name": "Porte Lescot",
+      "status": "candidate",
+      "position": {
+        "x": 197.47,
+        "y": 0,
+        "z": -538.03
+      },
+      "wgs84": {
+        "lon": 2.3476992,
+        "lat": 48.8618386
+      },
+      "tags": {
+        "wikidata": "Q3398924"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3398938",
+      "name": "Porte Rambuteau",
+      "status": "candidate",
+      "position": {
+        "x": 193.65,
+        "y": 0,
+        "z": -459.08
+      },
+      "wgs84": {
+        "lon": 2.347647,
+        "lat": 48.8611286
+      },
+      "tags": {
+        "wikidata": "Q3398938"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3398938",
+      "name": "Porte Rambuteau",
+      "status": "candidate",
+      "position": {
+        "x": 97.25,
+        "y": 0,
+        "z": -533.55
+      },
+      "wgs84": {
+        "lon": 2.3463293,
+        "lat": 48.8617983
+      },
+      "tags": {
+        "wikidata": "Q3398938"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3398947",
+      "name": "Porte Saint-Eustache",
+      "status": "candidate",
+      "position": {
+        "x": 15.7,
+        "y": 0,
+        "z": -518.26
+      },
+      "wgs84": {
+        "lon": 2.3452146,
+        "lat": 48.8616608
+      },
+      "tags": {
+        "wikidata": "Q3398947"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3399186",
+      "name": "Porte du Pont Neuf",
+      "status": "candidate",
+      "position": {
+        "x": -123.11,
+        "y": 0,
+        "z": -594.78
+      },
+      "wgs84": {
+        "lon": 2.3433173,
+        "lat": 48.862349
+      },
+      "tags": {
+        "wikidata": "Q3399186"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3407363",
+      "name": "Promenade Maurice Carême",
+      "status": "candidate",
+      "position": {
+        "x": 253.78,
+        "y": 0,
+        "z": 466.22
+      },
+      "wgs84": {
+        "lon": 2.3484688,
+        "lat": 48.8528072
+      },
+      "tags": {
+        "wikidata": "Q3407363"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3412695",
+      "name": "Quai de l'Archevêché",
+      "status": "candidate",
+      "position": {
+        "x": 509.52,
+        "y": 0,
+        "z": 535.95
+      },
+      "wgs84": {
+        "lon": 2.35196445,
+        "lat": 48.85218005
+      },
+      "tags": {
+        "wikipedia": "fr:Quai de l'Archevêché",
+        "wikidata": "Q3412695"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3412695",
+      "name": "Quai de l'Archevêché",
+      "status": "candidate",
+      "position": {
+        "x": 527.26,
+        "y": 0,
+        "z": 484.1
+      },
+      "wgs84": {
+        "lon": 2.3522069,
+        "lat": 48.8526464
+      },
+      "tags": {
+        "wikipedia": "fr:Quai de l'Archevêché",
+        "wikidata": "Q3412695"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3451341",
+      "name": "Rue de la Boucle",
+      "status": "candidate",
+      "position": {
+        "x": -6.32,
+        "y": 0,
+        "z": -563.33
+      },
+      "wgs84": {
+        "lon": 2.3449135500000002,
+        "lat": 48.8620661
+      },
+      "tags": {
+        "wikidata": "Q3451341"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3451992",
+      "name": "Rue des Prêtres Saint-Germain l'Auxerrois",
+      "status": "candidate",
+      "position": {
+        "x": -272.97,
+        "y": 0,
+        "z": -249.37
+      },
+      "wgs84": {
+        "lon": 2.34126885,
+        "lat": 48.8592426
+      },
+      "tags": {
+        "wikidata": "Q3451992"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3452192",
+      "name": "Rue du Cinéma",
+      "status": "candidate",
+      "position": {
+        "x": -56.26,
+        "y": 0,
+        "z": -599.97
+      },
+      "wgs84": {
+        "lon": 2.34423106,
+        "lat": 48.86239564
+      },
+      "tags": {
+        "wikidata": "Q3452192"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3461762",
+      "name": "Saint-André des Arts",
+      "status": "candidate",
+      "position": {
+        "x": -210.34,
+        "y": 0,
+        "z": 403.23
+      },
+      "wgs84": {
+        "lon": 2.3421249,
+        "lat": 48.8533737
+      },
+      "tags": {
+        "amenity": "cinema",
+        "wikidata": "Q3461762"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3494475",
+      "name": "Square André Lefèvre",
+      "status": "candidate",
+      "position": {
+        "x": 30.62,
+        "y": 0,
+        "z": 581.68
+      },
+      "wgs84": {
+        "lon": 2.3454185,
+        "lat": 48.8517688
+      },
+      "tags": {
+        "wikipedia": "fr:Square André-Lefèvre",
+        "wikidata": "Q3494475"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3494657",
+      "name": "Square Jean XXIII",
+      "status": "candidate",
+      "position": {
+        "x": 437.05,
+        "y": 0,
+        "z": 490.3
+      },
+      "wgs84": {
+        "lon": 2.350973975,
+        "lat": 48.85259065000001
+      },
+      "tags": {
+        "wikipedia": "fr:Square Jean XXIII",
+        "wikidata": "Q3494657"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3494976",
+      "name": "Square de la Tour Saint-Jacques",
+      "status": "candidate",
+      "position": {
+        "x": 296.29,
+        "y": 0,
+        "z": -99.52
+      },
+      "wgs84": {
+        "lon": 2.34904988,
+        "lat": 48.85789498
+      },
+      "tags": {
+        "wikipedia": "fr:Square de la tour Saint-Jacques",
+        "wikidata": "Q3494976",
+        "height": "2.1"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3495077",
+      "name": "Jardin Federico-García-Lorca",
+      "status": "candidate",
+      "position": {
+        "x": 573.34,
+        "y": 0,
+        "z": 231.74
+      },
+      "wgs84": {
+        "lon": 2.3528368333333334,
+        "lat": 48.85491593333334
+      },
+      "tags": {
+        "wikipedia": "fr:Jardin Federico-García-Lorca",
+        "wikidata": "Q3495077"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3495079",
+      "name": "Square du Vert Galant",
+      "status": "candidate",
+      "position": {
+        "x": -336.54,
+        "y": 0,
+        "z": -46.22
+      },
+      "wgs84": {
+        "lon": 2.340399966666667,
+        "lat": 48.85741566666667
+      },
+      "tags": {
+        "wikipedia": "fr:Square du Vert-Galant",
+        "wikidata": "Q3495079"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3500983",
+      "name": "Studio Galande",
+      "status": "candidate",
+      "position": {
+        "x": 154.13,
+        "y": 0,
+        "z": 596.66
+      },
+      "wgs84": {
+        "lon": 2.3471068,
+        "lat": 48.8516341
+      },
+      "tags": {
+        "amenity": "cinema",
+        "wikidata": "Q3500983"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3503965",
+      "name": "Sunset sunside",
+      "status": "candidate",
+      "position": {
+        "x": 202.36,
+        "y": 0,
+        "z": -316.59
+      },
+      "wgs84": {
+        "lon": 2.347766,
+        "lat": 48.8598472
+      },
+      "tags": {
+        "wikidata": "Q3503965"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3527457",
+      "name": "Théâtre Essaïon",
+      "status": "candidate",
+      "position": {
+        "x": 604.26,
+        "y": 0,
+        "z": -298.81
+      },
+      "wgs84": {
+        "lon": 2.3532594,
+        "lat": 48.8596873
+      },
+      "tags": {
+        "amenity": "theatre",
+        "wikidata": "Q3527457"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3527701",
+      "name": "Théâtre de la Huchette",
+      "status": "candidate",
+      "position": {
+        "x": -53.25,
+        "y": 0,
+        "z": 408.27
+      },
+      "wgs84": {
+        "lon": 2.3442721,
+        "lat": 48.8533283
+      },
+      "tags": {
+        "amenity": "theatre",
+        "wikidata": "Q3527701"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3538874",
+      "name": "Tribunal de commerce de Paris",
+      "status": "candidate",
+      "position": {
+        "x": 138.37,
+        "y": 0,
+        "z": 138.85
+      },
+      "wgs84": {
+        "lon": 2.346891311111111,
+        "lat": 48.85575133333334
+      },
+      "tags": {
+        "building": "government",
+        "amenity": "courthouse",
+        "wikipedia": "fr:Tribunal de commerce de Paris",
+        "wikidata": "Q3538874",
+        "height": "25"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3564171",
+      "name": "Vénus des Arts",
+      "status": "candidate",
+      "position": {
+        "x": -551.95,
+        "y": 0,
+        "z": -345.49
+      },
+      "wgs84": {
+        "lon": 2.3374555,
+        "lat": 48.8601071
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q3564171"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3578387",
+      "name": "École Supérieure d'Art Dramatique de Paris",
+      "status": "candidate",
+      "position": {
+        "x": 39.09,
+        "y": 0,
+        "z": -584.21
+      },
+      "wgs84": {
+        "lon": 2.3455343,
+        "lat": 48.8622539
+      },
+      "tags": {
+        "amenity": "university",
+        "wikidata": "Q3578387"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3579100",
+      "name": "Édicule Guimard",
+      "status": "candidate",
+      "position": {
+        "x": 92.32,
+        "y": 0,
+        "z": -225.8
+      },
+      "wgs84": {
+        "lon": 2.3462619,
+        "lat": 48.8590307
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "fr:Édicule Guimard",
+        "wikidata": "Q3579100"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q36698465",
+      "name": "Marché Saint-Germain",
+      "status": "candidate",
+      "position": {
+        "x": -658.05,
+        "y": 0,
+        "z": 545.67
+      },
+      "wgs84": {
+        "lon": 2.3360052611111115,
+        "lat": 48.85209265555556
+      },
+      "tags": {
+        "building": "retail",
+        "wikipedia": "fr:Marché Saint-Germain",
+        "wikidata": "Q36698465"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q387285",
+      "name": "Les Halles",
+      "status": "candidate",
+      "position": {
+        "x": 22.89,
+        "y": 0,
+        "z": -597.43
+      },
+      "wgs84": {
+        "lon": 2.3453129,
+        "lat": 48.8623728
+      },
+      "tags": {
+        "wikipedia": "fr:Quartier des Halles",
+        "wikidata": "Q387285"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q4167758",
+      "name": "Tunnel des Tuileries",
+      "status": "candidate",
+      "position": {
+        "x": -422.56,
+        "y": 0,
+        "z": -228.98
+      },
+      "wgs84": {
+        "lon": 2.3392242,
+        "lat": 48.8590593
+      },
+      "tags": {
+        "tourism": "gallery",
+        "wikipedia": "fr:Tunnel des Tuileries",
+        "wikidata": "Q4167758"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q42296680",
+      "name": "UGC Odéon",
+      "status": "candidate",
+      "position": {
+        "x": -29.1,
+        "y": 0,
+        "z": 354.2
+      },
+      "wgs84": {
+        "lon": 2.3446022,
+        "lat": 48.8538146
+      },
+      "tags": {
+        "amenity": "cinema",
+        "wikidata": "Q42296680"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q48755299",
+      "name": "Robinier du square René Viviani",
+      "status": "candidate",
+      "position": {
+        "x": 167.31,
+        "y": 0,
+        "z": 534.74
+      },
+      "wgs84": {
+        "lon": 2.3472869,
+        "lat": 48.852191
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "fr:Robinier du square René-Viviani",
+        "wikidata": "Q48755299",
+        "height": "15"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q48756",
+      "name": "Centre National d'Études Spatiales",
+      "status": "candidate",
+      "position": {
+        "x": -222.66,
+        "y": 0,
+        "z": -397.89
+      },
+      "wgs84": {
+        "lon": 2.3419565,
+        "lat": 48.8605783
+      },
+      "tags": {
+        "wikipedia": "fr:Centre national d'études spatiales",
+        "wikidata": "Q48756"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q50748",
+      "name": "Métro 7",
+      "status": "candidate",
+      "position": {
+        "x": -344.86,
+        "y": 0,
+        "z": -218.77
+      },
+      "wgs84": {
+        "lon": 2.3402862,
+        "lat": 48.8589674
+      },
+      "tags": {
+        "wikipedia": "cs:7 (linka metra v Paříži)",
+        "wikidata": "Q50748"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q50748",
+      "name": "Métro 7",
+      "status": "candidate",
+      "position": {
+        "x": -262.93,
+        "y": 0,
+        "z": -186.12
+      },
+      "wgs84": {
+        "lon": 2.34140615,
+        "lat": 48.858673800000005
+      },
+      "tags": {
+        "wikipedia": "cs:7 (linka metra v Paříži)",
+        "wikidata": "Q50748"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q50748",
+      "name": "Métro 7",
+      "status": "candidate",
+      "position": {
+        "x": -506.69,
+        "y": 0,
+        "z": -557.97
+      },
+      "wgs84": {
+        "lon": 2.33807425,
+        "lat": 48.862017949999995
+      },
+      "tags": {
+        "wikipedia": "cs:7 (linka metra v Paříži)",
+        "wikidata": "Q50748"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q517995",
+      "name": "Caveau de la Huchette",
+      "status": "candidate",
+      "position": {
+        "x": 227.91,
+        "y": 0,
+        "z": 492.63
+      },
+      "wgs84": {
+        "lon": 2.3481152,
+        "lat": 48.8525697
+      },
+      "tags": {
+        "amenity": "nightclub",
+        "wikipedia": "fr:Le Caveau de la Huchette",
+        "wikidata": "Q517995"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q525891",
+      "name": "Église Saint-Merri",
+      "status": "candidate",
+      "position": {
+        "x": 402.33,
+        "y": 0,
+        "z": -237.03
+      },
+      "wgs84": {
+        "lon": 2.35049928,
+        "lat": 48.85913164
+      },
+      "tags": {
+        "building": "church",
+        "amenity": "place_of_worship",
+        "wikipedia": "fr:Église Saint-Merri",
+        "wikidata": "Q525891"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q531329",
+      "name": "Pélerinage à l'île de Cythère",
+      "status": "candidate",
+      "position": {
+        "x": -389.77,
+        "y": 0,
+        "z": -409.09
+      },
+      "wgs84": {
+        "lon": 2.3396724,
+        "lat": 48.860679
+      },
+      "tags": {
+        "wikidata": "Q531329"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q53314220",
+      "name": "Centre sportif Saint-Merri",
+      "status": "candidate",
+      "position": {
+        "x": 537.45,
+        "y": 0,
+        "z": -126.54
+      },
+      "wgs84": {
+        "lon": 2.3523462,
+        "lat": 48.858138
+      },
+      "tags": {
+        "wikidata": "Q53314220"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5419125",
+      "name": "La Mère Catherine-Agnès Arnauld",
+      "status": "candidate",
+      "position": {
+        "x": -438.35,
+        "y": 0,
+        "z": -432.75
+      },
+      "wgs84": {
+        "lon": 2.3390083,
+        "lat": 48.8608918
+      },
+      "tags": {
+        "wikipedia": "fr:Ex-voto de 1662",
+        "wikidata": "Q5419125"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q55849612",
+      "name": "Université Paris Cité",
+      "status": "candidate",
+      "position": {
+        "x": -335.05,
+        "y": 0,
+        "z": 603.22
+      },
+      "wgs84": {
+        "lon": 2.3404203,
+        "lat": 48.8515751
+      },
+      "tags": {
+        "amenity": "university",
+        "wikipedia": "en:Paris Cité University",
+        "wikidata": "Q55849612"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q56714117",
+      "name": "Victoires",
+      "status": "candidate",
+      "position": {
+        "x": -20.43,
+        "y": 0,
+        "z": -599.9
+      },
+      "wgs84": {
+        "lon": 2.3447207,
+        "lat": 48.862395
+      },
+      "tags": {
+        "wikidata": "Q56714117"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q579314",
+      "name": "IRCAM",
+      "status": "candidate",
+      "position": {
+        "x": 467.16,
+        "y": 0,
+        "z": -316.66
+      },
+      "wgs84": {
+        "lon": 2.3513855,
+        "lat": 48.8598478
+      },
+      "tags": {
+        "amenity": "college",
+        "wikipedia": "fr:Institut de recherche et coordination acoustique/musique",
+        "wikidata": "Q579314"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60058273",
+      "name": "Atelier Brancusi",
+      "status": "candidate",
+      "position": {
+        "x": 500.8,
+        "y": 0,
+        "z": -493.4
+      },
+      "wgs84": {
+        "lon": 2.3518453,
+        "lat": 48.861437249999994
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "museum",
+        "wikipedia": "fr:Atelier Brancusi",
+        "wikidata": "Q60058273"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q601484",
+      "name": "Châtelet",
+      "status": "candidate",
+      "position": {
+        "x": 78.14,
+        "y": 0,
+        "z": -244.67
+      },
+      "wgs84": {
+        "lon": 2.3460681,
+        "lat": 48.8592004
+      },
+      "tags": {
+        "wikipedia": "fr:Châtelet (métro de Paris)",
+        "wikidata": "Q601484"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q601484",
+      "name": "Châtelet",
+      "status": "candidate",
+      "position": {
+        "x": 78.71,
+        "y": 0,
+        "z": -246.94
+      },
+      "wgs84": {
+        "lon": 2.3460759,
+        "lat": 48.8592208
+      },
+      "tags": {
+        "wikipedia": "fr:Châtelet (métro de Paris)",
+        "wikidata": "Q601484"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q601484",
+      "name": "Châtelet",
+      "status": "candidate",
+      "position": {
+        "x": 382.86,
+        "y": 0,
+        "z": -222.21
+      },
+      "wgs84": {
+        "lon": 2.3502332,
+        "lat": 48.8589984
+      },
+      "tags": {
+        "wikipedia": "fr:Châtelet (métro de Paris)",
+        "wikidata": "Q601484"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q601484",
+      "name": "Châtelet",
+      "status": "candidate",
+      "position": {
+        "x": 509.07,
+        "y": 0,
+        "z": 135.2
+      },
+      "wgs84": {
+        "lon": 2.3519584,
+        "lat": 48.8557841
+      },
+      "tags": {
+        "wikipedia": "fr:Châtelet (métro de Paris)",
+        "wikidata": "Q601484"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q601484",
+      "name": "Châtelet",
+      "status": "candidate",
+      "position": {
+        "x": 121.94,
+        "y": 0,
+        "z": -310.03
+      },
+      "wgs84": {
+        "lon": 2.3466668,
+        "lat": 48.8597882
+      },
+      "tags": {
+        "wikipedia": "fr:Châtelet (métro de Paris)",
+        "wikidata": "Q601484"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q601484",
+      "name": "Châtelet",
+      "status": "candidate",
+      "position": {
+        "x": 104.39,
+        "y": 0,
+        "z": -345.22
+      },
+      "wgs84": {
+        "lon": 2.3464269,
+        "lat": 48.8601046
+      },
+      "tags": {
+        "wikipedia": "fr:Châtelet (métro de Paris)",
+        "wikidata": "Q601484"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60242292",
+      "name": "Quai des Orfèvres",
+      "status": "candidate",
+      "position": {
+        "x": -248.52,
+        "y": 0,
+        "z": -184.08
+      },
+      "wgs84": {
+        "lon": 2.3416031,
+        "lat": 48.8586555
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60242292"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60243112",
+      "name": "Le Pont-Neuf",
+      "status": "candidate",
+      "position": {
+        "x": 24.55,
+        "y": 0,
+        "z": -273.92
+      },
+      "wgs84": {
+        "lon": 2.3453356,
+        "lat": 48.8594634
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60243112"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60245348",
+      "name": "Square du Vert-Galant",
+      "status": "candidate",
+      "position": {
+        "x": -314.99,
+        "y": 0,
+        "z": -28.37
+      },
+      "wgs84": {
+        "lon": 2.3406945,
+        "lat": 48.8572551
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60245348"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60245370",
+      "name": "Théâtre du Châtelet",
+      "status": "candidate",
+      "position": {
+        "x": 126.66,
+        "y": 0,
+        "z": -59.69
+      },
+      "wgs84": {
+        "lon": 2.3467313,
+        "lat": 48.8575368
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60245370"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60245371",
+      "name": "Chapelle Saint-Eloi des Orfèvres",
+      "status": "candidate",
+      "position": {
+        "x": -191.91,
+        "y": 0,
+        "z": -183.37
+      },
+      "wgs84": {
+        "lon": 2.3423769,
+        "lat": 48.8586491
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60245371"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60245416",
+      "name": "Les bouquinistes de la Seine",
+      "status": "candidate",
+      "position": {
+        "x": -217.35,
+        "y": 0,
+        "z": -163.45
+      },
+      "wgs84": {
+        "lon": 2.3420291,
+        "lat": 48.8584699
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60245416"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60246097",
+      "name": "Rue Saint-Honoré",
+      "status": "candidate",
+      "position": {
+        "x": -28.21,
+        "y": 0,
+        "z": -451.95
+      },
+      "wgs84": {
+        "lon": 2.3446144,
+        "lat": 48.8610645
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60246097"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60246104",
+      "name": "Rue de la Ferronnerie",
+      "status": "candidate",
+      "position": {
+        "x": 161.98,
+        "y": 0,
+        "z": -372.54
+      },
+      "wgs84": {
+        "lon": 2.347214,
+        "lat": 48.8603503
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60246104"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60246108",
+      "name": "Oratoire du Louvre",
+      "status": "candidate",
+      "position": {
+        "x": -364.13,
+        "y": 0,
+        "z": -548
+      },
+      "wgs84": {
+        "lon": 2.3400228,
+        "lat": 48.8619283
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60246108"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60246111",
+      "name": "L'éclairage public au XIXe siècle",
+      "status": "candidate",
+      "position": {
+        "x": 181.77,
+        "y": 0,
+        "z": -130.89
+      },
+      "wgs84": {
+        "lon": 2.3474845,
+        "lat": 48.8581771
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60246111"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291497",
+      "name": "Hôtel de Ville",
+      "status": "candidate",
+      "position": {
+        "x": 473.61,
+        "y": 0,
+        "z": -255.78
+      },
+      "wgs84": {
+        "lon": 2.3514736,
+        "lat": 48.8593003
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291497"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291500",
+      "name": "Île Saint-Louis",
+      "status": "candidate",
+      "position": {
+        "x": 534.98,
+        "y": 0,
+        "z": 496.35
+      },
+      "wgs84": {
+        "lon": 2.3523125,
+        "lat": 48.8525362
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291500"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291502",
+      "name": "L'Arche Marion",
+      "status": "candidate",
+      "position": {
+        "x": 373.26,
+        "y": 0,
+        "z": 216.7
+      },
+      "wgs84": {
+        "lon": 2.350102,
+        "lat": 48.8550512
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291502"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291510",
+      "name": "Les feux de la Saint-Jean",
+      "status": "candidate",
+      "position": {
+        "x": 484.51,
+        "y": 0,
+        "z": 130.72
+      },
+      "wgs84": {
+        "lon": 2.3516226,
+        "lat": 48.8558244
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291510"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291514",
+      "name": "Place de grève",
+      "status": "candidate",
+      "position": {
+        "x": 486.17,
+        "y": 0,
+        "z": -38.51
+      },
+      "wgs84": {
+        "lon": 2.3516453,
+        "lat": 48.8573463
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291514"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291519",
+      "name": "Rue Quincampoix",
+      "status": "candidate",
+      "position": {
+        "x": 341.12,
+        "y": 0,
+        "z": -286.85
+      },
+      "wgs84": {
+        "lon": 2.3496627,
+        "lat": 48.8595797
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291519"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291534",
+      "name": "Église Saint-Julien-le-Pauvre",
+      "status": "candidate",
+      "position": {
+        "x": 344.05,
+        "y": 0,
+        "z": 395.07
+      },
+      "wgs84": {
+        "lon": 2.3497027,
+        "lat": 48.8534471
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291534"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291539",
+      "name": "Hôtel de Laffemas",
+      "status": "candidate",
+      "position": {
+        "x": 129.16,
+        "y": 0,
+        "z": 532.59
+      },
+      "wgs84": {
+        "lon": 2.3467654,
+        "lat": 48.8522103
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291539"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291570",
+      "name": "Les Bateaux-Omnibus",
+      "status": "candidate",
+      "position": {
+        "x": 98.6,
+        "y": 0,
+        "z": 538.82
+      },
+      "wgs84": {
+        "lon": 2.3463478,
+        "lat": 48.8521543
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291570"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291583",
+      "name": "Adam Mickiewicz, le poète exilé",
+      "status": "candidate",
+      "position": {
+        "x": -588.37,
+        "y": 0,
+        "z": 286.43
+      },
+      "wgs84": {
+        "lon": 2.3369578,
+        "lat": 48.8544241
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291583"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291585",
+      "name": "Cercle de la Librairie",
+      "status": "candidate",
+      "position": {
+        "x": -521.38,
+        "y": 0,
+        "z": 495.31
+      },
+      "wgs84": {
+        "lon": 2.3378734,
+        "lat": 48.8525456
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291585"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291586",
+      "name": "Charles Gounod",
+      "status": "candidate",
+      "position": {
+        "x": -178.57,
+        "y": 0,
+        "z": 440.08
+      },
+      "wgs84": {
+        "lon": 2.3425592,
+        "lat": 48.8530423
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291586"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291590",
+      "name": "Cour de Rohan",
+      "status": "candidate",
+      "position": {
+        "x": -448.76,
+        "y": 0,
+        "z": 477.13
+      },
+      "wgs84": {
+        "lon": 2.338866,
+        "lat": 48.8527091
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291590"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291604",
+      "name": "La Tour de Nesle",
+      "status": "candidate",
+      "position": {
+        "x": -422.56,
+        "y": 0,
+        "z": -228.98
+      },
+      "wgs84": {
+        "lon": 2.3392242,
+        "lat": 48.8590593
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291604"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291611",
+      "name": "Les Coches d'Eau",
+      "status": "candidate",
+      "position": {
+        "x": -71.14,
+        "y": 0,
+        "z": 331.24
+      },
+      "wgs84": {
+        "lon": 2.3440276,
+        "lat": 48.8540211
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291611"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291613",
+      "name": "Marché Saint-Germain",
+      "status": "candidate",
+      "position": {
+        "x": -621.82,
+        "y": 0,
+        "z": 504.64
+      },
+      "wgs84": {
+        "lon": 2.3365005,
+        "lat": 48.8524617
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291613"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291615",
+      "name": "Palais abbatial",
+      "status": "candidate",
+      "position": {
+        "x": -695.9,
+        "y": 0,
+        "z": 338.33
+      },
+      "wgs84": {
+        "lon": 2.335488,
+        "lat": 48.8539573
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291615"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60291621",
+      "name": "Sur le Pont-Neuf",
+      "status": "candidate",
+      "position": {
+        "x": -314.92,
+        "y": 0,
+        "z": 98.92
+      },
+      "wgs84": {
+        "lon": 2.3406955,
+        "lat": 48.8561104
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60291621"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60292408",
+      "name": "Square Jean XXIII",
+      "status": "candidate",
+      "position": {
+        "x": 509.35,
+        "y": 0,
+        "z": 486.33
+      },
+      "wgs84": {
+        "lon": 2.3519622,
+        "lat": 48.8526263
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60292408"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60292414",
+      "name": "Le berceau de l'université",
+      "status": "candidate",
+      "position": {
+        "x": 195.04,
+        "y": 0,
+        "z": 577.85
+      },
+      "wgs84": {
+        "lon": 2.347666,
+        "lat": 48.8518033
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60292414"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60292416",
+      "name": "Le Pont au Double",
+      "status": "candidate",
+      "position": {
+        "x": 221.89,
+        "y": 0,
+        "z": 525
+      },
+      "wgs84": {
+        "lon": 2.3480329,
+        "lat": 48.8522786
+      },
+      "tags": {
+        "tourism": "information",
+        "wikidata": "Q60292416"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q62091209",
+      "name": "Danton",
+      "status": "candidate",
+      "position": {
+        "x": -430.84,
+        "y": 0,
+        "z": 527.58
+      },
+      "wgs84": {
+        "lon": 2.339111,
+        "lat": 48.8522554
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "artwork",
+        "wikidata": "Q62091209"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63168906",
+      "name": "Rosace Sud",
+      "status": "candidate",
+      "position": {
+        "x": 352.35,
+        "y": 0,
+        "z": 467.72
+      },
+      "wgs84": {
+        "lon": 2.3498162,
+        "lat": 48.8527937
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q63168906"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63189307",
+      "name": "Trésor de Notre-Dame",
+      "status": "candidate",
+      "position": {
+        "x": 370.2,
+        "y": 0,
+        "z": 485.78
+      },
+      "wgs84": {
+        "lon": 2.3500601,
+        "lat": 48.8526313
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikidata": "Q63189307"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63197812",
+      "name": "Chapelle Saint-Louis",
+      "status": "candidate",
+      "position": {
+        "x": 410.49,
+        "y": 0,
+        "z": 444.04
+      },
+      "wgs84": {
+        "lon": 2.3506109,
+        "lat": 48.8530067
+      },
+      "tags": {
+        "wikidata": "Q63197812"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63197813",
+      "name": "Chapelle Notre-Dame-de-Częstochowa",
+      "status": "candidate",
+      "position": {
+        "x": 401.95,
+        "y": 0,
+        "z": 439.41
+      },
+      "wgs84": {
+        "lon": 2.3504941,
+        "lat": 48.8530483
+      },
+      "tags": {
+        "wikidata": "Q63197813"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63197819",
+      "name": "Chapelle Saint-Ferdinand",
+      "status": "candidate",
+      "position": {
+        "x": 396.61,
+        "y": 0,
+        "z": 437.16
+      },
+      "wgs84": {
+        "lon": 2.3504212,
+        "lat": 48.8530685
+      },
+      "tags": {
+        "wikidata": "Q63197819"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63197821",
+      "name": "Chapelle Saint-Marcel",
+      "status": "candidate",
+      "position": {
+        "x": 418.46,
+        "y": 0,
+        "z": 454.97
+      },
+      "wgs84": {
+        "lon": 2.3507198,
+        "lat": 48.8529084
+      },
+      "tags": {
+        "wikidata": "Q63197821"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63197825",
+      "name": "Chapelle des Chrétiens d'Orient",
+      "status": "candidate",
+      "position": {
+        "x": 407.28,
+        "y": 0,
+        "z": 481.5
+      },
+      "wgs84": {
+        "lon": 2.350567,
+        "lat": 48.8526698
+      },
+      "tags": {
+        "wikidata": "Q63197825"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63197831",
+      "name": "Chapelle Notre Dame des Sept Douleurs",
+      "status": "candidate",
+      "position": {
+        "x": 417.82,
+        "y": 0,
+        "z": 469.74
+      },
+      "wgs84": {
+        "lon": 2.350711,
+        "lat": 48.8527755
+      },
+      "tags": {
+        "wikidata": "Q63197831"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63197839",
+      "name": "Chapelle Sainte Marie-Madeleine",
+      "status": "candidate",
+      "position": {
+        "x": 383.88,
+        "y": 0,
+        "z": 480.72
+      },
+      "wgs84": {
+        "lon": 2.3502472,
+        "lat": 48.8526768
+      },
+      "tags": {
+        "wikidata": "Q63197839"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63197846",
+      "name": "Chapelle Saint-Guillaume",
+      "status": "candidate",
+      "position": {
+        "x": 392.25,
+        "y": 0,
+        "z": 482.46
+      },
+      "wgs84": {
+        "lon": 2.3503615,
+        "lat": 48.8526611
+      },
+      "tags": {
+        "wikidata": "Q63197846"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63199368",
+      "name": "Chapelle Notre-Dame-de-Guadalupe",
+      "status": "candidate",
+      "position": {
+        "x": 387.49,
+        "y": 0,
+        "z": 432.6
+      },
+      "wgs84": {
+        "lon": 2.3502965,
+        "lat": 48.8531095
+      },
+      "tags": {
+        "wikidata": "Q63199368"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63199385",
+      "name": "Chapelle Sainte-Clotilde",
+      "status": "candidate",
+      "position": {
+        "x": 332.04,
+        "y": 0,
+        "z": 456.5
+      },
+      "wgs84": {
+        "lon": 2.3495386,
+        "lat": 48.8528946
+      },
+      "tags": {
+        "wikidata": "Q63199385"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63199448",
+      "name": "Chapelle Saint-Joseph",
+      "status": "candidate",
+      "position": {
+        "x": 342.58,
+        "y": 0,
+        "z": 461.19
+      },
+      "wgs84": {
+        "lon": 2.3496826,
+        "lat": 48.8528524
+      },
+      "tags": {
+        "wikidata": "Q63199448"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63199464",
+      "name": "Chapelle Saint-Thomas-d'Aquin",
+      "status": "candidate",
+      "position": {
+        "x": 337.25,
+        "y": 0,
+        "z": 458.69
+      },
+      "wgs84": {
+        "lon": 2.3496098,
+        "lat": 48.8528749
+      },
+      "tags": {
+        "wikidata": "Q63199464"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63203864",
+      "name": "Chapelle Sainte-Geneviève",
+      "status": "candidate",
+      "position": {
+        "x": 322.64,
+        "y": 0,
+        "z": 450.95
+      },
+      "wgs84": {
+        "lon": 2.3494101,
+        "lat": 48.8529445
+      },
+      "tags": {
+        "wikidata": "Q63203864"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63203968",
+      "name": "Sacristie",
+      "status": "candidate",
+      "position": {
+        "x": 368.67,
+        "y": 0,
+        "z": 475.56
+      },
+      "wgs84": {
+        "lon": 2.3500393,
+        "lat": 48.8527232
+      },
+      "tags": {
+        "wikipedia": "fr:Sacristie de Notre-Dame de Paris",
+        "wikidata": "Q63203968"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63339908",
+      "name": "Portail du Jugement Dernier",
+      "status": "candidate",
+      "position": {
+        "x": 299.46,
+        "y": 0,
+        "z": 415.81
+      },
+      "wgs84": {
+        "lon": 2.3490932,
+        "lat": 48.8532605
+      },
+      "tags": {
+        "wikidata": "Q63339908"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63341353",
+      "name": "L'Art",
+      "status": "candidate",
+      "position": {
+        "x": 497.88,
+        "y": 0,
+        "z": 51.29
+      },
+      "wgs84": {
+        "lon": 2.3518054,
+        "lat": 48.8565387
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q63341353"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63341415",
+      "name": "La Science",
+      "status": "candidate",
+      "position": {
+        "x": 374.61,
+        "y": 0,
+        "z": -218.2
+      },
+      "wgs84": {
+        "lon": 2.3501205,
+        "lat": 48.8589623
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q63341415"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q646376",
+      "name": "Rambuteau",
+      "status": "candidate",
+      "position": {
+        "x": 642.74,
+        "y": 0,
+        "z": -529.82
+      },
+      "wgs84": {
+        "lon": 2.3537854,
+        "lat": 48.8617648
+      },
+      "tags": {
+        "wikipedia": "fr:Rambuteau (métro de Paris)",
+        "wikidata": "Q646376"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65155752",
+      "name": "Place Louise-Catherine Breslau et Madeleine Zillhardt",
+      "status": "candidate",
+      "position": {
+        "x": -484.52,
+        "y": 0,
+        "z": 370.63
+      },
+      "wgs84": {
+        "lon": 2.3383773,
+        "lat": 48.853666875
+      },
+      "tags": {
+        "wikidata": "Q65155752"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65947847",
+      "name": "La Balle au Bond",
+      "status": "candidate",
+      "position": {
+        "x": -628.99,
+        "y": 0,
+        "z": -119.17
+      },
+      "wgs84": {
+        "lon": 2.3364025,
+        "lat": 48.8580717
+      },
+      "tags": {
+        "building": "houseboat",
+        "amenity": "bar",
+        "wikidata": "Q65947847"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q692839",
+      "name": "Fontaine Saint-Michel",
+      "status": "candidate",
+      "position": {
+        "x": -90.22,
+        "y": 0,
+        "z": 418.39
+      },
+      "wgs84": {
+        "lon": 2.343766805,
+        "lat": 48.85323731
+      },
+      "tags": {
+        "historic": "yes",
+        "amenity": "fountain",
+        "wikipedia": "fr:Fontaine Saint-Michel de Paris",
+        "wikidata": "Q692839"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q692839",
+      "name": "Fontaine Saint-Michel",
+      "status": "candidate",
+      "position": {
+        "x": -98.38,
+        "y": 0,
+        "z": 423.06
+      },
+      "wgs84": {
+        "lon": 2.343655325,
+        "lat": 48.853195299999996
+      },
+      "tags": {
+        "historic": "yes",
+        "tourism": "artwork",
+        "wikipedia": "fr:Fontaine Saint-Michel de Paris",
+        "wikidata": "Q692839"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q751293",
+      "name": "Le Procope",
+      "status": "candidate",
+      "position": {
+        "x": -633.51,
+        "y": 0,
+        "z": 520.82
+      },
+      "wgs84": {
+        "lon": 2.3363407,
+        "lat": 48.8523162
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikipedia": "fr:Café Procope",
+        "wikidata": "Q751293"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q76528065",
+      "name": "Jeanne d'Arc écoutant ses voix",
+      "status": "candidate",
+      "position": {
+        "x": -585.12,
+        "y": 0,
+        "z": -502.96
+      },
+      "wgs84": {
+        "lon": 2.3370022,
+        "lat": 48.8615232
+      },
+      "tags": {
+        "wikidata": "Q76528065"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q774570",
+      "name": "Bibliothèque Mazarine",
+      "status": "candidate",
+      "position": {
+        "x": -558.98,
+        "y": 0,
+        "z": -30.11
+      },
+      "wgs84": {
+        "lon": 2.3373594,
+        "lat": 48.8572708
+      },
+      "tags": {
+        "amenity": "library",
+        "wikipedia": "fr:Bibliothèque Mazarine",
+        "wikidata": "Q774570"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7934019",
+      "name": "Notre-Dame de Paris",
+      "status": "candidate",
+      "position": {
+        "x": 167.72,
+        "y": 0,
+        "z": 376.1
+      },
+      "wgs84": {
+        "lon": 2.3472925,
+        "lat": 48.8536177
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "fr:Notre-Dame de Paris (statue)",
+        "wikidata": "Q7934019"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q800627",
+      "name": "Châtelet - Les Halles",
+      "status": "candidate",
+      "position": {
+        "x": 194.47,
+        "y": 0,
+        "z": -416.78
+      },
+      "wgs84": {
+        "lon": 2.3476582,
+        "lat": 48.8607482
+      },
+      "tags": {
+        "wikipedia": "fr:Gare de Châtelet - Les Halles",
+        "wikidata": "Q800627"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q800627",
+      "name": "Châtelet - Les Halles",
+      "status": "candidate",
+      "position": {
+        "x": 149.55,
+        "y": 0,
+        "z": -515.66
+      },
+      "wgs84": {
+        "lon": 2.3470441,
+        "lat": 48.8616374
+      },
+      "tags": {
+        "wikipedia": "fr:Gare de Châtelet - Les Halles",
+        "wikidata": "Q800627"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q801394",
+      "name": "Saint-Michel Notre-Dame",
+      "status": "candidate",
+      "position": {
+        "x": 45.6,
+        "y": 0,
+        "z": 399.17
+      },
+      "wgs84": {
+        "lon": 2.3456233,
+        "lat": 48.8534102
+      },
+      "tags": {
+        "wikipedia": "fr:Gare Saint-Michel - Notre-Dame",
+        "wikidata": "Q801394"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q801394",
+      "name": "Saint-Michel Notre-Dame",
+      "status": "candidate",
+      "position": {
+        "x": -134.2,
+        "y": 0,
+        "z": 442.81
+      },
+      "wgs84": {
+        "lon": 2.3431657,
+        "lat": 48.8530177
+      },
+      "tags": {
+        "wikipedia": "fr:Gare Saint-Michel - Notre-Dame",
+        "wikidata": "Q801394"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q801394",
+      "name": "Saint-Michel Notre-Dame",
+      "status": "candidate",
+      "position": {
+        "x": 31.36,
+        "y": 0,
+        "z": 420.26
+      },
+      "wgs84": {
+        "lon": 2.345428621428571,
+        "lat": 48.85322054285713
+      },
+      "tags": {
+        "wikidata": "Q801394"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q84048032",
+      "name": "Place Harvey Milk",
+      "status": "candidate",
+      "position": {
+        "x": 676.05,
+        "y": 0,
+        "z": -56.7
+      },
+      "wgs84": {
+        "lon": 2.3542407,
+        "lat": 48.8575099
+      },
+      "tags": {
+        "wikipedia": "fr:Place Harvey-Milk",
+        "wikidata": "Q84048032"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q84090571",
+      "name": "Place des Émeutes de Stonewall",
+      "status": "candidate",
+      "position": {
+        "x": 692.97,
+        "y": 0,
+        "z": -127.61
+      },
+      "wgs84": {
+        "lon": 2.354472,
+        "lat": 48.858147583333334
+      },
+      "tags": {
+        "wikipedia": "fr:Place des Émeutes-de-Stonewall",
+        "wikidata": "Q84090571"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q84613055",
+      "name": "Restaurant Guy Savoy",
+      "status": "candidate",
+      "position": {
+        "x": -399.83,
+        "y": 0,
+        "z": 51.23
+      },
+      "wgs84": {
+        "lon": 2.3395348,
+        "lat": 48.8565393
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikidata": "Q84613055"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86252792",
+      "name": "Danton - Serpente",
+      "status": "candidate",
+      "position": {
+        "x": -260.54,
+        "y": 0,
+        "z": 512.32
+      },
+      "wgs84": {
+        "lon": 2.3414387,
+        "lat": 48.8523926
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86252792"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86252795",
+      "name": "Place Saint-André des Arts",
+      "status": "candidate",
+      "position": {
+        "x": -155.27,
+        "y": 0,
+        "z": 438.82
+      },
+      "wgs84": {
+        "lon": 2.3428777,
+        "lat": 48.8530536
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86252795"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86252795",
+      "name": "Place Saint-André des Arts",
+      "status": "candidate",
+      "position": {
+        "x": -174.29,
+        "y": 0,
+        "z": 455.66
+      },
+      "wgs84": {
+        "lon": 2.3426177,
+        "lat": 48.8529022
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86252795"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86252833",
+      "name": "Institut de France",
+      "status": "candidate",
+      "position": {
+        "x": -666.89,
+        "y": 0,
+        "z": -67.51
+      },
+      "wgs84": {
+        "lon": 2.3358845,
+        "lat": 48.8576071
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86252833"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86252836",
+      "name": "Jacques Callot - Mazarine",
+      "status": "candidate",
+      "position": {
+        "x": -544.57,
+        "y": 0,
+        "z": 194.75
+      },
+      "wgs84": {
+        "lon": 2.3375564,
+        "lat": 48.8552486
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86252836"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86252841",
+      "name": "André Mazet - Saint-André des Arts",
+      "status": "candidate",
+      "position": {
+        "x": -437.01,
+        "y": 0,
+        "z": 337.76
+      },
+      "wgs84": {
+        "lon": 2.3390267,
+        "lat": 48.8539625
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86252841"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86252856",
+      "name": "Quatre Vents - Carrefour de l'Odéon",
+      "status": "candidate",
+      "position": {
+        "x": -500.29,
+        "y": 0,
+        "z": 583.8
+      },
+      "wgs84": {
+        "lon": 2.3381617,
+        "lat": 48.8517498
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86252856"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86252890",
+      "name": "Pont de Lodi - Dauphine",
+      "status": "candidate",
+      "position": {
+        "x": -369.77,
+        "y": 0,
+        "z": 190.63
+      },
+      "wgs84": {
+        "lon": 2.3399457,
+        "lat": 48.8552856
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86252890"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86254982",
+      "name": "Centre Georges Pompidou",
+      "status": "candidate",
+      "position": {
+        "x": 551.69,
+        "y": 0,
+        "z": -488.75
+      },
+      "wgs84": {
+        "lon": 2.3525409,
+        "lat": 48.8613954
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86254982"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86254990",
+      "name": "Place Edmond Michelet",
+      "status": "candidate",
+      "position": {
+        "x": 376.05,
+        "y": 0,
+        "z": -351.89
+      },
+      "wgs84": {
+        "lon": 2.3501401,
+        "lat": 48.8601646
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86254990"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86254997",
+      "name": "Lobau - Hôtel de Ville",
+      "status": "candidate",
+      "position": {
+        "x": 605.98,
+        "y": 0,
+        "z": 83.94
+      },
+      "wgs84": {
+        "lon": 2.353283,
+        "lat": 48.8562451
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86254997"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255000",
+      "name": "Marché aux fleurs",
+      "status": "candidate",
+      "position": {
+        "x": 543.66,
+        "y": 0,
+        "z": -226.14
+      },
+      "wgs84": {
+        "lon": 2.3524312,
+        "lat": 48.8590337
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255000"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255012",
+      "name": "Cloître Saint-Merri - Renard",
+      "status": "candidate",
+      "position": {
+        "x": 157.78,
+        "y": 0,
+        "z": 310.28
+      },
+      "wgs84": {
+        "lon": 2.3471566,
+        "lat": 48.8542096
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255012"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255016",
+      "name": "Place de l'Hôtel de Ville",
+      "status": "candidate",
+      "position": {
+        "x": 478.02,
+        "y": 0,
+        "z": -33.54
+      },
+      "wgs84": {
+        "lon": 2.3515339,
+        "lat": 48.8573016
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255016"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255022",
+      "name": "Quai aux Fleurs - Pont Saint-Louis",
+      "status": "candidate",
+      "position": {
+        "x": 518.78,
+        "y": 0,
+        "z": 451.8
+      },
+      "wgs84": {
+        "lon": 2.3520911,
+        "lat": 48.8529369
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255022"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255025",
+      "name": "Archives - Rivoli",
+      "status": "candidate",
+      "position": {
+        "x": 658.69,
+        "y": 0,
+        "z": -22.46
+      },
+      "wgs84": {
+        "lon": 2.3540035,
+        "lat": 48.857202
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255025"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255030",
+      "name": "Saint-Bon - Rivoli",
+      "status": "candidate",
+      "position": {
+        "x": 386.49,
+        "y": 0,
+        "z": -120.97
+      },
+      "wgs84": {
+        "lon": 2.3502828,
+        "lat": 48.8580879
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255030"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255037",
+      "name": "Arcole - Notre-Dame",
+      "status": "candidate",
+      "position": {
+        "x": 169.34,
+        "y": 0,
+        "z": 318.44
+      },
+      "wgs84": {
+        "lon": 2.3473147,
+        "lat": 48.8541362
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255037"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255052",
+      "name": "Lavandieres Sainte-Opportune - Rivoli",
+      "status": "candidate",
+      "position": {
+        "x": 121.25,
+        "y": 0,
+        "z": -250.04
+      },
+      "wgs84": {
+        "lon": 2.3466574,
+        "lat": 48.8592487
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255052"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255075",
+      "name": "Oratoire - Rivoli",
+      "status": "candidate",
+      "position": {
+        "x": -330.82,
+        "y": 0,
+        "z": -442.52
+      },
+      "wgs84": {
+        "lon": 2.3404781,
+        "lat": 48.8609797
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255075"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255080",
+      "name": "Quai de l'Horloge - Pont Neuf",
+      "status": "candidate",
+      "position": {
+        "x": -236.78,
+        "y": 0,
+        "z": -9.62
+      },
+      "wgs84": {
+        "lon": 2.3417635,
+        "lat": 48.8570865
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255080"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255083",
+      "name": "Place du Palais Royal",
+      "status": "candidate",
+      "position": {
+        "x": -657.01,
+        "y": 0,
+        "z": -497.59
+      },
+      "wgs84": {
+        "lon": 2.3360195,
+        "lat": 48.8614749
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255083"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255085",
+      "name": "Victoria - Place du Chatelet",
+      "status": "candidate",
+      "position": {
+        "x": 138.72,
+        "y": 0,
+        "z": -115.29
+      },
+      "wgs84": {
+        "lon": 2.3468961,
+        "lat": 48.8580368
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255085"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255102",
+      "name": "Halles - Bourdonnais",
+      "status": "candidate",
+      "position": {
+        "x": 80.46,
+        "y": 0,
+        "z": -397.82
+      },
+      "wgs84": {
+        "lon": 2.3460998,
+        "lat": 48.8605777
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255102"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255105",
+      "name": "Saint-Denis - Rivoli",
+      "status": "candidate",
+      "position": {
+        "x": 193.14,
+        "y": 0,
+        "z": -229.55
+      },
+      "wgs84": {
+        "lon": 2.34764,
+        "lat": 48.8590644
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255105"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255117",
+      "name": "Cossonnerie - Sébastopol",
+      "status": "candidate",
+      "position": {
+        "x": 314.42,
+        "y": 0,
+        "z": -481.87
+      },
+      "wgs84": {
+        "lon": 2.3492977,
+        "lat": 48.8613336
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255117"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255125",
+      "name": "Pont Neuf - Rivoli",
+      "status": "candidate",
+      "position": {
+        "x": -65,
+        "y": 0,
+        "z": -348.59
+      },
+      "wgs84": {
+        "lon": 2.3441115,
+        "lat": 48.8601349
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255125"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255353",
+      "name": "Saint-Séverin - Saint-Michel",
+      "status": "candidate",
+      "position": {
+        "x": -62.72,
+        "y": 0,
+        "z": 477.55
+      },
+      "wgs84": {
+        "lon": 2.3441427,
+        "lat": 48.8527053
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255353"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86255395",
+      "name": "Square René Viviani - Montebello",
+      "status": "candidate",
+      "position": {
+        "x": 213.87,
+        "y": 0,
+        "z": 558.2
+      },
+      "wgs84": {
+        "lon": 2.3479233,
+        "lat": 48.85198
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "wikidata": "Q86255395"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q867925",
+      "name": "BIU Santé Médecine",
+      "status": "candidate",
+      "position": {
+        "x": -279.03,
+        "y": 0,
+        "z": 597.17
+      },
+      "wgs84": {
+        "lon": 2.341186,
+        "lat": 48.8516295
+      },
+      "tags": {
+        "amenity": "library",
+        "wikipedia": "fr:Bibliothèque interuniversitaire de santé",
+        "wikidata": "Q867925"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q87456371",
+      "name": "Enlèvement de Cybèle par Saturne",
+      "status": "candidate",
+      "position": {
+        "x": -624.81,
+        "y": 0,
+        "z": -521.24
+      },
+      "wgs84": {
+        "lon": 2.3364596,
+        "lat": 48.8616876
+      },
+      "tags": {
+        "wikidata": "Q87456371"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q90",
+      "name": "Paris",
+      "status": "candidate",
+      "position": {
+        "x": 180.26,
+        "y": 0,
+        "z": 381.24
+      },
+      "wgs84": {
+        "lon": 2.3474639,
+        "lat": 48.8535714
+      },
+      "tags": {
+        "wikipedia": "fr:Paris",
+        "wikidata": "Q90"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q939893",
+      "name": "Westfield Forum des Halles",
+      "status": "candidate",
+      "position": {
+        "x": 174.29,
+        "y": 0,
+        "z": -570.61
+      },
+      "wgs84": {
+        "lon": 2.3473823166666667,
+        "lat": 48.86213158333334
+      },
+      "tags": {
+        "wikidata": "Q939893"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q96745562",
+      "name": "Tour de l'Horloge",
+      "status": "candidate",
+      "position": {
+        "x": 90.18,
+        "y": 0,
+        "z": 89.73
+      },
+      "wgs84": {
+        "lon": 2.3462327,
+        "lat": 48.856193
+      },
+      "tags": {
+        "historic": "clock",
+        "amenity": "clock",
+        "tourism": "attraction",
+        "wikipedia": "fr:Tour de l'Horloge du palais de la Cité",
+        "wikidata": "Q96745562"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q968939",
+      "name": "Hôtel de Ville",
+      "status": "candidate",
+      "position": {
+        "x": 181.03,
+        "y": 0,
+        "z": -367.18
+      },
+      "wgs84": {
+        "lon": 2.3474745,
+        "lat": 48.8603021
+      },
+      "tags": {
+        "wikipedia": "fr:Hôtel de Ville (métro de Paris)",
+        "wikidata": "Q968939"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q97365497",
+      "name": "Médiathèque de la Canopée la fontaine",
+      "status": "candidate",
+      "position": {
+        "x": 133.15,
+        "y": 0,
+        "z": -605.88
+      },
+      "wgs84": {
+        "lon": 2.34682,
+        "lat": 48.8624488
+      },
+      "tags": {
+        "amenity": "library",
+        "wikipedia": "fr:Médiathèque de la Canopée",
+        "wikidata": "Q97365497"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    }
+  ]
+}

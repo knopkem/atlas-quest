@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "london-eye",
+  "cityId": "london-westminster",
+  "name": "London Eye",
+  "localName": "London Eye",
+  "aliases": [
+    "Millennium Wheel",
+    "London Millennium Wheel"
+  ],
+  "countryCode": "GB",
+  "category": "observation-wheel",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 97,
+  "position": {
+    "x": 313.1,
+    "y": 0,
+    "z": 56.5
+  },
+  "wgs84": {
+    "lon": -0.119722,
+    "lat": 51.503333
+  },
+  "labelAnchor": {
+    "x": 313.1,
+    "y": 138.3,
+    "z": 56.5
+  },
+  "footprintRadius": 61.6,
+  "model": {
+    "section": "landmarks/london-eye.lmr",
+    "bounds": {
+      "min": [
+        -61.65,
+        -0.338,
+        -12.25
+      ],
+      "max": [
+        61.65,
+        134,
+        10
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-c64d853dc5b3",
+    "sourceSha256": "c64d853dc5b34536a38ec1767dd0550b2772cbcebe6ee9ce262681e1498105b1",
+    "validated": true,
+    "yaw": 1.4435
+  },
+  "quizCamera": {
+    "target": [
+      313.1,
+      61.8,
+      56.5
+    ],
+    "yaw": 1.4435,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      313.1,
+      61.8,
+      56.5
+    ],
+    "yaw": 1.87,
+    "zoomIndex": -1
+  },
+  "summary": "The London Eye, originally named the Millennium Wheel, is a cantilevered observation wheel on London’s South Bank along the River Thames. Standing 135 metres tall with a wheel diameter of 120 metres, it is the world’s tallest cantilevered observation wheel and attracts more than three million visitors a year. When it opened to the public in 2000 it was the world’s tallest Ferris wheel, holding that title until China’s 160-metre Star of Nanchang surpassed it in 2006.",
+  "fact": "It stands 135 metres tall with a 120-metre wheel diameter and opened to the public in 2000.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/London_Eye",
+      "title": "London Eye",
+      "language": "en",
+      "revision": "1390130533",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q160659",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

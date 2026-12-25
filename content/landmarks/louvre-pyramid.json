@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "louvre-pyramid",
+  "cityId": "paris-ile-louvre",
+  "name": "Louvre Pyramid",
+  "localName": "Pyramide du Louvre",
+  "aliases": [
+    "Pyramide du Louvre",
+    "Louvre Glass Pyramid"
+  ],
+  "countryCode": "FR",
+  "category": "museum",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 98,
+  "position": {
+    "x": -669.3,
+    "y": 0,
+    "z": -446.1
+  },
+  "wgs84": {
+    "lon": 2.335861,
+    "lat": 48.861
+  },
+  "labelAnchor": {
+    "x": -669.3,
+    "y": 25.4,
+    "z": -446.1
+  },
+  "footprintRadius": 28.9,
+  "model": {
+    "section": "landmarks/louvre-pyramid.lmr",
+    "bounds": {
+      "min": [
+        -28.942,
+        -0.092,
+        -26
+      ],
+      "max": [
+        28.942,
+        21.292,
+        26.942
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-4e6d565c5c9e",
+    "sourceSha256": "4e6d565c5c9eaba9895e0ef1faa7c926b9a7782c67c4cc40a4f2b8e0893e6f34",
+    "validated": true,
+    "yaw": -0.3638
+  },
+  "quizCamera": {
+    "target": [
+      -669.3,
+      9.8,
+      -446.1
+    ],
+    "yaw": 3,
+    "zoomIndex": 2,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 4,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -669.3,
+      9.8,
+      -446.1
+    ],
+    "yaw": 3.25,
+    "zoomIndex": 1
+  },
+  "summary": "The Louvre Pyramid is a large glass-and-metal entrance way and skylight in the Cour Napoléon, the main courtyard of the Louvre Palace in Paris. Designed by Chinese-American architect I. M. Pei, it serves as the principal entrance to the Louvre Museum, allowing daylight into the underground visitors’ hall below while opening sight lines to the surrounding classical palace architecture. It is accompanied in the courtyard by three smaller pyramids of the same style, and an Inverted Pyramid brings light to underground passageways.",
+  "fact": "The main Louvre Pyramid is surrounded by three smaller pyramids of the same style in Cour Napoléon.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Louvre_Pyramid",
+      "title": "Louvre Pyramid",
+      "language": "en",
+      "revision": "1391114809",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q13397",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

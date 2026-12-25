@@ -4,7 +4,10 @@
   "cityId": "berlin-mitte",
   "name": "Reichstag Building",
   "localName": "Reichstagsgebäude",
-  "aliases": ["Reichstagsgebäude", "Reichstag"],
+  "aliases": [
+    "Reichstagsgebäude",
+    "Reichstag"
+  ],
   "countryCode": "DE",
   "category": "parliament",
   "status": "quiz-ready",
@@ -25,7 +28,11 @@
     "z": -121.7
   },
   "explorerCamera": {
-    "target": [-940.2, 20, -121.7],
+    "target": [
+      -940.2,
+      20,
+      -121.7
+    ],
     "yaw": -1.2,
     "zoomIndex": 0
   },
@@ -56,12 +63,20 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 112,
+  "footprintRadius": 56,
   "model": {
     "section": "landmarks/reichstag-berlin.lmr",
     "bounds": {
-      "min": [-56.5, 0, -60.5],
-      "max": [56.5, 48, 60.5]
+      "min": [
+        -56.5,
+        0,
+        -60.5
+      ],
+      "max": [
+        56.5,
+        48,
+        60.5
+      ]
     },
     "sourceRevision": "atlas-landmarks-v1.0.0-f9612d46af5d",
     "sourceSha256": "f9612d46af5d29731551cd93842e2a895d6ebe6daf5fc491e94d15bd27ce9d18",
@@ -69,7 +84,11 @@
     "yaw": -1.5708
   },
   "quizCamera": {
-    "target": [-940.2, 8, -121.7],
+    "target": [
+      -940.2,
+      8,
+      -121.7
+    ],
     "yaw": -1.46,
     "zoomIndex": 1,
     "orbitSeconds": 20,

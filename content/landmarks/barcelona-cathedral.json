@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "barcelona-cathedral",
+  "cityId": "barcelona-gotic",
+  "name": "Barcelona Cathedral",
+  "localName": "Catedral de Barcelona",
+  "aliases": [
+    "Cathedral of the Holy Cross and Saint Eulalia",
+    "Catedral de la Santa Creu i Santa Eulàlia"
+  ],
+  "countryCode": "ES",
+  "category": "cathedral",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 90,
+  "position": {
+    "x": -79.7,
+    "y": 0,
+    "z": -250
+  },
+  "wgs84": {
+    "lon": 2.176389,
+    "lat": 41.383889
+  },
+  "labelAnchor": {
+    "x": -79.7,
+    "y": 87.2,
+    "z": -250
+  },
+  "footprintRadius": 45.3,
+  "model": {
+    "section": "landmarks/barcelona-cathedral.lmr",
+    "bounds": {
+      "min": [
+        -50,
+        0,
+        -17
+      ],
+      "max": [
+        40.519,
+        83.2,
+        29.482
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-922a3c0ecafd",
+    "sourceSha256": "922a3c0ecafda9dbe567e9f5c8ef5e19c4dff5de7f51b80a703557f02fbe2ef0",
+    "validated": true,
+    "yaw": 2.3831
+  },
+  "quizCamera": {
+    "target": [
+      -79.7,
+      38.3,
+      -250
+    ],
+    "yaw": 5.1618,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -79.7,
+      38.3,
+      -250
+    ],
+    "yaw": 5.15,
+    "zoomIndex": 0
+  },
+  "summary": "Barcelona Cathedral — the Cathedral of the Holy Cross and Saint Eulalia — is the seat of the Archbishop of Barcelona. Constructed from the thirteenth to the fifteenth centuries, with the principal work done in the fourteenth century, it is vaulted over five aisles as a pseudo-basilica. Its cloister, enclosing the Well of the Geese, was completed in 1448. In the late nineteenth century a neo-Gothic facade was built over the plainer exterior typical of Catalan churches, giving the cathedral its ornate spired west front.",
+  "fact": "Its cloister, completed in 1448, encloses the “Well of the Geese” (Font de les Oques).",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Barcelona_Cathedral",
+      "title": "Barcelona Cathedral",
+      "language": "en",
+      "revision": "1391415690",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q17155",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

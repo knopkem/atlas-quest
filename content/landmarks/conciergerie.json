@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "conciergerie",
+  "cityId": "paris-ile-louvre",
+  "name": "Conciergerie",
+  "localName": "Conciergerie",
+  "aliases": [
+    "La Conciergerie",
+    "Conciergerie Paris"
+  ],
+  "countryCode": "FR",
+  "category": "palace",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 82,
+  "position": {
+    "x": -72,
+    "y": 0,
+    "z": 102
+  },
+  "wgs84": {
+    "lon": 2.345556,
+    "lat": 48.856389
+  },
+  "labelAnchor": {
+    "x": -72,
+    "y": 51,
+    "z": 102
+  },
+  "footprintRadius": 33.8,
+  "model": {
+    "section": "landmarks/conciergerie.lmr",
+    "bounds": {
+      "min": [
+        -31,
+        0,
+        -19
+      ],
+      "max": [
+        36.65,
+        47,
+        30.604
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-88f8f425c898",
+    "sourceSha256": "88f8f425c8986f377cab19649a40a799d895fe091e022f4c039f22c9a3e94b12",
+    "validated": true,
+    "yaw": 0.56
+  },
+  "quizCamera": {
+    "target": [
+      -72,
+      21.6,
+      102
+    ],
+    "yaw": 0.7,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -72,
+      21.6,
+      102
+    ],
+    "yaw": 0.95,
+    "zoomIndex": 0
+  },
+  "summary": "The Conciergerie is a former courthouse and prison on the west side of the Île de la Cité in Paris, below the Palais de Justice. Originally part of the royal Palais de la Cité, which also included the Sainte-Chapelle, two large medieval halls of the palace survive within it. During the French Revolution, 2,781 prisoners — including Marie Antoinette — were imprisoned, tried and sentenced here before being sent to execution. Its medieval stone river facade and conical-roofed round towers reflect its fortified royal origins.",
+  "fact": "During the French Revolution, 2,781 prisoners, including Marie Antoinette, were imprisoned, tried and sentenced at the Conciergerie.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Conciergerie",
+      "title": "Conciergerie",
+      "language": "en",
+      "revision": "1391474461",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q138101",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

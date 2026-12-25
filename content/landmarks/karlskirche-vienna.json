@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "karlskirche-vienna",
+  "cityId": "vienna-innere-stadt",
+  "name": "Karlskirche",
+  "localName": "Karlskirche",
+  "aliases": [
+    "Charles Church Vienna",
+    "Karlskirche Wien"
+  ],
+  "countryCode": "AT",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 90,
+  "position": {
+    "x": 383.9,
+    "y": 0,
+    "z": 725.7
+  },
+  "wgs84": {
+    "lon": 16.371881,
+    "lat": 48.198281
+  },
+  "labelAnchor": {
+    "x": 383.9,
+    "y": 71.7,
+    "z": 725.7
+  },
+  "footprintRadius": 30.5,
+  "model": {
+    "section": "landmarks/karlskirche-vienna.lmr",
+    "bounds": {
+      "min": [
+        -30.5,
+        0,
+        -23
+      ],
+      "max": [
+        30.5,
+        67.7,
+        32
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-1bf0d5a4d208",
+    "sourceSha256": "1bf0d5a4d20801fdf8d0fe7cbf361586eef4f0ff592149d56519b7b0446b5190",
+    "validated": true,
+    "yaw": 0.4614
+  },
+  "quizCamera": {
+    "target": [
+      383.9,
+      31.1,
+      725.7
+    ],
+    "yaw": 0.65,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      383.9,
+      31.1,
+      725.7
+    ],
+    "yaw": 0.9,
+    "zoomIndex": 0
+  },
+  "summary": "The Karlskirche is a Baroque church on Karlsplatz in Vienna dedicated to Saint Charles Borromeo, a Counter-Reformation saint honoured as a healer of plague sufferers. Emperor Charles VI pledged to build it in 1713 after a major plague epidemic. Won in competition by Johann Bernhard Fischer von Erlach and completed by his son Joseph Emanuel in 1737, its facade boldly unites a Greek temple portico, side tower pavilions and a broad Baroque dome on a high drum, flanked by two monumental columns inspired by Trajan’s Column in Rome.",
+  "fact": "Its two monumental flanking columns, crafted by Lorenzo Mattielli, were inspired by Trajan’s Column in Rome.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Karlskirche",
+      "title": "Karlskirche",
+      "language": "en",
+      "revision": "1389599624",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q408847",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

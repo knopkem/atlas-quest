@@ -4,7 +4,10 @@
   "cityId": "leipzig-center",
   "name": "Kroch High-rise",
   "localName": "Krochhochhaus",
-  "aliases": ["Kroch-Hochhaus", "Kroch Building"],
+  "aliases": [
+    "Kroch-Hochhaus",
+    "Kroch Building"
+  ],
   "countryCode": "DE",
   "category": "tower",
   "status": "quiz-ready",
@@ -25,7 +28,11 @@
     "z": -14.1
   },
   "explorerCamera": {
-    "target": [234.8, 30.25, -14.1],
+    "target": [
+      234.8,
+      30.25,
+      -14.1
+    ],
     "yaw": -1.1,
     "zoomIndex": 2
   },
@@ -56,12 +63,20 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 22,
+  "footprintRadius": 11,
   "model": {
     "section": "landmarks/krochhochhaus-leipzig.lmr",
     "bounds": {
-      "min": [-11.7, 0, -8.7],
-      "max": [11.7, 43.1, 8.7]
+      "min": [
+        -11.7,
+        0,
+        -8.7
+      ],
+      "max": [
+        11.7,
+        43.1,
+        8.7
+      ]
     },
     "sourceRevision": "atlas-landmarks-v1.0.0-8547613e18cc",
     "sourceSha256": "8547613e18ccb2950a400ccb11fe6a988fb9204c8a107f973a8d857ba264881a",
@@ -69,7 +84,11 @@
     "yaw": -1.5708
   },
   "quizCamera": {
-    "target": [234.8, 30.3, -14.1],
+    "target": [
+      234.8,
+      30.3,
+      -14.1
+    ],
     "yaw": -1.35,
     "zoomIndex": 2,
     "orbitSeconds": 20,

@@ -1,6 +1,54 @@
 {
-  "contentVersion": "2026.12.25.1",
+  "contentVersion": "2026.12.25.2",
   "cities": [
+    {
+      "id": "berlin-mitte",
+      "name": "Berlin",
+      "countryCode": "DE",
+      "mapDir": ".cache/maps/berlin-mitte",
+      "bundlePath": "cities/berlin-mitte.pack",
+      "previewPath": "previews/berlin-mitte.png"
+    },
+    {
+      "id": "vienna-innere-stadt",
+      "name": "Vienna",
+      "countryCode": "AT",
+      "mapDir": ".cache/maps/vienna-innere-stadt",
+      "bundlePath": "cities/vienna-innere-stadt.pack",
+      "previewPath": "previews/vienna-innere-stadt.png"
+    },
+    {
+      "id": "paris-ile-louvre",
+      "name": "Paris",
+      "countryCode": "FR",
+      "mapDir": ".cache/maps/paris-ile-louvre",
+      "bundlePath": "cities/paris-ile-louvre.pack",
+      "previewPath": "previews/paris-ile-louvre.png"
+    },
+    {
+      "id": "amsterdam-centrum",
+      "name": "Amsterdam",
+      "countryCode": "NL",
+      "mapDir": ".cache/maps/amsterdam-centrum",
+      "bundlePath": "cities/amsterdam-centrum.pack",
+      "previewPath": "previews/amsterdam-centrum.png"
+    },
+    {
+      "id": "barcelona-gotic",
+      "name": "Barcelona",
+      "countryCode": "ES",
+      "mapDir": ".cache/maps/barcelona-gotic",
+      "bundlePath": "cities/barcelona-gotic.pack",
+      "previewPath": "previews/barcelona-gotic.png"
+    },
+    {
+      "id": "copenhagen-indre-by",
+      "name": "Copenhagen",
+      "countryCode": "DK",
+      "mapDir": ".cache/maps/copenhagen-indre-by",
+      "bundlePath": "cities/copenhagen-indre-by.pack",
+      "previewPath": "previews/copenhagen-indre-by.png"
+    },
     {
       "id": "prague-old-town",
       "name": "Prague",
@@ -10,20 +58,20 @@
       "previewPath": "previews/prague-old-town.png"
     },
     {
+      "id": "london-westminster",
+      "name": "London",
+      "countryCode": "GB",
+      "mapDir": ".cache/maps/london-westminster",
+      "bundlePath": "cities/london-westminster.pack",
+      "previewPath": "previews/london-westminster.png"
+    },
+    {
       "id": "leipzig-center",
       "name": "Leipzig",
       "countryCode": "DE",
       "mapDir": "public/maps/leipzig-center",
       "bundlePath": "cities/leipzig-center.pack",
       "previewPath": "previews/leipzig-center.png"
-    },
-    {
-      "id": "berlin-mitte",
-      "name": "Berlin",
-      "countryCode": "DE",
-      "mapDir": ".cache/maps/berlin-mitte",
-      "bundlePath": "cities/berlin-mitte.pack",
-      "previewPath": "previews/berlin-mitte.png"
     }
   ]
 }

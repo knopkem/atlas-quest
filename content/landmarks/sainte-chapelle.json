@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "sainte-chapelle",
+  "cityId": "paris-ile-louvre",
+  "name": "Sainte-Chapelle",
+  "localName": "Sainte-Chapelle",
+  "aliases": [
+    "Holy Chapel Paris",
+    "Sainte Chapelle"
+  ],
+  "countryCode": "FR",
+  "category": "chapel",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 86,
+  "position": {
+    "x": 1,
+    "y": 0,
+    "z": 178.3
+  },
+  "wgs84": {
+    "lon": 2.345028,
+    "lat": 48.855369
+  },
+  "labelAnchor": {
+    "x": 1,
+    "y": 79.8,
+    "z": 178.3
+  },
+  "footprintRadius": 24.3,
+  "model": {
+    "section": "landmarks/sainte-chapelle.lmr",
+    "bounds": {
+      "min": [
+        -12,
+        0,
+        -28.5
+      ],
+      "max": [
+        12,
+        75.8,
+        20
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-7036766864e7",
+    "sourceSha256": "7036766864e73d205ecb6144fc9e9518cf6a7f5aa58a7a7ee2a4d7bfedbc9577",
+    "validated": true,
+    "yaw": 0
+  },
+  "quizCamera": {
+    "target": [
+      1,
+      34.9,
+      178.3
+    ],
+    "yaw": 0.2,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      1,
+      34.9,
+      178.3
+    ],
+    "yaw": 0.45,
+    "zoomIndex": 0
+  },
+  "summary": "The Sainte-Chapelle, or Holy Chapel, is a royal chapel on the Île de la Cité in the Seine in Paris. It belonged to the medieval Palais de la Cité, the Kings of France’s main residence until the fourteenth century. Built between 1238 and 1248, King Louis IX commissioned it to house his Passion relics, including the Crown of Thorns, one of medieval Christendom’s most important relics. Its jewel-like upper chapel combines soaring lancet stained-glass windows with a steep roof and slender spire.",
+  "fact": "King Louis IX commissioned it between 1238 and 1248 to house his Passion relics, including the Crown of Thorns.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sainte-Chapelle",
+      "title": "Sainte-Chapelle",
+      "language": "en",
+      "revision": "1390139974",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q193193",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

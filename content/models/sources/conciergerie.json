@@ -1,0 +1,42 @@
+{
+  "landmarkId": "conciergerie",
+  "cityId": "paris-ile-louvre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.56,
+  "positionLocal": {
+    "x": -72,
+    "z": 102
+  },
+  "scaleNote": "Medieval royal fortress river facade (~62×38 m stone body) with round conical-roof towers and corner clock tower.",
+  "triangleCount": 1292,
+  "boundsLocal": {
+    "min": [
+      -31,
+      0,
+      -19
+    ],
+    "max": [
+      36.65,
+      47,
+      30.604
+    ]
+  },
+  "references": [
+    {
+      "title": "Conciergerie (former courthouse and prison on west of Île de la Cité)",
+      "url": "https://en.wikipedia.org/wiki/Conciergerie"
+    },
+    {
+      "title": "OSM building footprints around Conciergerie / Cour d’assise (-69.5, 104.2)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

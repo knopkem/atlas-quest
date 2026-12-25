@@ -1,0 +1,42 @@
+{
+  "landmarkId": "hotel-de-ville-paris",
+  "cityId": "paris-ile-louvre",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 1.57,
+  "positionLocal": {
+    "x": 550.7,
+    "z": 63.8
+  },
+  "scaleNote": "Renaissance Revival town hall (~80×40 m main facade) with steep slate pavilion roofs, dormers and central clock belfry.",
+  "triangleCount": 1316,
+  "boundsLocal": {
+    "min": [
+      -41,
+      0,
+      -20
+    ],
+    "max": [
+      41,
+      61,
+      21
+    ]
+  },
+  "references": [
+    {
+      "title": "Hôtel de Ville, Paris (rebuilt 1874–1882 after 1871 fire following original design)",
+      "url": "https://en.wikipedia.org/wiki/H%C3%B4tel_de_Ville,_Paris"
+    },
+    {
+      "title": "OSM Hôtel de Ville footprint centre (550.7, 63.8)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

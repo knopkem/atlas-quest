@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "columbus-monument-barcelona",
+  "cityId": "barcelona-gotic",
+  "name": "Columbus Monument, Barcelona",
+  "localName": "Monument a Colom",
+  "aliases": [
+    "Mirador de Colom",
+    "Monumento a Colón"
+  ],
+  "countryCode": "ES",
+  "category": "monument",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 85,
+  "position": {
+    "x": 35.34,
+    "y": 0,
+    "z": 644.76
+  },
+  "wgs84": {
+    "lon": 2.177761,
+    "lat": 41.375803
+  },
+  "labelAnchor": {
+    "x": 35.34,
+    "y": 64,
+    "z": 644.76
+  },
+  "footprintRadius": 11,
+  "model": {
+    "section": "landmarks/columbus-monument-barcelona.lmr",
+    "bounds": {
+      "min": [
+        -11,
+        0,
+        -11
+      ],
+      "max": [
+        11,
+        59.96,
+        11
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-120312eefa8a",
+    "sourceSha256": "120312eefa8a91e4113f7c4e38176185ef2db54f30783c617e66471ede4a0253",
+    "validated": true,
+    "yaw": 0
+  },
+  "quizCamera": {
+    "target": [
+      35.34,
+      27.6,
+      644.76
+    ],
+    "yaw": 0.524,
+    "zoomIndex": 2,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 4,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      35.34,
+      27.6,
+      644.76
+    ],
+    "yaw": 0.774,
+    "zoomIndex": 1
+  },
+  "summary": "The Columbus Monument — Monument a Colom in Catalan, also known as Mirador de Colón — is a 60-metre-tall monument at the lower end of La Rambla in Barcelona. Constructed for the 1888 Exposición Universal de Barcelona, it honours Christopher Columbus in connection with his first voyage to the Americas and recalls that Columbus reported to Queen Isabella I and King Ferdinand V in Barcelona after that voyage. A tall column rises above an ornamental stepped plinth to a bronze statue of Columbus at its summit.",
+  "fact": "It stands 60 metres tall and was constructed for the 1888 Barcelona Universal Exposition.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Columbus_Monument,_Barcelona",
+      "title": "Columbus Monument, Barcelona",
+      "language": "en",
+      "revision": "1392725164",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2288815",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

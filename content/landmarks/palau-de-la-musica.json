@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "palau-de-la-musica",
+  "cityId": "barcelona-gotic",
+  "name": "Palau de la Música Catalana",
+  "localName": "Palau de la Música Catalana",
+  "aliases": [
+    "Palace of Catalan Music",
+    "Palau de la Musica"
+  ],
+  "countryCode": "ES",
+  "category": "concert-hall",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 88,
+  "position": {
+    "x": -178.38,
+    "y": 0,
+    "z": -666.7
+  },
+  "wgs84": {
+    "lon": 2.175278,
+    "lat": 41.387667
+  },
+  "labelAnchor": {
+    "x": -178.38,
+    "y": 40.5,
+    "z": -666.7
+  },
+  "footprintRadius": 18,
+  "model": {
+    "section": "landmarks/palau-de-la-musica.lmr",
+    "bounds": {
+      "min": [
+        -18,
+        0,
+        -15
+      ],
+      "max": [
+        18,
+        36.5,
+        18.6
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-f456e0ecad22",
+    "sourceSha256": "f456e0ecad223f96c39dcd0fde89784b2e1b28dd8495fef06da791d60c817ffb",
+    "validated": true,
+    "yaw": 2.313
+  },
+  "quizCamera": {
+    "target": [
+      -178.38,
+      16.8,
+      -666.7
+    ],
+    "yaw": 2.4,
+    "zoomIndex": 3,
+    "orbitSeconds": 20,
+    "minZoomIndex": 2,
+    "maxZoomIndex": 5,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -178.38,
+      16.8,
+      -666.7
+    ],
+    "yaw": 2.65,
+    "zoomIndex": 2
+  },
+  "summary": "The Palau de la Música Catalana — Palace of Catalan Music — is a concert hall in Barcelona designed in the Catalan modernista style by architect Lluís Domènech i Montaner. Built between 1905 and 1908 for the choral society Orfeó Català, founded in 1891 during the cultural movement known as the Renaixença, it was inaugurated on 9 February 1908. Its warm brick facade is animated by sculptural detail, tall arched mosaic-glass windows and a projecting glazed bay, crowned by a decorative lantern above its tiled roof.",
+  "fact": "It was built from 1905 to 1908 for Orfeó Català and inaugurated on 9 February 1908.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Palau_de_la_M%C3%BAsica_Catalana",
+      "title": "Palau de la Música Catalana",
+      "language": "en",
+      "revision": "1385417118",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q327940",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

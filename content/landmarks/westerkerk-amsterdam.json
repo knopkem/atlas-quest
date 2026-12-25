@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "westerkerk-amsterdam",
+  "cityId": "amsterdam-centrum",
+  "name": "Westerkerk",
+  "localName": "Westerkerk",
+  "aliases": [
+    "Western Church Amsterdam",
+    "Westertoren"
+  ],
+  "countryCode": "NL",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 84,
+  "position": {
+    "x": -552.5,
+    "y": 0,
+    "z": -198.98
+  },
+  "wgs84": {
+    "lon": 4.8839,
+    "lat": 52.3745
+  },
+  "labelAnchor": {
+    "x": -552.5,
+    "y": 90.6,
+    "z": -198.98
+  },
+  "footprintRadius": 29,
+  "model": {
+    "section": "landmarks/westerkerk-amsterdam.lmr",
+    "bounds": {
+      "min": [
+        -25,
+        0,
+        -31.93
+      ],
+      "max": [
+        33,
+        86.6,
+        23
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-4067b80147a3",
+    "sourceSha256": "4067b80147a336ed30d71ff471e3aa793044be4fa5d10e0479f63e6acbe06b94",
+    "validated": true,
+    "yaw": 1.52
+  },
+  "quizCamera": {
+    "target": [
+      -552.5,
+      39.8,
+      -198.98
+    ],
+    "yaw": 0.7854,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -552.5,
+      39.8,
+      -198.98
+    ],
+    "yaw": 1.55,
+    "zoomIndex": 0
+  },
+  "summary": "The Westerkerk, or Western Church, is a Reformed Protestant church in central Amsterdam’s Grachtengordel, near the Jordaan between Prinsengracht and Keizersgracht. Built from 1620 to 1631 to designs by Hendrick de Keyser in Renaissance style, it was among the first purpose-built Protestant churches and remains the largest church in the Netherlands built for Protestants. Its cruciform plan, formed from two linked Greek crosses, measures 58 by 29 metres. The Westertoren tower, 87 metres tall, is Amsterdam’s highest church tower.",
+  "fact": "Its Westertoren is 87 metres tall — the highest church tower in Amsterdam.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Westerkerk",
+      "title": "Westerkerk",
+      "language": "en",
+      "revision": "1381235887",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1130722",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

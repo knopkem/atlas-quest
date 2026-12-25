@@ -4,7 +4,10 @@
   "cityId": "leipzig-center",
   "name": "Paulinum",
   "localName": "Paulinum",
-  "aliases": ["Paulinum Leipzig", "Paulinerkirche replacement"],
+  "aliases": [
+    "Paulinum Leipzig",
+    "Paulinerkirche replacement"
+  ],
   "countryCode": "DE",
   "category": "university",
   "status": "quiz-ready",
@@ -25,7 +28,11 @@
     "z": 84
   },
   "explorerCamera": {
-    "target": [187.7, 31.75, 84],
+    "target": [
+      187.7,
+      31.75,
+      84
+    ],
     "yaw": 0.7,
     "zoomIndex": 1
   },
@@ -56,12 +63,20 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 54,
+  "footprintRadius": 27,
   "model": {
     "section": "landmarks/paulinum-leipzig.lmr",
     "bounds": {
-      "min": [-21, 0, -12.5],
-      "max": [21.57, 55, 21]
+      "min": [
+        -21,
+        0,
+        -12.5
+      ],
+      "max": [
+        21.57,
+        55,
+        21
+      ]
     },
     "sourceRevision": "atlas-landmarks-v1.0.0-721d31caeedf",
     "sourceSha256": "721d31caeedfd37bb336a0dad3632e7f21d49a577d9cb0b91429a00f3e48abf5",
@@ -69,7 +84,11 @@
     "yaw": -0.23
   },
   "quizCamera": {
-    "target": [187.7, 30.8, 84],
+    "target": [
+      187.7,
+      30.8,
+      84
+    ],
     "yaw": 0.88,
     "zoomIndex": 1,
     "orbitSeconds": 20,

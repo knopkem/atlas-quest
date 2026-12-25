@@ -4,7 +4,10 @@
   "cityId": "prague-old-town",
   "name": "Estates Theatre",
   "localName": "Stavovské divadlo",
-  "aliases": ["Stavovské divadlo", "Estates Theatre Prague"],
+  "aliases": [
+    "Stavovské divadlo",
+    "Estates Theatre Prague"
+  ],
   "countryCode": "CZ",
   "category": "theatre",
   "status": "quiz-ready",
@@ -25,7 +28,11 @@
     "z": 204.5
   },
   "explorerCamera": {
-    "target": [203, 13, 204.5],
+    "target": [
+      203,
+      13,
+      204.5
+    ],
     "yaw": -1.05,
     "zoomIndex": 2
   },
@@ -56,12 +63,20 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 52,
+  "footprintRadius": 26,
   "model": {
     "section": "landmarks/estates-theatre.lmr",
     "bounds": {
-      "min": [-20.75, 0, -28],
-      "max": [20.75, 28.84, 21.59]
+      "min": [
+        -20.75,
+        0,
+        -28
+      ],
+      "max": [
+        20.75,
+        28.84,
+        21.59
+      ]
     },
     "sourceRevision": "atlas-landmarks-v1.0.0-bb294d18899f",
     "sourceSha256": "bb294d18899f61b2ced7b861be347e63ee86476d8456d8e6da3c11e8d88dd925",
@@ -69,7 +84,11 @@
     "yaw": -1.5708
   },
   "quizCamera": {
-    "target": [203, 12, 204.5],
+    "target": [
+      203,
+      12,
+      204.5
+    ],
     "yaw": -1.36,
     "zoomIndex": 3,
     "orbitSeconds": 20,

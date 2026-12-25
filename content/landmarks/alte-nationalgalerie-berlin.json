@@ -4,7 +4,10 @@
   "cityId": "berlin-mitte",
   "name": "Alte Nationalgalerie",
   "localName": "Alte Nationalgalerie",
-  "aliases": ["Old National Gallery Berlin", "National Gallery Museum Island"],
+  "aliases": [
+    "Old National Gallery Berlin",
+    "National Gallery Museum Island"
+  ],
   "countryCode": "DE",
   "category": "museum",
   "status": "exploration-only",
@@ -25,7 +28,11 @@
     "z": -368.06
   },
   "explorerCamera": {
-    "target": [565.2, 14, -368.06],
+    "target": [
+      565.2,
+      14,
+      -368.06
+    ],
     "yaw": 0.7,
     "zoomIndex": 1
   },

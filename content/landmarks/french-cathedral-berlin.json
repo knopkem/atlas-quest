@@ -4,7 +4,10 @@
   "cityId": "berlin-mitte",
   "name": "French Cathedral",
   "localName": "Französischer Dom",
-  "aliases": ["Französischer Dom", "French Church of Friedrichstadt"],
+  "aliases": [
+    "Französischer Dom",
+    "French Church of Friedrichstadt"
+  ],
   "countryCode": "DE",
   "category": "church",
   "status": "quiz-ready",
@@ -25,7 +28,11 @@
     "z": 345.1
   },
   "explorerCamera": {
-    "target": [159.9, 23, 345.1],
+    "target": [
+      159.9,
+      23,
+      345.1
+    ],
     "yaw": 0.1,
     "zoomIndex": 1
   },
@@ -56,12 +63,20 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 40,
+  "footprintRadius": 20,
   "model": {
     "section": "landmarks/french-cathedral-berlin.lmr",
     "bounds": {
-      "min": [-17, 0, -10.5],
-      "max": [11.2, 51.5, 10.5]
+      "min": [
+        -17,
+        0,
+        -10.5
+      ],
+      "max": [
+        11.2,
+        51.5,
+        10.5
+      ]
     },
     "sourceRevision": "atlas-landmarks-v1.0.0-3bf3c939daf7",
     "sourceSha256": "3bf3c939daf7cf80b502b510224f5fe0bd58803bcaa8239bfc4339d22a0a48bc",
@@ -69,7 +84,11 @@
     "yaw": 0.25
   },
   "quizCamera": {
-    "target": [159.9, 21, 345.1],
+    "target": [
+      159.9,
+      21,
+      345.1
+    ],
     "yaw": -1.02,
     "zoomIndex": 2,
     "orbitSeconds": 20,

@@ -1,0 +1,42 @@
+{
+  "landmarkId": "palau-generalitat-barcelona",
+  "cityId": "barcelona-gotic",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.844,
+  "positionLocal": {
+    "x": -59.9,
+    "z": -145.8
+  },
+  "scaleNote": "Gothic/Renaissance palazzo block (~35×32 m, matching BLD1 block 37×41 m) with arched gallery facade and clock pediment.",
+  "triangleCount": 1624,
+  "boundsLocal": {
+    "min": [
+      -17.5,
+      0,
+      -15.5
+    ],
+    "max": [
+      17.5,
+      37.5,
+      15.5
+    ]
+  },
+  "references": [
+    {
+      "title": "Palace of the Generalitat of Catalonia (medieval palace still functioning as a seat of government)",
+      "url": "https://en.wikipedia.org/wiki/Palace_of_the_Generalitat_of_Catalonia"
+    },
+    {
+      "title": "OSM building block footprint centre (-59.9, -145.8), 37×41 m",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

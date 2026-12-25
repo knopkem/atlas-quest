@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "royal-palace-amsterdam",
+  "cityId": "amsterdam-centrum",
+  "name": "Royal Palace of Amsterdam",
+  "localName": "Koninklijk Paleis Amsterdam",
+  "aliases": [
+    "Paleis op de Dam",
+    "Koninklijk Paleis van Amsterdam"
+  ],
+  "countryCode": "NL",
+  "category": "palace",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 92,
+  "position": {
+    "x": -48.5,
+    "y": 0,
+    "z": -41.3
+  },
+  "wgs84": {
+    "lon": 4.891361,
+    "lat": 52.373167
+  },
+  "labelAnchor": {
+    "x": -48.5,
+    "y": 50.8,
+    "z": -41.3
+  },
+  "footprintRadius": 29,
+  "model": {
+    "section": "landmarks/royal-palace-amsterdam.lmr",
+    "bounds": {
+      "min": [
+        -29,
+        0,
+        -27
+      ],
+      "max": [
+        29,
+        46.8,
+        27
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-cbb3ab785da8",
+    "sourceSha256": "cbb3ab785da8298f545ed76c012844de25a3fcce1c57af9d6b8ee7c1a9c57ec7",
+    "validated": true,
+    "yaw": 1.57
+  },
+  "quizCamera": {
+    "target": [
+      -48.5,
+      21.5,
+      -41.3
+    ],
+    "yaw": 1.1,
+    "zoomIndex": 2,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 4,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -48.5,
+      21.5,
+      -41.3
+    ],
+    "yaw": 1.75,
+    "zoomIndex": 1
+  },
+  "summary": "The Royal Palace of Amsterdam stands on the west side of Dam Square, opposite the War Memorial and next to the Nieuwe Kerk. Built in the mid-seventeenth century as the city’s new town hall, it is one of three palaces in the Netherlands placed at the monarch’s disposal by Act of Parliament. It became a royal palace only in 1808, during Napoleon’s empire. Its classical stone facade is crowned by a pediment and a small domed cupola.",
+  "fact": "Built in the seventeenth century as Amsterdam’s town hall, it became a royal palace only in 1808.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Royal_Palace_of_Amsterdam",
+      "title": "Royal Palace of Amsterdam",
+      "language": "en",
+      "revision": "1379786370",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1056152",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

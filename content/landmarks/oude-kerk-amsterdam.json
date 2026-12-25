@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "oude-kerk-amsterdam",
+  "cityId": "amsterdam-centrum",
+  "name": "Oude Kerk, Amsterdam",
+  "localName": "Oude Kerk",
+  "aliases": [
+    "Old Church Amsterdam",
+    "Oude Kerk Amsterdam"
+  ],
+  "countryCode": "NL",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 80,
+  "position": {
+    "x": 408.8,
+    "y": 0,
+    "z": -176.16
+  },
+  "wgs84": {
+    "lon": 4.898056,
+    "lat": 52.374167
+  },
+  "labelAnchor": {
+    "x": 408.8,
+    "y": 71.2,
+    "z": -176.16
+  },
+  "footprintRadius": 36.8,
+  "model": {
+    "section": "landmarks/oude-kerk-amsterdam.lmr",
+    "bounds": {
+      "min": [
+        -31.5,
+        0,
+        -14
+      ],
+      "max": [
+        42.023,
+        67.2,
+        14
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-e37fe5090727",
+    "sourceSha256": "e37fe5090727e877c914fd16d8012e388b4ff7bbde3eb9e220ae4db5f79a7100",
+    "validated": true,
+    "yaw": -3.08
+  },
+  "quizCamera": {
+    "target": [
+      408.8,
+      30.9,
+      -176.16
+    ],
+    "yaw": 0.0404,
+    "zoomIndex": 2,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 4,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      408.8,
+      30.9,
+      -176.16
+    ],
+    "yaw": 6.05,
+    "zoomIndex": 1
+  },
+  "summary": "The Oude Kerk, meaning Old Church, is a Reformed church in Amsterdam’s De Wallen quarter and the city’s oldest parish church. It is also the oldest building in Amsterdam: founded around 1213 and consecrated in 1306 as a Roman Catholic church under Saint Nicholas. After the Reformation in 1578 it became a Reformed Calvinist church, a role it retains today. Since 2012 it has also hosted contemporary art exhibitions, while its slender brick tower rises above Oudekerksplein.",
+  "fact": "Founded around 1213 and consecrated in 1306, it is both Amsterdam’s oldest parish church and its oldest building.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Oude_Kerk,_Amsterdam",
+      "title": "Oude Kerk, Amsterdam",
+      "language": "en",
+      "revision": "1372378193",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q623558",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

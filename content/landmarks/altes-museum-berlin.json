@@ -4,7 +4,10 @@
   "cityId": "berlin-mitte",
   "name": "Altes Museum",
   "localName": "Altes Museum",
-  "aliases": ["Old Museum Berlin", "Altes Museum Berlin"],
+  "aliases": [
+    "Old Museum Berlin",
+    "Altes Museum Berlin"
+  ],
   "countryCode": "DE",
   "category": "museum",
   "status": "exploration-only",
@@ -25,7 +28,11 @@
     "z": -216.16
   },
   "explorerCamera": {
-    "target": [601.47, 14, -216.16],
+    "target": [
+      601.47,
+      14,
+      -216.16
+    ],
     "yaw": 0.7,
     "zoomIndex": 1
   },

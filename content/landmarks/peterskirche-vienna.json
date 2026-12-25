@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 1,
+  "id": "peterskirche-vienna",
+  "cityId": "vienna-innere-stadt",
+  "name": "St. Peter's Church, Vienna",
+  "localName": "Peterskirche",
+  "aliases": [
+    "Peterskirche Wien"
+  ],
+  "countryCode": "AT",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 80,
+  "position": {
+    "x": 244.1,
+    "y": 0,
+    "z": -516.1
+  },
+  "wgs84": {
+    "lon": 16.37,
+    "lat": 48.209444
+  },
+  "labelAnchor": {
+    "x": 244.1,
+    "y": 59.8,
+    "z": -516.1
+  },
+  "footprintRadius": 27,
+  "model": {
+    "section": "landmarks/peterskirche-vienna.lmr",
+    "bounds": {
+      "min": [
+        -14.4,
+        0,
+        -22
+      ],
+      "max": [
+        14.4,
+        55.8,
+        32
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-c97363496407",
+    "sourceSha256": "c9736349640736d821cbb0acc64f5f7309480a3bc91aafea5d8e4e34b7da4e19",
+    "validated": true,
+    "yaw": -0.8948
+  },
+  "quizCamera": {
+    "target": [
+      244.1,
+      25.7,
+      -516.1
+    ],
+    "yaw": -0.7,
+    "zoomIndex": 3,
+    "orbitSeconds": 20,
+    "minZoomIndex": 2,
+    "maxZoomIndex": 5,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      244.1,
+      25.7,
+      -516.1
+    ],
+    "yaw": -0.45,
+    "zoomIndex": 2
+  },
+  "summary": "St. Peter's Church, known in German as the Peterskirche, is a Baroque Roman Catholic parish church tucked into the dense streets of Vienna's historic centre. A church dedicated to Saint Peter in Vienna is first mentioned in written sources in 1137, on a site already associated with earlier Romanesque worship. The old medieval church burned down in 1661, prompting the decision to build a new church. Since 1970 the parish has been cared for by priests of Opus Dei, to whom Archbishop Franz Cardinal König transferred it.",
+  "fact": "A church of Saint Peter in Vienna is first mentioned in 1137, and the medieval predecessor burned down in 1661.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Peterskirche,_Vienna",
+      "title": "Peterskirche, Vienna",
+      "language": "en",
+      "revision": "1367242146",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q693884",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

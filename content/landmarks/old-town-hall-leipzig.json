@@ -4,7 +4,10 @@
   "cityId": "leipzig-center",
   "name": "Old Town Hall",
   "localName": "Altes Rathaus",
-  "aliases": ["Altes Rathaus Leipzig", "Leipzig Old Town Hall"],
+  "aliases": [
+    "Altes Rathaus Leipzig",
+    "Leipzig Old Town Hall"
+  ],
   "countryCode": "DE",
   "category": "town-hall",
   "status": "quiz-ready",
@@ -25,7 +28,11 @@
     "z": -63.8
   },
   "explorerCamera": {
-    "target": [-80.1, 23.25, -63.8],
+    "target": [
+      -80.1,
+      23.25,
+      -63.8
+    ],
     "yaw": -1.2,
     "zoomIndex": 0
   },
@@ -56,12 +63,20 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 94,
+  "footprintRadius": 47,
   "model": {
     "section": "landmarks/old-town-hall-leipzig.lmr",
     "bounds": {
-      "min": [-47.1, 0, -10.9],
-      "max": [47.1, 42.7, 12.64]
+      "min": [
+        -47.1,
+        0,
+        -10.9
+      ],
+      "max": [
+        47.1,
+        42.7,
+        12.64
+      ]
     },
     "sourceRevision": "atlas-landmarks-v1.0.0-0edc68c41c60",
     "sourceSha256": "0edc68c41c60e312cb7277c0ab073f20ee33388ca51460adc4bdbca5cadfc60e",
@@ -69,7 +84,11 @@
     "yaw": -1.6
   },
   "quizCamera": {
-    "target": [-80.1, 24.3, -63.8],
+    "target": [
+      -80.1,
+      24.3,
+      -63.8
+    ],
     "yaw": -1.52,
     "zoomIndex": 1,
     "orbitSeconds": 20,

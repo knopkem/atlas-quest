@@ -42,7 +42,7 @@ export function obb2dOverlap(a: Rect2D, b: Rect2D): boolean {
   return true;
 }
 
-export function landmarkWorldRect(fp: LandmarkFootprint, insetScale = 1.03): Rect2D {
+export function landmarkWorldRect(fp: LandmarkFootprint, insetScale = 1.15): Rect2D {
   const localCenterX = (fp.localMin[0] + fp.localMax[0]) * 0.5;
   const localCenterZ = (fp.localMin[2] + fp.localMax[2]) * 0.5;
   const cos = Math.cos(fp.yaw);

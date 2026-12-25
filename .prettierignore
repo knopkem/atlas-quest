@@ -4,3 +4,9 @@ dist/
 target/
 public/maps/**
 PLAN.md
+content/landmarks/**
+content/models/sources/**
+content/models/compiled-manifest.json
+content/candidates/**
+public/content/**
+content/camera-presets.json

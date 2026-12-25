@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "hotel-de-ville-paris",
+  "cityId": "paris-ile-louvre",
+  "name": "Hôtel de Ville, Paris",
+  "localName": "Hôtel de Ville",
+  "aliases": [
+    "Paris City Hall",
+    "Hôtel de Ville de Paris"
+  ],
+  "countryCode": "FR",
+  "category": "town-hall",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 84,
+  "position": {
+    "x": 550.7,
+    "y": 0,
+    "z": 63.8
+  },
+  "wgs84": {
+    "lon": 2.352222,
+    "lat": 48.856389
+  },
+  "labelAnchor": {
+    "x": 550.7,
+    "y": 65,
+    "z": 63.8
+  },
+  "footprintRadius": 41,
+  "model": {
+    "section": "landmarks/hotel-de-ville-paris.lmr",
+    "bounds": {
+      "min": [
+        -41,
+        0,
+        -20
+      ],
+      "max": [
+        41,
+        61,
+        21
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-c954692d3f03",
+    "sourceSha256": "c954692d3f03c8e7d6876f00a691e916502c221bfe4d656778eeb088ecab6904",
+    "validated": true,
+    "yaw": 1.57
+  },
+  "quizCamera": {
+    "target": [
+      550.7,
+      28.1,
+      63.8
+    ],
+    "yaw": 1.65,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      550.7,
+      28.1,
+      63.8
+    ],
+    "yaw": 1.9,
+    "zoomIndex": 0
+  },
+  "summary": "The Hôtel de Ville is the city hall of Paris, standing on Place de l’Hôtel-de-Ville – Esplanade de la Libération in the 4th arrondissement. Its south wing was begun under Francis I in 1535 until 1551, and its north wing built under Henry IV and Louis XIII between 1605 and 1628. Burned together with the city archives during the Paris Commune in May 1871, its exterior was rebuilt between 1874 and 1882 following the original Renaissance design but larger. Steep slate roofs and pavilion towers crown its ornate facade.",
+  "fact": "After burning during the Paris Commune in May 1871, its exterior was rebuilt from 1874 to 1882 following the original design.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/H%C3%B4tel_de_Ville,_Paris",
+      "title": "Hôtel de Ville, Paris",
+      "language": "en",
+      "revision": "1391420495",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q640968",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

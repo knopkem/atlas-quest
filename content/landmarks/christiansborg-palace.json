@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "christiansborg-palace",
+  "cityId": "copenhagen-indre-by",
+  "name": "Christiansborg Palace",
+  "localName": "Christiansborg Slot",
+  "aliases": [
+    "Christiansborg Slot",
+    "Christiansborg"
+  ],
+  "countryCode": "DK",
+  "category": "palace",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 88,
+  "position": {
+    "x": -60,
+    "y": 0,
+    "z": 225
+  },
+  "wgs84": {
+    "lon": 12.578889,
+    "lat": 55.675833
+  },
+  "labelAnchor": {
+    "x": -60,
+    "y": 106.4,
+    "z": 225
+  },
+  "footprintRadius": 43,
+  "model": {
+    "section": "landmarks/christiansborg-palace.lmr",
+    "bounds": {
+      "min": [
+        -43,
+        0,
+        -27
+      ],
+      "max": [
+        43,
+        102.4,
+        27
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-996c12e7fb1c",
+    "sourceSha256": "996c12e7fb1c970206987878b95e3e5a53e5ad68fe5cb3f0e73564f3868e274f",
+    "validated": true,
+    "yaw": 0.574
+  },
+  "quizCamera": {
+    "target": [
+      -60,
+      47.1,
+      225
+    ],
+    "yaw": 1,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -60,
+      47.1,
+      225
+    ],
+    "yaw": 1.25,
+    "zoomIndex": -1
+  },
+  "summary": "Christiansborg Palace stands on the islet of Slotsholmen in central Copenhagen and combines royal and state functions on a scale matched by few buildings anywhere. It is the seat of the Danish Parliament (Folketinget), the Prime Minister’s Office and the Supreme Court of Denmark. Parts of the palace are also used by the monarch, including the Royal Reception Rooms, the Palace Chapel and the Royal Stables. Its pale facades, green copper roofs and tall spire define the historic island skyline.",
+  "fact": "It is the only building in the world housing all three branches of government — executive, legislative and judicial.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Christiansborg_Palace",
+      "title": "Christiansborg Palace",
+      "language": "en",
+      "revision": "1391830107",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q940733",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

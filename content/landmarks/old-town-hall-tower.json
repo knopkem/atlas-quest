@@ -4,7 +4,10 @@
   "cityId": "prague-old-town",
   "name": "Old Town Hall Tower",
   "localName": "Staroměstská radnice",
-  "aliases": ["Staroměstská radnice", "Prague Old Town Hall Tower"],
+  "aliases": [
+    "Staroměstská radnice",
+    "Prague Old Town Hall Tower"
+  ],
   "countryCode": "CZ",
   "category": "tower",
   "status": "quiz-ready",
@@ -25,7 +28,11 @@
     "z": 83.8
   },
   "explorerCamera": {
-    "target": [-9.3, 30, 83.8],
+    "target": [
+      -9.3,
+      30,
+      83.8
+    ],
     "yaw": 0.4,
     "zoomIndex": 1
   },
@@ -56,12 +63,20 @@
   ],
   "reviewedBy": "atlas-quest-content-review",
   "reviewedAt": "2026-12-25",
-  "footprintRadius": 20,
+  "footprintRadius": 10,
   "model": {
     "section": "landmarks/old-town-hall-tower.lmr",
     "bounds": {
-      "min": [-7.2, 0, -7.2],
-      "max": [7.2, 70.7, 7.2]
+      "min": [
+        -7.2,
+        0,
+        -7.2
+      ],
+      "max": [
+        7.2,
+        70.7,
+        7.2
+      ]
     },
     "sourceRevision": "atlas-landmarks-v1.0.0-43e434e7b947",
     "sourceSha256": "43e434e7b947ed7f3984f179b1b6963413ea4b104bb2d9e877c92e63766b806c",
@@ -69,7 +84,11 @@
     "yaw": 0
   },
   "quizCamera": {
-    "target": [-9.3, 29, 83.8],
+    "target": [
+      -9.3,
+      29,
+      83.8
+    ],
     "yaw": 0.82,
     "zoomIndex": 2,
     "orbitSeconds": 20,

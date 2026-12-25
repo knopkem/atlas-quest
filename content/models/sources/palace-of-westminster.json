@@ -1,0 +1,42 @@
+{
+  "landmarkId": "palace-of-westminster",
+  "cityId": "london-westminster",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -1.77386,
+  "positionLocal": {
+    "x": -77.5,
+    "z": 477.2
+  },
+  "scaleNote": "Gothic Revival riverfront palace (~260 m length along measured axis from Big Ben to Victoria Tower) with Victoria Tower at measured position (-80.2, 614.3).",
+  "triangleCount": 2450,
+  "boundsLocal": {
+    "min": [
+      -123.715,
+      0,
+      -37.305
+    ],
+    "max": [
+      147.127,
+      89.5,
+      22
+    ]
+  },
+  "references": [
+    {
+      "title": "Palace of Westminster (meeting place of the UK Parliament)",
+      "url": "https://en.wikipedia.org/wiki/Palace_of_Westminster"
+    },
+    {
+      "title": "OSM palace axis between Elizabeth Tower (-25.8, 350.1) and Victoria Tower (-80.2, 614.3)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

@@ -1,0 +1,42 @@
+{
+  "landmarkId": "nelsons-column",
+  "cityId": "london-westminster",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.3,
+  "positionLocal": {
+    "x": -258.1,
+    "z": -434.4
+  },
+  "scaleNote": "Monument to 51.59 m (verified 2006 survey in Wikipedia), 5.2 m Nelson statue on Corinthian Dartmoor granite column and square pedestal.",
+  "triangleCount": 348,
+  "boundsLocal": {
+    "min": [
+      -8.5,
+      0,
+      -8.5
+    ],
+    "max": [
+      8.5,
+      51.64,
+      8.5
+    ]
+  },
+  "references": [
+    {
+      "title": "Nelson's Column (169 ft 3 in = 51.59 m total height, 5.2 m statue, built 1840–1843)",
+      "url": "https://en.wikipedia.org/wiki/Nelson%27s_Column"
+    },
+    {
+      "title": "OSM Nelson’s Column way 150920358 footprint",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

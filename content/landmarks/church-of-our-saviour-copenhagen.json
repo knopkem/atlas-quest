@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "church-of-our-saviour-copenhagen",
+  "cityId": "copenhagen-indre-by",
+  "name": "Church of Our Saviour",
+  "localName": "Vor Frelsers Kirke",
+  "aliases": [
+    "Vor Frelsers Kirke",
+    "Church of Our Saviour Copenhagen"
+  ],
+  "countryCode": "DK",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 92,
+  "position": {
+    "x": 833.9,
+    "y": 0,
+    "z": 577.3
+  },
+  "wgs84": {
+    "lon": 12.593889,
+    "lat": 55.672778
+  },
+  "labelAnchor": {
+    "x": 833.9,
+    "y": 96,
+    "z": 577.3
+  },
+  "footprintRadius": 21.7,
+  "model": {
+    "section": "landmarks/church-of-our-saviour-copenhagen.lmr",
+    "bounds": {
+      "min": [
+        -19.961,
+        0,
+        -20.5
+      ],
+      "max": [
+        23.5,
+        92,
+        20.063
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-3d435b9a3c25",
+    "sourceSha256": "3d435b9a3c25cbc7b7c45d82d4edeb336f7e7a9930e0b4f52d5ced0872fb0d9e",
+    "validated": true,
+    "yaw": 0.0388
+  },
+  "quizCamera": {
+    "target": [
+      833.9,
+      42.3,
+      577.3
+    ],
+    "yaw": 0.6,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      833.9,
+      42.3,
+      577.3
+    ],
+    "yaw": 0.85,
+    "zoomIndex": 0
+  },
+  "summary": "The Church of Our Saviour (Vor Frelsers Kirke) is a Baroque church in Copenhagen most famous for the external spiral staircase that winds around its slender tower and can be climbed to the very top, offering extensive views over central Copenhagen. Its warm golden-brick body sits below a dark tapering spire wrapped in that open helical stair. The church is also known for its carillon, which plays melodies every hour from eight in the morning until midnight.",
+  "fact": "Its carillon plays melodies every hour from 8 am until midnight.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Our_Saviour,_Copenhagen",
+      "title": "Church of Our Saviour, Copenhagen",
+      "language": "en",
+      "revision": "1354363340",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q29157",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

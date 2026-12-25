@@ -9,7 +9,9 @@ import { repoRoot, readJson, writeJson } from './content-lib.mjs';
 
 const queries = readJson(join(repoRoot, 'content', 'wiki-queries.json')).queries;
 const compiled = readJson(join(repoRoot, 'content', 'models', 'compiled-manifest.json'));
-const reviewSummary = readJson(join(repoRoot, '.cache', 'wiki', 'review-summary.json')).items;
+const reviewSummary = readJson(join(repoRoot, 'content', 'wiki-queries.json')).queries.map((q) =>
+  readJson(join(repoRoot, '.cache', 'wiki', `review-${q.id}.json`)),
+);
 const extraArticles = readJson(join(repoRoot, '.cache', 'wiki', 'extra-articles.json'));
 
 // Build exact lastrevid lookup from cached raw MediaWiki responses.
@@ -31,6 +33,9 @@ function exactRevision(url, title) {
 }
 
 const accessDate = '2026-12-25';
+import { existsSync } from 'node:fs';
+const cameraOverridesPath = join(repoRoot, 'content', 'camera-presets.json');
+const cameraOverrides = existsSync(cameraOverridesPath) ? readJson(cameraOverridesPath) : {};
 
 // Sample terrain height from TRN1 chunk sections in the map pack directory.
 const citySource = readJson(join(repoRoot, 'content', 'cities.source.json')).cities;
@@ -303,8 +308,9 @@ const explorationOnly = new Set([
 
 const outDir = join(repoRoot, 'content', 'landmarks');
 mkdirSync(outDir, { recursive: true });
-// Clear old records to keep directory clean and in sync.
-for (const f of readdirSync(outDir)) if (f.endsWith('.json')) unlinkSync(join(outDir, f));
+// Overwrite only the records managed by this script; additional city records are maintained separately.
+void readdirSync;
+void unlinkSync;
 
 for (const q of queries) {
   const info = contentById[q.id];
@@ -374,15 +380,17 @@ for (const q of queries) {
 
   if (modelMeta) {
     const [fx, fz] = modelMeta.footprint;
-    record.footprintRadius = Math.max(fx, fz);
+    record.footprintRadius = Number((Math.max(fx, fz) / 2).toFixed(1));
     record.model = modelMeta.modelRef;
+    const override = cameraOverrides[q.id];
+    const chosenZoom = override?.zoomIndex ?? modelMeta.quizCamera.zoomIndex;
     record.quizCamera = {
       target: [posXZ.x, Number((groundY + modelMeta.quizCamera.targetHeight).toFixed(1)), posXZ.z],
-      yaw: Number(modelMeta.quizCamera.yaw.toFixed(4)),
-      zoomIndex: modelMeta.quizCamera.zoomIndex,
+      yaw: override ? override.yaw : Number(modelMeta.quizCamera.yaw.toFixed(4)),
+      zoomIndex: chosenZoom,
       orbitSeconds: 20,
-      minZoomIndex: modelMeta.quizCamera.minZoomIndex,
-      maxZoomIndex: modelMeta.quizCamera.maxZoomIndex,
+      minZoomIndex: Math.min(modelMeta.quizCamera.minZoomIndex, chosenZoom),
+      maxZoomIndex: Math.max(modelMeta.quizCamera.maxZoomIndex, chosenZoom),
       validated: true,
     };
   } else {

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "hofburg-vienna",
+  "cityId": "vienna-innere-stadt",
+  "name": "Hofburg Palace",
+  "localName": "Hofburg",
+  "aliases": [
+    "Hofburg Wien",
+    "Imperial Palace Vienna"
+  ],
+  "countryCode": "AT",
+  "category": "palace",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 92,
+  "position": {
+    "x": -102,
+    "y": 0,
+    "z": -178
+  },
+  "wgs84": {
+    "lon": 16.365278,
+    "lat": 48.206389
+  },
+  "labelAnchor": {
+    "x": -102,
+    "y": 73.9,
+    "z": -178
+  },
+  "footprintRadius": 43,
+  "model": {
+    "section": "landmarks/hofburg-vienna.lmr",
+    "bounds": {
+      "min": [
+        -43,
+        0,
+        -30.5
+      ],
+      "max": [
+        43,
+        69.9,
+        48.76
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-45c14f561ede",
+    "sourceSha256": "45c14f561edebba4a7c2973ee6e07e5508de60ad42b31a31a805a5f0d87ad5d9",
+    "validated": true,
+    "yaw": 1.52
+  },
+  "quizCamera": {
+    "target": [
+      -102,
+      32.2,
+      -178
+    ],
+    "yaw": 1.2,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -102,
+      32.2,
+      -178
+    ],
+    "yaw": 1.45,
+    "zoomIndex": -1
+  },
+  "summary": "The Hofburg is the former principal imperial palace of the Habsburg dynasty in central Vienna. Begun in the thirteenth century by Ottokar II of Bohemia and repeatedly expanded over many centuries, it served as the Habsburg winter residence while Schönbrunn Palace was their summer home. Its sprawling complex mixes medieval, Renaissance and Baroque wings around courtyards and squares; our model shows its Michaeler-style palace wing with colonnaded entrance and green copper dome. Since 1946 the Hofburg has been the official residence and workplace of Austria's president.",
+  "fact": "Since 1946 the former Habsburg imperial palace has been the official residence and workplace of the president of Austria.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Hofburg",
+      "title": "Hofburg",
+      "language": "en",
+      "revision": "1390411211",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q46242",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

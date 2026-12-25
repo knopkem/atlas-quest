@@ -1,0 +1,8117 @@
+{
+  "cityId": "london-westminster",
+  "generatedAt": "2026-12-25T10:53:06.793Z",
+  "policy": "candidates-only: human review and explicit modelling required",
+  "count": 429,
+  "candidates": [
+    {
+      "id": "osm-node-12086346908",
+      "name": "The Paddington Bear Experience",
+      "status": "candidate",
+      "position": {
+        "x": 112.79,
+        "y": 0,
+        "z": 288.2
+      },
+      "wgs84": {
+        "lon": -0.1225705,
+        "lat": 51.5012582
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-12855147395",
+      "name": "Pigott Theatre",
+      "status": "candidate",
+      "position": {
+        "x": -381.24,
+        "y": 0,
+        "z": -523.5
+      },
+      "wgs84": {
+        "lon": -0.1297081,
+        "lat": 51.5085579
+      },
+      "tags": {
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-1936062451",
+      "name": "New Scotland Yard",
+      "status": "candidate",
+      "position": {
+        "x": 9.41,
+        "y": 0,
+        "z": 261.82
+      },
+      "wgs84": {
+        "lon": -0.124064,
+        "lat": 51.5014954
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-2841921180",
+      "name": "Thames Rib Experience",
+      "status": "candidate",
+      "position": {
+        "x": 188.48,
+        "y": 0,
+        "z": -342.29
+      },
+      "wgs84": {
+        "lon": -0.1214769,
+        "lat": 51.5069283
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-6510726362",
+      "name": "Chapter House and Pyx Chamber",
+      "status": "candidate",
+      "position": {
+        "x": -24.45,
+        "y": 0,
+        "z": 694.9
+      },
+      "wgs84": {
+        "lon": -0.1245532,
+        "lat": 51.4976006
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-7817017136",
+      "name": "Mileage Central Point of London Plaque",
+      "status": "candidate",
+      "position": {
+        "x": -241.66,
+        "y": 0,
+        "z": -395.43
+      },
+      "wgs84": {
+        "lon": -0.1276915,
+        "lat": 51.5074062
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Kilometre zero#Great Britain"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-1222903661",
+      "name": "Horatio Nelson",
+      "status": "candidate",
+      "position": {
+        "x": -258.01,
+        "y": 0,
+        "z": -434.59
+      },
+      "wgs84": {
+        "lon": -0.1279277,
+        "lat": 51.5077584
+      },
+      "tags": {
+        "historic": "monument",
+        "tourism": "artwork",
+        "height": "51.6"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-149173486",
+      "name": "Victoria Embankment Open Air Theatre",
+      "status": "candidate",
+      "position": {
+        "x": 112.62,
+        "y": 0,
+        "z": -437.26
+      },
+      "wgs84": {
+        "lon": -0.12257285000000001,
+        "lat": 51.507782399999996
+      },
+      "tags": {
+        "building": "no",
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q100314861",
+      "name": "Adelaide Street",
+      "status": "candidate",
+      "position": {
+        "x": -117.11,
+        "y": 0,
+        "z": -622.1
+      },
+      "wgs84": {
+        "lon": -0.125892,
+        "lat": 51.5094447
+      },
+      "tags": {
+        "wikidata": "Q100314861"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q100315459",
+      "name": "William IV Street",
+      "status": "candidate",
+      "position": {
+        "x": -83.33,
+        "y": 0,
+        "z": -627.08
+      },
+      "wgs84": {
+        "lon": -0.125404,
+        "lat": 51.5094895
+      },
+      "tags": {
+        "wikidata": "Q100315459"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q100315459",
+      "name": "William IV Street",
+      "status": "candidate",
+      "position": {
+        "x": -180.09,
+        "y": 0,
+        "z": -624.27
+      },
+      "wgs84": {
+        "lon": -0.1268019,
+        "lat": 51.5094642
+      },
+      "tags": {
+        "wikidata": "Q100315459"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q100315459",
+      "name": "William IV Street",
+      "status": "candidate",
+      "position": {
+        "x": -182.91,
+        "y": 0,
+        "z": -625.66
+      },
+      "wgs84": {
+        "lon": -0.1268427,
+        "lat": 51.50947669999999
+      },
+      "tags": {
+        "wikidata": "Q100315459"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q100315459",
+      "name": "William IV Street",
+      "status": "candidate",
+      "position": {
+        "x": -180.09,
+        "y": 0,
+        "z": -624.27
+      },
+      "wgs84": {
+        "lon": -0.1268019,
+        "lat": 51.5094642
+      },
+      "tags": {
+        "wikidata": "Q100315459"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1063230",
+      "name": "Charing Cross Road",
+      "status": "candidate",
+      "position": {
+        "x": -294.02,
+        "y": 0,
+        "z": -665.79
+      },
+      "wgs84": {
+        "lon": -0.1284479,
+        "lat": 51.5098376
+      },
+      "tags": {
+        "wikidata": "Q1063230"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1063230",
+      "name": "Charing Cross Road",
+      "status": "candidate",
+      "position": {
+        "x": -266.48,
+        "y": 0,
+        "z": -670.09
+      },
+      "wgs84": {
+        "lon": -0.12805,
+        "lat": 51.5098763
+      },
+      "tags": {
+        "wikidata": "Q1063230"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1063230",
+      "name": "Charing Cross Road",
+      "status": "candidate",
+      "position": {
+        "x": -292.31,
+        "y": 0,
+        "z": -696.79
+      },
+      "wgs84": {
+        "lon": -0.1284232,
+        "lat": 51.5101164
+      },
+      "tags": {
+        "wikidata": "Q1063230"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1063230",
+      "name": "Charing Cross Road",
+      "status": "candidate",
+      "position": {
+        "x": -228.72,
+        "y": 0,
+        "z": -631.44
+      },
+      "wgs84": {
+        "lon": -0.12750445,
+        "lat": 51.50952865
+      },
+      "tags": {
+        "wikidata": "Q1063230"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q106432222",
+      "name": "Great George Street",
+      "status": "candidate",
+      "position": {
+        "x": -231.18,
+        "y": 0,
+        "z": 302.72
+      },
+      "wgs84": {
+        "lon": -0.12754,
+        "lat": 51.5011276
+      },
+      "tags": {
+        "wikidata": "Q106432222"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q106432222",
+      "name": "Great George Street",
+      "status": "candidate",
+      "position": {
+        "x": -201.98,
+        "y": 0,
+        "z": 310.41
+      },
+      "wgs84": {
+        "lon": -0.1271182,
+        "lat": 51.5010584
+      },
+      "tags": {
+        "wikidata": "Q106432222"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q106432222",
+      "name": "Great George Street",
+      "status": "candidate",
+      "position": {
+        "x": -152.03,
+        "y": 0,
+        "z": 304.85
+      },
+      "wgs84": {
+        "lon": -0.12639650000000002,
+        "lat": 51.5011084
+      },
+      "tags": {
+        "wikidata": "Q106432222"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q106432222",
+      "name": "Great George Street",
+      "status": "candidate",
+      "position": {
+        "x": -135.04,
+        "y": 0,
+        "z": 321.55
+      },
+      "wgs84": {
+        "lon": -0.1261511,
+        "lat": 51.5009582
+      },
+      "tags": {
+        "wikidata": "Q106432222"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q106432222",
+      "name": "Great George Street",
+      "status": "candidate",
+      "position": {
+        "x": -378.72,
+        "y": 0,
+        "z": 286.89
+      },
+      "wgs84": {
+        "lon": -0.1296717,
+        "lat": 51.5012699
+      },
+      "tags": {
+        "wikidata": "Q106432222"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q106432222",
+      "name": "Great George Street",
+      "status": "candidate",
+      "position": {
+        "x": -294.05,
+        "y": 0,
+        "z": 297.57
+      },
+      "wgs84": {
+        "lon": -0.1284484,
+        "lat": 51.5011739
+      },
+      "tags": {
+        "wikidata": "Q106432222"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q106432222",
+      "name": "Great George Street",
+      "status": "candidate",
+      "position": {
+        "x": -135.22,
+        "y": 0,
+        "z": 316.05
+      },
+      "wgs84": {
+        "lon": -0.1261537,
+        "lat": 51.5010077
+      },
+      "tags": {
+        "wikidata": "Q106432222"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q106432222",
+      "name": "Great George Street",
+      "status": "candidate",
+      "position": {
+        "x": -201.98,
+        "y": 0,
+        "z": 310.41
+      },
+      "wgs84": {
+        "lon": -0.1271182,
+        "lat": 51.5010584
+      },
+      "tags": {
+        "wikidata": "Q106432222"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q106432222",
+      "name": "Great George Street",
+      "status": "candidate",
+      "position": {
+        "x": -171.57,
+        "y": 0,
+        "z": 318.42
+      },
+      "wgs84": {
+        "lon": -0.1266788,
+        "lat": 51.5009864
+      },
+      "tags": {
+        "wikidata": "Q106432222"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q106509908",
+      "name": "National Covid Memorial Wall",
+      "status": "candidate",
+      "position": {
+        "x": 377.6,
+        "y": 0,
+        "z": 692.61
+      },
+      "wgs84": {
+        "lon": -0.1187445,
+        "lat": 51.4976212
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:National Covid Memorial Wall",
+        "wikidata": "Q106509908"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1068262",
+      "name": "Carlton House Terrace",
+      "status": "candidate",
+      "position": {
+        "x": -475.35,
+        "y": 0,
+        "z": -313.76
+      },
+      "wgs84": {
+        "lon": -0.13106774999999998,
+        "lat": 51.506671749999995
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "en:Carlton House Terrace",
+        "wikidata": "Q1068262"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1070409",
+      "name": "Victoria Embankment",
+      "status": "candidate",
+      "position": {
+        "x": 432.24,
+        "y": 0,
+        "z": -592.3
+      },
+      "wgs84": {
+        "lon": -0.11795515714285713,
+        "lat": 51.50917667142858
+      },
+      "tags": {
+        "wikidata": "Q1070409"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q108940306",
+      "name": "The Chandos",
+      "status": "candidate",
+      "position": {
+        "x": -174.19,
+        "y": 0,
+        "z": -637.23
+      },
+      "wgs84": {
+        "lon": -0.12671663333333333,
+        "lat": 51.50958076666666
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "pub",
+        "wikidata": "Q108940306"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q109026624",
+      "name": "Turkish Gun",
+      "status": "candidate",
+      "position": {
+        "x": -237.77,
+        "y": 0,
+        "z": -159.03
+      },
+      "wgs84": {
+        "lon": -0.1276353,
+        "lat": 51.5052802
+      },
+      "tags": {
+        "historic": "cannon",
+        "wikidata": "Q109026624"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q110192503",
+      "name": "Westminster Arms",
+      "status": "candidate",
+      "position": {
+        "x": -388.53,
+        "y": 0,
+        "z": 367.94
+      },
+      "wgs84": {
+        "lon": -0.12981340000000002,
+        "lat": 51.500541049999995
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "pub",
+        "wikipedia": "en:Westminster Arms",
+        "wikidata": "Q110192503"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111368936",
+      "name": "Club Quarters Hotel",
+      "status": "candidate",
+      "position": {
+        "x": -111.22,
+        "y": 0,
+        "z": -337.31
+      },
+      "wgs84": {
+        "lon": -0.1258069,
+        "lat": 51.5068835
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111368936"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111983683",
+      "name": "British Optical Association Museum",
+      "status": "candidate",
+      "position": {
+        "x": -82.5,
+        "y": 0,
+        "z": -449.44
+      },
+      "wgs84": {
+        "lon": -0.1253919,
+        "lat": 51.5078919
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikidata": "Q111983683"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q112013265",
+      "name": "The Londoner",
+      "status": "candidate",
+      "position": {
+        "x": -447.02,
+        "y": 0,
+        "z": -667.52
+      },
+      "wgs84": {
+        "lon": -0.13065843333333335,
+        "lat": 51.50985313333334
+      },
+      "tags": {
+        "building": "hotel",
+        "tourism": "hotel",
+        "wikidata": "Q112013265"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1122261",
+      "name": "Supreme Court",
+      "status": "candidate",
+      "position": {
+        "x": -285.2,
+        "y": 0,
+        "z": 409.13
+      },
+      "wgs84": {
+        "lon": -0.1283205,
+        "lat": 51.5001706
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "courthouse",
+        "wikipedia": "en:Supreme Court of the United Kingdom",
+        "wikidata": "Q1122261"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q113378245",
+      "name": "St Martin's Street",
+      "status": "candidate",
+      "position": {
+        "x": -384.49,
+        "y": 0,
+        "z": -567.41
+      },
+      "wgs84": {
+        "lon": -0.129755,
+        "lat": 51.5089528
+      },
+      "tags": {
+        "wikidata": "Q113378245"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q113378245",
+      "name": "St Martin's Street",
+      "status": "candidate",
+      "position": {
+        "x": -403.54,
+        "y": 0,
+        "z": -652.13
+      },
+      "wgs84": {
+        "lon": -0.1300302,
+        "lat": 51.5097147
+      },
+      "tags": {
+        "wikidata": "Q113378245"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q113378245",
+      "name": "St Martin's Street",
+      "status": "candidate",
+      "position": {
+        "x": -390.96,
+        "y": 0,
+        "z": -594.4
+      },
+      "wgs84": {
+        "lon": -0.12984845,
+        "lat": 51.5091956
+      },
+      "tags": {
+        "wikidata": "Q113378245"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q113378245",
+      "name": "St Martin's Street",
+      "status": "candidate",
+      "position": {
+        "x": -397.78,
+        "y": 0,
+        "z": -648.06
+      },
+      "wgs84": {
+        "lon": -0.1299471,
+        "lat": 51.5096781
+      },
+      "tags": {
+        "wikidata": "Q113378245"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1135834",
+      "name": "Westminster",
+      "status": "candidate",
+      "position": {
+        "x": -363.99,
+        "y": 0,
+        "z": 712.19
+      },
+      "wgs84": {
+        "lon": -0.1294589,
+        "lat": 51.4974451
+      },
+      "tags": {
+        "wikipedia": "en:Westminster tube station",
+        "wikidata": "Q1135834"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1143261",
+      "name": "Ministry of Defence",
+      "status": "candidate",
+      "position": {
+        "x": -38.15,
+        "y": 0,
+        "z": -6.31
+      },
+      "wgs84": {
+        "lon": -0.12475111666666666,
+        "lat": 51.50390673333334
+      },
+      "tags": {
+        "building": "yes",
+        "wikipedia": "en:Ministry of Defence (United Kingdom)",
+        "wikidata": "Q1143261"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1143779",
+      "name": "St Thomas' Hospital",
+      "status": "candidate",
+      "position": {
+        "x": 341.39,
+        "y": 0,
+        "z": 565.78
+      },
+      "wgs84": {
+        "lon": -0.11926762222222223,
+        "lat": 51.49876185555556
+      },
+      "tags": {
+        "amenity": "hospital",
+        "wikipedia": "en:St Thomas' Hospital",
+        "wikidata": "Q1143779"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q114459664",
+      "name": "Ripley Buildings",
+      "status": "candidate",
+      "position": {
+        "x": -247.88,
+        "y": 0,
+        "z": -185.25
+      },
+      "wgs84": {
+        "lon": -0.1277813,
+        "lat": 51.505516
+      },
+      "tags": {
+        "historic": "building",
+        "building": "yes",
+        "wikipedia": "en:Admiralty buildings",
+        "wikidata": "Q114459664"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q115868468",
+      "name": "The Sanctuary",
+      "status": "candidate",
+      "position": {
+        "x": -325.02,
+        "y": 0,
+        "z": 466.01
+      },
+      "wgs84": {
+        "lon": -0.1288958,
+        "lat": 51.4996591
+      },
+      "tags": {
+        "wikidata": "Q115868468"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q11667202",
+      "name": "The Tattershall Castle",
+      "status": "candidate",
+      "position": {
+        "x": 107.27,
+        "y": 0,
+        "z": -53.71
+      },
+      "wgs84": {
+        "lon": -0.12265015,
+        "lat": 51.504333
+      },
+      "tags": {
+        "historic": "ship",
+        "building": "ship",
+        "amenity": "pub",
+        "wikipedia": "en:PS Tattershall Castle",
+        "wikidata": "Q11667202"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q120081242",
+      "name": "Laurel and Hardy",
+      "status": "candidate",
+      "position": {
+        "x": -389.81,
+        "y": 0,
+        "z": -697.45
+      },
+      "wgs84": {
+        "lon": -0.1298319,
+        "lat": 51.5101223
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q120081242"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q120081279",
+      "name": "Don Lockwood",
+      "status": "candidate",
+      "position": {
+        "x": -426.07,
+        "y": 0,
+        "z": -696.34
+      },
+      "wgs84": {
+        "lon": -0.1303558,
+        "lat": 51.5101123
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q120081279"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q12048395",
+      "name": "The Queen's Walk",
+      "status": "candidate",
+      "position": {
+        "x": 315.53,
+        "y": 0,
+        "z": 175.25
+      },
+      "wgs84": {
+        "lon": -0.1196413,
+        "lat": 51.5022739
+      },
+      "tags": {
+        "wikidata": "Q12048395"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q12048395",
+      "name": "The Queen's Walk",
+      "status": "candidate",
+      "position": {
+        "x": 295.47,
+        "y": 0,
+        "z": 324.53
+      },
+      "wgs84": {
+        "lon": -0.1199311,
+        "lat": 51.5009314
+      },
+      "tags": {
+        "wikidata": "Q12048395"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q12060051",
+      "name": "South African High Commission",
+      "status": "candidate",
+      "position": {
+        "x": -179.14,
+        "y": 0,
+        "z": -481.65
+      },
+      "wgs84": {
+        "lon": -0.1267882,
+        "lat": 51.5081816
+      },
+      "tags": {
+        "wikidata": "Q12060051"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q12060051",
+      "name": "South Africa House",
+      "status": "candidate",
+      "position": {
+        "x": -187.45,
+        "y": 0,
+        "z": -468.93
+      },
+      "wgs84": {
+        "lon": -0.12690825,
+        "lat": 51.50806715
+      },
+      "tags": {
+        "building": "government",
+        "wikipedia": "en:High Commission of South Africa, London",
+        "wikidata": "Q12060051"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1218603",
+      "name": "Northumberland Avenue",
+      "status": "candidate",
+      "position": {
+        "x": -200.55,
+        "y": 0,
+        "z": -397.25
+      },
+      "wgs84": {
+        "lon": -0.12709749999999997,
+        "lat": 51.50742255
+      },
+      "tags": {
+        "wikidata": "Q1218603"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1218603",
+      "name": "Northumberland Avenue",
+      "status": "candidate",
+      "position": {
+        "x": -65.98,
+        "y": 0,
+        "z": -351.49
+      },
+      "wgs84": {
+        "lon": -0.1251532,
+        "lat": 51.507011
+      },
+      "tags": {
+        "wikidata": "Q1218603"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1218603",
+      "name": "Northumberland Avenue",
+      "status": "candidate",
+      "position": {
+        "x": -184.38,
+        "y": 0,
+        "z": -389.32
+      },
+      "wgs84": {
+        "lon": -0.12686389999999997,
+        "lat": 51.5073512
+      },
+      "tags": {
+        "wikidata": "Q1218603"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1218603",
+      "name": "Northumberland Avenue",
+      "status": "candidate",
+      "position": {
+        "x": -184.46,
+        "y": 0,
+        "z": -384.21
+      },
+      "wgs84": {
+        "lon": -0.12686503333333335,
+        "lat": 51.507305300000006
+      },
+      "tags": {
+        "wikidata": "Q1218603"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1218603",
+      "name": "Northumberland Avenue",
+      "status": "candidate",
+      "position": {
+        "x": -172.59,
+        "y": 0,
+        "z": -383.03
+      },
+      "wgs84": {
+        "lon": -0.1266935,
+        "lat": 51.5072947
+      },
+      "tags": {
+        "wikidata": "Q1218603"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1218603",
+      "name": "Northumberland Avenue",
+      "status": "candidate",
+      "position": {
+        "x": 109.1,
+        "y": 0,
+        "z": -295.6
+      },
+      "wgs84": {
+        "lon": -0.1226237,
+        "lat": 51.5065084
+      },
+      "tags": {
+        "wikidata": "Q1218603"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1218603",
+      "name": "Northumberland Avenue",
+      "status": "candidate",
+      "position": {
+        "x": 107.46,
+        "y": 0,
+        "z": -286.33
+      },
+      "wgs84": {
+        "lon": -0.1226475,
+        "lat": 51.506425
+      },
+      "tags": {
+        "wikidata": "Q1218603"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1218603",
+      "name": "Northumberland Avenue",
+      "status": "candidate",
+      "position": {
+        "x": 117.93,
+        "y": 0,
+        "z": -301.85
+      },
+      "wgs84": {
+        "lon": -0.1224961,
+        "lat": 51.5065646
+      },
+      "tags": {
+        "wikidata": "Q1218603"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1218603",
+      "name": "Northumberland Avenue",
+      "status": "candidate",
+      "position": {
+        "x": 117.93,
+        "y": 0,
+        "z": -301.85
+      },
+      "wgs84": {
+        "lon": -0.1224961,
+        "lat": 51.5065646
+      },
+      "tags": {
+        "wikidata": "Q1218603"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1218603",
+      "name": "Northumberland Avenue",
+      "status": "candidate",
+      "position": {
+        "x": 107.46,
+        "y": 0,
+        "z": -286.33
+      },
+      "wgs84": {
+        "lon": -0.1226475,
+        "lat": 51.506425
+      },
+      "tags": {
+        "wikidata": "Q1218603"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q124233",
+      "name": "Millbank",
+      "status": "candidate",
+      "position": {
+        "x": -102.15,
+        "y": 0,
+        "z": 718.54
+      },
+      "wgs84": {
+        "lon": -0.1256758,
+        "lat": 51.497388
+      },
+      "tags": {
+        "wikidata": "Q124233"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q124233",
+      "name": "Millbank",
+      "status": "candidate",
+      "position": {
+        "x": -102.15,
+        "y": 0,
+        "z": 718.54
+      },
+      "wgs84": {
+        "lon": -0.1256758,
+        "lat": 51.497388
+      },
+      "tags": {
+        "wikidata": "Q124233"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1254964",
+      "name": "Horse Guards Parade",
+      "status": "candidate",
+      "position": {
+        "x": -337.18,
+        "y": 0,
+        "z": -79.68
+      },
+      "wgs84": {
+        "lon": -0.1290714896825397,
+        "lat": 51.50456653888891
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "en:Horse Guards Parade",
+        "wikidata": "Q1254964"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q129143",
+      "name": "Trafalgar Square",
+      "status": "candidate",
+      "position": {
+        "x": -296.87,
+        "y": 0,
+        "z": -397.59
+      },
+      "wgs84": {
+        "lon": -0.1284891,
+        "lat": 51.507425600000005
+      },
+      "tags": {
+        "wikipedia": "en:Trafalgar Square",
+        "wikidata": "Q129143"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q129143",
+      "name": "Trafalgar Square",
+      "status": "candidate",
+      "position": {
+        "x": -321.69,
+        "y": 0,
+        "z": -402.32
+      },
+      "wgs84": {
+        "lon": -0.12884769999999998,
+        "lat": 51.507468180000004
+      },
+      "tags": {
+        "wikipedia": "en:Trafalgar Square",
+        "wikidata": "Q129143"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1334978",
+      "name": "Embankment",
+      "status": "candidate",
+      "position": {
+        "x": 135.6,
+        "y": 0,
+        "z": -374.09
+      },
+      "wgs84": {
+        "lon": -0.1222409,
+        "lat": 51.5072143
+      },
+      "tags": {
+        "wikipedia": "en:Embankment tube station",
+        "wikidata": "Q1334978"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1335201",
+      "name": "St Martin-in-the-Fields",
+      "status": "candidate",
+      "position": {
+        "x": -188.75,
+        "y": 0,
+        "z": -544.03
+      },
+      "wgs84": {
+        "lon": -0.126927,
+        "lat": 51.5087426
+      },
+      "tags": {
+        "building": "church",
+        "amenity": "place_of_worship",
+        "tourism": "attraction",
+        "wikipedia": "en:St Martin-in-the-Fields",
+        "wikidata": "Q1335201"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q134100247",
+      "name": "Jubilee Oracle",
+      "status": "candidate",
+      "position": {
+        "x": 349.13,
+        "y": 0,
+        "z": -33.23
+      },
+      "wgs84": {
+        "lon": -0.1191558,
+        "lat": 51.5041488
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q134100247"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q135781383",
+      "name": "Great Scotland Yard Hotel",
+      "status": "candidate",
+      "position": {
+        "x": -126.66,
+        "y": 0,
+        "z": -272.89
+      },
+      "wgs84": {
+        "lon": -0.1260299,
+        "lat": 51.5063042
+      },
+      "tags": {
+        "building": "hotel",
+        "tourism": "hotel",
+        "wikidata": "Q135781383"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1368556",
+      "name": "Parliament Square",
+      "status": "candidate",
+      "position": {
+        "x": -224.6,
+        "y": 0,
+        "z": 323.28
+      },
+      "wgs84": {
+        "lon": -0.127445,
+        "lat": 51.50094265
+      },
+      "tags": {
+        "wikidata": "Q1368556"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1368556",
+      "name": "Parliament Square",
+      "status": "candidate",
+      "position": {
+        "x": -230.88,
+        "y": 0,
+        "z": 317.16
+      },
+      "wgs84": {
+        "lon": -0.12753575,
+        "lat": 51.5009977
+      },
+      "tags": {
+        "wikidata": "Q1368556"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1368556",
+      "name": "Parliament Square",
+      "status": "candidate",
+      "position": {
+        "x": -219.15,
+        "y": 0,
+        "z": 396.86
+      },
+      "wgs84": {
+        "lon": -0.1273662,
+        "lat": 51.500281
+      },
+      "tags": {
+        "wikidata": "Q1368556"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1368556",
+      "name": "Parliament Square",
+      "status": "candidate",
+      "position": {
+        "x": -229.73,
+        "y": 0,
+        "z": 352.17
+      },
+      "wgs84": {
+        "lon": -0.1275191,
+        "lat": 51.5006829
+      },
+      "tags": {
+        "wikidata": "Q1368556"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1368556",
+      "name": "Parliament Square",
+      "status": "candidate",
+      "position": {
+        "x": -167.34,
+        "y": 0,
+        "z": 403.8
+      },
+      "wgs84": {
+        "lon": -0.12661775,
+        "lat": 51.50021855
+      },
+      "tags": {
+        "wikidata": "Q1368556"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1368556",
+      "name": "Parliament Square",
+      "status": "candidate",
+      "position": {
+        "x": -219.15,
+        "y": 0,
+        "z": 396.86
+      },
+      "wgs84": {
+        "lon": -0.1273662,
+        "lat": 51.500281
+      },
+      "tags": {
+        "wikidata": "Q1368556"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1368556",
+      "name": "Parliament Square",
+      "status": "candidate",
+      "position": {
+        "x": -178.22,
+        "y": 0,
+        "z": 362.87
+      },
+      "wgs84": {
+        "lon": -0.126774825,
+        "lat": 51.50058665
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "en:Parliament Square",
+        "wikidata": "Q1368556"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1368556",
+      "name": "Parliament Square",
+      "status": "candidate",
+      "position": {
+        "x": -216.66,
+        "y": 0,
+        "z": 315.35
+      },
+      "wgs84": {
+        "lon": -0.1273303,
+        "lat": 51.501014
+      },
+      "tags": {
+        "wikidata": "Q1368556"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1368556",
+      "name": "Parliament Square",
+      "status": "candidate",
+      "position": {
+        "x": -209.32,
+        "y": 0,
+        "z": 312.88
+      },
+      "wgs84": {
+        "lon": -0.12722424999999998,
+        "lat": 51.5010362
+      },
+      "tags": {
+        "wikidata": "Q1368556"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q141164186",
+      "name": "Skateboard Graveyard",
+      "status": "candidate",
+      "position": {
+        "x": 106.93,
+        "y": 0,
+        "z": -293.43
+      },
+      "wgs84": {
+        "lon": -0.1226551,
+        "lat": 51.5064889
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q141164186"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1436185",
+      "name": "Hungerford Bridge",
+      "status": "candidate",
+      "position": {
+        "x": 433.86,
+        "y": 0,
+        "z": -170.91
+      },
+      "wgs84": {
+        "lon": -0.11793175,
+        "lat": 51.505387
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "en:Hungerford Bridge and Golden Jubilee Bridges",
+        "wikidata": "Q1436185"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1460885",
+      "name": "The Royal Society of Arts",
+      "status": "candidate",
+      "position": {
+        "x": 136.07,
+        "y": 0,
+        "z": -636.35
+      },
+      "wgs84": {
+        "lon": -0.1222341,
+        "lat": 51.5095728
+      },
+      "tags": {
+        "building": "yes",
+        "wikipedia": "en:Royal Society of Arts",
+        "wikidata": "Q1460885"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1464767",
+      "name": "Royal United Service Institute for Defence and Security Studies",
+      "status": "candidate",
+      "position": {
+        "x": -120.88,
+        "y": 0,
+        "z": -41.8
+      },
+      "wgs84": {
+        "lon": -0.1259465,
+        "lat": 51.5042259
+      },
+      "tags": {
+        "building": "government",
+        "wikipedia": "en:Royal United Services Institute",
+        "wikidata": "Q1464767"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q14955146",
+      "name": "The Admiralty",
+      "status": "candidate",
+      "position": {
+        "x": -324.34,
+        "y": 0,
+        "z": -380.83
+      },
+      "wgs84": {
+        "lon": -0.128886,
+        "lat": 51.5072749
+      },
+      "tags": {
+        "amenity": "pub",
+        "wikipedia": "en:Admiralty, Trafalgar Square",
+        "wikidata": "Q14955146"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q14997216",
+      "name": "Horse Guards Avenue",
+      "status": "candidate",
+      "position": {
+        "x": 52.89,
+        "y": 0,
+        "z": -93.25
+      },
+      "wgs84": {
+        "lon": -0.12343585,
+        "lat": 51.504688599999994
+      },
+      "tags": {
+        "wikidata": "Q14997216"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q14997216",
+      "name": "Horse Guards Avenue",
+      "status": "candidate",
+      "position": {
+        "x": 50.98,
+        "y": 0,
+        "z": -93.76
+      },
+      "wgs84": {
+        "lon": -0.1234634,
+        "lat": 51.5046932
+      },
+      "tags": {
+        "wikidata": "Q14997216"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1513107",
+      "name": "The London Dungeon",
+      "status": "candidate",
+      "position": {
+        "x": 344.77,
+        "y": 0,
+        "z": 138.97
+      },
+      "wgs84": {
+        "lon": -0.1192189,
+        "lat": 51.5026002
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "en:London Dungeon",
+        "wikidata": "Q1513107"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q15226006",
+      "name": "Commons Library",
+      "status": "candidate",
+      "position": {
+        "x": 13.94,
+        "y": 0,
+        "z": 430.25
+      },
+      "wgs84": {
+        "lon": -0.1239986,
+        "lat": 51.4999807
+      },
+      "tags": {
+        "amenity": "library",
+        "wikidata": "Q15226006"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q15673036",
+      "name": "Silver Cross",
+      "status": "candidate",
+      "position": {
+        "x": -198.44,
+        "y": 0,
+        "z": -295.65
+      },
+      "wgs84": {
+        "lon": -0.127067,
+        "lat": 51.5065088
+      },
+      "tags": {
+        "amenity": "pub",
+        "wikipedia": "en:Silver Cross Tavern",
+        "wikidata": "Q15673036"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q15991728",
+      "name": "The Coal Hole",
+      "status": "candidate",
+      "position": {
+        "x": 208.9,
+        "y": 0,
+        "z": -712.12
+      },
+      "wgs84": {
+        "lon": -0.1211819,
+        "lat": 51.5102542
+      },
+      "tags": {
+        "amenity": "pub",
+        "wikidata": "Q15991728"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1665153",
+      "name": "Institute of Contemporary Arts",
+      "status": "candidate",
+      "position": {
+        "x": -467.32,
+        "y": 0,
+        "z": -256.59
+      },
+      "wgs84": {
+        "lon": -0.1309517,
+        "lat": 51.5061576
+      },
+      "tags": {
+        "amenity": "arts_centre",
+        "tourism": "yes",
+        "wikidata": "Q1665153"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1665181",
+      "name": "Institution of Civil Engineers",
+      "status": "candidate",
+      "position": {
+        "x": -362.08,
+        "y": 0,
+        "z": 338.68
+      },
+      "wgs84": {
+        "lon": -0.1294312,
+        "lat": 51.5008042
+      },
+      "tags": {
+        "building": "office",
+        "wikipedia": "en:Institution of Civil Engineers",
+        "wikidata": "Q1665181"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q166559",
+      "name": "His Majesty's Revenue and Customs",
+      "status": "candidate",
+      "position": {
+        "x": -168.24,
+        "y": 0,
+        "z": 247.95
+      },
+      "wgs84": {
+        "lon": -0.1266307,
+        "lat": 51.5016201
+      },
+      "tags": {
+        "building": "government",
+        "wikipedia": "en:HM Revenue and Customs",
+        "wikidata": "Q166559"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q16843027",
+      "name": "Nigerian High Commission",
+      "status": "candidate",
+      "position": {
+        "x": -65.37,
+        "y": 0,
+        "z": -338.88
+      },
+      "wgs84": {
+        "lon": -0.1251444,
+        "lat": 51.5068976
+      },
+      "tags": {
+        "building": "yes",
+        "wikidata": "Q16843027"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q16867391",
+      "name": "Embassy of Kazakhstan",
+      "status": "candidate",
+      "position": {
+        "x": -471.21,
+        "y": 0,
+        "z": -402.98
+      },
+      "wgs84": {
+        "lon": -0.1310079,
+        "lat": 51.5074741
+      },
+      "tags": {
+        "building": "yes",
+        "wikidata": "Q16867391"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q16890141",
+      "name": "Charing Cross Theatre",
+      "status": "candidate",
+      "position": {
+        "x": 94.92,
+        "y": 0,
+        "z": -396.35
+      },
+      "wgs84": {
+        "lon": -0.1228286,
+        "lat": 51.5074145
+      },
+      "tags": {
+        "amenity": "theatre",
+        "wikipedia": "en:Charing Cross Theatre",
+        "wikidata": "Q16890141"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q16993697",
+      "name": "Harris Westminster Sixth Form",
+      "status": "candidate",
+      "position": {
+        "x": -463.59,
+        "y": 0,
+        "z": 387.03
+      },
+      "wgs84": {
+        "lon": -0.1308979,
+        "lat": 51.5003694
+      },
+      "tags": {
+        "amenity": "college",
+        "wikidata": "Q16993697"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17514442",
+      "name": "Captain James Cook",
+      "status": "candidate",
+      "position": {
+        "x": -95.41,
+        "y": 0,
+        "z": 170.75
+      },
+      "wgs84": {
+        "lon": -0.1255784,
+        "lat": 51.5023144
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Statue of Captain James Cook, The Mall",
+        "wikidata": "Q17514442"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17526993",
+      "name": "Grant’s House",
+      "status": "candidate",
+      "position": {
+        "x": -250.56,
+        "y": 0,
+        "z": 660.47
+      },
+      "wgs84": {
+        "lon": -0.1278201,
+        "lat": 51.4979103
+      },
+      "tags": {
+        "building": "school",
+        "wikidata": "Q17526993"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17550120",
+      "name": "Queen Eleanor Memorial Cross",
+      "status": "candidate",
+      "position": {
+        "x": -296.97,
+        "y": 0,
+        "z": -479.31
+      },
+      "wgs84": {
+        "lon": -0.1284905,
+        "lat": 51.5081605
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Queen Eleanor Memorial Cross",
+        "wikidata": "Q17550120"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17550420",
+      "name": "Parliamentary Estate",
+      "status": "candidate",
+      "position": {
+        "x": -127.96,
+        "y": 0,
+        "z": 576.4
+      },
+      "wgs84": {
+        "lon": -0.1260487,
+        "lat": 51.4986663
+      },
+      "tags": {
+        "building": "yes",
+        "wikidata": "Q17550420"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17552825",
+      "name": "Edward VI",
+      "status": "candidate",
+      "position": {
+        "x": 321.34,
+        "y": 0,
+        "z": 525.23
+      },
+      "wgs84": {
+        "lon": -0.1195574,
+        "lat": 51.4991265
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "en:Statue of Edward VI (Scheemakers)",
+        "wikidata": "Q17552825"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1757027",
+      "name": "Portcullis House",
+      "status": "candidate",
+      "position": {
+        "x": -24.66,
+        "y": 0,
+        "z": 298.46
+      },
+      "wgs84": {
+        "lon": -0.12455630000000001,
+        "lat": 51.50116585
+      },
+      "tags": {
+        "building": "office",
+        "wikipedia": "en:Portcullis House",
+        "wikidata": "Q1757027"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1770585",
+      "name": "Horse Guards Road",
+      "status": "candidate",
+      "position": {
+        "x": -386.58,
+        "y": 0,
+        "z": 269.51
+      },
+      "wgs84": {
+        "lon": -0.1297853,
+        "lat": 51.5014262
+      },
+      "tags": {
+        "wikipedia": "en:Horse Guards Road",
+        "wikidata": "Q1770585"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1770585",
+      "name": "Horse Guards Road",
+      "status": "candidate",
+      "position": {
+        "x": -393.85,
+        "y": 0,
+        "z": 268.12
+      },
+      "wgs84": {
+        "lon": -0.12989024999999998,
+        "lat": 51.5014387
+      },
+      "tags": {
+        "wikipedia": "en:Horse Guards Road",
+        "wikidata": "Q1770585"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1770585",
+      "name": "Horse Guards Road",
+      "status": "candidate",
+      "position": {
+        "x": -400.72,
+        "y": 0,
+        "z": -157.55
+      },
+      "wgs84": {
+        "lon": -0.1299895,
+        "lat": 51.505266875000004
+      },
+      "tags": {
+        "wikipedia": "en:Horse Guards Road",
+        "wikidata": "Q1770585"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1770585",
+      "name": "Horse Guards Road",
+      "status": "candidate",
+      "position": {
+        "x": -339.44,
+        "y": 0,
+        "z": 49.99
+      },
+      "wgs84": {
+        "lon": -0.1291042,
+        "lat": 51.5034004
+      },
+      "tags": {
+        "wikipedia": "en:Horse Guards Road",
+        "wikidata": "Q1770585"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1770585",
+      "name": "Horse Guards Road",
+      "status": "candidate",
+      "position": {
+        "x": -351.52,
+        "y": 0,
+        "z": -89.37
+      },
+      "wgs84": {
+        "lon": -0.1292787,
+        "lat": 51.5046537
+      },
+      "tags": {
+        "wikipedia": "en:Horse Guards Road",
+        "wikidata": "Q1770585"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17904355",
+      "name": "Robert Clayton",
+      "status": "candidate",
+      "position": {
+        "x": 285.62,
+        "y": 0,
+        "z": 522.11
+      },
+      "wgs84": {
+        "lon": -0.1200734,
+        "lat": 51.4991546
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "en:Statue of Robert Clayton",
+        "wikidata": "Q17904355"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17986192",
+      "name": "Memorial to the Siege of Cádiz",
+      "status": "candidate",
+      "position": {
+        "x": -213.98,
+        "y": 0,
+        "z": -40.48
+      },
+      "wgs84": {
+        "lon": -0.1272915,
+        "lat": 51.504214
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Cádiz Memorial",
+        "wikidata": "Q17986192"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1807425",
+      "name": "National Liberal Club",
+      "status": "candidate",
+      "position": {
+        "x": 23.73,
+        "y": 0,
+        "z": -272.66
+      },
+      "wgs84": {
+        "lon": -0.1238572,
+        "lat": 51.50630205
+      },
+      "tags": {
+        "building": "yes",
+        "wikipedia": "en:National Liberal Club",
+        "wikidata": "Q1807425"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q180788",
+      "name": "National Gallery",
+      "status": "candidate",
+      "position": {
+        "x": -296.24,
+        "y": 0,
+        "z": -575.22
+      },
+      "wgs84": {
+        "lon": -0.12848002857142857,
+        "lat": 51.50902309999999
+      },
+      "tags": {
+        "tourism": "gallery",
+        "wikipedia": "en:National Gallery",
+        "wikidata": "Q180788"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18116446",
+      "name": "Charlie Chaplin",
+      "status": "candidate",
+      "position": {
+        "x": -417.74,
+        "y": 0,
+        "z": -721.2
+      },
+      "wgs84": {
+        "lon": -0.1302354,
+        "lat": 51.5103359
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "en:Statue of Charlie Chaplin, London",
+        "wikidata": "Q18116446"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18116483",
+      "name": "Earl of Derby",
+      "status": "candidate",
+      "position": {
+        "x": -214.76,
+        "y": 0,
+        "z": 340.55
+      },
+      "wgs84": {
+        "lon": -0.1273028,
+        "lat": 51.5007874
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Statue of the Earl of Derby, Parliament Square",
+        "wikidata": "Q18116483"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18121475",
+      "name": "Royal Marines",
+      "status": "candidate",
+      "position": {
+        "x": -369.07,
+        "y": 0,
+        "z": -298.93
+      },
+      "wgs84": {
+        "lon": -0.1295323,
+        "lat": 51.5065383
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Royal Marines Memorial",
+        "wikidata": "Q18121475"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18159614",
+      "name": "A Conversation with Oscar Wilde",
+      "status": "candidate",
+      "position": {
+        "x": -114.71,
+        "y": 0,
+        "z": -541.41
+      },
+      "wgs84": {
+        "lon": -0.1258573,
+        "lat": 51.508719
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q18159614"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18159833",
+      "name": "Edith Cavell Memorial",
+      "status": "candidate",
+      "position": {
+        "x": -160.68,
+        "y": 0,
+        "z": -631.71
+      },
+      "wgs84": {
+        "lon": -0.1265215,
+        "lat": 51.5095311
+      },
+      "tags": {
+        "historic": "memorial",
+        "tourism": "artwork",
+        "wikipedia": "en:Edith Cavell Memorial",
+        "wikidata": "Q18159833"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18160093",
+      "name": "Guards Memorial",
+      "status": "candidate",
+      "position": {
+        "x": -372.49,
+        "y": 0,
+        "z": -62.47
+      },
+      "wgs84": {
+        "lon": -0.1295816,
+        "lat": 51.5044118
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q18160093"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18161521",
+      "name": "Royal Naval Division Memorial",
+      "status": "candidate",
+      "position": {
+        "x": -312.38,
+        "y": 0,
+        "z": -228.94
+      },
+      "wgs84": {
+        "lon": -0.1287132,
+        "lat": 51.5059089
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Royal Naval Division War Memorial",
+        "wikidata": "Q18161521"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18161687",
+      "name": "The Old Shades",
+      "status": "candidate",
+      "position": {
+        "x": -168.7,
+        "y": 0,
+        "z": -299.57
+      },
+      "wgs84": {
+        "lon": -0.1266374,
+        "lat": 51.5065441
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "pub",
+        "wikipedia": "en:The Old Shades",
+        "wikidata": "Q18161687"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18162009",
+      "name": "David Lloyd George",
+      "status": "candidate",
+      "position": {
+        "x": -170.12,
+        "y": 0,
+        "z": 333.2
+      },
+      "wgs84": {
+        "lon": -0.1266578,
+        "lat": 51.5008535
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Statue of David Lloyd George, Parliament Square",
+        "wikidata": "Q18162009",
+        "height": "2.4"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18162030",
+      "name": "Lord Palmerston",
+      "status": "candidate",
+      "position": {
+        "x": -199.03,
+        "y": 0,
+        "z": 327.39
+      },
+      "wgs84": {
+        "lon": -0.1270755,
+        "lat": 51.5009057
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Statue of Lord Palmerston, Parliament Square",
+        "wikidata": "Q18162030"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18162040",
+      "name": "Herbert Kitchener",
+      "status": "candidate",
+      "position": {
+        "x": -262.42,
+        "y": 0,
+        "z": -2.8
+      },
+      "wgs84": {
+        "lon": -0.1279914,
+        "lat": 51.5038752
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Statue of Earl Kitchener, London",
+        "wikidata": "Q18162040"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18176770",
+      "name": "Spencer Compton",
+      "status": "candidate",
+      "position": {
+        "x": -134.9,
+        "y": 0,
+        "z": -111.07
+      },
+      "wgs84": {
+        "lon": -0.126149,
+        "lat": 51.5048489
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "en:Statue of the Duke of Devonshire, Whitehall",
+        "wikidata": "Q18176770"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18389799",
+      "name": "The Harp",
+      "status": "candidate",
+      "position": {
+        "x": -118.8,
+        "y": 0,
+        "z": -649.17
+      },
+      "wgs84": {
+        "lon": -0.12591639999999998,
+        "lat": 51.509688100000005
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "pub",
+        "wikidata": "Q18389799"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18458048",
+      "name": "Monument to the 2002 Bali bombings",
+      "status": "candidate",
+      "position": {
+        "x": -409.44,
+        "y": 0,
+        "z": -330.29
+      },
+      "wgs84": {
+        "lon": -0.1301155,
+        "lat": 51.5068204
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Bali Bombings Memorial, London",
+        "wikidata": "Q18458048"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18548868",
+      "name": "Cheylesmore Memorial",
+      "status": "candidate",
+      "position": {
+        "x": 70.45,
+        "y": 0,
+        "z": -703.33
+      },
+      "wgs84": {
+        "lon": -0.1231822,
+        "lat": 51.5101752
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Cheylesmore Memorial",
+        "wikidata": "Q18548868"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18548908",
+      "name": "Earl Mountbatten of Burma",
+      "status": "candidate",
+      "position": {
+        "x": -283.97,
+        "y": 0,
+        "z": 58.67
+      },
+      "wgs84": {
+        "lon": -0.1283027,
+        "lat": 51.5033224
+      },
+      "tags": {
+        "historic": "memorial",
+        "tourism": "artwork",
+        "wikipedia": "en:Statue of the Earl Mountbatten, London",
+        "wikidata": "Q18548908"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18574747",
+      "name": "The Gurkha Soldier",
+      "status": "candidate",
+      "position": {
+        "x": -160,
+        "y": 0,
+        "z": -252.25
+      },
+      "wgs84": {
+        "lon": -0.1265116,
+        "lat": 51.5061185
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Gurkha Memorial, London",
+        "wikidata": "Q18574747"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18603098",
+      "name": "Korean War Memorial",
+      "status": "candidate",
+      "position": {
+        "x": 411.17,
+        "y": 0,
+        "z": -164.02
+      },
+      "wgs84": {
+        "lon": -0.1182595,
+        "lat": 51.5053251
+      },
+      "tags": {
+        "historic": "memorial",
+        "tourism": "artwork",
+        "wikipedia": "en:Korean War Memorial, London",
+        "wikidata": "Q18603098"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1868965",
+      "name": "London Coliseum",
+      "status": "candidate",
+      "position": {
+        "x": -101.84,
+        "y": 0,
+        "z": -689.79
+      },
+      "wgs84": {
+        "lon": -0.1256714,
+        "lat": 51.5100534
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "theatre",
+        "wikipedia": "en:London Coliseum",
+        "wikidata": "Q1868965"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18901051",
+      "name": "Whitehall Garden",
+      "status": "candidate",
+      "position": {
+        "x": 31.7,
+        "y": 0,
+        "z": 38.11
+      },
+      "wgs84": {
+        "lon": -0.123742,
+        "lat": 51.5035073
+      },
+      "tags": {
+        "wikipedia": "en:Privy Garden of the Palace of Whitehall",
+        "wikidata": "Q18901051"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q189960",
+      "name": "Westminster",
+      "status": "candidate",
+      "position": {
+        "x": -140,
+        "y": 0,
+        "z": 432.08
+      },
+      "wgs84": {
+        "lon": -0.1262227,
+        "lat": 51.4999642
+      },
+      "tags": {
+        "wikipedia": "en:Westminster",
+        "wikidata": "Q189960"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q192687",
+      "name": "Downing Street",
+      "status": "candidate",
+      "position": {
+        "x": -219.47,
+        "y": 0,
+        "z": 69
+      },
+      "wgs84": {
+        "lon": -0.1273708,
+        "lat": 51.5032295
+      },
+      "tags": {
+        "wikipedia": "en:Downing Street",
+        "wikidata": "Q192687"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19277831",
+      "name": "Sir Robert Peel",
+      "status": "candidate",
+      "position": {
+        "x": -213.96,
+        "y": 0,
+        "z": 373.9
+      },
+      "wgs84": {
+        "lon": -0.1272913,
+        "lat": 51.5004874
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Statue of Robert Peel, Parliament Square",
+        "wikidata": "Q19277831"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19360013",
+      "name": "Monty",
+      "status": "candidate",
+      "position": {
+        "x": -112.92,
+        "y": 0,
+        "z": 53.71
+      },
+      "wgs84": {
+        "lon": -0.1258314,
+        "lat": 51.503367
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Statue of the Viscount Montgomery, London",
+        "wikidata": "Q19360013"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19516037",
+      "name": "Prince George, Duke of Cambridge",
+      "status": "candidate",
+      "position": {
+        "x": -165.16,
+        "y": 0,
+        "z": -152.45
+      },
+      "wgs84": {
+        "lon": -0.1265862,
+        "lat": 51.505221
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "en:Equestrian statue of the Duke of Cambridge, Whitehall",
+        "wikidata": "Q19516037"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19590532",
+      "name": "Alan Brooke, 1st Viscount Alanbrooke",
+      "status": "candidate",
+      "position": {
+        "x": -111.72,
+        "y": 0,
+        "z": 29.27
+      },
+      "wgs84": {
+        "lon": -0.1258141,
+        "lat": 51.5035868
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Statue of the Viscount Alanbrooke, London",
+        "wikidata": "Q19590532"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19593953",
+      "name": "Mahatma Gandhi",
+      "status": "candidate",
+      "position": {
+        "x": -448.12,
+        "y": 0,
+        "z": 461.58
+      },
+      "wgs84": {
+        "lon": -0.1306744,
+        "lat": 51.4996989
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Statue of Mahatma Gandhi, Parliament Square",
+        "wikidata": "Q19593953",
+        "height": "2.7"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19872443",
+      "name": "New Scotland Yard",
+      "status": "candidate",
+      "position": {
+        "x": 0.34,
+        "y": 0,
+        "z": 98.33
+      },
+      "wgs84": {
+        "lon": -0.1241951,
+        "lat": 51.5029657
+      },
+      "tags": {
+        "building": "civic",
+        "amenity": "police",
+        "wikipedia": "en:New Scotland Yard (building)",
+        "wikidata": "Q19872443"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19892",
+      "name": "Bakerloo Line",
+      "status": "candidate",
+      "position": {
+        "x": -471.23,
+        "y": 0,
+        "z": -429.92
+      },
+      "wgs84": {
+        "lon": -0.1310083,
+        "lat": 51.5077164
+      },
+      "tags": {
+        "wikipedia": "en:Bakerloo line",
+        "wikidata": "Q19892",
+        "height": "-28"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19892",
+      "name": "Bakerloo Line",
+      "status": "candidate",
+      "position": {
+        "x": -477.37,
+        "y": 0,
+        "z": -442.57
+      },
+      "wgs84": {
+        "lon": -0.13109700000000002,
+        "lat": 51.507830150000004
+      },
+      "tags": {
+        "wikipedia": "en:Bakerloo line",
+        "wikidata": "Q19892"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19892",
+      "name": "Bakerloo Line",
+      "status": "candidate",
+      "position": {
+        "x": 246.93,
+        "y": 0,
+        "z": -195.53
+      },
+      "wgs84": {
+        "lon": -0.12063245,
+        "lat": 51.5056084
+      },
+      "tags": {
+        "wikipedia": "en:Bakerloo line",
+        "wikidata": "Q19892"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19892",
+      "name": "Bakerloo Line",
+      "status": "candidate",
+      "position": {
+        "x": 343.85,
+        "y": 0,
+        "z": -154.24
+      },
+      "wgs84": {
+        "lon": -0.11923210000000001,
+        "lat": 51.50523715
+      },
+      "tags": {
+        "wikipedia": "en:Bakerloo line",
+        "wikidata": "Q19892"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19902765",
+      "name": "George III",
+      "status": "candidate",
+      "position": {
+        "x": -440.36,
+        "y": 0,
+        "z": -437.41
+      },
+      "wgs84": {
+        "lon": -0.1305623,
+        "lat": 51.5077837
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q19902765"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19967451",
+      "name": "Robert Raikes",
+      "status": "candidate",
+      "position": {
+        "x": 200.94,
+        "y": 0,
+        "z": -716.62
+      },
+      "wgs84": {
+        "lon": -0.1212968,
+        "lat": 51.5102947
+      },
+      "tags": {
+        "historic": "monument",
+        "tourism": "artwork",
+        "wikipedia": "en:Statue of Robert Raikes, London",
+        "wikidata": "Q19967451"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q20054478",
+      "name": "Sir James Outram",
+      "status": "candidate",
+      "position": {
+        "x": 42.89,
+        "y": 0,
+        "z": -205.8
+      },
+      "wgs84": {
+        "lon": -0.1235804,
+        "lat": 51.5057008
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "en:Statue of James Outram, London",
+        "wikidata": "Q20054478"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q20785382",
+      "name": "Henry Fawcett Memorial",
+      "status": "candidate",
+      "position": {
+        "x": 259.06,
+        "y": 0,
+        "z": -580.28
+      },
+      "wgs84": {
+        "lon": -0.1204571,
+        "lat": 51.5090686
+      },
+      "tags": {
+        "historic": "memorial",
+        "building": "memorial",
+        "wikidata": "Q20785382"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q20785576",
+      "name": "Jan Smuts",
+      "status": "candidate",
+      "position": {
+        "x": -185.78,
+        "y": 0,
+        "z": 331.84
+      },
+      "wgs84": {
+        "lon": -0.1268841,
+        "lat": 51.5008657
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Statue of Jan Smuts, Parliament Square",
+        "wikidata": "Q20785576"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q20786141",
+      "name": "Westminster Scholars War Memorial",
+      "status": "candidate",
+      "position": {
+        "x": -422.38,
+        "y": 0,
+        "z": 418.04
+      },
+      "wgs84": {
+        "lon": -0.1303024,
+        "lat": 51.5000905
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Westminster Scholars War Memorial",
+        "wikidata": "Q20786141"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q20794965",
+      "name": "Chindit Memorial",
+      "status": "candidate",
+      "position": {
+        "x": 13.96,
+        "y": 0,
+        "z": 61.19
+      },
+      "wgs84": {
+        "lon": -0.1239983,
+        "lat": 51.5032997
+      },
+      "tags": {
+        "historic": "memorial",
+        "tourism": "artwork",
+        "wikipedia": "en:Chindit Memorial",
+        "wikidata": "Q20794965"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21014290",
+      "name": "Craven Street",
+      "status": "candidate",
+      "position": {
+        "x": 32.25,
+        "y": 0,
+        "z": -334.09
+      },
+      "wgs84": {
+        "lon": -0.1237341,
+        "lat": 51.5068545
+      },
+      "tags": {
+        "wikidata": "Q21014290"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21014290",
+      "name": "Craven Street",
+      "status": "candidate",
+      "position": {
+        "x": -132.31,
+        "y": 0,
+        "z": -477.02
+      },
+      "wgs84": {
+        "lon": -0.1261116,
+        "lat": 51.5081399
+      },
+      "tags": {
+        "wikidata": "Q21014290"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21014305",
+      "name": "Northumberland Street",
+      "status": "candidate",
+      "position": {
+        "x": -127.92,
+        "y": 0,
+        "z": -426.78
+      },
+      "wgs84": {
+        "lon": -0.1260481,
+        "lat": 51.507688099999996
+      },
+      "tags": {
+        "wikidata": "Q21014305"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21014305",
+      "name": "Northumberland Street",
+      "status": "candidate",
+      "position": {
+        "x": -105.45,
+        "y": 0,
+        "z": -405.08
+      },
+      "wgs84": {
+        "lon": -0.12572345000000001,
+        "lat": 51.50749295
+      },
+      "tags": {
+        "wikidata": "Q21014305"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21014305",
+      "name": "Northumberland Street",
+      "status": "candidate",
+      "position": {
+        "x": -132.42,
+        "y": 0,
+        "z": -431.29
+      },
+      "wgs84": {
+        "lon": -0.1261132,
+        "lat": 51.5077287
+      },
+      "tags": {
+        "wikidata": "Q21014305"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21286428",
+      "name": "Henry Bartle Frere",
+      "status": "candidate",
+      "position": {
+        "x": 56.05,
+        "y": 0,
+        "z": -138.98
+      },
+      "wgs84": {
+        "lon": -0.1233902,
+        "lat": 51.5050999
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "en:Statue of Henry Bartle Frere",
+        "wikidata": "Q21286428"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21451665",
+      "name": "The Viscount Slim",
+      "status": "candidate",
+      "position": {
+        "x": -136.2,
+        "y": 0,
+        "z": 30.01
+      },
+      "wgs84": {
+        "lon": -0.1261678,
+        "lat": 51.5035801
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Statue of the Viscount Slim, London",
+        "wikidata": "Q21451665"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q214820",
+      "name": "Whitehall",
+      "status": "candidate",
+      "position": {
+        "x": -130.9,
+        "y": 0,
+        "z": 169.26
+      },
+      "wgs84": {
+        "lon": -0.1260912,
+        "lat": 51.5023278
+      },
+      "tags": {
+        "wikipedia": "en:Whitehall",
+        "wikidata": "Q214820"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q214820",
+      "name": "Whitehall",
+      "status": "candidate",
+      "position": {
+        "x": -144.86,
+        "y": 0,
+        "z": -94.26
+      },
+      "wgs84": {
+        "lon": -0.1262929,
+        "lat": 51.5046977
+      },
+      "tags": {
+        "wikidata": "Q214820"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q214820",
+      "name": "Whitehall",
+      "status": "candidate",
+      "position": {
+        "x": -122.78,
+        "y": 0,
+        "z": 120.87
+      },
+      "wgs84": {
+        "lon": -0.1259739,
+        "lat": 51.502763
+      },
+      "tags": {
+        "wikidata": "Q214820"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q214820",
+      "name": "Whitehall",
+      "status": "candidate",
+      "position": {
+        "x": -138.77,
+        "y": 0,
+        "z": 97.93
+      },
+      "wgs84": {
+        "lon": -0.1262049,
+        "lat": 51.5029693
+      },
+      "tags": {
+        "wikidata": "Q214820"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q214820",
+      "name": "Whitehall",
+      "status": "candidate",
+      "position": {
+        "x": -141.62,
+        "y": 0,
+        "z": 19.9
+      },
+      "wgs84": {
+        "lon": -0.12624607499999999,
+        "lat": 51.503671075
+      },
+      "tags": {
+        "wikidata": "Q214820"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q214820",
+      "name": "Whitehall",
+      "status": "candidate",
+      "position": {
+        "x": -136.25,
+        "y": 0,
+        "z": -43.04
+      },
+      "wgs84": {
+        "lon": -0.126168575,
+        "lat": 51.504237100000005
+      },
+      "tags": {
+        "wikidata": "Q214820"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q214820",
+      "name": "Whitehall",
+      "status": "candidate",
+      "position": {
+        "x": -139.93,
+        "y": 0,
+        "z": 56.64
+      },
+      "wgs84": {
+        "lon": -0.12622165000000002,
+        "lat": 51.50334065
+      },
+      "tags": {
+        "wikidata": "Q214820"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q214820",
+      "name": "Whitehall",
+      "status": "candidate",
+      "position": {
+        "x": -124.43,
+        "y": 0,
+        "z": 90.19
+      },
+      "wgs84": {
+        "lon": -0.1259977,
+        "lat": 51.5030389
+      },
+      "tags": {
+        "wikidata": "Q214820"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q214820",
+      "name": "Whitehall",
+      "status": "candidate",
+      "position": {
+        "x": -145.06,
+        "y": 0,
+        "z": -28.37
+      },
+      "wgs84": {
+        "lon": -0.12629585,
+        "lat": 51.504105100000004
+      },
+      "tags": {
+        "wikidata": "Q214820"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q214820",
+      "name": "Whitehall",
+      "status": "candidate",
+      "position": {
+        "x": -138.51,
+        "y": 0,
+        "z": 111.06
+      },
+      "wgs84": {
+        "lon": -0.12620116666666667,
+        "lat": 51.50285123333333
+      },
+      "tags": {
+        "wikidata": "Q214820"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q214820",
+      "name": "Whitehall",
+      "status": "candidate",
+      "position": {
+        "x": -126.46,
+        "y": 0,
+        "z": 63.14
+      },
+      "wgs84": {
+        "lon": -0.126027,
+        "lat": 51.5032822
+      },
+      "tags": {
+        "wikidata": "Q214820"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q214820",
+      "name": "Whitehall",
+      "status": "candidate",
+      "position": {
+        "x": -127.34,
+        "y": 0,
+        "z": 53.75
+      },
+      "wgs84": {
+        "lon": -0.1260398,
+        "lat": 51.5033666
+      },
+      "tags": {
+        "wikidata": "Q214820"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21546419",
+      "name": "George Canning",
+      "status": "candidate",
+      "position": {
+        "x": -243.59,
+        "y": 0,
+        "z": 316.54
+      },
+      "wgs84": {
+        "lon": -0.1277194,
+        "lat": 51.5010033
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Statue of George Canning, Parliament Square",
+        "wikidata": "Q21546419",
+        "height": "3.56"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21592291",
+      "name": "Canon Row",
+      "status": "candidate",
+      "position": {
+        "x": -87.21,
+        "y": 0,
+        "z": 250.84
+      },
+      "wgs84": {
+        "lon": -0.12546,
+        "lat": 51.5015941
+      },
+      "tags": {
+        "wikipedia": "en:Canon Row",
+        "wikidata": "Q21592291"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22117471",
+      "name": "Revolving Torsion",
+      "status": "candidate",
+      "position": {
+        "x": 0.78,
+        "y": 0,
+        "z": 339.49
+      },
+      "wgs84": {
+        "lon": -0.1241887,
+        "lat": 51.5007969
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "en:Revolving Torsion",
+        "wikidata": "Q22117471"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22117581",
+      "name": "International Brigades Memorial",
+      "status": "candidate",
+      "position": {
+        "x": -6.46,
+        "y": 0,
+        "z": -261.42
+      },
+      "wgs84": {
+        "lon": -0.1242934,
+        "lat": 51.506201
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q22117581"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2290816",
+      "name": "Jubilee Gardens",
+      "status": "candidate",
+      "position": {
+        "x": 477.47,
+        "y": 0,
+        "z": -10.44
+      },
+      "wgs84": {
+        "lon": -0.1173016,
+        "lat": 51.5039439
+      },
+      "tags": {
+        "wikidata": "Q2290816"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q23461928",
+      "name": "Shrek's Adventure",
+      "status": "candidate",
+      "position": {
+        "x": 323.1,
+        "y": 0,
+        "z": 201.02
+      },
+      "wgs84": {
+        "lon": -0.1195319,
+        "lat": 51.5020422
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "en:DreamWorks Tours: Shrek's Adventure!",
+        "wikidata": "Q23461928"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q23662013",
+      "name": "Irving Street",
+      "status": "candidate",
+      "position": {
+        "x": -284.25,
+        "y": 0,
+        "z": -666.64
+      },
+      "wgs84": {
+        "lon": -0.12830685,
+        "lat": 51.5098452
+      },
+      "tags": {
+        "wikidata": "Q23662013"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q238587",
+      "name": "National Portrait Gallery",
+      "status": "candidate",
+      "position": {
+        "x": -277.07,
+        "y": 0,
+        "z": -607.15
+      },
+      "wgs84": {
+        "lon": -0.12820303333333335,
+        "lat": 51.509310199999994
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "gallery",
+        "wikipedia": "en:National Portrait Gallery, London",
+        "wikidata": "Q238587",
+        "height": "18"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q24088427",
+      "name": "Robert Burns",
+      "status": "candidate",
+      "position": {
+        "x": 164.68,
+        "y": 0,
+        "z": -513.51
+      },
+      "wgs84": {
+        "lon": -0.1218208,
+        "lat": 51.5084681
+      },
+      "tags": {
+        "historic": "memorial",
+        "tourism": "artwork",
+        "wikidata": "Q24088427"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q24298780",
+      "name": "European Academy of Optometrists and Optics",
+      "status": "candidate",
+      "position": {
+        "x": -83.75,
+        "y": 0,
+        "z": -450.11
+      },
+      "wgs84": {
+        "lon": -0.12541,
+        "lat": 51.5078979
+      },
+      "tags": {
+        "wikipedia": "en:European Academy of Optometry and Optics",
+        "wikidata": "Q24298780"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2485117",
+      "name": "Victoria Tower Gardens",
+      "status": "candidate",
+      "position": {
+        "x": -61.9,
+        "y": 0,
+        "z": 706.38
+      },
+      "wgs84": {
+        "lon": -0.12509426,
+        "lat": 51.4974974
+      },
+      "tags": {
+        "wikipedia": "en:Victoria Tower Gardens",
+        "wikidata": "Q2485117"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q24883304",
+      "name": "Westminster Reference Library",
+      "status": "candidate",
+      "position": {
+        "x": -392.66,
+        "y": 0,
+        "z": -643.86
+      },
+      "wgs84": {
+        "lon": -0.129873,
+        "lat": 51.5096404
+      },
+      "tags": {
+        "amenity": "library",
+        "wikidata": "Q24883304"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q25338408",
+      "name": "The Burghers Of Calais",
+      "status": "candidate",
+      "position": {
+        "x": -49.27,
+        "y": 0,
+        "z": 708.59
+      },
+      "wgs84": {
+        "lon": -0.1249119,
+        "lat": 51.4974775
+      },
+      "tags": {
+        "historic": "statue",
+        "tourism": "artwork",
+        "wikidata": "Q25338408"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q25338492",
+      "name": "George Washington",
+      "status": "candidate",
+      "position": {
+        "x": -436.64,
+        "y": 0,
+        "z": -566.21
+      },
+      "wgs84": {
+        "lon": -0.1305085,
+        "lat": 51.508942
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q25338492"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q25338500",
+      "name": "Abraham Lincoln",
+      "status": "candidate",
+      "position": {
+        "x": -243.12,
+        "y": 0,
+        "z": 369.68
+      },
+      "wgs84": {
+        "lon": -0.1277126,
+        "lat": 51.5005254
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q25338500",
+        "height": "3.7"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2612019",
+      "name": "Department for Education",
+      "status": "candidate",
+      "position": {
+        "x": -418.92,
+        "y": 0,
+        "z": 631.3
+      },
+      "wgs84": {
+        "lon": -0.13025245,
+        "lat": 51.49817262500001
+      },
+      "tags": {
+        "building": "yes",
+        "wikipedia": "en:Department for Education",
+        "wikidata": "Q2612019"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q26319158",
+      "name": "K6 Telephone Kiosk",
+      "status": "candidate",
+      "position": {
+        "x": 171.26,
+        "y": 0,
+        "z": -352.03
+      },
+      "wgs84": {
+        "lon": -0.1217257,
+        "lat": 51.5070159
+      },
+      "tags": {
+        "man_made": "telephone_box",
+        "wikidata": "Q26319158"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q26319159",
+      "name": "Charles George Gordon",
+      "status": "candidate",
+      "position": {
+        "x": 257.98,
+        "y": 0,
+        "z": 2.89
+      },
+      "wgs84": {
+        "lon": -0.1204728,
+        "lat": 51.503824
+      },
+      "tags": {
+        "historic": "memorial",
+        "tourism": "artwork",
+        "wikipedia": "en:Statue of General Gordon",
+        "wikidata": "Q26319159"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q26319560",
+      "name": "Admiralty Citadel",
+      "status": "candidate",
+      "position": {
+        "x": -359.32,
+        "y": 0,
+        "z": -214.8
+      },
+      "wgs84": {
+        "lon": -0.12939134000000002,
+        "lat": 51.50578172
+      },
+      "tags": {
+        "building": "bunker",
+        "wikidata": "Q26319560"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q26319814",
+      "name": "Belluzzo &amp; Partners",
+      "status": "candidate",
+      "position": {
+        "x": -58.72,
+        "y": 0,
+        "z": -427.36
+      },
+      "wgs84": {
+        "lon": -0.12504844,
+        "lat": 51.50769336
+      },
+      "tags": {
+        "building": "yes",
+        "wikidata": "Q26319814"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q27081581",
+      "name": "Institution of Civil Engineers",
+      "status": "candidate",
+      "position": {
+        "x": -420.45,
+        "y": 0,
+        "z": 365.6
+      },
+      "wgs84": {
+        "lon": -0.1302746,
+        "lat": 51.5005621
+      },
+      "tags": {
+        "building": "commercial",
+        "wikidata": "Q27081581"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q27081636",
+      "name": "Lord Trenchard",
+      "status": "candidate",
+      "position": {
+        "x": 18.28,
+        "y": 0,
+        "z": 37.7
+      },
+      "wgs84": {
+        "lon": -0.1239359,
+        "lat": 51.503511
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q27081636"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q27083617",
+      "name": "Samuel Plimsoll",
+      "status": "candidate",
+      "position": {
+        "x": 69.09,
+        "y": 0,
+        "z": -162.48
+      },
+      "wgs84": {
+        "lon": -0.1232018,
+        "lat": 51.5053112
+      },
+      "tags": {
+        "historic": "monument",
+        "wikidata": "Q27083617"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q27084021",
+      "name": "Sewer ventilation lamp",
+      "status": "candidate",
+      "position": {
+        "x": 230.08,
+        "y": 0,
+        "z": -666.24
+      },
+      "wgs84": {
+        "lon": -0.1208758,
+        "lat": 51.5098416
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikidata": "Q27084021"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q27084023",
+      "name": "K2 Telephone Kiosk",
+      "status": "candidate",
+      "position": {
+        "x": -10.28,
+        "y": 0,
+        "z": -640.18
+      },
+      "wgs84": {
+        "lon": -0.1243485,
+        "lat": 51.5096073
+      },
+      "tags": {
+        "man_made": "telephone_box",
+        "wikidata": "Q27084023"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q27084775",
+      "name": "St Stephen's Tavern",
+      "status": "candidate",
+      "position": {
+        "x": -96.55,
+        "y": 0,
+        "z": 300.67
+      },
+      "wgs84": {
+        "lon": -0.125595,
+        "lat": 51.501146
+      },
+      "tags": {
+        "amenity": "pub",
+        "wikidata": "Q27084775"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q27084838",
+      "name": "William Tyndale",
+      "status": "candidate",
+      "position": {
+        "x": 38.16,
+        "y": 0,
+        "z": -121.12
+      },
+      "wgs84": {
+        "lon": -0.1236487,
+        "lat": 51.5049393
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q27084838"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q27087659",
+      "name": "K6 Telephone Kiosk",
+      "status": "candidate",
+      "position": {
+        "x": -370.54,
+        "y": 0,
+        "z": -493.07
+      },
+      "wgs84": {
+        "lon": -0.1295535,
+        "lat": 51.5082843
+      },
+      "tags": {
+        "man_made": "telephone_box",
+        "wikidata": "Q27087659"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q27087711",
+      "name": "K6 Telephone Kiosk",
+      "status": "candidate",
+      "position": {
+        "x": -385.16,
+        "y": 0,
+        "z": -48.63
+      },
+      "wgs84": {
+        "lon": -0.1297647,
+        "lat": 51.5042873
+      },
+      "tags": {
+        "man_made": "telephone_box",
+        "wikidata": "Q27087711"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q27151441",
+      "name": "Charles Portal",
+      "status": "candidate",
+      "position": {
+        "x": 39.96,
+        "y": 0,
+        "z": -284.8
+      },
+      "wgs84": {
+        "lon": -0.1236227,
+        "lat": 51.5064113
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q27151441"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q27151442",
+      "name": "Fleet Air Arm Memorial",
+      "status": "candidate",
+      "position": {
+        "x": 17.55,
+        "y": 0,
+        "z": -26.09
+      },
+      "wgs84": {
+        "lon": -0.1239464,
+        "lat": 51.5040846
+      },
+      "tags": {
+        "historic": "memorial",
+        "tourism": "artwork",
+        "wikipedia": "en:Fleet Air Arm Memorial",
+        "wikidata": "Q27151442"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2722248",
+      "name": "12 Downing Street",
+      "status": "candidate",
+      "position": {
+        "x": -259.84,
+        "y": 0,
+        "z": 59.67
+      },
+      "wgs84": {
+        "lon": -0.12795416666666667,
+        "lat": 51.50331333333333
+      },
+      "tags": {
+        "building": "yes",
+        "wikipedia": "en:12 Downing Street",
+        "wikidata": "Q2722248"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q281113",
+      "name": "Office of the Secretary of State for Wales",
+      "status": "candidate",
+      "position": {
+        "x": -119.24,
+        "y": 0,
+        "z": -32.85
+      },
+      "wgs84": {
+        "lon": -0.1259227,
+        "lat": 51.5041454
+      },
+      "tags": {
+        "building": "yes",
+        "wikipedia": "en:Office of the Secretary of State for Wales",
+        "wikidata": "Q281113"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q28920294",
+      "name": "Iraq &amp; Afghanistan Memorial",
+      "status": "candidate",
+      "position": {
+        "x": -2.54,
+        "y": 0,
+        "z": 45.29
+      },
+      "wgs84": {
+        "lon": -0.1242367,
+        "lat": 51.5034427
+      },
+      "tags": {
+        "historic": "memorial",
+        "tourism": "artwork",
+        "wikipedia": "en:Iraq and Afghanistan Memorial",
+        "wikidata": "Q28920294"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2919484",
+      "name": "Battle of Britain Memorial",
+      "status": "candidate",
+      "position": {
+        "x": 53.43,
+        "y": 0,
+        "z": 101.3
+      },
+      "wgs84": {
+        "lon": -0.123428,
+        "lat": 51.502939
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Battle of Britain Monument, London",
+        "wikidata": "Q2919484"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2934700",
+      "name": "Cambridge Circus",
+      "status": "candidate",
+      "position": {
+        "x": 421.54,
+        "y": 0,
+        "z": 26.05
+      },
+      "wgs84": {
+        "lon": -0.1181097,
+        "lat": 51.5036157
+      },
+      "tags": {
+        "wikipedia": "en:Cambridge Circus, London",
+        "wikidata": "Q2934700"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q310207",
+      "name": "Finalta",
+      "status": "candidate",
+      "position": {
+        "x": -446.43,
+        "y": 0,
+        "z": -468.14
+      },
+      "wgs84": {
+        "lon": -0.13065,
+        "lat": 51.5080601
+      },
+      "tags": {
+        "wikidata": "Q310207"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3312744",
+      "name": "SEA LIFE Aquarium London",
+      "status": "candidate",
+      "position": {
+        "x": 270.92,
+        "y": 0,
+        "z": -430.86
+      },
+      "wgs84": {
+        "lon": -0.1202858,
+        "lat": 51.5077248
+      },
+      "tags": {
+        "tourism": "aquarium",
+        "wikipedia": "en:Sea Life London Aquarium",
+        "wikidata": "Q3312744"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3329769",
+      "name": "Westminster Abbey Museum",
+      "status": "candidate",
+      "position": {
+        "x": -57.82,
+        "y": 0,
+        "z": 352.3
+      },
+      "wgs84": {
+        "lon": -0.1250353,
+        "lat": 51.5006817
+      },
+      "tags": {
+        "wikipedia": "en:Westminster Abbey Museum",
+        "wikidata": "Q3329769"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3349143",
+      "name": "Odeon Luxe West End",
+      "status": "candidate",
+      "position": {
+        "x": -416.35,
+        "y": 0,
+        "z": -673.89
+      },
+      "wgs84": {
+        "lon": -0.1302154,
+        "lat": 51.5099104
+      },
+      "tags": {
+        "amenity": "cinema",
+        "wikipedia": "en:Odeon Luxe West End",
+        "wikidata": "Q3349143"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3349144",
+      "name": "Odeon Luxe Leicester Square",
+      "status": "candidate",
+      "position": {
+        "x": -360.76,
+        "y": 0,
+        "z": -718.08
+      },
+      "wgs84": {
+        "lon": -0.1294122,
+        "lat": 51.5103078
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "cinema",
+        "wikipedia": "en:Odeon Luxe Leicester Square",
+        "wikidata": "Q3349144"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3494229",
+      "name": "Spring Gardens",
+      "status": "candidate",
+      "position": {
+        "x": -336.72,
+        "y": 0,
+        "z": -375.58
+      },
+      "wgs84": {
+        "lon": -0.1290648,
+        "lat": 51.5072277
+      },
+      "tags": {
+        "wikidata": "Q3494229"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3494229",
+      "name": "Spring Gardens",
+      "status": "candidate",
+      "position": {
+        "x": -332.11,
+        "y": 0,
+        "z": -364.9
+      },
+      "wgs84": {
+        "lon": -0.1289982,
+        "lat": 51.5071316
+      },
+      "tags": {
+        "wikidata": "Q3494229"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3494229",
+      "name": "Spring Gardens",
+      "status": "candidate",
+      "position": {
+        "x": -300.62,
+        "y": 0,
+        "z": -277.45
+      },
+      "wgs84": {
+        "lon": -0.12854335,
+        "lat": 51.506345200000005
+      },
+      "tags": {
+        "wikidata": "Q3494229"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3494229",
+      "name": "Spring Gardens",
+      "status": "candidate",
+      "position": {
+        "x": -255.43,
+        "y": 0,
+        "z": -293.75
+      },
+      "wgs84": {
+        "lon": -0.12789033333333333,
+        "lat": 51.50649173333333
+      },
+      "tags": {
+        "wikidata": "Q3494229"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3494229",
+      "name": "Spring Gardens",
+      "status": "candidate",
+      "position": {
+        "x": -332.22,
+        "y": 0,
+        "z": -407.04
+      },
+      "wgs84": {
+        "lon": -0.1289998,
+        "lat": 51.5075106
+      },
+      "tags": {
+        "wikidata": "Q3494229"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3497572",
+      "name": "Oliver Cromwell",
+      "status": "candidate",
+      "position": {
+        "x": -112.38,
+        "y": 0,
+        "z": 445.05
+      },
+      "wgs84": {
+        "lon": -0.1258237,
+        "lat": 51.4998476
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "en:Statue of Oliver Cromwell, Westminster",
+        "wikidata": "Q3497572"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q355319",
+      "name": "Adelphi Theatre",
+      "status": "candidate",
+      "position": {
+        "x": 77.14,
+        "y": 0,
+        "z": -689.49
+      },
+      "wgs84": {
+        "lon": -0.12308555,
+        "lat": 51.5100507
+      },
+      "tags": {
+        "building": "commercial",
+        "amenity": "theatre",
+        "wikidata": "Q355319"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q37733713",
+      "name": "Big Ben",
+      "status": "candidate",
+      "position": {
+        "x": -127.62,
+        "y": 0,
+        "z": 336.61
+      },
+      "wgs84": {
+        "lon": -0.1260438,
+        "lat": 51.5008228
+      },
+      "tags": {
+        "historic": "technical_monument",
+        "amenity": "clock",
+        "tourism": "attraction",
+        "wikidata": "Q37733713"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q38609561",
+      "name": "UK Research and Innovation",
+      "status": "candidate",
+      "position": {
+        "x": -306.34,
+        "y": 0,
+        "z": 641.93
+      },
+      "wgs84": {
+        "lon": -0.128626,
+        "lat": 51.498077
+      },
+      "tags": {
+        "wikipedia": "en:UK Research and Innovation",
+        "wikidata": "Q38609561"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3875347",
+      "name": "New Palace Yard",
+      "status": "candidate",
+      "position": {
+        "x": -119.94,
+        "y": 0,
+        "z": 365.29
+      },
+      "wgs84": {
+        "lon": -0.12593284999999999,
+        "lat": 51.50056485
+      },
+      "tags": {
+        "man_made": "courtyard",
+        "wikipedia": "en:New Palace Yard",
+        "wikidata": "Q3875347"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3881523",
+      "name": "Old Palace Yard",
+      "status": "candidate",
+      "position": {
+        "x": -107.1,
+        "y": 0,
+        "z": 549.58
+      },
+      "wgs84": {
+        "lon": -0.1257474,
+        "lat": 51.4989075
+      },
+      "tags": {
+        "amenity": "parking",
+        "wikipedia": "en:Old Palace Yard",
+        "wikidata": "Q3881523"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q391620",
+      "name": "Former Whitehall Palace Steps",
+      "status": "candidate",
+      "position": {
+        "x": -19.7,
+        "y": 0,
+        "z": 69.57
+      },
+      "wgs84": {
+        "lon": -0.1244846,
+        "lat": 51.5032243
+      },
+      "tags": {
+        "historic": "archaeological_site",
+        "building": "yes",
+        "tourism": "yes",
+        "wikipedia": "en:Palace of Whitehall",
+        "wikidata": "Q391620"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q456960",
+      "name": "Westminster Bridge",
+      "status": "candidate",
+      "position": {
+        "x": 109.26,
+        "y": 0,
+        "z": 331.34
+      },
+      "wgs84": {
+        "lon": -0.1226214,
+        "lat": 51.5008702
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "en:Westminster Bridge",
+        "wikidata": "Q456960"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q4646402",
+      "name": "9 Downing Street",
+      "status": "candidate",
+      "position": {
+        "x": -182.17,
+        "y": 0,
+        "z": 54.67
+      },
+      "wgs84": {
+        "lon": -0.1268319,
+        "lat": 51.5033583
+      },
+      "tags": {
+        "building": "yes",
+        "wikipedia": "en:9 Downing Street",
+        "wikidata": "Q4646402"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q4810139",
+      "name": "Association of the British Pharmaceutical Industry",
+      "status": "candidate",
+      "position": {
+        "x": -229.92,
+        "y": 0,
+        "z": -323.88
+      },
+      "wgs84": {
+        "lon": -0.1275218,
+        "lat": 51.5067627
+      },
+      "tags": {
+        "building": "yes",
+        "wikipedia": "en:Association of the British Pharmaceutical Industry",
+        "wikidata": "Q4810139"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q492350",
+      "name": "Horse Guards",
+      "status": "candidate",
+      "position": {
+        "x": -190.23,
+        "y": 0,
+        "z": -130.08
+      },
+      "wgs84": {
+        "lon": -0.1269484,
+        "lat": 51.5050198
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "attraction",
+        "wikipedia": "en:Horse Guards (building)",
+        "wikidata": "Q492350"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q501003",
+      "name": "Waterloo Bridge",
+      "status": "candidate",
+      "position": {
+        "x": 404.4,
+        "y": 0,
+        "z": -713.21
+      },
+      "wgs84": {
+        "lon": -0.1183573,
+        "lat": 51.51026405
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "en:Waterloo Bridge",
+        "wikidata": "Q501003"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5035608",
+      "name": "Global London",
+      "status": "candidate",
+      "position": {
+        "x": -323.31,
+        "y": 0,
+        "z": -698.81
+      },
+      "wgs84": {
+        "lon": -0.12887113333333333,
+        "lat": 51.510134566666665
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "studio",
+        "wikipedia": "en:Capital London",
+        "wikidata": "Q5035608"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5139684",
+      "name": "Cockspur Street",
+      "status": "candidate",
+      "position": {
+        "x": -421.1,
+        "y": 0,
+        "z": -422.39
+      },
+      "wgs84": {
+        "lon": -0.130284,
+        "lat": 51.5076486
+      },
+      "tags": {
+        "wikidata": "Q5139684"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5139684",
+      "name": "Cockspur Street",
+      "status": "candidate",
+      "position": {
+        "x": -423.96,
+        "y": 0,
+        "z": -430.74
+      },
+      "wgs84": {
+        "lon": -0.1303253,
+        "lat": 51.507723733333336
+      },
+      "tags": {
+        "wikidata": "Q5139684"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5139684",
+      "name": "Cockspur Street",
+      "status": "candidate",
+      "position": {
+        "x": -373.65,
+        "y": 0,
+        "z": -413.72
+      },
+      "wgs84": {
+        "lon": -0.12959835,
+        "lat": 51.507570650000005
+      },
+      "tags": {
+        "wikidata": "Q5139684"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5139684",
+      "name": "Cockspur Street",
+      "status": "candidate",
+      "position": {
+        "x": -338.15,
+        "y": 0,
+        "z": -407.75
+      },
+      "wgs84": {
+        "lon": -0.12908550000000002,
+        "lat": 51.507517
+      },
+      "tags": {
+        "wikidata": "Q5139684"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5139684",
+      "name": "Cockspur Street",
+      "status": "candidate",
+      "position": {
+        "x": -421.1,
+        "y": 0,
+        "z": -422.39
+      },
+      "wgs84": {
+        "lon": -0.130284,
+        "lat": 51.5076486
+      },
+      "tags": {
+        "wikidata": "Q5139684"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5139684",
+      "name": "Cockspur Street",
+      "status": "candidate",
+      "position": {
+        "x": -421.1,
+        "y": 0,
+        "z": -422.39
+      },
+      "wgs84": {
+        "lon": -0.130284,
+        "lat": 51.5076486
+      },
+      "tags": {
+        "wikidata": "Q5139684"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5139684",
+      "name": "Cockspur Street",
+      "status": "candidate",
+      "position": {
+        "x": -350.27,
+        "y": 0,
+        "z": -409.46
+      },
+      "wgs84": {
+        "lon": -0.1292607,
+        "lat": 51.5075324
+      },
+      "tags": {
+        "wikidata": "Q5139684"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5146790",
+      "name": "The College of Optometrists",
+      "status": "candidate",
+      "position": {
+        "x": -74.18,
+        "y": 0,
+        "z": -446.88
+      },
+      "wgs84": {
+        "lon": -0.12527169999999999,
+        "lat": 51.507868849999994
+      },
+      "tags": {
+        "building": "yes",
+        "wikipedia": "en:College of Optometrists",
+        "wikidata": "Q5146790"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5163028",
+      "name": "Conservative Campaign Headquarters",
+      "status": "candidate",
+      "position": {
+        "x": -463.59,
+        "y": 0,
+        "z": 387.03
+      },
+      "wgs84": {
+        "lon": -0.1308979,
+        "lat": 51.5003694
+      },
+      "tags": {
+        "building": "yes",
+        "wikipedia": "en:Conservative Campaign Headquarters",
+        "wikidata": "Q5163028"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q52157841",
+      "name": "Millicent Fawcett",
+      "status": "candidate",
+      "position": {
+        "x": -69.8,
+        "y": 0,
+        "z": 372.55
+      },
+      "wgs84": {
+        "lon": -0.1252085,
+        "lat": 51.5004996
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Statue of Millicent Fawcett",
+        "wikidata": "Q52157841"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5245943",
+      "name": "Dean's Yard",
+      "status": "candidate",
+      "position": {
+        "x": -308.43,
+        "y": 0,
+        "z": 550.08
+      },
+      "wgs84": {
+        "lon": -0.1286562,
+        "lat": 51.498903
+      },
+      "tags": {
+        "historic": "yes",
+        "wikipedia": "en:Dean's Yard",
+        "wikidata": "Q5245943"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5316524",
+      "name": "Durham House",
+      "status": "candidate",
+      "position": {
+        "x": 55.05,
+        "y": 0,
+        "z": -574.89
+      },
+      "wgs84": {
+        "lon": -0.1234046,
+        "lat": 51.5090201
+      },
+      "tags": {
+        "building": "apartments",
+        "wikidata": "Q5316524"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5325895",
+      "name": "Douglas Haig",
+      "status": "candidate",
+      "position": {
+        "x": -125.57,
+        "y": 0,
+        "z": 72.52
+      },
+      "wgs84": {
+        "lon": -0.1260142,
+        "lat": 51.5031978
+      },
+      "tags": {
+        "historic": "monument",
+        "wikipedia": "en:Earl Haig Memorial",
+        "wikidata": "Q5325895"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5369465",
+      "name": "Embankment Pier",
+      "status": "candidate",
+      "position": {
+        "x": 201.19,
+        "y": 0,
+        "z": -364.5
+      },
+      "wgs84": {
+        "lon": -0.12129326666666666,
+        "lat": 51.507128
+      },
+      "tags": {
+        "man_made": "pier",
+        "wikidata": "Q5369465"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q540426",
+      "name": "Theatre Royal Haymarket",
+      "status": "candidate",
+      "position": {
+        "x": -479.44,
+        "y": 0,
+        "z": -552.39
+      },
+      "wgs84": {
+        "lon": -0.1311268,
+        "lat": 51.5088178
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "theatre",
+        "wikipedia": "en:Theatre Royal Haymarket",
+        "wikidata": "Q540426"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5460739",
+      "name": "The Florence Nightingale Museum",
+      "status": "candidate",
+      "position": {
+        "x": 451.99,
+        "y": 0,
+        "z": 427.3
+      },
+      "wgs84": {
+        "lon": -0.1176697,
+        "lat": 51.5000072
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "en:Florence Nightingale Museum",
+        "wikidata": "Q5460739"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q56305444",
+      "name": "Old Queen Street",
+      "status": "candidate",
+      "position": {
+        "x": -371.14,
+        "y": 0,
+        "z": 327.81
+      },
+      "wgs84": {
+        "lon": -0.1295621,
+        "lat": 51.5009019
+      },
+      "tags": {
+        "wikidata": "Q56305444"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5694616",
+      "name": "Heaven",
+      "status": "candidate",
+      "position": {
+        "x": -355.02,
+        "y": 0,
+        "z": -107.31
+      },
+      "wgs84": {
+        "lon": -0.1293292,
+        "lat": 51.5048151
+      },
+      "tags": {
+        "amenity": "nightclub",
+        "wikidata": "Q5694616"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q578269",
+      "name": "HM Treasury",
+      "status": "candidate",
+      "position": {
+        "x": -155.85,
+        "y": 0,
+        "z": 195.54
+      },
+      "wgs84": {
+        "lon": -0.1264517,
+        "lat": 51.5020915
+      },
+      "tags": {
+        "wikipedia": "en:HM Treasury",
+        "wikidata": "Q578269"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q58333663",
+      "name": "The Adelphi",
+      "status": "candidate",
+      "position": {
+        "x": 179.91,
+        "y": 0,
+        "z": -577.58
+      },
+      "wgs84": {
+        "lon": -0.1216007,
+        "lat": 51.5090443
+      },
+      "tags": {
+        "building": "office",
+        "wikidata": "Q58333663"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5915114",
+      "name": "House of Lords Library",
+      "status": "candidate",
+      "position": {
+        "x": 323.9,
+        "y": 0,
+        "z": 327.45
+      },
+      "wgs84": {
+        "lon": -0.1195204,
+        "lat": 51.5009052
+      },
+      "tags": {
+        "amenity": "library",
+        "wikidata": "Q5915114"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5933",
+      "name": "Westminster Abbey",
+      "status": "candidate",
+      "position": {
+        "x": -192.17,
+        "y": 0,
+        "z": 473.35
+      },
+      "wgs84": {
+        "lon": -0.1269765,
+        "lat": 51.49959305
+      },
+      "tags": {
+        "historic": "yes",
+        "building": "yes",
+        "amenity": "place_of_worship",
+        "tourism": "attraction",
+        "wikipedia": "en:Westminster Abbey",
+        "wikidata": "Q5933"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q59756",
+      "name": "College Green",
+      "status": "candidate",
+      "position": {
+        "x": -131.5,
+        "y": 0,
+        "z": 617.8
+      },
+      "wgs84": {
+        "lon": -0.1260999,
+        "lat": 51.498294
+      },
+      "tags": {
+        "wikipedia": "en:College Green, London",
+        "wikidata": "Q59756"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5995",
+      "name": "Cabinet Office",
+      "status": "candidate",
+      "position": {
+        "x": -209.94,
+        "y": 0,
+        "z": 21.71
+      },
+      "wgs84": {
+        "lon": -0.12723313333333333,
+        "lat": 51.50365476666667
+      },
+      "tags": {
+        "building": "yes",
+        "wikipedia": "en:Cabinet Office",
+        "wikidata": "Q5995"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63316286",
+      "name": "Bridge Street",
+      "status": "candidate",
+      "position": {
+        "x": -135.22,
+        "y": 0,
+        "z": 316.05
+      },
+      "wgs84": {
+        "lon": -0.1261537,
+        "lat": 51.5010077
+      },
+      "tags": {
+        "wikidata": "Q63316286"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63316286",
+      "name": "Bridge Street",
+      "status": "candidate",
+      "position": {
+        "x": -13.45,
+        "y": 0,
+        "z": 321.58
+      },
+      "wgs84": {
+        "lon": -0.1243943,
+        "lat": 51.500958
+      },
+      "tags": {
+        "wikidata": "Q63316286"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63865529",
+      "name": "Duncannon Street",
+      "status": "candidate",
+      "position": {
+        "x": -191.79,
+        "y": 0,
+        "z": -524.93
+      },
+      "wgs84": {
+        "lon": -0.126971,
+        "lat": 51.5085708
+      },
+      "tags": {
+        "wikidata": "Q63865529"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63865529",
+      "name": "Duncannon Street",
+      "status": "candidate",
+      "position": {
+        "x": -93.5,
+        "y": 0,
+        "z": -530.32
+      },
+      "wgs84": {
+        "lon": -0.1255508,
+        "lat": 51.5086193
+      },
+      "tags": {
+        "wikidata": "Q63865529"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63869879",
+      "name": "Pall Mall East",
+      "status": "candidate",
+      "position": {
+        "x": -437.14,
+        "y": 0,
+        "z": -448.79
+      },
+      "wgs84": {
+        "lon": -0.13051574999999999,
+        "lat": 51.5078861
+      },
+      "tags": {
+        "wikidata": "Q63869879"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63869879",
+      "name": "Pall Mall East",
+      "status": "candidate",
+      "position": {
+        "x": -410.07,
+        "y": 0,
+        "z": -463.83
+      },
+      "wgs84": {
+        "lon": -0.1301246,
+        "lat": 51.5080213
+      },
+      "tags": {
+        "wikidata": "Q63869879"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63869879",
+      "name": "Pall Mall East",
+      "status": "candidate",
+      "position": {
+        "x": -340.71,
+        "y": 0,
+        "z": -494
+      },
+      "wgs84": {
+        "lon": -0.1291225,
+        "lat": 51.5082926
+      },
+      "tags": {
+        "wikidata": "Q63869879"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63869879",
+      "name": "Pall Mall East",
+      "status": "candidate",
+      "position": {
+        "x": -375.31,
+        "y": 0,
+        "z": -484.8
+      },
+      "wgs84": {
+        "lon": -0.1296224,
+        "lat": 51.5082099
+      },
+      "tags": {
+        "wikidata": "Q63869879"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63986036",
+      "name": "Parliament Street",
+      "status": "candidate",
+      "position": {
+        "x": -142.53,
+        "y": 0,
+        "z": 239.88
+      },
+      "wgs84": {
+        "lon": -0.12625930000000002,
+        "lat": 51.501692750000004
+      },
+      "tags": {
+        "wikidata": "Q63986036"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63986036",
+      "name": "Parliament Street",
+      "status": "candidate",
+      "position": {
+        "x": -128.28,
+        "y": 0,
+        "z": 229.25
+      },
+      "wgs84": {
+        "lon": -0.1260533,
+        "lat": 51.5017883
+      },
+      "tags": {
+        "wikidata": "Q63986036"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63986036",
+      "name": "Parliament Street",
+      "status": "candidate",
+      "position": {
+        "x": -148.01,
+        "y": 0,
+        "z": 296.18
+      },
+      "wgs84": {
+        "lon": -0.12633845,
+        "lat": 51.501186399999995
+      },
+      "tags": {
+        "wikidata": "Q63986036"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63986036",
+      "name": "Parliament Street",
+      "status": "candidate",
+      "position": {
+        "x": -135.22,
+        "y": 0,
+        "z": 316.05
+      },
+      "wgs84": {
+        "lon": -0.1261537,
+        "lat": 51.5010077
+      },
+      "tags": {
+        "wikidata": "Q63986036"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63986036",
+      "name": "Parliament Street",
+      "status": "candidate",
+      "position": {
+        "x": -148.8,
+        "y": 0,
+        "z": 302.28
+      },
+      "wgs84": {
+        "lon": -0.1263498,
+        "lat": 51.5011315
+      },
+      "tags": {
+        "wikidata": "Q63986036"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63986036",
+      "name": "Parliament Street",
+      "status": "candidate",
+      "position": {
+        "x": -127.88,
+        "y": 0,
+        "z": 290.78
+      },
+      "wgs84": {
+        "lon": -0.12604753333333332,
+        "lat": 51.501235
+      },
+      "tags": {
+        "wikidata": "Q63986036"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63986036",
+      "name": "Parliament Street",
+      "status": "candidate",
+      "position": {
+        "x": -124.9,
+        "y": 0,
+        "z": 186.82
+      },
+      "wgs84": {
+        "lon": -0.12600460000000002,
+        "lat": 51.50216985
+      },
+      "tags": {
+        "wikidata": "Q63986036"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63986036",
+      "name": "Parliament Street",
+      "status": "candidate",
+      "position": {
+        "x": -138.28,
+        "y": 0,
+        "z": 170.41
+      },
+      "wgs84": {
+        "lon": -0.1261978,
+        "lat": 51.502317500000004
+      },
+      "tags": {
+        "wikidata": "Q63986036"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63986036",
+      "name": "Parliament Street",
+      "status": "candidate",
+      "position": {
+        "x": -123.41,
+        "y": 0,
+        "z": 153
+      },
+      "wgs84": {
+        "lon": -0.125983,
+        "lat": 51.502474
+      },
+      "tags": {
+        "wikidata": "Q63986036"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q63986036",
+      "name": "Parliament Street",
+      "status": "candidate",
+      "position": {
+        "x": -138.65,
+        "y": 0,
+        "z": 193.75
+      },
+      "wgs84": {
+        "lon": -0.1262032,
+        "lat": 51.5021076
+      },
+      "tags": {
+        "wikidata": "Q63986036"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q64031975",
+      "name": "Orange Street",
+      "status": "candidate",
+      "position": {
+        "x": -457.34,
+        "y": 0,
+        "z": -607.21
+      },
+      "wgs84": {
+        "lon": -0.13080756666666668,
+        "lat": 51.509310766666665
+      },
+      "tags": {
+        "wikidata": "Q64031975"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q64031975",
+      "name": "Orange Street",
+      "status": "candidate",
+      "position": {
+        "x": -394.72,
+        "y": 0,
+        "z": -625.49
+      },
+      "wgs84": {
+        "lon": -0.1299029,
+        "lat": 51.5094752
+      },
+      "tags": {
+        "wikidata": "Q64031975"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q64031975",
+      "name": "Orange Street",
+      "status": "candidate",
+      "position": {
+        "x": -436.01,
+        "y": 0,
+        "z": -617.81
+      },
+      "wgs84": {
+        "lon": -0.13049945000000002,
+        "lat": 51.509406049999996
+      },
+      "tags": {
+        "wikidata": "Q64031975"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q64211946",
+      "name": "Whitcomb Street",
+      "status": "candidate",
+      "position": {
+        "x": -389.13,
+        "y": 0,
+        "z": -486.03
+      },
+      "wgs84": {
+        "lon": -0.1298221,
+        "lat": 51.508221
+      },
+      "tags": {
+        "wikidata": "Q64211946"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q64211946",
+      "name": "Whitcomb Street",
+      "status": "candidate",
+      "position": {
+        "x": -444.55,
+        "y": 0,
+        "z": -611.64
+      },
+      "wgs84": {
+        "lon": -0.1306227,
+        "lat": 51.5093506
+      },
+      "tags": {
+        "wikidata": "Q64211946"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q64211946",
+      "name": "Whitcomb Street",
+      "status": "candidate",
+      "position": {
+        "x": -455.71,
+        "y": 0,
+        "z": -630.35
+      },
+      "wgs84": {
+        "lon": -0.13078403333333333,
+        "lat": 51.509518833333324
+      },
+      "tags": {
+        "wikidata": "Q64211946"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q6422110",
+      "name": "Knife Edge Two Piece",
+      "status": "candidate",
+      "position": {
+        "x": -114.27,
+        "y": 0,
+        "z": 578.7
+      },
+      "wgs84": {
+        "lon": -0.1258509,
+        "lat": 51.4986456
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "en:Knife Edge Two Piece 1962–65",
+        "wikidata": "Q6422110"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q64364447",
+      "name": "Belvedere Road",
+      "status": "candidate",
+      "position": {
+        "x": 449.96,
+        "y": 0,
+        "z": 123.52
+      },
+      "wgs84": {
+        "lon": -0.1176991,
+        "lat": 51.5027392
+      },
+      "tags": {
+        "wikidata": "Q64364447"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q64364447",
+      "name": "Belvedere Road",
+      "status": "candidate",
+      "position": {
+        "x": 451.7,
+        "y": 0,
+        "z": 140.73
+      },
+      "wgs84": {
+        "lon": -0.1176739,
+        "lat": 51.50258435000001
+      },
+      "tags": {
+        "wikidata": "Q64364447"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q64364447",
+      "name": "Belvedere Road",
+      "status": "candidate",
+      "position": {
+        "x": 457.45,
+        "y": 0,
+        "z": 110.72
+      },
+      "wgs84": {
+        "lon": -0.1175909,
+        "lat": 51.5028543
+      },
+      "tags": {
+        "wikidata": "Q64364447"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q64401979",
+      "name": "Chandos Place",
+      "status": "candidate",
+      "position": {
+        "x": -116.33,
+        "y": 0,
+        "z": -637.96
+      },
+      "wgs84": {
+        "lon": -0.12588069999999998,
+        "lat": 51.509587333333336
+      },
+      "tags": {
+        "wikidata": "Q64401979"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q64402624",
+      "name": "Bedford Street",
+      "status": "candidate",
+      "position": {
+        "x": 10.9,
+        "y": 0,
+        "z": -718.41
+      },
+      "wgs84": {
+        "lon": -0.1240425,
+        "lat": 51.5103108
+      },
+      "tags": {
+        "wikidata": "Q64402624"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q64402624",
+      "name": "Bedford Street",
+      "status": "candidate",
+      "position": {
+        "x": 57.41,
+        "y": 0,
+        "z": -649.75
+      },
+      "wgs84": {
+        "lon": -0.1233705,
+        "lat": 51.5096933
+      },
+      "tags": {
+        "wikidata": "Q64402624"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q64402624",
+      "name": "Bedford Street",
+      "status": "candidate",
+      "position": {
+        "x": 51.46,
+        "y": 0,
+        "z": -657.72
+      },
+      "wgs84": {
+        "lon": -0.1234565,
+        "lat": 51.509765
+      },
+      "tags": {
+        "wikidata": "Q64402624"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q64402624",
+      "name": "Bedford Street",
+      "status": "candidate",
+      "position": {
+        "x": 57.41,
+        "y": 0,
+        "z": -649.75
+      },
+      "wgs84": {
+        "lon": -0.1233705,
+        "lat": 51.5096933
+      },
+      "tags": {
+        "wikidata": "Q64402624"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q64691974",
+      "name": "Derby Gate",
+      "status": "candidate",
+      "position": {
+        "x": -123.64,
+        "y": 0,
+        "z": 204.38
+      },
+      "wgs84": {
+        "lon": -0.1259863,
+        "lat": 51.502012
+      },
+      "tags": {
+        "wikidata": "Q64691974"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q6481457",
+      "name": "Lambeth Palace Road",
+      "status": "candidate",
+      "position": {
+        "x": 415.35,
+        "y": 0,
+        "z": 653.6
+      },
+      "wgs84": {
+        "lon": -0.118199125,
+        "lat": 51.49797205
+      },
+      "tags": {
+        "wikidata": "Q6481457"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q6481457",
+      "name": "Lambeth Palace Road",
+      "status": "candidate",
+      "position": {
+        "x": 484.88,
+        "y": 0,
+        "z": 565.18
+      },
+      "wgs84": {
+        "lon": -0.1171946,
+        "lat": 51.4987672
+      },
+      "tags": {
+        "wikidata": "Q6481457"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q6481457",
+      "name": "Lambeth Palace Road",
+      "status": "candidate",
+      "position": {
+        "x": 484.88,
+        "y": 0,
+        "z": 565.18
+      },
+      "wgs84": {
+        "lon": -0.1171946,
+        "lat": 51.4987672
+      },
+      "tags": {
+        "wikidata": "Q6481457"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65668385",
+      "name": "John Adam Street",
+      "status": "candidate",
+      "position": {
+        "x": 114.9,
+        "y": 0,
+        "z": -612.25
+      },
+      "wgs84": {
+        "lon": -0.12254000000000001,
+        "lat": 51.509356049999994
+      },
+      "tags": {
+        "wikidata": "Q65668385"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65668385",
+      "name": "John Adam Street",
+      "status": "candidate",
+      "position": {
+        "x": -8.39,
+        "y": 0,
+        "z": -506.16
+      },
+      "wgs84": {
+        "lon": -0.1243212,
+        "lat": 51.508402
+      },
+      "tags": {
+        "wikidata": "Q65668385"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65668385",
+      "name": "John Adam Street",
+      "status": "candidate",
+      "position": {
+        "x": 87.02,
+        "y": 0,
+        "z": -591.08
+      },
+      "wgs84": {
+        "lon": -0.1229428,
+        "lat": 51.5091657
+      },
+      "tags": {
+        "wikidata": "Q65668385"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65668385",
+      "name": "John Adam Street",
+      "status": "candidate",
+      "position": {
+        "x": 19.35,
+        "y": 0,
+        "z": -534.57
+      },
+      "wgs84": {
+        "lon": -0.1239205,
+        "lat": 51.5086575
+      },
+      "tags": {
+        "wikidata": "Q65668385"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65684915",
+      "name": "King Charles Street",
+      "status": "candidate",
+      "position": {
+        "x": -138.65,
+        "y": 0,
+        "z": 193.75
+      },
+      "wgs84": {
+        "lon": -0.1262032,
+        "lat": 51.5021076
+      },
+      "tags": {
+        "wikidata": "Q65684915"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65969902",
+      "name": "Victoria Street",
+      "status": "candidate",
+      "position": {
+        "x": -401.99,
+        "y": 0,
+        "z": 502.69
+      },
+      "wgs84": {
+        "lon": -0.1300079,
+        "lat": 51.499329200000005
+      },
+      "tags": {
+        "wikidata": "Q65969902"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65969902",
+      "name": "Victoria Street",
+      "status": "candidate",
+      "position": {
+        "x": -388.11,
+        "y": 0,
+        "z": 502.57
+      },
+      "wgs84": {
+        "lon": -0.1298074,
+        "lat": 51.4993303
+      },
+      "tags": {
+        "wikidata": "Q65969902"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65969962",
+      "name": "Great Smith Street",
+      "status": "candidate",
+      "position": {
+        "x": -388.11,
+        "y": 0,
+        "z": 502.57
+      },
+      "wgs84": {
+        "lon": -0.1298074,
+        "lat": 51.4993303
+      },
+      "tags": {
+        "wikidata": "Q65969962"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65969962",
+      "name": "Great Smith Street",
+      "status": "candidate",
+      "position": {
+        "x": -380.83,
+        "y": 0,
+        "z": 662.02
+      },
+      "wgs84": {
+        "lon": -0.1297021,
+        "lat": 51.497896280000006
+      },
+      "tags": {
+        "wikidata": "Q65969962"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65969962",
+      "name": "Great Smith Street",
+      "status": "candidate",
+      "position": {
+        "x": -392.15,
+        "y": 0,
+        "z": 549.07
+      },
+      "wgs84": {
+        "lon": -0.129865675,
+        "lat": 51.498912125000004
+      },
+      "tags": {
+        "wikidata": "Q65969962"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65972768",
+      "name": "Storey's Gate",
+      "status": "candidate",
+      "position": {
+        "x": -373.74,
+        "y": 0,
+        "z": 366.15
+      },
+      "wgs84": {
+        "lon": -0.129599725,
+        "lat": 51.50055715
+      },
+      "tags": {
+        "wikidata": "Q65972768"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65972768",
+      "name": "Storey's Gate",
+      "status": "candidate",
+      "position": {
+        "x": -368.73,
+        "y": 0,
+        "z": 413.65
+      },
+      "wgs84": {
+        "lon": -0.1295273,
+        "lat": 51.50013
+      },
+      "tags": {
+        "wikidata": "Q65972768"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65972768",
+      "name": "Storey's Gate",
+      "status": "candidate",
+      "position": {
+        "x": -371.95,
+        "y": 0,
+        "z": 335.03
+      },
+      "wgs84": {
+        "lon": -0.12957380000000002,
+        "lat": 51.50083705
+      },
+      "tags": {
+        "wikidata": "Q65972768"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65972768",
+      "name": "Storey's Gate",
+      "status": "candidate",
+      "position": {
+        "x": -371.14,
+        "y": 0,
+        "z": 327.81
+      },
+      "wgs84": {
+        "lon": -0.1295621,
+        "lat": 51.5009019
+      },
+      "tags": {
+        "wikidata": "Q65972768"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65972768",
+      "name": "Storey's Gate",
+      "status": "candidate",
+      "position": {
+        "x": -373.28,
+        "y": 0,
+        "z": 398
+      },
+      "wgs84": {
+        "lon": -0.12959305,
+        "lat": 51.5002707
+      },
+      "tags": {
+        "wikidata": "Q65972768"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65972768",
+      "name": "Storey's Gate",
+      "status": "candidate",
+      "position": {
+        "x": -369.25,
+        "y": 0,
+        "z": 456.87
+      },
+      "wgs84": {
+        "lon": -0.1295348,
+        "lat": 51.4997413
+      },
+      "tags": {
+        "wikidata": "Q65972768"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66221269",
+      "name": "St. Matthew's Primary School and Nursery",
+      "status": "candidate",
+      "position": {
+        "x": -457.86,
+        "y": 0,
+        "z": 709.69
+      },
+      "wgs84": {
+        "lon": -0.1308151,
+        "lat": 51.497467650000004
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "school",
+        "wikidata": "Q66221269"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66551088",
+      "name": "Bedfordbury",
+      "status": "candidate",
+      "position": {
+        "x": -101.19,
+        "y": 0,
+        "z": -719.54
+      },
+      "wgs84": {
+        "lon": -0.125662,
+        "lat": 51.51032095
+      },
+      "tags": {
+        "wikidata": "Q66551088"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66667478",
+      "name": "Adam Street",
+      "status": "candidate",
+      "position": {
+        "x": 112.39,
+        "y": 0,
+        "z": -681.45
+      },
+      "wgs84": {
+        "lon": -0.1225762,
+        "lat": 51.5099784
+      },
+      "tags": {
+        "wikidata": "Q66667478"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66667478",
+      "name": "Adam Street",
+      "status": "candidate",
+      "position": {
+        "x": 114.53,
+        "y": 0,
+        "z": -678.67
+      },
+      "wgs84": {
+        "lon": -0.1225453,
+        "lat": 51.5099534
+      },
+      "tags": {
+        "wikidata": "Q66667478"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66667536",
+      "name": "Savoy Court",
+      "status": "candidate",
+      "position": {
+        "x": 244.22,
+        "y": 0,
+        "z": -708.11
+      },
+      "wgs84": {
+        "lon": -0.1206716,
+        "lat": 51.5102182
+      },
+      "tags": {
+        "wikidata": "Q66667536"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66686272",
+      "name": "Savoy Street",
+      "status": "candidate",
+      "position": {
+        "x": 381.58,
+        "y": 0,
+        "z": -674.92
+      },
+      "wgs84": {
+        "lon": -0.118687,
+        "lat": 51.50991965
+      },
+      "tags": {
+        "wikidata": "Q66686272"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66686272",
+      "name": "Savoy Street",
+      "status": "candidate",
+      "position": {
+        "x": 375.21,
+        "y": 0,
+        "z": -685.87
+      },
+      "wgs84": {
+        "lon": -0.1187791,
+        "lat": 51.5100182
+      },
+      "tags": {
+        "wikidata": "Q66686272"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66686272",
+      "name": "Savoy Street",
+      "status": "candidate",
+      "position": {
+        "x": 378.83,
+        "y": 0,
+        "z": -680.55
+      },
+      "wgs84": {
+        "lon": -0.11872669999999999,
+        "lat": 51.509970300000006
+      },
+      "tags": {
+        "wikidata": "Q66686272"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66686272",
+      "name": "Savoy Street",
+      "status": "candidate",
+      "position": {
+        "x": 376.21,
+        "y": 0,
+        "z": -684.88
+      },
+      "wgs84": {
+        "lon": -0.1187646,
+        "lat": 51.5100093
+      },
+      "tags": {
+        "wikidata": "Q66686272"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66717842",
+      "name": "Suffolk Street",
+      "status": "candidate",
+      "position": {
+        "x": -435.96,
+        "y": 0,
+        "z": -481.51
+      },
+      "wgs84": {
+        "lon": -0.13049865,
+        "lat": 51.50818035
+      },
+      "tags": {
+        "wikidata": "Q66717842"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66717842",
+      "name": "Suffolk Street",
+      "status": "candidate",
+      "position": {
+        "x": -444.8,
+        "y": 0,
+        "z": -499.17
+      },
+      "wgs84": {
+        "lon": -0.1306264,
+        "lat": 51.5083391
+      },
+      "tags": {
+        "wikidata": "Q66717842"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66717844",
+      "name": "Suffolk Place",
+      "status": "candidate",
+      "position": {
+        "x": -461.04,
+        "y": 0,
+        "z": -490.88
+      },
+      "wgs84": {
+        "lon": -0.13086103333333335,
+        "lat": 51.5082646
+      },
+      "tags": {
+        "wikidata": "Q66717844"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66863647",
+      "name": "Parliament Square",
+      "status": "candidate",
+      "position": {
+        "x": -213.23,
+        "y": 0,
+        "z": 408.27
+      },
+      "wgs84": {
+        "lon": -0.1272807,
+        "lat": 51.5001783
+      },
+      "tags": {
+        "wikidata": "Q66863647"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66863647",
+      "name": "Broad Sanctuary",
+      "status": "candidate",
+      "position": {
+        "x": -235.72,
+        "y": 0,
+        "z": 396.12
+      },
+      "wgs84": {
+        "lon": -0.1276057,
+        "lat": 51.5002876
+      },
+      "tags": {
+        "wikidata": "Q66863647"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66863647",
+      "name": "Broad Sanctuary",
+      "status": "candidate",
+      "position": {
+        "x": -381.57,
+        "y": 0,
+        "z": 490.23
+      },
+      "wgs84": {
+        "lon": -0.1297129,
+        "lat": 51.4994413
+      },
+      "tags": {
+        "wikidata": "Q66863647"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66863647",
+      "name": "Broad Sanctuary",
+      "status": "candidate",
+      "position": {
+        "x": -377.02,
+        "y": 0,
+        "z": 496.1
+      },
+      "wgs84": {
+        "lon": -0.129647075,
+        "lat": 51.49938845
+      },
+      "tags": {
+        "wikidata": "Q66863647"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66863647",
+      "name": "Broad Sanctuary",
+      "status": "candidate",
+      "position": {
+        "x": -255.68,
+        "y": 0,
+        "z": 413.41
+      },
+      "wgs84": {
+        "lon": -0.127894,
+        "lat": 51.5001321
+      },
+      "tags": {
+        "wikidata": "Q66863647"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66863647",
+      "name": "Broad Sanctuary",
+      "status": "candidate",
+      "position": {
+        "x": -235.72,
+        "y": 0,
+        "z": 396.12
+      },
+      "wgs84": {
+        "lon": -0.1276057,
+        "lat": 51.5002876
+      },
+      "tags": {
+        "wikidata": "Q66863647"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66863647",
+      "name": "Broad Sanctuary",
+      "status": "candidate",
+      "position": {
+        "x": -367.25,
+        "y": 0,
+        "z": 480.35
+      },
+      "wgs84": {
+        "lon": -0.1295059,
+        "lat": 51.4995301
+      },
+      "tags": {
+        "wikidata": "Q66863647"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66863647",
+      "name": "Broad Sanctuary",
+      "status": "candidate",
+      "position": {
+        "x": -367.25,
+        "y": 0,
+        "z": 480.35
+      },
+      "wgs84": {
+        "lon": -0.1295059,
+        "lat": 51.4995301
+      },
+      "tags": {
+        "wikidata": "Q66863647"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66864860",
+      "name": "Tothill Street",
+      "status": "candidate",
+      "position": {
+        "x": -448.12,
+        "y": 0,
+        "z": 461.58
+      },
+      "wgs84": {
+        "lon": -0.1306744,
+        "lat": 51.4996989
+      },
+      "tags": {
+        "wikidata": "Q66864860"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66864860",
+      "name": "Tothill Street",
+      "status": "candidate",
+      "position": {
+        "x": -379.39,
+        "y": 0,
+        "z": 465.55
+      },
+      "wgs84": {
+        "lon": -0.1296813,
+        "lat": 51.4996632
+      },
+      "tags": {
+        "wikidata": "Q66864860"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66864860",
+      "name": "Tothill Street",
+      "status": "candidate",
+      "position": {
+        "x": -379.39,
+        "y": 0,
+        "z": 465.55
+      },
+      "wgs84": {
+        "lon": -0.1296813,
+        "lat": 51.4996632
+      },
+      "tags": {
+        "wikidata": "Q66864860"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66915188",
+      "name": "Saint Margaret Street",
+      "status": "candidate",
+      "position": {
+        "x": -135.13,
+        "y": 0,
+        "z": 318.8
+      },
+      "wgs84": {
+        "lon": -0.1261524,
+        "lat": 51.50098295
+      },
+      "tags": {
+        "wikidata": "Q66915188"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66915607",
+      "name": "Abingdon Street",
+      "status": "candidate",
+      "position": {
+        "x": -105.5,
+        "y": 0,
+        "z": 649.15
+      },
+      "wgs84": {
+        "lon": -0.1257243,
+        "lat": 51.4980121
+      },
+      "tags": {
+        "wikidata": "Q66915607"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66915607",
+      "name": "Abingdon Street",
+      "status": "candidate",
+      "position": {
+        "x": -105.81,
+        "y": 0,
+        "z": 666.75
+      },
+      "wgs84": {
+        "lon": -0.1257287,
+        "lat": 51.4978538
+      },
+      "tags": {
+        "wikidata": "Q66915607"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66915607",
+      "name": "Abingdon Street",
+      "status": "candidate",
+      "position": {
+        "x": -105.91,
+        "y": 0,
+        "z": 659.91
+      },
+      "wgs84": {
+        "lon": -0.1257302,
+        "lat": 51.4979153
+      },
+      "tags": {
+        "wikidata": "Q66915607"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66915607",
+      "name": "Abingdon Street",
+      "status": "candidate",
+      "position": {
+        "x": -104.5,
+        "y": 0,
+        "z": 687.31
+      },
+      "wgs84": {
+        "lon": -0.1257098,
+        "lat": 51.4976689
+      },
+      "tags": {
+        "wikidata": "Q66915607"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66915607",
+      "name": "Abingdon Street",
+      "status": "candidate",
+      "position": {
+        "x": -105.91,
+        "y": 0,
+        "z": 659.91
+      },
+      "wgs84": {
+        "lon": -0.1257302,
+        "lat": 51.4979153
+      },
+      "tags": {
+        "wikidata": "Q66915607"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66917778",
+      "name": "Great College Street",
+      "status": "candidate",
+      "position": {
+        "x": -152.45,
+        "y": 0,
+        "z": 698.87
+      },
+      "wgs84": {
+        "lon": -0.1264026,
+        "lat": 51.4975649
+      },
+      "tags": {
+        "wikidata": "Q66917778"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66917778",
+      "name": "Great College Street",
+      "status": "candidate",
+      "position": {
+        "x": -132.14,
+        "y": 0,
+        "z": 699.02
+      },
+      "wgs84": {
+        "lon": -0.1261091,
+        "lat": 51.4975636
+      },
+      "tags": {
+        "wikidata": "Q66917778"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q66917778",
+      "name": "Great College Street",
+      "status": "candidate",
+      "position": {
+        "x": -111.82,
+        "y": 0,
+        "z": 699.16
+      },
+      "wgs84": {
+        "lon": -0.1258156,
+        "lat": 51.4975623
+      },
+      "tags": {
+        "wikidata": "Q66917778"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q67184293",
+      "name": "Agar Street",
+      "status": "candidate",
+      "position": {
+        "x": -36.82,
+        "y": 0,
+        "z": -690.8
+      },
+      "wgs84": {
+        "lon": -0.1247319,
+        "lat": 51.510062500000004
+      },
+      "tags": {
+        "wikidata": "Q67184293"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q6772978",
+      "name": "London Marriott Hotel County Hall",
+      "status": "candidate",
+      "position": {
+        "x": 369.7,
+        "y": 0,
+        "z": 238.07
+      },
+      "wgs84": {
+        "lon": -0.1188586,
+        "lat": 51.501709
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q6772978"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q69055808",
+      "name": "Little George Street",
+      "status": "candidate",
+      "position": {
+        "x": -240.46,
+        "y": 0,
+        "z": 378.67
+      },
+      "wgs84": {
+        "lon": -0.1276741,
+        "lat": 51.5004445
+      },
+      "tags": {
+        "wikidata": "Q69055808"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q6906912",
+      "name": "The Women of WWII",
+      "status": "candidate",
+      "position": {
+        "x": -136.2,
+        "y": 0,
+        "z": 30.01
+      },
+      "wgs84": {
+        "lon": -0.1261678,
+        "lat": 51.5035801
+      },
+      "tags": {
+        "historic": "memorial",
+        "building": "yes",
+        "wikipedia": "en:Monument to the Women of World War II",
+        "wikidata": "Q6906912",
+        "height": "6.7"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q6974970",
+      "name": "National Police Memorial",
+      "status": "candidate",
+      "position": {
+        "x": -398.7,
+        "y": 0,
+        "z": -200.35
+      },
+      "wgs84": {
+        "lon": -0.1299604,
+        "lat": 51.5056518
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:National Police Memorial",
+        "wikidata": "Q6974970"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q69898580",
+      "name": "Tufton Street",
+      "status": "candidate",
+      "position": {
+        "x": -301.86,
+        "y": 0,
+        "z": 690.56
+      },
+      "wgs84": {
+        "lon": -0.12856123333333333,
+        "lat": 51.497639633333335
+      },
+      "tags": {
+        "wikidata": "Q69898580"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q70066448",
+      "name": "York Water Gate",
+      "status": "candidate",
+      "position": {
+        "x": 89.65,
+        "y": 0,
+        "z": -475.36
+      },
+      "wgs84": {
+        "lon": -0.1229048,
+        "lat": 51.508125
+      },
+      "tags": {
+        "historic": "city_gate",
+        "wikidata": "Q70066448"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7203366",
+      "name": "Playhouse Theatre",
+      "status": "candidate",
+      "position": {
+        "x": 38.15,
+        "y": 0,
+        "z": -342.45
+      },
+      "wgs84": {
+        "lon": -0.1236488,
+        "lat": 51.506929766666666
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "theatre",
+        "wikipedia": "en:Playhouse Theatre",
+        "wikidata": "Q7203366"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q729177",
+      "name": "Cleopatra's Needle",
+      "status": "candidate",
+      "position": {
+        "x": 269.31,
+        "y": 0,
+        "z": -515.27
+      },
+      "wgs84": {
+        "lon": -0.1203091,
+        "lat": 51.5084839
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "attraction",
+        "man_made": "obelisk",
+        "wikipedia": "en:Cleopatra's Needle, London",
+        "wikidata": "Q729177",
+        "height": "22"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7324819",
+      "name": "Richard the Lionheart",
+      "status": "candidate",
+      "position": {
+        "x": -93.38,
+        "y": 0,
+        "z": 522.53
+      },
+      "wgs84": {
+        "lon": -0.1255492,
+        "lat": 51.4991508
+      },
+      "tags": {
+        "historic": "memorial",
+        "tourism": "artwork",
+        "wikipedia": "en:Richard Coeur de Lion (statue)",
+        "wikidata": "Q7324819"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7373614",
+      "name": "Royal Air Force Memorial",
+      "status": "candidate",
+      "position": {
+        "x": 14.95,
+        "y": 0,
+        "z": 205.11
+      },
+      "wgs84": {
+        "lon": -0.123984,
+        "lat": 51.5020054
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Royal Air Force Memorial",
+        "wikidata": "Q7373614"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7374293",
+      "name": "The Royal Horseguards Hotel, London",
+      "status": "candidate",
+      "position": {
+        "x": -3.53,
+        "y": 0,
+        "z": -216.84
+      },
+      "wgs84": {
+        "lon": -0.124251,
+        "lat": 51.5058001
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q7374293"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7428442",
+      "name": "Savoy Place",
+      "status": "candidate",
+      "position": {
+        "x": 375.62,
+        "y": 0,
+        "z": -661.63
+      },
+      "wgs84": {
+        "lon": -0.1187731,
+        "lat": 51.5098002
+      },
+      "tags": {
+        "wikidata": "Q7428442"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7428442",
+      "name": "Savoy Place",
+      "status": "candidate",
+      "position": {
+        "x": 357.08,
+        "y": 0,
+        "z": -666.19
+      },
+      "wgs84": {
+        "lon": -0.119041,
+        "lat": 51.5098412
+      },
+      "tags": {
+        "wikidata": "Q7428442"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7428442",
+      "name": "Savoy Place",
+      "status": "candidate",
+      "position": {
+        "x": 375.62,
+        "y": 0,
+        "z": -661.63
+      },
+      "wgs84": {
+        "lon": -0.1187731,
+        "lat": 51.5098002
+      },
+      "tags": {
+        "wikidata": "Q7428442"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q746639",
+      "name": "Savoy Hotel",
+      "status": "candidate",
+      "position": {
+        "x": 269.25,
+        "y": 0,
+        "z": -714.4
+      },
+      "wgs84": {
+        "lon": -0.12030986666666665,
+        "lat": 51.51027476666667
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "hotel",
+        "wikipedia": "en:Savoy Hotel",
+        "wikidata": "Q746639"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q756819",
+      "name": "Strand",
+      "status": "candidate",
+      "position": {
+        "x": -202.73,
+        "y": 0,
+        "z": -435.8
+      },
+      "wgs84": {
+        "lon": -0.12712895,
+        "lat": 51.5077692
+      },
+      "tags": {
+        "wikidata": "Q756819"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q756819",
+      "name": "Strand",
+      "status": "candidate",
+      "position": {
+        "x": -213.44,
+        "y": 0,
+        "z": -401.69
+      },
+      "wgs84": {
+        "lon": -0.1272837,
+        "lat": 51.5074625
+      },
+      "tags": {
+        "wikidata": "Q756819"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q756819",
+      "name": "Strand",
+      "status": "candidate",
+      "position": {
+        "x": -71.02,
+        "y": 0,
+        "z": -536.56
+      },
+      "wgs84": {
+        "lon": -0.12522614999999998,
+        "lat": 51.5086754
+      },
+      "tags": {
+        "wikidata": "Q756819"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q756819",
+      "name": "Strand",
+      "status": "candidate",
+      "position": {
+        "x": 100.75,
+        "y": 0,
+        "z": -676.5
+      },
+      "wgs84": {
+        "lon": -0.1227444125,
+        "lat": 51.5099339125
+      },
+      "tags": {
+        "wikidata": "Q756819"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q756819",
+      "name": "Strand",
+      "status": "candidate",
+      "position": {
+        "x": -164.72,
+        "y": 0,
+        "z": -465.2
+      },
+      "wgs84": {
+        "lon": -0.126579875,
+        "lat": 51.508033624999996
+      },
+      "tags": {
+        "wikidata": "Q756819"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q756819",
+      "name": "Strand",
+      "status": "candidate",
+      "position": {
+        "x": -166.89,
+        "y": 0,
+        "z": -453.24
+      },
+      "wgs84": {
+        "lon": -0.12661115,
+        "lat": 51.507926049999995
+      },
+      "tags": {
+        "wikidata": "Q756819"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q756819",
+      "name": "Strand",
+      "status": "candidate",
+      "position": {
+        "x": -110.11,
+        "y": 0,
+        "z": -501.58
+      },
+      "wgs84": {
+        "lon": -0.12579089999999998,
+        "lat": 51.508360775
+      },
+      "tags": {
+        "wikidata": "Q756819"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q756819",
+      "name": "Strand",
+      "status": "candidate",
+      "position": {
+        "x": -60.55,
+        "y": 0,
+        "z": -555.13
+      },
+      "wgs84": {
+        "lon": -0.1250748,
+        "lat": 51.5088424
+      },
+      "tags": {
+        "wikidata": "Q756819"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q756819",
+      "name": "Strand",
+      "status": "candidate",
+      "position": {
+        "x": -123.73,
+        "y": 0,
+        "z": -499.49
+      },
+      "wgs84": {
+        "lon": -0.1259876666666667,
+        "lat": 51.508342
+      },
+      "tags": {
+        "wikidata": "Q756819"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q756819",
+      "name": "Strand",
+      "status": "candidate",
+      "position": {
+        "x": -80.18,
+        "y": 0,
+        "z": -528.03
+      },
+      "wgs84": {
+        "lon": -0.12535845,
+        "lat": 51.5085987
+      },
+      "tags": {
+        "wikidata": "Q756819"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q756819",
+      "name": "Strand",
+      "status": "candidate",
+      "position": {
+        "x": 91.84,
+        "y": 0,
+        "z": -666.76
+      },
+      "wgs84": {
+        "lon": -0.12287305,
+        "lat": 51.509846350000004
+      },
+      "tags": {
+        "wikidata": "Q756819"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7590025",
+      "name": "St Martin's Lane",
+      "status": "candidate",
+      "position": {
+        "x": -188.51,
+        "y": 0,
+        "z": -677.71
+      },
+      "wgs84": {
+        "lon": -0.12692352499999998,
+        "lat": 51.50994475
+      },
+      "tags": {
+        "wikidata": "Q7590025"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7604481",
+      "name": "George IV",
+      "status": "candidate",
+      "position": {
+        "x": -62.62,
+        "y": 0,
+        "z": -511.03
+      },
+      "wgs84": {
+        "lon": -0.1251047,
+        "lat": 51.5084458
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Equestrian statue of George IV, Trafalgar Square",
+        "wikidata": "Q7604481",
+        "height": "11"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7604483",
+      "name": "George V",
+      "status": "candidate",
+      "position": {
+        "x": -147.52,
+        "y": 0,
+        "z": 542.92
+      },
+      "wgs84": {
+        "lon": -0.1263313,
+        "lat": 51.4989674
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "en:Statue of George V, Westminster",
+        "wikidata": "Q7604483"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7604492",
+      "name": "Charles I",
+      "status": "candidate",
+      "position": {
+        "x": -285.99,
+        "y": 0,
+        "z": -407.15
+      },
+      "wgs84": {
+        "lon": -0.1283319,
+        "lat": 51.5075116
+      },
+      "tags": {
+        "historic": "memorial",
+        "tourism": "artwork",
+        "wikipedia": "en:Equestrian statue of Charles I, Charing Cross",
+        "wikidata": "Q7604492",
+        "height": "7"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7604495",
+      "name": "Nelson Mandela",
+      "status": "candidate",
+      "position": {
+        "x": -210.77,
+        "y": 0,
+        "z": 381.27
+      },
+      "wgs84": {
+        "lon": -0.1272452,
+        "lat": 51.5004212
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Statue of Nelson Mandela, Parliament Square",
+        "wikidata": "Q7604495",
+        "height": "2.7"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7604505",
+      "name": "Winston Churchill",
+      "status": "candidate",
+      "position": {
+        "x": -250.37,
+        "y": 0,
+        "z": 265.32
+      },
+      "wgs84": {
+        "lon": -0.1278173,
+        "lat": 51.5014639
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "en:Statue of Winston Churchill, Parliament Square",
+        "wikidata": "Q7604505",
+        "height": "3.7"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q779754",
+      "name": "Admiralty House",
+      "status": "candidate",
+      "position": {
+        "x": -222.13,
+        "y": 0,
+        "z": -171.16
+      },
+      "wgs84": {
+        "lon": -0.12740930000000003,
+        "lat": 51.505389233333325
+      },
+      "tags": {
+        "historic": "building",
+        "building": "yes",
+        "wikipedia": "en:Admiralty House, London",
+        "wikidata": "Q779754"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7832418",
+      "name": "The Trafalgar St. James London, Curio Collection by Hilton",
+      "status": "candidate",
+      "position": {
+        "x": -365.85,
+        "y": 0,
+        "z": -387.62
+      },
+      "wgs84": {
+        "lon": -0.12948575,
+        "lat": 51.507335925
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "hotel",
+        "wikipedia": "en:The Trafalgar St. James London",
+        "wikidata": "Q7832418"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7877675",
+      "name": "Uganda High Commission",
+      "status": "candidate",
+      "position": {
+        "x": -281.34,
+        "y": 0,
+        "z": -378.05
+      },
+      "wgs84": {
+        "lon": -0.1282648,
+        "lat": 51.5072499
+      },
+      "tags": {
+        "wikidata": "Q7877675"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7926695",
+      "name": "Victoria Embankment Gardens",
+      "status": "candidate",
+      "position": {
+        "x": 228.92,
+        "y": 0,
+        "z": -556.68
+      },
+      "wgs84": {
+        "lon": -0.12089262499999999,
+        "lat": 51.5088563
+      },
+      "tags": {
+        "wikipedia": "en:Victoria Embankment Gardens",
+        "wikidata": "Q7926695"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7931103",
+      "name": "Villiers Street",
+      "status": "candidate",
+      "position": {
+        "x": 102.98,
+        "y": 0,
+        "z": -397.97
+      },
+      "wgs84": {
+        "lon": -0.12271214999999999,
+        "lat": 51.50742905
+      },
+      "tags": {
+        "wikidata": "Q7931103"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7931103",
+      "name": "Villiers Street",
+      "status": "candidate",
+      "position": {
+        "x": 51.33,
+        "y": 0,
+        "z": -447.06
+      },
+      "wgs84": {
+        "lon": -0.12345833333333334,
+        "lat": 51.50787053333334
+      },
+      "tags": {
+        "wikidata": "Q7931103"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7931103",
+      "name": "Villiers Street",
+      "status": "candidate",
+      "position": {
+        "x": -20.68,
+        "y": 0,
+        "z": -512.29
+      },
+      "wgs84": {
+        "lon": -0.1244988,
+        "lat": 51.5084571
+      },
+      "tags": {
+        "wikidata": "Q7931103"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7931103",
+      "name": "Villiers Street",
+      "status": "candidate",
+      "position": {
+        "x": -20.68,
+        "y": 0,
+        "z": -512.29
+      },
+      "wgs84": {
+        "lon": -0.1244988,
+        "lat": 51.5084571
+      },
+      "tags": {
+        "wikidata": "Q7931103"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q795322",
+      "name": "Charing Cross",
+      "status": "candidate",
+      "position": {
+        "x": -404.92,
+        "y": 0,
+        "z": -42.9
+      },
+      "wgs84": {
+        "lon": -0.1300502,
+        "lat": 51.5042358
+      },
+      "tags": {
+        "wikipedia": "en:Charing Cross tube station",
+        "wikidata": "Q795322"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7989130",
+      "name": "Westminster Bridge Road",
+      "status": "candidate",
+      "position": {
+        "x": 431.43,
+        "y": 0,
+        "z": 347.82
+      },
+      "wgs84": {
+        "lon": -0.11796675000000001,
+        "lat": 51.500721999999996
+      },
+      "tags": {
+        "wikidata": "Q7989130"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7989130",
+      "name": "Westminster Bridge Road",
+      "status": "candidate",
+      "position": {
+        "x": 431.52,
+        "y": 0,
+        "z": 339.35
+      },
+      "wgs84": {
+        "lon": -0.1179655,
+        "lat": 51.5007982
+      },
+      "tags": {
+        "wikidata": "Q7989130"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7989130",
+      "name": "Westminster Bridge Road",
+      "status": "candidate",
+      "position": {
+        "x": 373.95,
+        "y": 0,
+        "z": 343.29
+      },
+      "wgs84": {
+        "lon": -0.11879723333333332,
+        "lat": 51.50076273333334
+      },
+      "tags": {
+        "wikidata": "Q7989130"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7989130",
+      "name": "Westminster Bridge Road",
+      "status": "candidate",
+      "position": {
+        "x": 370.46,
+        "y": 0,
+        "z": 338.26
+      },
+      "wgs84": {
+        "lon": -0.11884765,
+        "lat": 51.500808000000006
+      },
+      "tags": {
+        "wikidata": "Q7989130"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7989130",
+      "name": "Westminster Bridge Road",
+      "status": "candidate",
+      "position": {
+        "x": 386.92,
+        "y": 0,
+        "z": 345.37
+      },
+      "wgs84": {
+        "lon": -0.1186098,
+        "lat": 51.500744
+      },
+      "tags": {
+        "wikidata": "Q7989130"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7989130",
+      "name": "Westminster Bridge Road",
+      "status": "candidate",
+      "position": {
+        "x": 326.5,
+        "y": 0,
+        "z": 339.39
+      },
+      "wgs84": {
+        "lon": -0.11948275,
+        "lat": 51.5007978
+      },
+      "tags": {
+        "wikidata": "Q7989130"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7989130",
+      "name": "Westminster Bridge Road",
+      "status": "candidate",
+      "position": {
+        "x": 360.62,
+        "y": 0,
+        "z": 339.91
+      },
+      "wgs84": {
+        "lon": -0.1189898,
+        "lat": 51.5007931
+      },
+      "tags": {
+        "wikidata": "Q7989130"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7989130",
+      "name": "Westminster Bridge Road",
+      "status": "candidate",
+      "position": {
+        "x": 380.3,
+        "y": 0,
+        "z": 336.6
+      },
+      "wgs84": {
+        "lon": -0.1187055,
+        "lat": 51.5008229
+      },
+      "tags": {
+        "wikidata": "Q7989130"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7989130",
+      "name": "Westminster Bridge Road",
+      "status": "candidate",
+      "position": {
+        "x": 447.9,
+        "y": 0,
+        "z": 340.02
+      },
+      "wgs84": {
+        "lon": -0.1177289,
+        "lat": 51.5007921
+      },
+      "tags": {
+        "wikidata": "Q7989130"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7989130",
+      "name": "Westminster Bridge Road",
+      "status": "candidate",
+      "position": {
+        "x": 460.67,
+        "y": 0,
+        "z": 345.67
+      },
+      "wgs84": {
+        "lon": -0.1175443,
+        "lat": 51.5007413
+      },
+      "tags": {
+        "wikidata": "Q7989130"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7989130",
+      "name": "Westminster Bridge Road",
+      "status": "candidate",
+      "position": {
+        "x": 454.85,
+        "y": 0,
+        "z": 347.48
+      },
+      "wgs84": {
+        "lon": -0.11762834999999999,
+        "lat": 51.500725
+      },
+      "tags": {
+        "wikidata": "Q7989130"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7989130",
+      "name": "Westminster Bridge Road",
+      "status": "candidate",
+      "position": {
+        "x": 460.67,
+        "y": 0,
+        "z": 345.67
+      },
+      "wgs84": {
+        "lon": -0.1175443,
+        "lat": 51.5007413
+      },
+      "tags": {
+        "wikidata": "Q7989130"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7989130",
+      "name": "Westminster Bridge Road",
+      "status": "candidate",
+      "position": {
+        "x": 447.76,
+        "y": 0,
+        "z": 340.02
+      },
+      "wgs84": {
+        "lon": -0.1177308,
+        "lat": 51.5007921
+      },
+      "tags": {
+        "wikidata": "Q7989130"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7989130",
+      "name": "Westminster Bridge Road",
+      "status": "candidate",
+      "position": {
+        "x": 435.46,
+        "y": 0,
+        "z": 348.21
+      },
+      "wgs84": {
+        "lon": -0.1179085,
+        "lat": 51.5007185
+      },
+      "tags": {
+        "wikidata": "Q7989130"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q801128",
+      "name": "Charing Cross",
+      "status": "candidate",
+      "position": {
+        "x": 35.38,
+        "y": 0,
+        "z": -405.58
+      },
+      "wgs84": {
+        "lon": -0.1236888,
+        "lat": 51.5074975
+      },
+      "tags": {
+        "wikipedia": "en:Charing Cross railway station",
+        "wikidata": "Q801128"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q801128",
+      "name": "Charing Cross Railway Station",
+      "status": "candidate",
+      "position": {
+        "x": 20.32,
+        "y": 0,
+        "z": -428.93
+      },
+      "wgs84": {
+        "lon": -0.12390646666666666,
+        "lat": 51.50770744166667
+      },
+      "tags": {
+        "building": "train_station",
+        "wikipedia": "en:Charing Cross railway station",
+        "wikidata": "Q801128"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q8055535",
+      "name": "York Road",
+      "status": "candidate",
+      "position": {
+        "x": 462.71,
+        "y": 0,
+        "z": 333.07
+      },
+      "wgs84": {
+        "lon": -0.1175148,
+        "lat": 51.5008546
+      },
+      "tags": {
+        "wikidata": "Q8055535"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q8055535",
+      "name": "York Road",
+      "status": "candidate",
+      "position": {
+        "x": 460.67,
+        "y": 0,
+        "z": 345.67
+      },
+      "wgs84": {
+        "lon": -0.1175443,
+        "lat": 51.5007413
+      },
+      "tags": {
+        "wikidata": "Q8055535"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q81473",
+      "name": "Methodist Central Hall",
+      "status": "candidate",
+      "position": {
+        "x": -422.7,
+        "y": 0,
+        "z": 417.56
+      },
+      "wgs84": {
+        "lon": -0.13030706666666667,
+        "lat": 51.50009476666667
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "place_of_worship",
+        "wikipedia": "en:Methodist Central Hall, Westminster",
+        "wikidata": "Q81473"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q823412",
+      "name": "St Margaret's Church",
+      "status": "candidate",
+      "position": {
+        "x": -173.75,
+        "y": 0,
+        "z": 435.28
+      },
+      "wgs84": {
+        "lon": -0.12671035,
+        "lat": 51.499935449999995
+      },
+      "tags": {
+        "building": "church",
+        "amenity": "place_of_worship",
+        "wikipedia": "en:St Margaret's, Westminster",
+        "wikidata": "Q823412"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q84",
+      "name": "London",
+      "status": "candidate",
+      "position": {
+        "x": -251.03,
+        "y": 0,
+        "z": -411.15
+      },
+      "wgs84": {
+        "lon": -0.1278268,
+        "lat": 51.5075476
+      },
+      "tags": {
+        "wikipedia": "en:London",
+        "wikidata": "Q84"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q842930",
+      "name": "The Mall",
+      "status": "candidate",
+      "position": {
+        "x": -482.33,
+        "y": 0,
+        "z": -207.88
+      },
+      "wgs84": {
+        "lon": -0.1311686,
+        "lat": 51.5057195
+      },
+      "tags": {
+        "wikipedia": "en:The Mall, London",
+        "wikidata": "Q842930"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q842930",
+      "name": "The Mall",
+      "status": "candidate",
+      "position": {
+        "x": -457.37,
+        "y": 0,
+        "z": -223.77
+      },
+      "wgs84": {
+        "lon": -0.130808,
+        "lat": 51.5058624
+      },
+      "tags": {
+        "wikipedia": "en:The Mall, London",
+        "wikidata": "Q842930"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q842930",
+      "name": "The Mall",
+      "status": "candidate",
+      "position": {
+        "x": -253.83,
+        "y": 0,
+        "z": -363.34
+      },
+      "wgs84": {
+        "lon": -0.1278673,
+        "lat": 51.5071176
+      },
+      "tags": {
+        "wikipedia": "en:The Mall, London",
+        "wikidata": "Q842930"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q842930",
+      "name": "The Mall",
+      "status": "candidate",
+      "position": {
+        "x": -271.29,
+        "y": 0,
+        "z": -360.64
+      },
+      "wgs84": {
+        "lon": -0.1281195,
+        "lat": 51.5070933
+      },
+      "tags": {
+        "wikipedia": "en:The Mall, London",
+        "wikidata": "Q842930"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q842930",
+      "name": "The Mall",
+      "status": "candidate",
+      "position": {
+        "x": -256.14,
+        "y": 0,
+        "z": -361.87
+      },
+      "wgs84": {
+        "lon": -0.12790069999999998,
+        "lat": 51.50710435
+      },
+      "tags": {
+        "wikipedia": "en:The Mall, London",
+        "wikidata": "Q842930"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q842930",
+      "name": "The Mall",
+      "status": "candidate",
+      "position": {
+        "x": -442.31,
+        "y": 0,
+        "z": -233.27
+      },
+      "wgs84": {
+        "lon": -0.13059043333333334,
+        "lat": 51.5059478
+      },
+      "tags": {
+        "wikipedia": "en:The Mall, London",
+        "wikidata": "Q842930"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q842930",
+      "name": "The Mall",
+      "status": "candidate",
+      "position": {
+        "x": -375.36,
+        "y": 0,
+        "z": -277.53
+      },
+      "wgs84": {
+        "lon": -0.1296231,
+        "lat": 51.5063459
+      },
+      "tags": {
+        "wikipedia": "en:The Mall, London",
+        "wikidata": "Q842930"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q842930",
+      "name": "The Mall",
+      "status": "candidate",
+      "position": {
+        "x": -419.48,
+        "y": 0,
+        "z": -248.23
+      },
+      "wgs84": {
+        "lon": -0.1302606,
+        "lat": 51.5060824
+      },
+      "tags": {
+        "wikipedia": "en:The Mall, London",
+        "wikidata": "Q842930"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q842930",
+      "name": "The Mall",
+      "status": "candidate",
+      "position": {
+        "x": -271.29,
+        "y": 0,
+        "z": -360.64
+      },
+      "wgs84": {
+        "lon": -0.1281195,
+        "lat": 51.5070933
+      },
+      "tags": {
+        "wikipedia": "en:The Mall, London",
+        "wikidata": "Q842930"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q842930",
+      "name": "The Mall",
+      "status": "candidate",
+      "position": {
+        "x": -391.32,
+        "y": 0,
+        "z": -266.92
+      },
+      "wgs84": {
+        "lon": -0.12985365,
+        "lat": 51.506250449999996
+      },
+      "tags": {
+        "wikipedia": "en:The Mall, London",
+        "wikidata": "Q842930"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q848912",
+      "name": "Leicester Square",
+      "status": "candidate",
+      "position": {
+        "x": -412.79,
+        "y": 0,
+        "z": -719.02
+      },
+      "wgs84": {
+        "lon": -0.13016386,
+        "lat": 51.5103163
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "en:Leicester Square",
+        "wikidata": "Q848912"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q88966234",
+      "name": "The Moon Under Water",
+      "status": "candidate",
+      "position": {
+        "x": -355.56,
+        "y": 0,
+        "z": -713.78
+      },
+      "wgs84": {
+        "lon": -0.1293371,
+        "lat": 51.5102692
+      },
+      "tags": {
+        "amenity": "pub",
+        "wikidata": "Q88966234"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q893034",
+      "name": "Haymarket",
+      "status": "candidate",
+      "position": {
+        "x": -479.32,
+        "y": 0,
+        "z": -444.92
+      },
+      "wgs84": {
+        "lon": -0.1311251,
+        "lat": 51.50785125
+      },
+      "tags": {
+        "wikidata": "Q893034"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q910019",
+      "name": "Department for Culture, Media and Sport",
+      "status": "candidate",
+      "position": {
+        "x": -169.6,
+        "y": 0,
+        "z": 262.51
+      },
+      "wgs84": {
+        "lon": -0.1266504,
+        "lat": 51.5014892
+      },
+      "tags": {
+        "wikipedia": "en:Department for Culture, Media and Sport",
+        "wikidata": "Q910019"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q910379",
+      "name": "Finmeccanica UK Ltd",
+      "status": "candidate",
+      "position": {
+        "x": -304.5,
+        "y": 0,
+        "z": 311.52
+      },
+      "wgs84": {
+        "lon": -0.1285993,
+        "lat": 51.5010484
+      },
+      "tags": {
+        "wikipedia": "en:Leonardo S.p.A.",
+        "wikidata": "Q910379"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q926977",
+      "name": "Great Scotland Yard",
+      "status": "candidate",
+      "position": {
+        "x": -195.32,
+        "y": 0,
+        "z": -236.65
+      },
+      "wgs84": {
+        "lon": -0.127022,
+        "lat": 51.5059782
+      },
+      "tags": {
+        "wikidata": "Q926977"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q926977",
+      "name": "Great Scotland Yard",
+      "status": "candidate",
+      "position": {
+        "x": -160,
+        "y": 0,
+        "z": -252.25
+      },
+      "wgs84": {
+        "lon": -0.1265116,
+        "lat": 51.5061185
+      },
+      "tags": {
+        "wikidata": "Q926977"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q926977",
+      "name": "Great Scotland Yard",
+      "status": "candidate",
+      "position": {
+        "x": -91.3,
+        "y": 0,
+        "z": -300.16
+      },
+      "wgs84": {
+        "lon": -0.12551903333333334,
+        "lat": 51.50654943333333
+      },
+      "tags": {
+        "wikidata": "Q926977"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q926977",
+      "name": "Great Scotland Yard",
+      "status": "candidate",
+      "position": {
+        "x": -170.52,
+        "y": 0,
+        "z": -247.39
+      },
+      "wgs84": {
+        "lon": -0.1266637,
+        "lat": 51.5060748
+      },
+      "tags": {
+        "wikidata": "Q926977"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q9323038",
+      "name": "Royal Tank Regiment Memorial",
+      "status": "candidate",
+      "position": {
+        "x": 140.11,
+        "y": 0,
+        "z": -282.47
+      },
+      "wgs84": {
+        "lon": -0.1221757,
+        "lat": 51.5063903
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q9323038"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q938290",
+      "name": "Birdcage Walk",
+      "status": "candidate",
+      "position": {
+        "x": -408.81,
+        "y": 0,
+        "z": 285.99
+      },
+      "wgs84": {
+        "lon": -0.13010636666666667,
+        "lat": 51.501278033333335
+      },
+      "tags": {
+        "wikidata": "Q938290"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q953816",
+      "name": "Trafalgar Square Christmas Tree",
+      "status": "candidate",
+      "position": {
+        "x": -352.11,
+        "y": 0,
+        "z": -515.29
+      },
+      "wgs84": {
+        "lon": -0.1292872,
+        "lat": 51.5084841
+      },
+      "tags": {
+        "wikidata": "Q953816"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q9624",
+      "name": "Liberal Democrats",
+      "status": "candidate",
+      "position": {
+        "x": -299.49,
+        "y": 0,
+        "z": 308.79
+      },
+      "wgs84": {
+        "lon": -0.1285269,
+        "lat": 51.501073
+      },
+      "tags": {
+        "wikipedia": "en:Liberal Democrats (UK)",
+        "wikidata": "Q9624"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q96359208",
+      "name": "The Rose Garden",
+      "status": "candidate",
+      "position": {
+        "x": -278.7,
+        "y": 0,
+        "z": 30.99
+      },
+      "wgs84": {
+        "lon": -0.1282266,
+        "lat": 51.5035713
+      },
+      "tags": {
+        "wikipedia": "en:Garden of 10 and 11 Downing Street",
+        "wikidata": "Q96359208"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q98561162",
+      "name": "Matthew Parker Street",
+      "status": "candidate",
+      "position": {
+        "x": -374.35,
+        "y": 0,
+        "z": 393.46
+      },
+      "wgs84": {
+        "lon": -0.1296086,
+        "lat": 51.5003115
+      },
+      "tags": {
+        "wikidata": "Q98561162"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q99783571",
+      "name": "Household Cavalry Museum",
+      "status": "candidate",
+      "position": {
+        "x": -210.91,
+        "y": 0,
+        "z": -128.94
+      },
+      "wgs84": {
+        "lon": -0.1272472,
+        "lat": 51.5050096
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikidata": "Q99783571"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q998470",
+      "name": "RELX PLC / Elsevier corporate headquarters",
+      "status": "candidate",
+      "position": {
+        "x": -171.71,
+        "y": 0,
+        "z": -426.58
+      },
+      "wgs84": {
+        "lon": -0.1266808,
+        "lat": 51.5076863
+      },
+      "tags": {
+        "wikipedia": "en:RELX",
+        "wikidata": "Q998470"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    }
+  ]
+}

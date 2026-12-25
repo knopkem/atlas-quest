@@ -17,6 +17,7 @@ import {
 const args = process.argv.slice(2);
 if (!args.includes('--skip-landmarks')) {
   execFileSync('node', ['tools/generate-landmarks.mjs'], { cwd: repoRoot, stdio: 'inherit' });
+  execFileSync('node', ['tools/generate-m7-landmarks.mjs'], { cwd: repoRoot, stdio: 'inherit' });
 }
 
 const source = loadSourceContent(repoRoot);

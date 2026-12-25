@@ -67,6 +67,7 @@ interface ContactSheetApi {
   quizLandmarks: Array<{ id: string; cityId: string; name: string }>;
   loadCity: (cityId: string) => Promise<void>;
   showPreset: (landmarkId: string, kind: 'quiz' | 'explorer') => Promise<unknown>;
+  evaluateQuizYaw: (landmarkId: string, yaw: number, zoomIndex?: number) => Promise<unknown>;
   showOverview: (cityId: string) => Promise<void>;
   cacheKeys: () => string[];
   gpuMeshCount: () => number;
@@ -311,6 +312,11 @@ export class AtlasQuestApp {
         this.view.setReducedMotion(true);
         this.view.renderer.prewarmMeshes(100);
         this.view.renderFrames(20, 0.05);
+      },
+      evaluateQuizYaw: (landmarkId, yaw, zoomIndex) => {
+        const lm = this.landmarks.get(landmarkId);
+        if (!lm || !this.view) return Promise.reject(new Error(`Unknown landmark ${landmarkId}`));
+        return Promise.resolve(this.view.evaluateQuizYaw(lm, yaw, zoomIndex));
       },
       cacheKeys: () => this.bundleCache.resolvedKeys(),
       gpuMeshCount: () => this.view?.renderer.gpuMeshCount ?? 0,
@@ -1325,6 +1331,23 @@ export class AtlasQuestApp {
     this.syncExplorerToggleButtons();
   }
 
+  private async toggleFullscreen(): Promise<void> {
+    try {
+      if (document.fullscreenElement) {
+        await document.exitFullscreen();
+        this.announce('Exited fullscreen.');
+      } else if (document.documentElement.requestFullscreen) {
+        await document.documentElement.requestFullscreen();
+        this.announce('Entered fullscreen.');
+      } else {
+        this.announce('Fullscreen is not supported by this browser or embed.');
+      }
+    } catch {
+      // Embed iframes without allowfullscreen reject the request: keep playing normally.
+      this.announce('Fullscreen is unavailable in this embed; continuing in windowed mode.');
+    }
+  }
+
   private startReviewFromQueue(): void {
     const ids = this.journal.data.reviewQueue.map((e) => e.landmarkId);
     void this.startNewTour({ mode: 'review', reviewIds: ids, seed: hash32(`review:${ids.join(',')}`) });
@@ -1418,6 +1441,9 @@ export class AtlasQuestApp {
     });
 
     el('btn-about-close').addEventListener('click', () => this.closeAllModals());
+    el('btn-fullscreen').addEventListener('click', () => {
+      void this.toggleFullscreen();
+    });
     el('btn-resume').addEventListener('click', () => this.closeAllModals());
     el('btn-pause-home').addEventListener('click', () => {
       this.closeAllModals();
@@ -1495,6 +1521,9 @@ export class AtlasQuestApp {
         this.useHint();
       }
     });
+
+    // Click-to-play audio activation on any pointer interaction (including diorama orbit drags).
+    window.addEventListener('pointerdown', () => this.sound.unlock(), { passive: true });
 
     // Track any attempted cross-origin runtime fetch for offline verification.
     const originalFetch = window.fetch.bind(window);

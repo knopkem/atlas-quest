@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "stephansdom",
+  "cityId": "vienna-innere-stadt",
+  "name": "St. Stephen's Cathedral",
+  "localName": "Stephansdom",
+  "aliases": [
+    "Domkirche St. Stephan",
+    "St Stephen Cathedral Vienna"
+  ],
+  "countryCode": "AT",
+  "category": "cathedral",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 100,
+  "position": {
+    "x": 481.1,
+    "y": 0,
+    "z": -407.2
+  },
+  "wgs84": {
+    "lon": 16.373256,
+    "lat": 48.208427
+  },
+  "labelAnchor": {
+    "x": 481.1,
+    "y": 143.5,
+    "z": -407.2
+  },
+  "footprintRadius": 53.5,
+  "model": {
+    "section": "landmarks/stephansdom.lmr",
+    "bounds": {
+      "min": [
+        -58,
+        0,
+        -19
+      ],
+      "max": [
+        49,
+        139.5,
+        33.746
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-f9b00d59c8c8",
+    "sourceSha256": "f9b00d59c8c88b6605ce9d6c5531dad97b1aad1d85d05cca0a938d7e60c873e4",
+    "validated": true,
+    "yaw": -0.6134
+  },
+  "quizCamera": {
+    "target": [
+      481.1,
+      64.2,
+      -407.2
+    ],
+    "yaw": 5.5,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": -1,
+    "maxZoomIndex": 2,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      481.1,
+      64.2,
+      -407.2
+    ],
+    "yaw": 5.75,
+    "zoomIndex": -1
+  },
+  "summary": "St. Stephen's Cathedral is the Roman Catholic mother church of the Archdiocese of Vienna, rising above Stephansplatz in the city centre. Its present Romanesque and Gothic structure was largely initiated by Duke Rudolf IV, who reigned from 1339 to 1365, on the site of two earlier churches whose first parish predecessor was consecrated in 1147. Its long Gothic body is topped by a distinctive multi-coloured tile roof, and its asymmetrical towers — dominated by a soaring south spire — form Vienna's most famous skyline silhouette.",
+  "fact": "Its present form was initiated under Duke Rudolf IV (1339–1365) on the ruins of two earlier churches, the first consecrated in 1147.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/St._Stephen%27s_Cathedral,_Vienna",
+      "title": "St. Stephen's Cathedral, Vienna",
+      "language": "en",
+      "revision": "1389600753",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5943",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

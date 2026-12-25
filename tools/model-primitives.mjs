@@ -397,6 +397,48 @@ export class ModelBuilder {
     this.translate(0, h - 0.8, 0, () => this.box(r * 2.8, 0.8, r * 2.8, baseColor));
   }
 
+  /** Thin rectangular beam connecting two exact local-space points a and b. */
+  beam(a, b, thickness, colorHex) {
+    const dx = b[0] - a[0],
+      dy = b[1] - a[1],
+      dz = b[2] - a[2];
+    const len = Math.hypot(dx, dy, dz);
+    if (len < 1e-6) return;
+    const ux = dx / len,
+      uy = dy / len,
+      uz = dz / len;
+    // Reference vector not parallel to segment direction.
+    const ref = Math.abs(uy) < 0.92 ? [0, 1, 0] : [1, 0, 0];
+    let sx = uy * ref[2] - uz * ref[1];
+    let sy = uz * ref[0] - ux * ref[2];
+    let sz = ux * ref[1] - uy * ref[0];
+    const sl = Math.hypot(sx, sy, sz) || 1;
+    sx /= sl;
+    sy /= sl;
+    sz /= sl;
+    const vx = uy * sz - uz * sy,
+      vy = uz * sx - ux * sz,
+      vz = ux * sy - uy * sx;
+    const h = thickness / 2;
+    const corner = (p, sSign, vSign) => [
+      p[0] + sx * h * sSign + vx * h * vSign,
+      p[1] + sy * h * sSign + vy * h * vSign,
+      p[2] + sz * h * sSign + vz * h * vSign,
+    ];
+    const a00 = corner(a, -1, -1),
+      a10 = corner(a, 1, -1),
+      a11 = corner(a, 1, 1),
+      a01 = corner(a, -1, 1);
+    const b00 = corner(b, -1, -1),
+      b10 = corner(b, 1, -1),
+      b11 = corner(b, 1, 1),
+      b01 = corner(b, -1, 1);
+    this.quad(a00, b00, b10, a10, colorHex);
+    this.quad(a10, b10, b11, a11, colorHex);
+    this.quad(a11, b11, b01, a01, colorHex);
+    this.quad(a01, b01, b00, a00, colorHex);
+  }
+
   cross(size, colorHex) {
     this.box(size * 0.18, size, size * 0.18, colorHex);
     this.translate(0, size * 0.68, 0, () => this.box(size * 0.62, size * 0.16, size * 0.18, colorHex));

@@ -1,0 +1,42 @@
+{
+  "landmarkId": "palau-de-la-musica",
+  "cityId": "barcelona-gotic",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 2.313,
+  "positionLocal": {
+    "x": -178.38,
+    "z": -666.7
+  },
+  "scaleNote": "Catalan modernista concert hall (~36×30 m core block) with brick-and-mosaic arched windows, glazed bay projection and decorative roof lantern.",
+  "triangleCount": 1098,
+  "boundsLocal": {
+    "min": [
+      -18,
+      0,
+      -15
+    ],
+    "max": [
+      18,
+      36.5,
+      18.6
+    ]
+  },
+  "references": [
+    {
+      "title": "Palau de la Música Catalana (designed by Lluís Domènech i Montaner, built 1905–1908)",
+      "url": "https://en.wikipedia.org/wiki/Palau_de_la_M%C3%BAsica_Catalana"
+    },
+    {
+      "title": "OSM Palau de la Música Catalana way 377216661 footprint",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

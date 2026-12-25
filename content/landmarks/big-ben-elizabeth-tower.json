@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "big-ben-elizabeth-tower",
+  "cityId": "london-westminster",
+  "name": "Big Ben",
+  "localName": "Elizabeth Tower",
+  "aliases": [
+    "Elizabeth Tower",
+    "Clock Tower Westminster"
+  ],
+  "countryCode": "GB",
+  "category": "tower",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 100,
+  "position": {
+    "x": -25.82,
+    "y": 0,
+    "z": 350.14
+  },
+  "wgs84": {
+    "lon": -0.12457,
+    "lat": 51.50067
+  },
+  "labelAnchor": {
+    "x": -25.82,
+    "y": 100.4,
+    "z": 350.14
+  },
+  "footprintRadius": 6.8,
+  "model": {
+    "section": "landmarks/big-ben-elizabeth-tower.lmr",
+    "bounds": {
+      "min": [
+        -6.85,
+        0,
+        -6.85
+      ],
+      "max": [
+        6.85,
+        96.4,
+        6.85
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-44f6f58b6e5b",
+    "sourceSha256": "44f6f58b6e5b0c06b0f1a0d08ec41c1ce830acf27c40d19a7a38a6fba9407d54",
+    "validated": true,
+    "yaw": -0.1109
+  },
+  "quizCamera": {
+    "target": [
+      -25.82,
+      44.3,
+      350.14
+    ],
+    "yaw": 1.8,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -25.82,
+      44.3,
+      350.14
+    ],
+    "yaw": 2.05,
+    "zoomIndex": 0
+  },
+  "summary": "Big Ben is the nickname for the Great Bell of the Great Clock of Westminster and, by extension, the clock tower at the north end of London’s Palace of Westminster. Designed by Augustus Pugin and Sir Charles Barry in the Perpendicular Gothic style and completed in 1859, it was renamed the Elizabeth Tower in 2012 for Queen Elizabeth II’s Diamond Jubilee. Rising 96 metres on a 12-metre square base with four 6.9-metre clock dials, it is a defining symbol of London.",
+  "fact": "Big Ben strictly names the Great Bell; the tower itself was renamed Elizabeth Tower in 2012.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Big_Ben",
+      "title": "Big Ben",
+      "language": "en",
+      "revision": "1392928970",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q41225",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}

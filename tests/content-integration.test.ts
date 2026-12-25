@@ -62,11 +62,60 @@ describe('production content integration (ATP1 bundles + root index)', () => {
     expect(totalModelBytes).toBeGreaterThan(500_000);
   });
 
+  it('explicit landmark model footprints never overlap each other within any city', () => {
+    const byCity = new Map<string, typeof index.landmarks>();
+    for (const lm of index.landmarks) {
+      if (!lm.model) continue;
+      const list = byCity.get(lm.cityId) ?? [];
+      list.push(lm);
+      byCity.set(lm.cityId, list);
+    }
+    for (const [cityId, list] of byCity) {
+      for (let i = 0; i < list.length; i++) {
+        for (let j = i + 1; j < list.length; j++) {
+          const a = list[i]!;
+          const b = list[j]!;
+          const boxOf = (lm: NonNullable<typeof a>) => {
+            const b = lm.model!.bounds;
+            const yaw = lm.model!.yaw ?? 0;
+            const cxL = (b.min[0] + b.max[0]) / 2;
+            const czL = (b.min[2] + b.max[2]) / 2;
+            const c = Math.cos(yaw);
+            const s = Math.sin(yaw);
+            return {
+              cx: lm.position.x + cxL * c + czL * s,
+              cz: lm.position.z - cxL * s + czL * c,
+              ux: c,
+              uz: -s,
+              hu: ((b.max[0] - b.min[0]) / 2) * 0.95,
+              hv: ((b.max[2] - b.min[2]) / 2) * 0.95,
+            };
+          };
+          const ra = boxOf(a);
+          const rb = boxOf(b);
+          const overlaps = [ra, rb].every((r) =>
+            [
+              [r.ux, r.uz],
+              [-r.uz, r.ux],
+            ].every(([ax, az]) => {
+              const span = (q: typeof ra) =>
+                Math.abs(q.hu * (q.ux * ax! + q.uz * az!)) + Math.abs(q.hv * (-q.uz * ax! + q.ux * az!));
+              const ca = ra.cx * ax! + ra.cz * az!;
+              const cb = rb.cx * ax! + rb.cz * az!;
+              return Math.abs(ca - cb) < span(ra) + span(rb);
+            }),
+          );
+          expect(overlaps, `${cityId}: ${a.id} overlaps ${b.id}`).toBe(false);
+        }
+      }
+    }
+  });
+
   it('candidate and disabled landmarks never enter release question pool or bundles', () => {
     const candidateFiles = readdirSync(join(root, 'content', 'candidates')).filter((f) =>
       f.endsWith('.json'),
     );
-    expect(candidateFiles.length).toBe(3);
+    expect(candidateFiles.length).toBe(9);
     for (const file of candidateFiles) {
       const data = JSON.parse(readFileSync(join(root, 'content', 'candidates', file), 'utf8')) as {
         candidates: Array<{ id: string; status: string }>;
@@ -77,7 +126,24 @@ describe('production content integration (ATP1 bundles + root index)', () => {
         expect(index.landmarks.some((lm) => lm.id === c.id && lm.status === 'quiz-ready')).toBe(false);
       }
     }
-    expect(index.landmarks.filter((lm) => lm.status === 'quiz-ready').length).toBe(18);
+    const quizReady = index.landmarks.filter((lm) => lm.status === 'quiz-ready');
+    expect(quizReady.length).toBe(54);
+    // Full public release profile: all eight PLAN target cities have at least six quiz-ready landmarks.
+    const releaseCheck = validateContentIndex(index, { profile: 'release' });
+    expect(releaseCheck.errors).toEqual([]);
+    const targetCityIds = [
+      'berlin-mitte',
+      'vienna-innere-stadt',
+      'paris-ile-louvre',
+      'amsterdam-centrum',
+      'barcelona-gotic',
+      'copenhagen-indre-by',
+      'prague-old-town',
+      'london-westminster',
+    ];
+    for (const cityId of targetCityIds) {
+      expect(releaseCheck.quizReadyByCity[cityId]).toBeGreaterThanOrEqual(6);
+    }
   });
 
   it('city overview preview assets exist and bundle byte budgets are reasonable', () => {

@@ -1,0 +1,42 @@
+{
+  "landmarkId": "munttoren-amsterdam",
+  "cityId": "amsterdam-centrum",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.2,
+  "positionLocal": {
+    "x": 87.1,
+    "z": 648.2
+  },
+  "scaleNote": "Amsterdam Mint Tower (~40 m): medieval stone gate base with rebuilt 1620 octagonal Renaissance lantern and open spire.",
+  "triangleCount": 772,
+  "boundsLocal": {
+    "min": [
+      -6.5,
+      0,
+      -6.5
+    ],
+    "max": [
+      6.5,
+      45,
+      6.5
+    ]
+  },
+  "references": [
+    {
+      "title": "Munttoren (medieval Regulierspoort base, rebuilt 1620 with octagonal upper half and open spire by Hendrick de Keyser)",
+      "url": "https://en.wikipedia.org/wiki/Munttoren"
+    },
+    {
+      "title": "Wikidata P625 tower coordinate projected into city map",
+      "url": "https://www.wikidata.org/wiki/Q1429748"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

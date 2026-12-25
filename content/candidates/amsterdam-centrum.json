@@ -1,0 +1,6320 @@
+{
+  "cityId": "amsterdam-centrum",
+  "generatedAt": "2026-12-25T10:52:46.806Z",
+  "policy": "candidates-only: human review and explicit modelling required",
+  "count": 328,
+  "candidates": [
+    {
+      "id": "osm-node-11026082932",
+      "name": "De Vrije Academie",
+      "status": "candidate",
+      "position": {
+        "x": -388.26,
+        "y": 0,
+        "z": 474.94
+      },
+      "wgs84": {
+        "lon": 4.8863308,
+        "lat": 52.3685023
+      },
+      "tags": {
+        "amenity": "arts_centre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-1103396901",
+      "name": "Huis Marseille",
+      "status": "candidate",
+      "position": {
+        "x": -220.96,
+        "y": 0,
+        "z": 381.13
+      },
+      "wgs84": {
+        "lon": 4.8887952,
+        "lat": 52.3693459
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "nl:Huis Marseille"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-11112639605",
+      "name": "Flagship Amsterdam",
+      "status": "candidate",
+      "position": {
+        "x": -551.74,
+        "y": 0,
+        "z": -287.68
+      },
+      "wgs84": {
+        "lon": 4.8839226,
+        "lat": 52.3753607
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-11153530605",
+      "name": "Magna Plaza",
+      "status": "candidate",
+      "position": {
+        "x": -128.94,
+        "y": 0,
+        "z": -115.26
+      },
+      "wgs84": {
+        "lon": 4.8901506,
+        "lat": 52.3738101
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-11517795807",
+      "name": "Mascini",
+      "status": "candidate",
+      "position": {
+        "x": 653.74,
+        "y": 0,
+        "z": -571.08
+      },
+      "wgs84": {
+        "lon": 4.9016799,
+        "lat": 52.3779093
+      },
+      "tags": {
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-12051596772",
+      "name": "Ace &amp; Tate",
+      "status": "candidate",
+      "position": {
+        "x": -264.36,
+        "y": 0,
+        "z": 3.38
+      },
+      "wgs84": {
+        "lon": 4.8881559,
+        "lat": 52.3727431
+      },
+      "tags": {
+        "wikipedia": "nl:Ace &amp; Tate"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-12271352104",
+      "name": "Studio Nelson Carrilho",
+      "status": "candidate",
+      "position": {
+        "x": -661.06,
+        "y": 0,
+        "z": -480.2
+      },
+      "wgs84": {
+        "lon": 4.8823124,
+        "lat": 52.377092
+      },
+      "tags": {
+        "amenity": "arts_centre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-12620404230",
+      "name": "Marit Törnqvist",
+      "status": "candidate",
+      "position": {
+        "x": -475.67,
+        "y": 0,
+        "z": -345.18
+      },
+      "wgs84": {
+        "lon": 4.8850432,
+        "lat": 52.3758778
+      },
+      "tags": {
+        "amenity": "arts_centre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-13081530944",
+      "name": "Kabouter",
+      "status": "candidate",
+      "position": {
+        "x": -96.41,
+        "y": 0,
+        "z": 174.15
+      },
+      "wgs84": {
+        "lon": 4.8906299,
+        "lat": 52.3712073
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "nl:Kabouterbeweging"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-13829851852",
+      "name": "Koninklijke Wachtkamer",
+      "status": "candidate",
+      "position": {
+        "x": 668.69,
+        "y": 0,
+        "z": -448.84
+      },
+      "wgs84": {
+        "lon": 4.9019001,
+        "lat": 52.37681
+      },
+      "tags": {
+        "historic": "yes",
+        "amenity": "waiting_room",
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-14332028186",
+      "name": "NEOSEUM",
+      "status": "candidate",
+      "position": {
+        "x": 609.21,
+        "y": 0,
+        "z": 506.65
+      },
+      "wgs84": {
+        "lon": 4.9010239,
+        "lat": 52.3682171
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-14388356104",
+      "name": "Cast-iron ship's anchor monument",
+      "status": "candidate",
+      "position": {
+        "x": 109.65,
+        "y": 0,
+        "z": -76.16
+      },
+      "wgs84": {
+        "lon": 4.8936652,
+        "lat": 52.3734584
+      },
+      "tags": {
+        "historic": "monument"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-1524945503",
+      "name": "Waterloopleinmarkt",
+      "status": "candidate",
+      "position": {
+        "x": 638.82,
+        "y": 0,
+        "z": 674.08
+      },
+      "wgs84": {
+        "lon": 4.90146,
+        "lat": 52.3667114
+      },
+      "tags": {
+        "amenity": "marketplace",
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-2721472939",
+      "name": "Ver. Maatschappij Discordia",
+      "status": "candidate",
+      "position": {
+        "x": -261.09,
+        "y": 0,
+        "z": -122.07
+      },
+      "wgs84": {
+        "lon": 4.8882041,
+        "lat": 52.3738713
+      },
+      "tags": {
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-2722208772",
+      "name": "Soho House",
+      "status": "candidate",
+      "position": {
+        "x": -191.48,
+        "y": 0,
+        "z": 77.59
+      },
+      "wgs84": {
+        "lon": 4.8892294,
+        "lat": 52.3720757
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikipedia": "en:Soho House (club)"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-2722210891",
+      "name": "Theater De Richel",
+      "status": "candidate",
+      "position": {
+        "x": -133.34,
+        "y": 0,
+        "z": 181.89
+      },
+      "wgs84": {
+        "lon": 4.8900858,
+        "lat": 52.3711377
+      },
+      "tags": {
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-2724145493",
+      "name": "Perdu",
+      "status": "candidate",
+      "position": {
+        "x": 285,
+        "y": 0,
+        "z": 433.81
+      },
+      "wgs84": {
+        "lon": 4.8962481,
+        "lat": 52.3688722
+      },
+      "tags": {
+        "amenity": "arts_centre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-2724220323",
+      "name": "Frascati",
+      "status": "candidate",
+      "position": {
+        "x": 108.63,
+        "y": 0,
+        "z": 270.35
+      },
+      "wgs84": {
+        "lon": 4.8936502,
+        "lat": 52.3703422
+      },
+      "tags": {
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-2724220398",
+      "name": "Frascati 4 / Het Verbond",
+      "status": "candidate",
+      "position": {
+        "x": 94.53,
+        "y": 0,
+        "z": 323.63
+      },
+      "wgs84": {
+        "lon": 4.8934424,
+        "lat": 52.369863
+      },
+      "tags": {
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-2724284986",
+      "name": "Astaro Theatro",
+      "status": "candidate",
+      "position": {
+        "x": 275.74,
+        "y": 0,
+        "z": -21.48
+      },
+      "wgs84": {
+        "lon": 4.8961117,
+        "lat": 52.3729667
+      },
+      "tags": {
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-2725755522",
+      "name": "Stadsloket Centrum",
+      "status": "candidate",
+      "position": {
+        "x": 568.42,
+        "y": 0,
+        "z": 370.98
+      },
+      "wgs84": {
+        "lon": 4.900423,
+        "lat": 52.3694372
+      },
+      "tags": {
+        "amenity": "townhall"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-3769174082",
+      "name": "Nieuwzijds Kapel",
+      "status": "candidate",
+      "position": {
+        "x": -207.3,
+        "y": 0,
+        "z": 502.39
+      },
+      "wgs84": {
+        "lon": 4.8889964,
+        "lat": 52.3682554
+      },
+      "tags": {
+        "historic": "yes",
+        "building": "yes",
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-4120934367",
+      "name": "The Fault In Our Stars Bench",
+      "status": "candidate",
+      "position": {
+        "x": -396.48,
+        "y": 0,
+        "z": 591.48
+      },
+      "wgs84": {
+        "lon": 4.8862097,
+        "lat": 52.3674542
+      },
+      "tags": {
+        "amenity": "bench",
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-4135764710",
+      "name": "Stromma Open Boat Tours",
+      "status": "candidate",
+      "position": {
+        "x": 415.19,
+        "y": 0,
+        "z": -404.75
+      },
+      "wgs84": {
+        "lon": 4.8981659,
+        "lat": 52.3764135
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-4135764711",
+      "name": "Stromma NL",
+      "status": "candidate",
+      "position": {
+        "x": 405.72,
+        "y": 0,
+        "z": -392.36
+      },
+      "wgs84": {
+        "lon": 4.8980264,
+        "lat": 52.3763021
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-4135764712",
+      "name": "Stromma NL",
+      "status": "candidate",
+      "position": {
+        "x": 395.16,
+        "y": 0,
+        "z": -379.81
+      },
+      "wgs84": {
+        "lon": 4.8978708,
+        "lat": 52.3761892
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-4135764715",
+      "name": "Rederij Plas",
+      "status": "candidate",
+      "position": {
+        "x": 348.55,
+        "y": 0,
+        "z": -332.65
+      },
+      "wgs84": {
+        "lon": 4.8971842,
+        "lat": 52.3757651
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-4135994312",
+      "name": "Rondvaart Canal",
+      "status": "candidate",
+      "position": {
+        "x": 203.53,
+        "y": 0,
+        "z": 628.75
+      },
+      "wgs84": {
+        "lon": 4.895048,
+        "lat": 52.367119
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-4518927000",
+      "name": "Yellow Bike",
+      "status": "candidate",
+      "position": {
+        "x": 701.34,
+        "y": 0,
+        "z": -503.69
+      },
+      "wgs84": {
+        "lon": 4.902381,
+        "lat": 52.3773033
+      },
+      "tags": {
+        "amenity": "bicycle_rental",
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-4806984899",
+      "name": "Canal Cruise",
+      "status": "candidate",
+      "position": {
+        "x": 347.25,
+        "y": 0,
+        "z": -656.31
+      },
+      "wgs84": {
+        "lon": 4.8971651,
+        "lat": 52.3786758
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-4869724561",
+      "name": "Grachtenhuis",
+      "status": "candidate",
+      "position": {
+        "x": -221.86,
+        "y": 0,
+        "z": 342.38
+      },
+      "wgs84": {
+        "lon": 4.8887819,
+        "lat": 52.3696944
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "nl:Grachtenmuseum Amsterdam"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-5924623400",
+      "name": "Stromma",
+      "status": "candidate",
+      "position": {
+        "x": 247.02,
+        "y": 0,
+        "z": -177.93
+      },
+      "wgs84": {
+        "lon": 4.8956887,
+        "lat": 52.3743737
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-5933497342",
+      "name": "Rederij Kooij",
+      "status": "candidate",
+      "position": {
+        "x": 510.01,
+        "y": 0,
+        "z": -545.9
+      },
+      "wgs84": {
+        "lon": 4.8995626,
+        "lat": 52.3776829
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-5933497343",
+      "name": "Lovers Canal cruises/ Hop on Hop Off",
+      "status": "candidate",
+      "position": {
+        "x": 366.03,
+        "y": 0,
+        "z": -685.63
+      },
+      "wgs84": {
+        "lon": 4.8974418,
+        "lat": 52.3789395
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-6067927985",
+      "name": "Stromma",
+      "status": "candidate",
+      "position": {
+        "x": 597.91,
+        "y": 0,
+        "z": -420.73
+      },
+      "wgs84": {
+        "lon": 4.9008574,
+        "lat": 52.3765572
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-6303019735",
+      "name": "Peperbus",
+      "status": "candidate",
+      "position": {
+        "x": 644.36,
+        "y": 0,
+        "z": 301.36
+      },
+      "wgs84": {
+        "lon": 4.9015416,
+        "lat": 52.3700633
+      },
+      "tags": {
+        "wikipedia": "nl:Transformatorzuil"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-6443995608",
+      "name": "The red lights street",
+      "status": "candidate",
+      "position": {
+        "x": 655.75,
+        "y": 0,
+        "z": -452.61
+      },
+      "wgs84": {
+        "lon": 4.9017095,
+        "lat": 52.3768439
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-6557446871",
+      "name": "Torpedo Theater",
+      "status": "candidate",
+      "position": {
+        "x": 176.04,
+        "y": 0,
+        "z": 154.29
+      },
+      "wgs84": {
+        "lon": 4.8946432,
+        "lat": 52.3713859
+      },
+      "tags": {
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-7256130726",
+      "name": "Stromma Hop on Hop off",
+      "status": "candidate",
+      "position": {
+        "x": 366.92,
+        "y": 0,
+        "z": -684.96
+      },
+      "wgs84": {
+        "lon": 4.8974548,
+        "lat": 52.3789335
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-7310774877",
+      "name": "Amsterdams Marionetten Theater",
+      "status": "candidate",
+      "position": {
+        "x": 692.62,
+        "y": 0,
+        "z": -500.33
+      },
+      "wgs84": {
+        "lon": 4.9022525,
+        "lat": 52.3772731
+      },
+      "tags": {
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-7331524445",
+      "name": "Rederij Kooij",
+      "status": "candidate",
+      "position": {
+        "x": 33.7,
+        "y": 0,
+        "z": 419.93
+      },
+      "wgs84": {
+        "lon": 4.8925464,
+        "lat": 52.368997
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-1073074102",
+      "name": "Postzegelmarkt",
+      "status": "candidate",
+      "position": {
+        "x": -124.74,
+        "y": 0,
+        "z": 193.39
+      },
+      "wgs84": {
+        "lon": 4.8902125,
+        "lat": 52.3710343
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-1308584544",
+      "name": "Egelantiersgracht",
+      "status": "candidate",
+      "position": {
+        "x": -656.54,
+        "y": 0,
+        "z": -379.64
+      },
+      "wgs84": {
+        "lon": 4.8823789,
+        "lat": 52.3761877
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-15498529",
+      "name": "Egelantiersgracht",
+      "status": "candidate",
+      "position": {
+        "x": -656.54,
+        "y": 0,
+        "z": -379.64
+      },
+      "wgs84": {
+        "lon": 4.8823789,
+        "lat": 52.3761877
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-266694979",
+      "name": "Castrum Peregrini",
+      "status": "candidate",
+      "position": {
+        "x": -340.39,
+        "y": 0,
+        "z": 549.03
+      },
+      "wgs84": {
+        "lon": 4.887036,
+        "lat": 52.367836
+      },
+      "tags": {
+        "building": "apartments",
+        "wikipedia": "nl:Castrum Peregrini",
+        "height": "22.1"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-99203577",
+      "name": "Westertoren",
+      "status": "candidate",
+      "position": {
+        "x": -578.08,
+        "y": 0,
+        "z": -195.33
+      },
+      "wgs84": {
+        "lon": 4.883534666666667,
+        "lat": 52.37453013333334
+      },
+      "tags": {
+        "historic": "yes",
+        "building": "yes",
+        "tourism": "attraction",
+        "man_made": "tower",
+        "wikipedia": "nl:Westertoren (Amsterdam)"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q101623454",
+      "name": "Amsterdam Oersoep",
+      "status": "candidate",
+      "position": {
+        "x": -195.95,
+        "y": 0,
+        "z": -191.01
+      },
+      "wgs84": {
+        "lon": 4.8891636,
+        "lat": 52.3744913
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "nl:Amsterdam Oersoep",
+        "wikidata": "Q101623454"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q105071883",
+      "name": "Multatuli",
+      "status": "candidate",
+      "position": {
+        "x": 24.97,
+        "y": 0,
+        "z": -145.19
+      },
+      "wgs84": {
+        "lon": 4.8924178,
+        "lat": 52.3740792
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q105071883"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q106204199",
+      "name": "Bougainville",
+      "status": "candidate",
+      "position": {
+        "x": 81.61,
+        "y": 0,
+        "z": 29.23
+      },
+      "wgs84": {
+        "lon": 4.8932522,
+        "lat": 52.3725106
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikipedia": "nl:Bougainville (restaurant)",
+        "wikidata": "Q106204199"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q106434666",
+      "name": "Spooksteeg",
+      "status": "candidate",
+      "position": {
+        "x": 606.23,
+        "y": 0,
+        "z": -262.33
+      },
+      "wgs84": {
+        "lon": 4.90098,
+        "lat": 52.3751327
+      },
+      "tags": {
+        "wikipedia": "nl:Spooksteeg",
+        "wikidata": "Q106434666"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q106769973",
+      "name": "Annick van Hardeveld",
+      "status": "candidate",
+      "position": {
+        "x": 221.44,
+        "y": 0,
+        "z": -534.9
+      },
+      "wgs84": {
+        "lon": 4.8953119,
+        "lat": 52.377584
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "nl:Monument voor Annick van Hardeveld",
+        "wikidata": "Q106769973"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1073613",
+      "name": "Chinatown",
+      "status": "candidate",
+      "position": {
+        "x": 602.63,
+        "y": 0,
+        "z": -187.01
+      },
+      "wgs84": {
+        "lon": 4.900927,
+        "lat": 52.3744553
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "nl:Chinatown (Amsterdam)",
+        "wikidata": "Q1073613"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q108737808",
+      "name": "Ossenspooksteeg",
+      "status": "candidate",
+      "position": {
+        "x": 93.53,
+        "y": 0,
+        "z": -547.06
+      },
+      "wgs84": {
+        "lon": 4.893427733333334,
+        "lat": 52.37769336666667
+      },
+      "tags": {
+        "wikidata": "Q108737808"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q110061713",
+      "name": "De Roode Leeuw",
+      "status": "candidate",
+      "position": {
+        "x": 101.34,
+        "y": 0,
+        "z": -105.07
+      },
+      "wgs84": {
+        "lon": 4.8935428,
+        "lat": 52.3737184
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikipedia": "nl:De Roode Leeuw (Amsterdam)",
+        "wikidata": "Q110061713"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111114712",
+      "name": "The Flying Pig Downtown",
+      "status": "candidate",
+      "position": {
+        "x": 291.63,
+        "y": 0,
+        "z": -434.63
+      },
+      "wgs84": {
+        "lon": 4.8963458,
+        "lat": 52.3766822
+      },
+      "tags": {
+        "tourism": "hostel",
+        "wikidata": "Q111114712"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111154596",
+      "name": "Theo Thijssen Museum",
+      "status": "candidate",
+      "position": {
+        "x": -635.57,
+        "y": 0,
+        "z": -305.53
+      },
+      "wgs84": {
+        "lon": 4.8826878,
+        "lat": 52.3755212
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "nl:Theo Thijssen Museum",
+        "wikidata": "Q111154596"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111305176",
+      "name": "Nieuwezijds Kolk",
+      "status": "candidate",
+      "position": {
+        "x": -150.63,
+        "y": 0,
+        "z": -65.35
+      },
+      "wgs84": {
+        "lon": 4.8898312,
+        "lat": 52.3733612
+      },
+      "tags": {
+        "wikidata": "Q111305176"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111305176",
+      "name": "Nieuwezijds Kolk",
+      "status": "candidate",
+      "position": {
+        "x": 176.06,
+        "y": 0,
+        "z": -452.89
+      },
+      "wgs84": {
+        "lon": 4.8946435,
+        "lat": 52.3768464
+      },
+      "tags": {
+        "wikidata": "Q111305176"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111305176",
+      "name": "Nieuwezijds Kolk",
+      "status": "candidate",
+      "position": {
+        "x": -8.36,
+        "y": 0,
+        "z": -250.63
+      },
+      "wgs84": {
+        "lon": 4.8919268,
+        "lat": 52.3750275
+      },
+      "tags": {
+        "wikidata": "Q111305176"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111305176",
+      "name": "Nieuwezijds Kolk",
+      "status": "candidate",
+      "position": {
+        "x": 174.25,
+        "y": 0,
+        "z": -454.48
+      },
+      "wgs84": {
+        "lon": 4.8946168,
+        "lat": 52.3768607
+      },
+      "tags": {
+        "wikidata": "Q111305176"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111305178",
+      "name": "Dam",
+      "status": "candidate",
+      "position": {
+        "x": -54.65,
+        "y": 0,
+        "z": 4.63
+      },
+      "wgs84": {
+        "lon": 4.891245,
+        "lat": 52.3727319
+      },
+      "tags": {
+        "wikidata": "Q111305178"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111305178",
+      "name": "Paleisstraat",
+      "status": "candidate",
+      "position": {
+        "x": -99.15,
+        "y": 0,
+        "z": 165.42
+      },
+      "wgs84": {
+        "lon": 4.8905895,
+        "lat": 52.3712858
+      },
+      "tags": {
+        "wikidata": "Q111305178"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111305178",
+      "name": "Paleisstraat",
+      "status": "candidate",
+      "position": {
+        "x": -124.74,
+        "y": 0,
+        "z": 193.39
+      },
+      "wgs84": {
+        "lon": 4.8902125,
+        "lat": 52.3710343
+      },
+      "tags": {
+        "wikidata": "Q111305178"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111305178",
+      "name": "Dam",
+      "status": "candidate",
+      "position": {
+        "x": -78.02,
+        "y": 0,
+        "z": -126.6
+      },
+      "wgs84": {
+        "lon": 4.8909007,
+        "lat": 52.373912
+      },
+      "tags": {
+        "wikidata": "Q111305178"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111305178",
+      "name": "Dam",
+      "status": "candidate",
+      "position": {
+        "x": -51.91,
+        "y": 0,
+        "z": -183.43
+      },
+      "wgs84": {
+        "lon": 4.8912853,
+        "lat": 52.3744231
+      },
+      "tags": {
+        "wikidata": "Q111305178"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111305178",
+      "name": "Dam",
+      "status": "candidate",
+      "position": {
+        "x": -47.6,
+        "y": 0,
+        "z": -87.31
+      },
+      "wgs84": {
+        "lon": 4.8913489,
+        "lat": 52.3735587
+      },
+      "tags": {
+        "wikidata": "Q111305178"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111305178",
+      "name": "Dam",
+      "status": "candidate",
+      "position": {
+        "x": -36.3,
+        "y": 0,
+        "z": -89.29
+      },
+      "wgs84": {
+        "lon": 4.8915153,
+        "lat": 52.3735765
+      },
+      "tags": {
+        "wikidata": "Q111305178"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111305178",
+      "name": "Dam",
+      "status": "candidate",
+      "position": {
+        "x": -36.26,
+        "y": 0,
+        "z": -90.51
+      },
+      "wgs84": {
+        "lon": 4.8915159,
+        "lat": 52.3735875
+      },
+      "tags": {
+        "wikidata": "Q111305178"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111305179",
+      "name": "Koningsplein",
+      "status": "candidate",
+      "position": {
+        "x": 107.28,
+        "y": 0,
+        "z": 643.47
+      },
+      "wgs84": {
+        "lon": 4.8936302,
+        "lat": 52.3669866
+      },
+      "tags": {
+        "wikidata": "Q111305179"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111305179",
+      "name": "Koningsplein",
+      "status": "candidate",
+      "position": {
+        "x": 118.5,
+        "y": 0,
+        "z": -1.12
+      },
+      "wgs84": {
+        "lon": 4.8937956,
+        "lat": 52.3727836
+      },
+      "tags": {
+        "wikidata": "Q111305179"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111305180",
+      "name": "Keizersgracht",
+      "status": "candidate",
+      "position": {
+        "x": -387.4,
+        "y": 0,
+        "z": 760.86
+      },
+      "wgs84": {
+        "lon": 4.8863435,
+        "lat": 52.3659309
+      },
+      "tags": {
+        "wikidata": "Q111305180"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111305181",
+      "name": "Prinsengracht",
+      "status": "candidate",
+      "position": {
+        "x": -509.8,
+        "y": 0,
+        "z": 859.29
+      },
+      "wgs84": {
+        "lon": 4.8845404,
+        "lat": 52.3650457
+      },
+      "tags": {
+        "wikidata": "Q111305181"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111336153",
+      "name": "Prinsengracht",
+      "status": "candidate",
+      "position": {
+        "x": 563.58,
+        "y": 0,
+        "z": 711.89
+      },
+      "wgs84": {
+        "lon": 4.9003517,
+        "lat": 52.3663713
+      },
+      "tags": {
+        "wikidata": "Q111336153"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111343615",
+      "name": "Keizersgracht",
+      "status": "candidate",
+      "position": {
+        "x": -111.46,
+        "y": 0,
+        "z": 821.75
+      },
+      "wgs84": {
+        "lon": 4.8904082,
+        "lat": 52.3653833
+      },
+      "tags": {
+        "wikidata": "Q111343615"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111343615",
+      "name": "Keizersgracht",
+      "status": "candidate",
+      "position": {
+        "x": 282.04,
+        "y": 0,
+        "z": 724.26
+      },
+      "wgs84": {
+        "lon": 4.8962045,
+        "lat": 52.3662601
+      },
+      "tags": {
+        "wikidata": "Q111343615"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111343621",
+      "name": "Rokin",
+      "status": "candidate",
+      "position": {
+        "x": 65.73,
+        "y": 0,
+        "z": 2.91
+      },
+      "wgs84": {
+        "lon": 4.8930182,
+        "lat": 52.3727473
+      },
+      "tags": {
+        "wikidata": "Q111343621"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111343621",
+      "name": "Rokin",
+      "status": "candidate",
+      "position": {
+        "x": -1.26,
+        "y": 0,
+        "z": 436.85
+      },
+      "wgs84": {
+        "lon": 4.8920314,
+        "lat": 52.3688448
+      },
+      "tags": {
+        "wikidata": "Q111343621"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111383635",
+      "name": "Westermarkt",
+      "status": "candidate",
+      "position": {
+        "x": -533.2,
+        "y": 0,
+        "z": -178.03
+      },
+      "wgs84": {
+        "lon": 4.8841958,
+        "lat": 52.3743746
+      },
+      "tags": {
+        "wikidata": "Q111383635"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111383635",
+      "name": "Westermarkt",
+      "status": "candidate",
+      "position": {
+        "x": -523.69,
+        "y": 0,
+        "z": -137.97
+      },
+      "wgs84": {
+        "lon": 4.8843359,
+        "lat": 52.3740143
+      },
+      "tags": {
+        "wikidata": "Q111383635"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111383635",
+      "name": "Westermarkt",
+      "status": "candidate",
+      "position": {
+        "x": -523.92,
+        "y": 0,
+        "z": -135.31
+      },
+      "wgs84": {
+        "lon": 4.8843324,
+        "lat": 52.3739904
+      },
+      "tags": {
+        "wikidata": "Q111383635"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111383635",
+      "name": "Westermarkt",
+      "status": "candidate",
+      "position": {
+        "x": -561.69,
+        "y": 0,
+        "z": -145.52
+      },
+      "wgs84": {
+        "lon": 4.8837761,
+        "lat": 52.3740822
+      },
+      "tags": {
+        "wikidata": "Q111383635"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111397558",
+      "name": "Meester Visserplein",
+      "status": "candidate",
+      "position": {
+        "x": 702.7,
+        "y": 0,
+        "z": 605.6
+      },
+      "wgs84": {
+        "lon": 4.902401,
+        "lat": 52.3673272
+      },
+      "tags": {
+        "wikidata": "Q111397558"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111397560",
+      "name": "Waterlooplein",
+      "status": "candidate",
+      "position": {
+        "x": 646.37,
+        "y": 0,
+        "z": 684.11
+      },
+      "wgs84": {
+        "lon": 4.9015713,
+        "lat": 52.3666212
+      },
+      "tags": {
+        "wikidata": "Q111397560"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111410289",
+      "name": "Max Brown Hotel",
+      "status": "candidate",
+      "position": {
+        "x": 8.33,
+        "y": 0,
+        "z": -677.93
+      },
+      "wgs84": {
+        "lon": 4.8921727,
+        "lat": 52.3788703
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111410289"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111410297",
+      "name": "The Hoxton",
+      "status": "candidate",
+      "position": {
+        "x": -316.33,
+        "y": 0,
+        "z": 107.14
+      },
+      "wgs84": {
+        "lon": 4.8873904,
+        "lat": 52.37181
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111410297"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111410305",
+      "name": "The Dylan",
+      "status": "candidate",
+      "position": {
+        "x": -373.71,
+        "y": 0,
+        "z": 453.08
+      },
+      "wgs84": {
+        "lon": 4.8865451,
+        "lat": 52.3686989
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111410305"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111410312",
+      "name": "Andaz Amsterdam Prinsengracht, by Hyatt",
+      "status": "candidate",
+      "position": {
+        "x": -622.34,
+        "y": 0,
+        "z": 541
+      },
+      "wgs84": {
+        "lon": 4.8828827,
+        "lat": 52.3679082
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111410312"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111657629",
+      "name": "Fietsenstalling Stationsplein",
+      "status": "candidate",
+      "position": {
+        "x": 378.99,
+        "y": 0,
+        "z": -562.41
+      },
+      "wgs84": {
+        "lon": 4.8976326,
+        "lat": 52.3778314
+      },
+      "tags": {
+        "amenity": "bicycle_parking",
+        "wikipedia": "nl:Fietsenstalling Stationsplein (Amsterdam)",
+        "wikidata": "Q111657629"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q112014701",
+      "name": "Hotel Twenty Seven",
+      "status": "candidate",
+      "position": {
+        "x": 84.2,
+        "y": 0,
+        "z": 30.63
+      },
+      "wgs84": {
+        "lon": 4.8932903,
+        "lat": 52.372498
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q112014701"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1130722",
+      "name": "Westerkerk",
+      "status": "candidate",
+      "position": {
+        "x": -552.88,
+        "y": 0,
+        "z": -186.54
+      },
+      "wgs84": {
+        "lon": 4.88390595,
+        "lat": 52.3744511
+      },
+      "tags": {
+        "building": "church",
+        "amenity": "place_of_worship",
+        "tourism": "attraction",
+        "wikipedia": "nl:Westerkerk (Amsterdam)",
+        "wikidata": "Q1130722",
+        "height": "35.2"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q113995958",
+      "name": "Argus",
+      "status": "candidate",
+      "position": {
+        "x": 194.98,
+        "y": 0,
+        "z": 103.48
+      },
+      "wgs84": {
+        "lon": 4.8949221,
+        "lat": 52.3718429
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "nl:Argus (Saske van der Eerden)",
+        "wikidata": "Q113995958"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q115596068",
+      "name": "Plaquette Chet Baker",
+      "status": "candidate",
+      "position": {
+        "x": 517,
+        "y": 0,
+        "z": -417.15
+      },
+      "wgs84": {
+        "lon": 4.8996656,
+        "lat": 52.376525
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "nl:Plaquette Chet Baker",
+        "wikidata": "Q115596068"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q116558637",
+      "name": "Geldersesteeg",
+      "status": "candidate",
+      "position": {
+        "x": 670.16,
+        "y": 0,
+        "z": -198.98
+      },
+      "wgs84": {
+        "lon": 4.9019217,
+        "lat": 52.374563
+      },
+      "tags": {
+        "wikidata": "Q116558637"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q117072151",
+      "name": "Klaverbladsgang",
+      "status": "candidate",
+      "position": {
+        "x": -630.62,
+        "y": 0,
+        "z": 576.32
+      },
+      "wgs84": {
+        "lon": 4.8827607,
+        "lat": 52.3675905
+      },
+      "tags": {
+        "wikidata": "Q117072151"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q117074244",
+      "name": "Salamandersteeg",
+      "status": "candidate",
+      "position": {
+        "x": 573.98,
+        "y": 0,
+        "z": 190.57
+      },
+      "wgs84": {
+        "lon": 4.90050495,
+        "lat": 52.3710597
+      },
+      "tags": {
+        "wikidata": "Q117074244"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q11721709",
+      "name": "Agnietenkapel (UvA)",
+      "status": "candidate",
+      "position": {
+        "x": 191.24,
+        "y": 0,
+        "z": 314.17
+      },
+      "wgs84": {
+        "lon": 4.894867,
+        "lat": 52.3699481
+      },
+      "tags": {
+        "historic": "yes",
+        "building": "yes",
+        "wikipedia": "nl:Agnietenkapel",
+        "wikidata": "Q11721709",
+        "height": "18.7"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1213720",
+      "name": "Anantara Grand Hotel Krasnapolsky",
+      "status": "candidate",
+      "position": {
+        "x": -103.75,
+        "y": 0,
+        "z": 21.39
+      },
+      "wgs84": {
+        "lon": 4.8905217,
+        "lat": 52.3725811
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikipedia": "nl:Grand Hotel Krasnapolsky",
+        "wikidata": "Q1213720"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q122675082",
+      "name": "CEDLA Library",
+      "status": "candidate",
+      "position": {
+        "x": 135.71,
+        "y": 0,
+        "z": 466.81
+      },
+      "wgs84": {
+        "lon": 4.894049,
+        "lat": 52.3685754
+      },
+      "tags": {
+        "amenity": "library",
+        "wikidata": "Q122675082"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q124246755",
+      "name": "Flore",
+      "status": "candidate",
+      "position": {
+        "x": 152.92,
+        "y": 0,
+        "z": 591.51
+      },
+      "wgs84": {
+        "lon": 4.8943025,
+        "lat": 52.3674539
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikipedia": "nl:Flore (restaurant)",
+        "wikidata": "Q124246755"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1244372",
+      "name": "Allard Pierson Museum",
+      "status": "candidate",
+      "position": {
+        "x": 68.22,
+        "y": 0,
+        "z": 441.24
+      },
+      "wgs84": {
+        "lon": 4.8930549,
+        "lat": 52.3688053
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "nl:Allard Pierson Museum",
+        "wikidata": "Q1244372"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1325514",
+      "name": "Opera &amp; Ballet",
+      "status": "candidate",
+      "position": {
+        "x": 622.56,
+        "y": 0,
+        "z": 594.03
+      },
+      "wgs84": {
+        "lon": 4.9012206,
+        "lat": 52.3674313
+      },
+      "tags": {
+        "amenity": "theatre",
+        "wikipedia": "nl:Nationale Opera en Ballet",
+        "wikidata": "Q1325514"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1325514",
+      "name": "Nationale Opera en Ballet",
+      "status": "candidate",
+      "position": {
+        "x": 614.7,
+        "y": 0,
+        "z": 647.7
+      },
+      "wgs84": {
+        "lon": 4.9011048,
+        "lat": 52.3669486
+      },
+      "tags": {
+        "building": "government",
+        "wikipedia": "nl:Nationale Opera en Ballet",
+        "wikidata": "Q1325514"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q13427612",
+      "name": "A.S.C / A.V.S.V.",
+      "status": "candidate",
+      "position": {
+        "x": 178.17,
+        "y": 0,
+        "z": -687.64
+      },
+      "wgs84": {
+        "lon": 4.8946745,
+        "lat": 52.3789576
+      },
+      "tags": {
+        "wikipedia": "nl:A.S.C./A.V.S.V.",
+        "wikidata": "Q13427612"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1350750",
+      "name": "Co-kathedrale Basiliek van Sint Nicolaas",
+      "status": "candidate",
+      "position": {
+        "x": 597.91,
+        "y": 0,
+        "z": -420.73
+      },
+      "wgs84": {
+        "lon": 4.9008574,
+        "lat": 52.3765572
+      },
+      "tags": {
+        "building": "church",
+        "amenity": "place_of_worship",
+        "wikipedia": "nl:Co-kathedrale basiliek van de Heilige Nicolaas",
+        "wikidata": "Q1350750"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q135968297",
+      "name": "Wittepaardsteeg",
+      "status": "candidate",
+      "position": {
+        "x": 715.85,
+        "y": 0,
+        "z": -285.24
+      },
+      "wgs84": {
+        "lon": 4.9025948,
+        "lat": 52.3753387
+      },
+      "tags": {
+        "wikidata": "Q135968297"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q13723270",
+      "name": "Heilig Hartbeeld",
+      "status": "candidate",
+      "position": {
+        "x": -133.76,
+        "y": 0,
+        "z": 394.44
+      },
+      "wgs84": {
+        "lon": 4.8900797,
+        "lat": 52.3692262
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "nl:Heilig Hartbeeld (Amsterdam)",
+        "wikidata": "Q13723270"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q138039445",
+      "name": "Vrij Paleis",
+      "status": "candidate",
+      "position": {
+        "x": -142.88,
+        "y": 0,
+        "z": 55.74
+      },
+      "wgs84": {
+        "lon": 4.8899453,
+        "lat": 52.3722722
+      },
+      "tags": {
+        "amenity": "arts_centre",
+        "wikidata": "Q138039445"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1401387",
+      "name": "Jordaan",
+      "status": "candidate",
+      "position": {
+        "x": -691.07,
+        "y": 0,
+        "z": -43.52
+      },
+      "wgs84": {
+        "lon": 4.8818703,
+        "lat": 52.3731649
+      },
+      "tags": {
+        "wikipedia": "nl:Jordaan (Amsterdam)",
+        "wikidata": "Q1401387"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1402057",
+      "name": "NRC",
+      "status": "candidate",
+      "position": {
+        "x": 92.47,
+        "y": 0,
+        "z": 187.59
+      },
+      "wgs84": {
+        "lon": 4.8934121,
+        "lat": 52.3710865
+      },
+      "tags": {
+        "wikipedia": "nl:NRC (krant)",
+        "wikidata": "Q1402057"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1419675",
+      "name": "Nieuwe Kerk",
+      "status": "candidate",
+      "position": {
+        "x": 141.31,
+        "y": 0,
+        "z": -399.08
+      },
+      "wgs84": {
+        "lon": 4.8941316,
+        "lat": 52.3763625
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "nl:Nieuwe Kerk (Amsterdam)",
+        "wikidata": "Q1419675"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q14518747",
+      "name": "Melkmarktsbrug",
+      "status": "candidate",
+      "position": {
+        "x": 372.3,
+        "y": 0,
+        "z": -651.58
+      },
+      "wgs84": {
+        "lon": 4.89753415,
+        "lat": 52.37863325
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikidata": "Q14518747"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q14544962",
+      "name": "Houseboat Museum",
+      "status": "candidate",
+      "position": {
+        "x": -221.7,
+        "y": 0,
+        "z": 109.91
+      },
+      "wgs84": {
+        "lon": 4.8887843,
+        "lat": 52.3717851
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikidata": "Q14544962"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1460467",
+      "name": "Rasphuispoort",
+      "status": "candidate",
+      "position": {
+        "x": 177.98,
+        "y": 0,
+        "z": 405.7
+      },
+      "wgs84": {
+        "lon": 4.8946717,
+        "lat": 52.369125
+      },
+      "tags": {
+        "historic": "yes",
+        "wikipedia": "nl:Rasphuis (Amsterdam)",
+        "wikidata": "Q1460467"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q14609925",
+      "name": "Kleinste huis van Amsterdam",
+      "status": "candidate",
+      "position": {
+        "x": 383,
+        "y": 0,
+        "z": 171.06
+      },
+      "wgs84": {
+        "lon": 4.8976918,
+        "lat": 52.3712351
+      },
+      "tags": {
+        "building": "house",
+        "wikipedia": "nl:Kleinste huis van Amsterdam",
+        "wikidata": "Q14609925",
+        "height": "9.3"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q14942745",
+      "name": "Zon's Hofje",
+      "status": "candidate",
+      "position": {
+        "x": -345.73,
+        "y": 0,
+        "z": -597.82
+      },
+      "wgs84": {
+        "lon": 4.8869572,
+        "lat": 52.3781498
+      },
+      "tags": {
+        "wikipedia": "nl:Zon's Hofje",
+        "wikidata": "Q14942745"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q15124806",
+      "name": "Pianola Museum",
+      "status": "candidate",
+      "position": {
+        "x": -350.22,
+        "y": 0,
+        "z": -112.56
+      },
+      "wgs84": {
+        "lon": 4.8868912,
+        "lat": 52.3737858
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikidata": "Q15124806"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1516779",
+      "name": "Nyenrode Business Universiteit",
+      "status": "candidate",
+      "position": {
+        "x": -445.16,
+        "y": 0,
+        "z": 241.89
+      },
+      "wgs84": {
+        "lon": 4.8854926,
+        "lat": 52.3705981
+      },
+      "tags": {
+        "amenity": "university",
+        "wikipedia": "nl:Nyenrode Business Universiteit",
+        "wikidata": "Q1516779"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1568693",
+      "name": "Nieuwmarkt",
+      "status": "candidate",
+      "position": {
+        "x": 629.5,
+        "y": 0,
+        "z": 243.14
+      },
+      "wgs84": {
+        "lon": 4.9013227,
+        "lat": 52.3705869
+      },
+      "tags": {
+        "amenity": "marketplace",
+        "wikipedia": "nl:Nieuwmarkt (Amsterdam)",
+        "wikidata": "Q1568693"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1568693",
+      "name": "Nieuwmarkt",
+      "status": "candidate",
+      "position": {
+        "x": 604,
+        "y": 0,
+        "z": -48.2
+      },
+      "wgs84": {
+        "lon": 4.9009472,
+        "lat": 52.373207
+      },
+      "tags": {
+        "wikipedia": "nl:Nieuwmarkt (Amsterdam)",
+        "wikidata": "Q1568693"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q15845174",
+      "name": "Beulingsloot",
+      "status": "candidate",
+      "position": {
+        "x": -284.3,
+        "y": 0,
+        "z": 481.93
+      },
+      "wgs84": {
+        "lon": 4.8878621,
+        "lat": 52.3684394
+      },
+      "tags": {
+        "wikidata": "Q15845174"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q15845174",
+      "name": "Beulingsloot",
+      "status": "candidate",
+      "position": {
+        "x": -284.3,
+        "y": 0,
+        "z": 481.93
+      },
+      "wgs84": {
+        "lon": 4.8878621,
+        "lat": 52.3684394
+      },
+      "tags": {
+        "wikidata": "Q15845174"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q15876014",
+      "name": "Haarlemmersluis",
+      "status": "candidate",
+      "position": {
+        "x": 159.44,
+        "y": 0,
+        "z": -705.27
+      },
+      "wgs84": {
+        "lon": 4.8943986,
+        "lat": 52.3791161
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "nl:Haarlemmersluis (Amsterdam)",
+        "wikidata": "Q15876014"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q15879824",
+      "name": "Nieuwe-Wercksbrug",
+      "status": "candidate",
+      "position": {
+        "x": -609.98,
+        "y": 0,
+        "z": -140.76
+      },
+      "wgs84": {
+        "lon": 4.883064750000001,
+        "lat": 52.3740394
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "nl:Nieuwe-Wercksbrug",
+        "wikidata": "Q15879824"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q15976264",
+      "name": "De Poezenboot",
+      "status": "candidate",
+      "position": {
+        "x": -139.34,
+        "y": 0,
+        "z": -755.19
+      },
+      "wgs84": {
+        "lon": 4.8899975,
+        "lat": 52.3795651
+      },
+      "tags": {
+        "amenity": "animal_shelter",
+        "tourism": "yes",
+        "wikipedia": "nl:De Poezenboot (Amsterdam)",
+        "wikidata": "Q15976264"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q16069307",
+      "name": "Bakkersstraat",
+      "status": "candidate",
+      "position": {
+        "x": 356.29,
+        "y": 0,
+        "z": 703.5
+      },
+      "wgs84": {
+        "lon": 4.89729835,
+        "lat": 52.366446825
+      },
+      "tags": {
+        "wikidata": "Q16069307"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1629214",
+      "name": "Begijnhof",
+      "status": "candidate",
+      "position": {
+        "x": -118.22,
+        "y": 0,
+        "z": 371.89
+      },
+      "wgs84": {
+        "lon": 4.89030855,
+        "lat": 52.369429
+      },
+      "tags": {
+        "wikipedia": "nl:Begijnhof, Amsterdam",
+        "wikidata": "Q1629214"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q165366",
+      "name": "Anne Frank Huis",
+      "status": "candidate",
+      "position": {
+        "x": -539.94,
+        "y": 0,
+        "z": -245.43
+      },
+      "wgs84": {
+        "lon": 4.8840965,
+        "lat": 52.3749807
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "nl:Anne Frank Huis",
+        "wikidata": "Q165366"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17146713",
+      "name": "Torture Museum",
+      "status": "candidate",
+      "position": {
+        "x": 51.63,
+        "y": 0,
+        "z": 15.13
+      },
+      "wgs84": {
+        "lon": 4.8928106,
+        "lat": 52.3726374
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "nl:Torture Museum Amsterdam",
+        "wikidata": "Q17146713"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17195570",
+      "name": "Vinkeles",
+      "status": "candidate",
+      "position": {
+        "x": -624.82,
+        "y": 0,
+        "z": 418.3
+      },
+      "wgs84": {
+        "lon": 4.8828462,
+        "lat": 52.3690116
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikipedia": "nl:Vinkeles",
+        "wikidata": "Q17195570"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17288856",
+      "name": "Walenpoortje",
+      "status": "candidate",
+      "position": {
+        "x": 384.27,
+        "y": 0,
+        "z": 171.59
+      },
+      "wgs84": {
+        "lon": 4.8977104,
+        "lat": 52.3712304
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikidata": "Q17288856"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17291487",
+      "name": "Huiszittenbrug",
+      "status": "candidate",
+      "position": {
+        "x": -215.43,
+        "y": 0,
+        "z": -52.39
+      },
+      "wgs84": {
+        "lon": 4.888876600000001,
+        "lat": 52.37324462
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "nl:Brug 8",
+        "wikidata": "Q17291487"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17291488",
+      "name": "Warmoesbrug",
+      "status": "candidate",
+      "position": {
+        "x": -328.62,
+        "y": 0,
+        "z": -77.05
+      },
+      "wgs84": {
+        "lon": 4.88720935,
+        "lat": 52.373466449999995
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "nl:Warmoesbrug",
+        "wikidata": "Q17291488"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17291489",
+      "name": "Niek Engelschmanbrug",
+      "status": "candidate",
+      "position": {
+        "x": -472.66,
+        "y": 0,
+        "z": -140.78
+      },
+      "wgs84": {
+        "lon": 4.885087514285715,
+        "lat": 52.3740396
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikidata": "Q17291489"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17291498",
+      "name": "Aluminiumbrug",
+      "status": "candidate",
+      "position": {
+        "x": 285.95,
+        "y": 0,
+        "z": 483.24
+      },
+      "wgs84": {
+        "lon": 4.8962621,
+        "lat": 52.3684276
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "nl:Aluminiumbrug",
+        "wikidata": "Q17291498"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17291523",
+      "name": "Peek &amp; Cloppenburg",
+      "status": "candidate",
+      "position": {
+        "x": 13.74,
+        "y": 0,
+        "z": 19.66
+      },
+      "wgs84": {
+        "lon": 4.8922524,
+        "lat": 52.3725967
+      },
+      "tags": {
+        "wikidata": "Q17291523"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17291593",
+      "name": "Bungehuis",
+      "status": "candidate",
+      "position": {
+        "x": -203.65,
+        "y": 0,
+        "z": 88.87
+      },
+      "wgs84": {
+        "lon": 4.8890502,
+        "lat": 52.371974249999994
+      },
+      "tags": {
+        "building": "commercial",
+        "wikipedia": "nl:Bungehuis",
+        "wikidata": "Q17291593"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17302740",
+      "name": "Nieuw Engeland",
+      "status": "candidate",
+      "position": {
+        "x": -219.97,
+        "y": 0,
+        "z": 635.09
+      },
+      "wgs84": {
+        "lon": 4.8888098,
+        "lat": 52.36706205
+      },
+      "tags": {
+        "building": "retail",
+        "wikidata": "Q17302740",
+        "height": "27"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17306709",
+      "name": "Spinhuispoort",
+      "status": "candidate",
+      "position": {
+        "x": 289.33,
+        "y": 0,
+        "z": 250.88
+      },
+      "wgs84": {
+        "lon": 4.896312,
+        "lat": 52.3705173
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikidata": "Q17306709"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17306717",
+      "name": "Sint Jorishof",
+      "status": "candidate",
+      "position": {
+        "x": 328.82,
+        "y": 0,
+        "z": 229.56
+      },
+      "wgs84": {
+        "lon": 4.8968936,
+        "lat": 52.370709
+      },
+      "tags": {
+        "building": "yes",
+        "wikidata": "Q17306717",
+        "height": "20.1"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q17308727",
+      "name": "Gasthuispoort",
+      "status": "candidate",
+      "position": {
+        "x": 75.67,
+        "y": 0,
+        "z": 135.38
+      },
+      "wgs84": {
+        "lon": 4.8931647,
+        "lat": 52.371556
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikidata": "Q17308727"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1749140",
+      "name": "Hajenius",
+      "status": "candidate",
+      "position": {
+        "x": -7.92,
+        "y": 0,
+        "z": 346.95
+      },
+      "wgs84": {
+        "lon": 4.8919334,
+        "lat": 52.3696533
+      },
+      "tags": {
+        "wikipedia": "nl:Hajenius",
+        "wikidata": "Q1749140"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18169482",
+      "name": "Multatuli Museum",
+      "status": "candidate",
+      "position": {
+        "x": 228.24,
+        "y": 0,
+        "z": -753.58
+      },
+      "wgs84": {
+        "lon": 4.895412,
+        "lat": 52.3795506
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "nl:Multatuli Museum",
+        "wikidata": "Q18169482"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1820897",
+      "name": "Amsterdam Museum",
+      "status": "candidate",
+      "position": {
+        "x": -110.06,
+        "y": 0,
+        "z": 260.45
+      },
+      "wgs84": {
+        "lon": 4.8904288,
+        "lat": 52.3704312
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "nl:Amsterdam Museum",
+        "wikidata": "Q1820897"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18393172",
+      "name": "Swissôtel",
+      "status": "candidate",
+      "position": {
+        "x": 86.41,
+        "y": 0,
+        "z": -89.62
+      },
+      "wgs84": {
+        "lon": 4.8933229,
+        "lat": 52.3735795
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikipedia": "en:Swissôtel Amsterdam",
+        "wikidata": "Q18393172"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q185405",
+      "name": "Amstel",
+      "status": "candidate",
+      "position": {
+        "x": 522.37,
+        "y": 0,
+        "z": 651.75
+      },
+      "wgs84": {
+        "lon": 4.899744675,
+        "lat": 52.366912174999996
+      },
+      "tags": {
+        "wikipedia": "nl:Amstel (rivier)",
+        "wikidata": "Q185405"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q185405",
+      "name": "Amstel",
+      "status": "candidate",
+      "position": {
+        "x": 599.42,
+        "y": 0,
+        "z": 712.89
+      },
+      "wgs84": {
+        "lon": 4.9008796,
+        "lat": 52.3663623
+      },
+      "tags": {
+        "wikipedia": "nl:Amstel (rivier)",
+        "wikidata": "Q185405"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q185405",
+      "name": "Amstel",
+      "status": "candidate",
+      "position": {
+        "x": 605.97,
+        "y": 0,
+        "z": 729.41
+      },
+      "wgs84": {
+        "lon": 4.9009762,
+        "lat": 52.3662138
+      },
+      "tags": {
+        "wikipedia": "nl:Amstel (rivier)",
+        "wikidata": "Q185405"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1865371",
+      "name": "Rokin",
+      "status": "candidate",
+      "position": {
+        "x": 67.92,
+        "y": 0,
+        "z": 106.95
+      },
+      "wgs84": {
+        "lon": 4.8930505,
+        "lat": 52.3718117
+      },
+      "tags": {
+        "wikipedia": "nl:Rokin (metrostation)",
+        "wikidata": "Q1865371"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18654847",
+      "name": "Liesdelsluis",
+      "status": "candidate",
+      "position": {
+        "x": 504.74,
+        "y": 0,
+        "z": -221.41
+      },
+      "wgs84": {
+        "lon": 4.899485,
+        "lat": 52.3747647
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikidata": "Q18654847"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1886733",
+      "name": "Zuiderkerkstoren",
+      "status": "candidate",
+      "position": {
+        "x": 525.47,
+        "y": 0,
+        "z": 302.22
+      },
+      "wgs84": {
+        "lon": 4.8997904,
+        "lat": 52.3700556
+      },
+      "tags": {
+        "tourism": "attraction",
+        "man_made": "tower",
+        "wikipedia": "nl:Zuiderkerkstoren (Amsterdam)",
+        "wikidata": "Q1886733"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18957176",
+      "name": "Zuiderkerkhof",
+      "status": "candidate",
+      "position": {
+        "x": 529,
+        "y": 0,
+        "z": 295.94
+      },
+      "wgs84": {
+        "lon": 4.8998424,
+        "lat": 52.37011205
+      },
+      "tags": {
+        "wikipedia": "nl:Zuiderkerkhof (Amsterdam)",
+        "wikidata": "Q18957176"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1913095",
+      "name": "Nieuwmarkt",
+      "status": "candidate",
+      "position": {
+        "x": 587.78,
+        "y": 0,
+        "z": 232.45
+      },
+      "wgs84": {
+        "lon": 4.9007082,
+        "lat": 52.370683
+      },
+      "tags": {
+        "wikipedia": "nl:Nieuwmarkt (metrostation)",
+        "wikidata": "Q1913095"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19355228",
+      "name": "Nieuwebrugsteeg",
+      "status": "candidate",
+      "position": {
+        "x": 511.62,
+        "y": 0,
+        "z": -386.2
+      },
+      "wgs84": {
+        "lon": 4.8995863,
+        "lat": 52.376246699999996
+      },
+      "tags": {
+        "wikidata": "Q19355228"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19403207",
+      "name": "Oudezijds Armsteeg",
+      "status": "candidate",
+      "position": {
+        "x": 525.4,
+        "y": 0,
+        "z": -300.33
+      },
+      "wgs84": {
+        "lon": 4.8997893,
+        "lat": 52.3754744
+      },
+      "tags": {
+        "wikidata": "Q19403207"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19516255",
+      "name": "Wijngaardsstraatje",
+      "status": "candidate",
+      "position": {
+        "x": 489.91,
+        "y": 0,
+        "z": -365.49
+      },
+      "wgs84": {
+        "lon": 4.8992665,
+        "lat": 52.3760604
+      },
+      "tags": {
+        "wikidata": "Q19516255"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19533309",
+      "name": "Spinhuissteeg",
+      "status": "candidate",
+      "position": {
+        "x": 280.57,
+        "y": 0,
+        "z": 251.35
+      },
+      "wgs84": {
+        "lon": 4.89618295,
+        "lat": 52.3705131
+      },
+      "tags": {
+        "wikidata": "Q19533309"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19575392",
+      "name": "Uilenburgersteeg",
+      "status": "candidate",
+      "position": {
+        "x": 705.2,
+        "y": 0,
+        "z": 411.03
+      },
+      "wgs84": {
+        "lon": 4.9024378,
+        "lat": 52.369077
+      },
+      "tags": {
+        "wikidata": "Q19575392"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1962448",
+      "name": "Magna Plaza",
+      "status": "candidate",
+      "position": {
+        "x": -133.41,
+        "y": 0,
+        "z": -61.66
+      },
+      "wgs84": {
+        "lon": 4.89008475,
+        "lat": 52.37332805
+      },
+      "tags": {
+        "building": "retail",
+        "wikipedia": "nl:Magna Plaza",
+        "wikidata": "Q1962448"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19642650",
+      "name": "Vredenburgersteeg",
+      "status": "candidate",
+      "position": {
+        "x": 560.09,
+        "y": 0,
+        "z": -280.2
+      },
+      "wgs84": {
+        "lon": 4.9003003,
+        "lat": 52.3752934
+      },
+      "tags": {
+        "wikidata": "Q19642650"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19644013",
+      "name": "Waalsteeg",
+      "status": "candidate",
+      "position": {
+        "x": 659.82,
+        "y": 0,
+        "z": -165.96
+      },
+      "wgs84": {
+        "lon": 4.9017694,
+        "lat": 52.374266
+      },
+      "tags": {
+        "wikidata": "Q19644013"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1993531",
+      "name": "Ruiterstandbeeld van Koningin Wilhelmina",
+      "status": "candidate",
+      "position": {
+        "x": 17.45,
+        "y": 0,
+        "z": 400.12
+      },
+      "wgs84": {
+        "lon": 4.8923071,
+        "lat": 52.3691751
+      },
+      "tags": {
+        "historic": "memorial",
+        "tourism": "attraction",
+        "wikipedia": "nl:Ruiterstandbeeld koningin Wilhelmina (Amsterdam)",
+        "wikidata": "Q1993531"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2009396",
+      "name": "Huis De Pinto",
+      "status": "candidate",
+      "position": {
+        "x": 597.89,
+        "y": 0,
+        "z": 297.68
+      },
+      "wgs84": {
+        "lon": 4.9008572,
+        "lat": 52.3700964
+      },
+      "tags": {
+        "amenity": "arts_centre",
+        "wikipedia": "nl:Huis De Pinto",
+        "wikidata": "Q2009396"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2020907",
+      "name": "Amsterdam Tulip Museum",
+      "status": "candidate",
+      "position": {
+        "x": -534.6,
+        "y": 0,
+        "z": -394.01
+      },
+      "wgs84": {
+        "lon": 4.8841751,
+        "lat": 52.3763169
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "nl:Amsterdam Tulip Museum",
+        "wikidata": "Q2020907"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2035791",
+      "name": "Huis aan 3 grachten",
+      "status": "candidate",
+      "position": {
+        "x": 37.42,
+        "y": 0,
+        "z": 375.87
+      },
+      "wgs84": {
+        "lon": 4.8926012,
+        "lat": 52.3693932
+      },
+      "tags": {
+        "historic": "yes",
+        "building": "house",
+        "tourism": "attraction",
+        "wikipedia": "nl:Huis aan de Drie Grachten",
+        "wikidata": "Q2035791"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2041637",
+      "name": "Oude Lutherse Kerk",
+      "status": "candidate",
+      "position": {
+        "x": 212.18,
+        "y": 0,
+        "z": 416.39
+      },
+      "wgs84": {
+        "lon": 4.8951755,
+        "lat": 52.3690288
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "wikidata": "Q2041637"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2078438",
+      "name": "Tobacco Theater",
+      "status": "candidate",
+      "position": {
+        "x": 90.09,
+        "y": 0,
+        "z": 356.18
+      },
+      "wgs84": {
+        "lon": 4.8933771,
+        "lat": 52.3695703
+      },
+      "tags": {
+        "amenity": "theatre",
+        "wikipedia": "nl:TOBACCO Theater",
+        "wikidata": "Q2078438"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2100495",
+      "name": "UvA Bijzondere Collecties",
+      "status": "candidate",
+      "position": {
+        "x": 80.96,
+        "y": 0,
+        "z": 479.17
+      },
+      "wgs84": {
+        "lon": 4.8932426,
+        "lat": 52.3684642
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "nl:Bijzondere Collecties van de Universiteit van Amsterdam",
+        "wikidata": "Q2100495"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2116506",
+      "name": "Burgwallen-Nieuwe Zijde",
+      "status": "candidate",
+      "position": {
+        "x": -57.27,
+        "y": 0,
+        "z": -282.43
+      },
+      "wgs84": {
+        "lon": 4.891206333333334,
+        "lat": 52.37531343333333
+      },
+      "tags": {
+        "wikipedia": "nl:Nieuwezijde",
+        "wikidata": "Q2116506"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2122749",
+      "name": "Koepelkerk",
+      "status": "candidate",
+      "position": {
+        "x": 105.63,
+        "y": 0,
+        "z": -584
+      },
+      "wgs84": {
+        "lon": 4.893606,
+        "lat": 52.3780255
+      },
+      "tags": {
+        "historic": "yes",
+        "building": "yes",
+        "wikipedia": "en:Ronde Lutherse Kerk",
+        "wikidata": "Q2122749"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2122890",
+      "name": "Grimburgwal",
+      "status": "candidate",
+      "position": {
+        "x": 21.31,
+        "y": 0,
+        "z": 413.1
+      },
+      "wgs84": {
+        "lon": 4.8923639,
+        "lat": 52.3690584
+      },
+      "tags": {
+        "wikidata": "Q2122890"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2134254",
+      "name": "The Amsterdam Dungeon",
+      "status": "candidate",
+      "position": {
+        "x": 8.01,
+        "y": 0,
+        "z": 286.34
+      },
+      "wgs84": {
+        "lon": 4.892168,
+        "lat": 52.3701984
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "nl:Amsterdam Dungeon",
+        "wikidata": "Q2134254"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2141817",
+      "name": "Coymanshuis",
+      "status": "candidate",
+      "position": {
+        "x": -405.18,
+        "y": 0,
+        "z": -195.96
+      },
+      "wgs84": {
+        "lon": 4.8860816,
+        "lat": 52.3745358
+      },
+      "tags": {
+        "building": "commercial",
+        "wikipedia": "nl:Coymanshuis",
+        "wikidata": "Q2141817",
+        "height": "21.9"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2141961",
+      "name": "De Rode Hoed",
+      "status": "candidate",
+      "position": {
+        "x": -325.15,
+        "y": 0,
+        "z": -508.19
+      },
+      "wgs84": {
+        "lon": 4.8872604,
+        "lat": 52.3773438
+      },
+      "tags": {
+        "amenity": "arts_centre",
+        "wikipedia": "nl:Rode Hoed",
+        "wikidata": "Q2141961"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q214341",
+      "name": "Universiteit van Amsterdam",
+      "status": "candidate",
+      "position": {
+        "x": -125.55,
+        "y": 0,
+        "z": 465.76
+      },
+      "wgs84": {
+        "lon": 4.8902006,
+        "lat": 52.3685848
+      },
+      "tags": {
+        "amenity": "university",
+        "wikipedia": "nl:Universiteit van Amsterdam",
+        "wikidata": "Q214341"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q214341",
+      "name": "Universiteit van Amsterdam",
+      "status": "candidate",
+      "position": {
+        "x": -202.34,
+        "y": 0,
+        "z": 494.87
+      },
+      "wgs84": {
+        "lon": 4.889069433333334,
+        "lat": 52.368323000000004
+      },
+      "tags": {
+        "amenity": "university",
+        "wikipedia": "nl:Universiteit van Amsterdam",
+        "wikidata": "Q214341"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21548886",
+      "name": "Centraal Station",
+      "status": "candidate",
+      "position": {
+        "x": 358.5,
+        "y": 0,
+        "z": -737.26
+      },
+      "wgs84": {
+        "lon": 4.8973308,
+        "lat": 52.3794038
+      },
+      "tags": {
+        "wikipedia": "nl:Tramstation Amsterdam Centraal",
+        "wikidata": "Q21548886"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21548886",
+      "name": "Centraal Station",
+      "status": "candidate",
+      "position": {
+        "x": 606.02,
+        "y": 0,
+        "z": -564.56
+      },
+      "wgs84": {
+        "lon": 4.9009769,
+        "lat": 52.3778507
+      },
+      "tags": {
+        "wikipedia": "nl:Tramstation Amsterdam Centraal",
+        "wikidata": "Q21548886"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21548886",
+      "name": "Centraal Station",
+      "status": "candidate",
+      "position": {
+        "x": 643.86,
+        "y": 0,
+        "z": -522.58
+      },
+      "wgs84": {
+        "lon": 4.9015343,
+        "lat": 52.3774732
+      },
+      "tags": {
+        "wikipedia": "nl:Tramstation Amsterdam Centraal",
+        "wikidata": "Q21548886"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21548886",
+      "name": "Centraal Station",
+      "status": "candidate",
+      "position": {
+        "x": 636.49,
+        "y": 0,
+        "z": -544.52
+      },
+      "wgs84": {
+        "lon": 4.9014258,
+        "lat": 52.3776705
+      },
+      "tags": {
+        "wikipedia": "nl:Tramstation Amsterdam Centraal",
+        "wikidata": "Q21548886"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21548886",
+      "name": "Centraal Station",
+      "status": "candidate",
+      "position": {
+        "x": 491.35,
+        "y": 0,
+        "z": -616.67
+      },
+      "wgs84": {
+        "lon": 4.8992878,
+        "lat": 52.3783193
+      },
+      "tags": {
+        "wikipedia": "nl:Tramstation Amsterdam Centraal",
+        "wikidata": "Q21548886"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21548886",
+      "name": "Centraal Station",
+      "status": "candidate",
+      "position": {
+        "x": 399.25,
+        "y": 0,
+        "z": -672.53
+      },
+      "wgs84": {
+        "lon": 4.8979311,
+        "lat": 52.3788217
+      },
+      "tags": {
+        "wikipedia": "nl:Tramstation Amsterdam Centraal",
+        "wikidata": "Q21548886"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21548886",
+      "name": "Centraal Station",
+      "status": "candidate",
+      "position": {
+        "x": 403.03,
+        "y": 0,
+        "z": -677.41
+      },
+      "wgs84": {
+        "lon": 4.8979868,
+        "lat": 52.3788656
+      },
+      "tags": {
+        "wikipedia": "nl:Tramstation Amsterdam Centraal",
+        "wikidata": "Q21548886"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21548886",
+      "name": "Centraal Station",
+      "status": "candidate",
+      "position": {
+        "x": 405.16,
+        "y": 0,
+        "z": -683.13
+      },
+      "wgs84": {
+        "lon": 4.8980182,
+        "lat": 52.378917
+      },
+      "tags": {
+        "wikipedia": "nl:Tramstation Amsterdam Centraal",
+        "wikidata": "Q21548886"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21548886",
+      "name": "Centraal Station",
+      "status": "candidate",
+      "position": {
+        "x": 665.73,
+        "y": 0,
+        "z": -542.31
+      },
+      "wgs84": {
+        "lon": 4.9018564,
+        "lat": 52.3776506
+      },
+      "tags": {
+        "wikipedia": "nl:Tramstation Amsterdam Centraal",
+        "wikidata": "Q21548886"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21548886",
+      "name": "Centraal Station",
+      "status": "candidate",
+      "position": {
+        "x": 638.55,
+        "y": 0,
+        "z": -540.15
+      },
+      "wgs84": {
+        "lon": 4.901456,
+        "lat": 52.3776312
+      },
+      "tags": {
+        "wikipedia": "nl:Tramstation Amsterdam Centraal",
+        "wikidata": "Q21548886"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2155935",
+      "name": "Vlaams Cultuurhuis de Brakke Grond",
+      "status": "candidate",
+      "position": {
+        "x": 114.94,
+        "y": 0,
+        "z": 190.95
+      },
+      "wgs84": {
+        "lon": 4.893743166666667,
+        "lat": 52.37105626666667
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "arts_centre",
+        "wikipedia": "nl:De Brakke Grond",
+        "wikidata": "Q2155935",
+        "height": "17.7"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2190368",
+      "name": "In't Aepjen",
+      "status": "candidate",
+      "position": {
+        "x": 549.59,
+        "y": 0,
+        "z": -393.47
+      },
+      "wgs84": {
+        "lon": 4.9001456,
+        "lat": 52.3763121
+      },
+      "tags": {
+        "amenity": "pub",
+        "wikipedia": "nl:In 't Aepjen",
+        "wikidata": "Q2190368"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2192281",
+      "name": "Krom Boomssloot",
+      "status": "candidate",
+      "position": {
+        "x": 709.21,
+        "y": 0,
+        "z": 89.79
+      },
+      "wgs84": {
+        "lon": 4.9024969,
+        "lat": 52.371966
+      },
+      "tags": {
+        "wikidata": "Q2192281"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2192281",
+      "name": "Krom Boomssloot",
+      "status": "candidate",
+      "position": {
+        "x": 709.21,
+        "y": 0,
+        "z": 89.79
+      },
+      "wgs84": {
+        "lon": 4.9024969,
+        "lat": 52.371966
+      },
+      "tags": {
+        "wikidata": "Q2192281"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2200239",
+      "name": "Houten Huis",
+      "status": "candidate",
+      "position": {
+        "x": -158.76,
+        "y": 0,
+        "z": 406.86
+      },
+      "wgs84": {
+        "lon": 4.8897114,
+        "lat": 52.3691145
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "nl:Het Houten Huys",
+        "wikidata": "Q2200239"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22014439",
+      "name": "Armeensebrug",
+      "status": "candidate",
+      "position": {
+        "x": 697.48,
+        "y": 0,
+        "z": 141.33
+      },
+      "wgs84": {
+        "lon": 4.9023241,
+        "lat": 52.3715025
+      },
+      "tags": {
+        "wikipedia": "nl:Armeensebrug",
+        "wikidata": "Q22014439"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2220399",
+      "name": "Het Lieverdje",
+      "status": "candidate",
+      "position": {
+        "x": -205.24,
+        "y": 0,
+        "z": 444.37
+      },
+      "wgs84": {
+        "lon": 4.8890267,
+        "lat": 52.3687772
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "nl:Het Lieverdje",
+        "wikidata": "Q2220399"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2223310",
+      "name": "Oost-Indisch Huis",
+      "status": "candidate",
+      "position": {
+        "x": 570.58,
+        "y": 0,
+        "z": 83.42
+      },
+      "wgs84": {
+        "lon": 4.9004549,
+        "lat": 52.3720233
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "nl:Oost-Indisch Huis (Amsterdam)",
+        "wikidata": "Q2223310"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2227374",
+      "name": "Sint Olofspoort",
+      "status": "candidate",
+      "position": {
+        "x": 533.31,
+        "y": 0,
+        "z": -395.65
+      },
+      "wgs84": {
+        "lon": 4.8999059,
+        "lat": 52.3763317
+      },
+      "tags": {
+        "wikipedia": "nl:Sint Olofspoort",
+        "wikidata": "Q2227374"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2252756",
+      "name": "Trippenhuis",
+      "status": "candidate",
+      "position": {
+        "x": 497.01,
+        "y": 0,
+        "z": 167.77
+      },
+      "wgs84": {
+        "lon": 4.8993711,
+        "lat": 52.3712647
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "yes",
+        "wikipedia": "nl:Trippenhuis",
+        "wikidata": "Q2252756",
+        "height": "26"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2257204",
+      "name": "Huygens Instituut",
+      "status": "candidate",
+      "position": {
+        "x": 294.05,
+        "y": 0,
+        "z": 252.27
+      },
+      "wgs84": {
+        "lon": 4.8963815,
+        "lat": 52.3705048
+      },
+      "tags": {
+        "amenity": "research_institute",
+        "wikipedia": "nl:Huygens Instituut voor Nederlandse Geschiedenis",
+        "wikidata": "Q2257204"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2276208",
+      "name": "Sint Nicolaasbrug",
+      "status": "candidate",
+      "position": {
+        "x": 478.15,
+        "y": 0,
+        "z": -549.86
+      },
+      "wgs84": {
+        "lon": 4.8990933666666665,
+        "lat": 52.377718533333336
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "nl:Sint Nicolaasbrug (Amsterdam)",
+        "wikidata": "Q2276208"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2280024",
+      "name": "Monument Joods Verzet 1940-'45",
+      "status": "candidate",
+      "position": {
+        "x": 243.94,
+        "y": 0,
+        "z": 479.97
+      },
+      "wgs84": {
+        "lon": 4.8956433,
+        "lat": 52.368457
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "nl:Joods Verzetsmonument",
+        "wikidata": "Q2280024"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q228629",
+      "name": "Zuiderkerk",
+      "status": "candidate",
+      "position": {
+        "x": 538.65,
+        "y": 0,
+        "z": 282.66
+      },
+      "wgs84": {
+        "lon": 4.89998445,
+        "lat": 52.3702315
+      },
+      "tags": {
+        "historic": "yes",
+        "building": "church",
+        "tourism": "attraction",
+        "wikipedia": "nl:Zuiderkerk (Amsterdam)",
+        "wikidata": "Q228629",
+        "height": "61.2"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2298562",
+      "name": "Borstplaat",
+      "status": "candidate",
+      "position": {
+        "x": 397.57,
+        "y": 0,
+        "z": -139.06
+      },
+      "wgs84": {
+        "lon": 4.8979064,
+        "lat": 52.3740241
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "nl:Borstplaat (kunstwerk)",
+        "wikidata": "Q2298562"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q23009996",
+      "name": "Bridges",
+      "status": "candidate",
+      "position": {
+        "x": 217.58,
+        "y": 0,
+        "z": 205.27
+      },
+      "wgs84": {
+        "lon": 4.895255,
+        "lat": 52.3709275
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikipedia": "nl:Bridges (restaurant)",
+        "wikidata": "Q23009996"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2308267",
+      "name": "Singel",
+      "status": "candidate",
+      "position": {
+        "x": 123.13,
+        "y": 0,
+        "z": 608.3
+      },
+      "wgs84": {
+        "lon": 4.8938637,
+        "lat": 52.3673029
+      },
+      "tags": {
+        "wikipedia": "nl:Muntsluis",
+        "wikidata": "Q2308267"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2308267",
+      "name": "Muntsluis",
+      "status": "candidate",
+      "position": {
+        "x": 119.97,
+        "y": 0,
+        "z": 609.54
+      },
+      "wgs84": {
+        "lon": 4.89381715,
+        "lat": 52.36729175
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "nl:Muntsluis (Amsterdam)",
+        "wikidata": "Q2308267"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2342520",
+      "name": "Stadsbank van Lening",
+      "status": "candidate",
+      "position": {
+        "x": 116.63,
+        "y": 0,
+        "z": 237.79
+      },
+      "wgs84": {
+        "lon": 4.893768,
+        "lat": 52.370635
+      },
+      "tags": {
+        "amenity": "bank",
+        "wikipedia": "nl:Stadsbank van Lening (Amsterdam)",
+        "wikidata": "Q2342520"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2400867",
+      "name": "Leliegracht",
+      "status": "candidate",
+      "position": {
+        "x": -415.57,
+        "y": 0,
+        "z": -290.43
+      },
+      "wgs84": {
+        "lon": 4.8859285,
+        "lat": 52.3753854
+      },
+      "tags": {
+        "wikidata": "Q2400867"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2429597",
+      "name": "W139",
+      "status": "candidate",
+      "position": {
+        "x": 267.37,
+        "y": 0,
+        "z": -108.74
+      },
+      "wgs84": {
+        "lon": 4.8959885,
+        "lat": 52.3737514
+      },
+      "tags": {
+        "tourism": "gallery",
+        "wikipedia": "nl:W139",
+        "wikidata": "Q2429597"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2433903",
+      "name": "Park Plaza Victoria Hotel",
+      "status": "candidate",
+      "position": {
+        "x": 246.42,
+        "y": 0,
+        "z": -534.13
+      },
+      "wgs84": {
+        "lon": 4.8956799,
+        "lat": 52.377577
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikipedia": "nl:Victoria Hotel",
+        "wikidata": "Q2433903"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2441755",
+      "name": "Oudeschans",
+      "status": "candidate",
+      "position": {
+        "x": 692.06,
+        "y": 0,
+        "z": 271.35
+      },
+      "wgs84": {
+        "lon": 4.9022443,
+        "lat": 52.3703332
+      },
+      "tags": {
+        "wikipedia": "nl:Oudeschans (Amsterdam)",
+        "wikidata": "Q2441755"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2463682",
+      "name": "Hotel de l'Europe",
+      "status": "candidate",
+      "position": {
+        "x": 163.99,
+        "y": 0,
+        "z": 570.33
+      },
+      "wgs84": {
+        "lon": 4.8944657,
+        "lat": 52.3676444
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikipedia": "nl:De L'Europe Amsterdam",
+        "wikidata": "Q2463682"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2482159",
+      "name": "Die Port van Cleve",
+      "status": "candidate",
+      "position": {
+        "x": -160.34,
+        "y": 0,
+        "z": -48.18
+      },
+      "wgs84": {
+        "lon": 4.8896881,
+        "lat": 52.3732068
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikipedia": "nl:Hotel Die Port van Cleve",
+        "wikidata": "Q2482159"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2483786",
+      "name": "Voormalige Schouwburgpoort",
+      "status": "candidate",
+      "position": {
+        "x": -543.59,
+        "y": 0,
+        "z": 389.81
+      },
+      "wgs84": {
+        "lon": 4.8840427,
+        "lat": 52.3692679
+      },
+      "tags": {
+        "historic": "yes",
+        "wikipedia": "nl:Schouwburg van Van Campen",
+        "wikidata": "Q2483786"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2484869",
+      "name": "Oudezijds Voorburgwal",
+      "status": "candidate",
+      "position": {
+        "x": 169.95,
+        "y": 0,
+        "z": 288.37
+      },
+      "wgs84": {
+        "lon": 4.8945534,
+        "lat": 52.3701801
+      },
+      "tags": {
+        "wikidata": "Q2484869"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2484869",
+      "name": "Oudezijds Voorburgwal",
+      "status": "candidate",
+      "position": {
+        "x": 169.95,
+        "y": 0,
+        "z": 288.37
+      },
+      "wgs84": {
+        "lon": 4.8945534,
+        "lat": 52.3701801
+      },
+      "tags": {
+        "wikidata": "Q2484869"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2484869",
+      "name": "Oudezijds Voorburgwal",
+      "status": "candidate",
+      "position": {
+        "x": 543.69,
+        "y": 0,
+        "z": -291.73
+      },
+      "wgs84": {
+        "lon": 4.9000588,
+        "lat": 52.3753971
+      },
+      "tags": {
+        "wikidata": "Q2484869"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2484869",
+      "name": "Oudezijds Voorburgwal",
+      "status": "candidate",
+      "position": {
+        "x": 543.69,
+        "y": 0,
+        "z": -291.73
+      },
+      "wgs84": {
+        "lon": 4.9000588,
+        "lat": 52.3753971
+      },
+      "tags": {
+        "wikidata": "Q2484869"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2486332",
+      "name": "Waterlooplein",
+      "status": "candidate",
+      "position": {
+        "x": 704.64,
+        "y": 0,
+        "z": 558.08
+      },
+      "wgs84": {
+        "lon": 4.9024296,
+        "lat": 52.3677546
+      },
+      "tags": {
+        "wikipedia": "nl:Waterlooplein (metrostation)",
+        "wikidata": "Q2486332"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2498664",
+      "name": "Zwanenburgwal",
+      "status": "candidate",
+      "position": {
+        "x": 580.36,
+        "y": 0,
+        "z": 389.69
+      },
+      "wgs84": {
+        "lon": 4.9005989,
+        "lat": 52.3692689
+      },
+      "tags": {
+        "wikipedia": "nl:Zwanenburgwal",
+        "wikidata": "Q2498664"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2498664",
+      "name": "Zwanenburgwal",
+      "status": "candidate",
+      "position": {
+        "x": 435.6,
+        "y": 0,
+        "z": 605.46
+      },
+      "wgs84": {
+        "lon": 4.8984665,
+        "lat": 52.3673285
+      },
+      "tags": {
+        "wikipedia": "nl:Zwanenburgwal",
+        "wikidata": "Q2498664"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2519822",
+      "name": "Torensluis",
+      "status": "candidate",
+      "position": {
+        "x": -175.61,
+        "y": 0,
+        "z": -188.64
+      },
+      "wgs84": {
+        "lon": 4.889463266666667,
+        "lat": 52.37446996666667
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "nl:Torensluis",
+        "wikidata": "Q2519822"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q253439",
+      "name": "Koninklijke Nederlandse Academie van Wetenschappen",
+      "status": "candidate",
+      "position": {
+        "x": 503.63,
+        "y": 0,
+        "z": 164.76
+      },
+      "wgs84": {
+        "lon": 4.8994687,
+        "lat": 52.3712918
+      },
+      "tags": {
+        "wikipedia": "nl:Koninklijke Nederlandse Akademie van Wetenschappen",
+        "wikidata": "Q253439"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2563802",
+      "name": "Open Havenfront",
+      "status": "candidate",
+      "position": {
+        "x": 603.29,
+        "y": 0,
+        "z": -509.46
+      },
+      "wgs84": {
+        "lon": 4.900936700000001,
+        "lat": 52.3773552
+      },
+      "tags": {
+        "wikipedia": "nl:Open Havenfront",
+        "wikidata": "Q2563802"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2567610",
+      "name": "Academie voor Theater en Dans",
+      "status": "candidate",
+      "position": {
+        "x": 652.27,
+        "y": 0,
+        "z": 352.38
+      },
+      "wgs84": {
+        "lon": 4.9016582,
+        "lat": 52.3696045
+      },
+      "tags": {
+        "amenity": "college",
+        "wikipedia": "nl:Academie voor Theater en Dans",
+        "wikidata": "Q2567610"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2596789",
+      "name": "Kalverpassage",
+      "status": "candidate",
+      "position": {
+        "x": -24.34,
+        "y": 0,
+        "z": 603.59
+      },
+      "wgs84": {
+        "lon": 4.8916914,
+        "lat": 52.367345300000004
+      },
+      "tags": {
+        "wikidata": "Q2596789"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2596789",
+      "name": "Kalverpassage",
+      "status": "candidate",
+      "position": {
+        "x": -38.87,
+        "y": 0,
+        "z": 605.95
+      },
+      "wgs84": {
+        "lon": 4.8914774,
+        "lat": 52.36732403333334
+      },
+      "tags": {
+        "building": "yes",
+        "wikipedia": "nl:Kalverpassage",
+        "wikidata": "Q2596789"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2605070",
+      "name": "Het Wapen van Riga",
+      "status": "candidate",
+      "position": {
+        "x": 531.37,
+        "y": 0,
+        "z": -308.17
+      },
+      "wgs84": {
+        "lon": 4.8998772,
+        "lat": 52.3755449
+      },
+      "tags": {
+        "building": "yes",
+        "wikipedia": "nl:Het Wapen van Riga",
+        "wikidata": "Q2605070",
+        "height": "17.7"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2621306",
+      "name": "Kloveniersburgwal",
+      "status": "candidate",
+      "position": {
+        "x": 452.11,
+        "y": 0,
+        "z": 203.5
+      },
+      "wgs84": {
+        "lon": 4.8987098,
+        "lat": 52.3709434
+      },
+      "tags": {
+        "wikipedia": "nl:Kloveniersburgwal",
+        "wikidata": "Q2621306"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2621306",
+      "name": "Kloveniersburgwal",
+      "status": "candidate",
+      "position": {
+        "x": 452.11,
+        "y": 0,
+        "z": 203.5
+      },
+      "wgs84": {
+        "lon": 4.8987098,
+        "lat": 52.3709434
+      },
+      "tags": {
+        "wikipedia": "nl:Kloveniersburgwal",
+        "wikidata": "Q2621306"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2623129",
+      "name": "Herengracht",
+      "status": "candidate",
+      "position": {
+        "x": -361.93,
+        "y": 0,
+        "z": 521.34
+      },
+      "wgs84": {
+        "lon": 4.8867186,
+        "lat": 52.368085
+      },
+      "tags": {
+        "wikipedia": "nl:Herengracht (Amsterdam)",
+        "wikidata": "Q2623129"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2623129",
+      "name": "Herengracht",
+      "status": "candidate",
+      "position": {
+        "x": -361.93,
+        "y": 0,
+        "z": 521.34
+      },
+      "wgs84": {
+        "lon": 4.8867186,
+        "lat": 52.368085
+      },
+      "tags": {
+        "wikipedia": "nl:Herengracht (Amsterdam)",
+        "wikidata": "Q2623129"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2623129",
+      "name": "Herengracht",
+      "status": "candidate",
+      "position": {
+        "x": -330.64,
+        "y": 0,
+        "z": -56.03
+      },
+      "wgs84": {
+        "lon": 4.8871796,
+        "lat": 52.3732774
+      },
+      "tags": {
+        "wikipedia": "nl:Herengracht (Amsterdam)",
+        "wikidata": "Q2623129"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2623129",
+      "name": "Herengracht",
+      "status": "candidate",
+      "position": {
+        "x": -329.71,
+        "y": 0,
+        "z": -69.66
+      },
+      "wgs84": {
+        "lon": 4.887193249999999,
+        "lat": 52.37339995
+      },
+      "tags": {
+        "wikipedia": "nl:Herengracht (Amsterdam)",
+        "wikidata": "Q2623129"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2623129",
+      "name": "Herengracht",
+      "status": "candidate",
+      "position": {
+        "x": -328.78,
+        "y": 0,
+        "z": -83.29
+      },
+      "wgs84": {
+        "lon": 4.8872069,
+        "lat": 52.3735225
+      },
+      "tags": {
+        "wikipedia": "nl:Herengracht (Amsterdam)",
+        "wikidata": "Q2623129"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2623129",
+      "name": "Herengracht",
+      "status": "candidate",
+      "position": {
+        "x": -2.28,
+        "y": 0,
+        "z": -718.62
+      },
+      "wgs84": {
+        "lon": 4.8920164,
+        "lat": 52.3792362
+      },
+      "tags": {
+        "wikipedia": "nl:Herengracht (Amsterdam)",
+        "wikidata": "Q2623129"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q26453081",
+      "name": "3 bomen, 6 lenzen",
+      "status": "candidate",
+      "position": {
+        "x": 217.93,
+        "y": 0,
+        "z": 448.22
+      },
+      "wgs84": {
+        "lon": 4.8952602,
+        "lat": 52.3687426
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q26453081"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q26710500",
+      "name": "Damslachtoffers 7 mei 1945",
+      "status": "candidate",
+      "position": {
+        "x": 50.94,
+        "y": 0,
+        "z": -68.92
+      },
+      "wgs84": {
+        "lon": 4.8928004,
+        "lat": 52.3733933
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "nl:Monument voor Damslachtoffers 7 mei 1945",
+        "wikidata": "Q26710500"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2686362",
+      "name": "Oudemanhuispoort",
+      "status": "candidate",
+      "position": {
+        "x": -91.34,
+        "y": 0,
+        "z": 253.75
+      },
+      "wgs84": {
+        "lon": 4.8907046,
+        "lat": 52.3704915
+      },
+      "tags": {
+        "wikipedia": "nl:Oudemanhuispoort",
+        "wikidata": "Q2686362"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2686362",
+      "name": "Oudemanhuispoort",
+      "status": "candidate",
+      "position": {
+        "x": 562.8,
+        "y": 0,
+        "z": 243.91
+      },
+      "wgs84": {
+        "lon": 4.9003402,
+        "lat": 52.37058
+      },
+      "tags": {
+        "wikipedia": "nl:Oudemanhuispoort",
+        "wikidata": "Q2686362"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2686362",
+      "name": "Oudemanhuispoort",
+      "status": "candidate",
+      "position": {
+        "x": 272.08,
+        "y": 0,
+        "z": 378.3
+      },
+      "wgs84": {
+        "lon": 4.896057833333334,
+        "lat": 52.3693714
+      },
+      "tags": {
+        "wikipedia": "nl:Oudemanhuispoort",
+        "wikidata": "Q2686362"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2686362",
+      "name": "Oudemanhuispoort",
+      "status": "candidate",
+      "position": {
+        "x": 270.1,
+        "y": 0,
+        "z": 385.66
+      },
+      "wgs84": {
+        "lon": 4.8960286,
+        "lat": 52.3693052
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "nl:Oudemanhuispoort",
+        "wikidata": "Q2686362"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2686362",
+      "name": "Oudemanhuispoort",
+      "status": "candidate",
+      "position": {
+        "x": 270.1,
+        "y": 0,
+        "z": 385.66
+      },
+      "wgs84": {
+        "lon": 4.8960286,
+        "lat": 52.3693052
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "nl:Oudemanhuispoort",
+        "wikidata": "Q2686362"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2689416",
+      "name": "Jodenbreestraat",
+      "status": "candidate",
+      "position": {
+        "x": 673.62,
+        "y": 0,
+        "z": 390.93
+      },
+      "wgs84": {
+        "lon": 4.901972600000001,
+        "lat": 52.36925776666667
+      },
+      "tags": {
+        "wikidata": "Q2689416"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2695420",
+      "name": "Uilenburg",
+      "status": "candidate",
+      "position": {
+        "x": 690.02,
+        "y": 0,
+        "z": 290.88
+      },
+      "wgs84": {
+        "lon": 4.9022143,
+        "lat": 52.3701576
+      },
+      "tags": {
+        "wikipedia": "nl:Uilenburg (Amsterdam)",
+        "wikidata": "Q2695420"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2714676",
+      "name": "Comics shop Lambiek",
+      "status": "candidate",
+      "position": {
+        "x": 674.21,
+        "y": 0,
+        "z": 42.89
+      },
+      "wgs84": {
+        "lon": 4.9019814,
+        "lat": 52.3723878
+      },
+      "tags": {
+        "wikipedia": "nl:Lambiek (stripwinkel)",
+        "wikidata": "Q2714676"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2737085",
+      "name": "Tivoli Doelen Amsterdam",
+      "status": "candidate",
+      "position": {
+        "x": 270.1,
+        "y": 0,
+        "z": 385.66
+      },
+      "wgs84": {
+        "lon": 4.8960286,
+        "lat": 52.3693052
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikipedia": "nl:Doelen Hotel",
+        "wikidata": "Q2737085"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2740663",
+      "name": "Begijnhofkapel",
+      "status": "candidate",
+      "position": {
+        "x": -38.08,
+        "y": 0,
+        "z": 607.08
+      },
+      "wgs84": {
+        "lon": 4.891489,
+        "lat": 52.3673139
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "wikipedia": "nl:Begijnhofkapel (Amsterdam)",
+        "wikidata": "Q2740663"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2765307",
+      "name": "Spinhuis",
+      "status": "candidate",
+      "position": {
+        "x": 291.69,
+        "y": 0,
+        "z": 251.57
+      },
+      "wgs84": {
+        "lon": 4.89634675,
+        "lat": 52.370511050000005
+      },
+      "tags": {
+        "building": "yes",
+        "wikipedia": "nl:Spinhuis (Amsterdam)",
+        "wikidata": "Q2765307",
+        "height": "19.3"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q277316",
+      "name": "Rembrandthuis",
+      "status": "candidate",
+      "position": {
+        "x": 624.54,
+        "y": 0,
+        "z": 378.54
+      },
+      "wgs84": {
+        "lon": 4.9012497,
+        "lat": 52.3693692
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "nl:Rembrandthuis",
+        "wikidata": "Q277316"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q281703",
+      "name": "Spui",
+      "status": "candidate",
+      "position": {
+        "x": -170.44,
+        "y": 0,
+        "z": 457.71
+      },
+      "wgs84": {
+        "lon": 4.889539350000001,
+        "lat": 52.3686572
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "nl:Spui (Amsterdam)",
+        "wikidata": "Q281703"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2830123",
+      "name": "Sint Antoniesbreestraat",
+      "status": "candidate",
+      "position": {
+        "x": 589.08,
+        "y": 0,
+        "z": 301.79
+      },
+      "wgs84": {
+        "lon": 4.9007274,
+        "lat": 52.3700594
+      },
+      "tags": {
+        "wikidata": "Q2830123"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2830123",
+      "name": "Sint Antoniesbreestraat",
+      "status": "candidate",
+      "position": {
+        "x": 572.69,
+        "y": 0,
+        "z": 131.06
+      },
+      "wgs84": {
+        "lon": 4.90048598,
+        "lat": 52.371594879999996
+      },
+      "tags": {
+        "wikidata": "Q2830123"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q28656899",
+      "name": "De Jaren",
+      "status": "candidate",
+      "position": {
+        "x": 36.29,
+        "y": 0,
+        "z": 5.5
+      },
+      "wgs84": {
+        "lon": 4.8925845,
+        "lat": 52.372724
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikipedia": "nl:De Jaren",
+        "wikidata": "Q28656899"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q28873418",
+      "name": "Anne Frank",
+      "status": "candidate",
+      "position": {
+        "x": -578.06,
+        "y": 0,
+        "z": -174.54
+      },
+      "wgs84": {
+        "lon": 4.8835349,
+        "lat": 52.3743432
+      },
+      "tags": {
+        "historic": "memorial",
+        "tourism": "artwork",
+        "wikipedia": "nl:Beeld van Anne Frank (Westermarkt)",
+        "wikidata": "Q28873418"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q28920136",
+      "name": "Het Klederdrachtmuseum",
+      "status": "candidate",
+      "position": {
+        "x": -287.69,
+        "y": 0,
+        "z": 603.3
+      },
+      "wgs84": {
+        "lon": 4.8878122,
+        "lat": 52.3673479
+      },
+      "tags": {
+        "tourism": "disused",
+        "wikipedia": "nl:Klederdracht Museum Amsterdam",
+        "wikidata": "Q28920136"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q28925671",
+      "name": "Bet van Beerenbrug",
+      "status": "candidate",
+      "position": {
+        "x": 551.86,
+        "y": 0,
+        "z": -187.78
+      },
+      "wgs84": {
+        "lon": 4.9001791,
+        "lat": 52.3744622
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikidata": "Q28925671"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q28925681",
+      "name": "Vredenburgerbrug",
+      "status": "candidate",
+      "position": {
+        "x": 584.64,
+        "y": 0,
+        "z": -264.79
+      },
+      "wgs84": {
+        "lon": 4.900662,
+        "lat": 52.3751548
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikidata": "Q28925681"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2920003",
+      "name": "Felix Meritis",
+      "status": "candidate",
+      "position": {
+        "x": -529.25,
+        "y": 0,
+        "z": 309.49
+      },
+      "wgs84": {
+        "lon": 4.884254,
+        "lat": 52.3699902
+      },
+      "tags": {
+        "amenity": "community_centre",
+        "tourism": "attraction",
+        "wikipedia": "nl:Felix Meritis",
+        "wikidata": "Q2920003"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q29414497",
+      "name": "Lommertbrug",
+      "status": "candidate",
+      "position": {
+        "x": 193.78,
+        "y": 0,
+        "z": 226.99
+      },
+      "wgs84": {
+        "lon": 4.8949045,
+        "lat": 52.3707321
+      },
+      "tags": {
+        "wikipedia": "nl:Lommertbrug",
+        "wikidata": "Q29414497"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3001173",
+      "name": "Oudezijds Achterburgwal",
+      "status": "candidate",
+      "position": {
+        "x": 332.35,
+        "y": 0,
+        "z": 135.22
+      },
+      "wgs84": {
+        "lon": 4.8969457,
+        "lat": 52.3715574
+      },
+      "tags": {
+        "wikidata": "Q3001173"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3001173",
+      "name": "Oudezijds Achterburgwal",
+      "status": "candidate",
+      "position": {
+        "x": 332.35,
+        "y": 0,
+        "z": 135.22
+      },
+      "wgs84": {
+        "lon": 4.8969457,
+        "lat": 52.3715574
+      },
+      "tags": {
+        "wikidata": "Q3001173"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3125913",
+      "name": "Restaurant Lastage",
+      "status": "candidate",
+      "position": {
+        "x": 702.75,
+        "y": 0,
+        "z": -298.57
+      },
+      "wgs84": {
+        "lon": 4.9024018,
+        "lat": 52.3754586
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikipedia": "nl:Lastage (restaurant)",
+        "wikidata": "Q3125913"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3128167",
+      "name": "Sint Olofskapel",
+      "status": "candidate",
+      "position": {
+        "x": 538.67,
+        "y": 0,
+        "z": -375.14
+      },
+      "wgs84": {
+        "lon": 4.8999848,
+        "lat": 52.3761472
+      },
+      "tags": {
+        "historic": "yes",
+        "building": "church",
+        "tourism": "attraction",
+        "wikipedia": "nl:Sint Olofskapel",
+        "wikidata": "Q3128167"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q31879460",
+      "name": "Lijnbaansbrug",
+      "status": "candidate",
+      "position": {
+        "x": -64.86,
+        "y": 0,
+        "z": -395.29
+      },
+      "wgs84": {
+        "lon": 4.891094533333334,
+        "lat": 52.376328466666656
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "nl:Lijnbaansbrug",
+        "wikidata": "Q31879460"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q31879588",
+      "name": "West-Indische Huisbrug",
+      "status": "candidate",
+      "position": {
+        "x": -23.95,
+        "y": 0,
+        "z": -732.32
+      },
+      "wgs84": {
+        "lon": 4.8916972,
+        "lat": 52.3793594
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "nl:West-Indische Huisbrug",
+        "wikidata": "Q31879588"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q31879642",
+      "name": "Brug 19",
+      "status": "candidate",
+      "position": {
+        "x": -133.87,
+        "y": 0,
+        "z": -454.24
+      },
+      "wgs84": {
+        "lon": 4.890078,
+        "lat": 52.3768586
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "nl:Brug 19",
+        "wikidata": "Q31879642"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3275333",
+      "name": "Madame Tussauds Amsterdam",
+      "status": "candidate",
+      "position": {
+        "x": 36.84,
+        "y": 0,
+        "z": 20.75
+      },
+      "wgs84": {
+        "lon": 4.8925927,
+        "lat": 52.3725869
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "nl:Madame Tussauds Amsterdam",
+        "wikidata": "Q3275333"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3329876",
+      "name": "Venustempel Sexmuseum",
+      "status": "candidate",
+      "position": {
+        "x": 354.7,
+        "y": 0,
+        "z": -423.43
+      },
+      "wgs84": {
+        "lon": 4.8972749,
+        "lat": 52.3765815
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "nl:Sexmuseum",
+        "wikidata": "Q3329876"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3457800",
+      "name": "Krijtbergbrug",
+      "status": "candidate",
+      "position": {
+        "x": -288.02,
+        "y": 0,
+        "z": 480.08
+      },
+      "wgs84": {
+        "lon": 4.88780735,
+        "lat": 52.368455999999995
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "nl:Krijtbergsluis",
+        "wikidata": "Q3457800"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3476414",
+      "name": "Plaquette 7 mei 1945",
+      "status": "candidate",
+      "position": {
+        "x": -7.18,
+        "y": 0,
+        "z": 17.08
+      },
+      "wgs84": {
+        "lon": 4.8919443,
+        "lat": 52.3726199
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "nl:Schietpartij op de Dam op 7 mei 1945",
+        "wikidata": "Q3476414"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q3783595",
+      "name": "Hash Marihuana &amp; Hemp Museum",
+      "status": "candidate",
+      "position": {
+        "x": 333.26,
+        "y": 0,
+        "z": 112.51
+      },
+      "wgs84": {
+        "lon": 4.896959,
+        "lat": 52.3717617
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "nl:Hash Marihuana &amp; Hemp Museum",
+        "wikidata": "Q3783595"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q38554870",
+      "name": "Haringpakkersbrug",
+      "status": "candidate",
+      "position": {
+        "x": 205.42,
+        "y": 0,
+        "z": -749.62
+      },
+      "wgs84": {
+        "lon": 4.895075975,
+        "lat": 52.379515024999996
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "nl:Haringpakkersbrug",
+        "wikidata": "Q38554870"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q389909",
+      "name": "Warmoesstraat",
+      "status": "candidate",
+      "position": {
+        "x": 477.81,
+        "y": 0,
+        "z": -359.99
+      },
+      "wgs84": {
+        "lon": 4.8990883,
+        "lat": 52.376011
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "nl:Warmoesstraat (Amsterdam)",
+        "wikidata": "Q389909"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q41710926",
+      "name": "Noordschebrug",
+      "status": "candidate",
+      "position": {
+        "x": -289.48,
+        "y": 0,
+        "z": -534.48
+      },
+      "wgs84": {
+        "lon": 4.8877859,
+        "lat": 52.3775802
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikidata": "Q41710926"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q41710933",
+      "name": "Pastoorsbrug",
+      "status": "candidate",
+      "position": {
+        "x": -139.34,
+        "y": 0,
+        "z": -755.19
+      },
+      "wgs84": {
+        "lon": 4.8899975,
+        "lat": 52.3795651
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "nl:Pastoorsbrug",
+        "wikidata": "Q41710933"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q41710942",
+      "name": "Brug 56",
+      "status": "candidate",
+      "position": {
+        "x": -118.27,
+        "y": 0,
+        "z": -767.78
+      },
+      "wgs84": {
+        "lon": 4.8903079,
+        "lat": 52.3796783
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "nl:Brug 56",
+        "wikidata": "Q41710942"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q41711119",
+      "name": "Pansemertbrug",
+      "status": "candidate",
+      "position": {
+        "x": -512.84,
+        "y": 0,
+        "z": -418.59
+      },
+      "wgs84": {
+        "lon": 4.8844957,
+        "lat": 52.376538
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikidata": "Q41711119"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q42414505",
+      "name": "Armbrug",
+      "status": "candidate",
+      "position": {
+        "x": 538.72,
+        "y": 0,
+        "z": -292.74
+      },
+      "wgs84": {
+        "lon": 4.8999855,
+        "lat": 52.3754062
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "nl:Armbrug",
+        "wikidata": "Q42414505"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q4271952",
+      "name": "Normaal Amsterdams Peil",
+      "status": "candidate",
+      "position": {
+        "x": 15.7,
+        "y": 0,
+        "z": -60.89
+      },
+      "wgs84": {
+        "lon": 4.8922813,
+        "lat": 52.3733211
+      },
+      "tags": {
+        "tourism": "information",
+        "man_made": "survey_point",
+        "wikipedia": "nl:Normaal Amsterdams Peil",
+        "wikidata": "Q4271952"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q43196597",
+      "name": "Rokinfontein",
+      "status": "candidate",
+      "position": {
+        "x": -77.22,
+        "y": 0,
+        "z": 7.72
+      },
+      "wgs84": {
+        "lon": 4.8909125,
+        "lat": 52.3727041
+      },
+      "tags": {
+        "amenity": "fountain",
+        "tourism": "artwork",
+        "wikipedia": "nl:Rokinfontein",
+        "wikidata": "Q43196597"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q4500456",
+      "name": "Pulitzer",
+      "status": "candidate",
+      "position": {
+        "x": -262.59,
+        "y": 0,
+        "z": 63.97
+      },
+      "wgs84": {
+        "lon": 4.8881819,
+        "lat": 52.3721982
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikipedia": "nl:Hotel Pulitzer",
+        "wikidata": "Q4500456"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q46719869",
+      "name": "Scheltema",
+      "status": "candidate",
+      "position": {
+        "x": -114.17,
+        "y": 0,
+        "z": 76.76
+      },
+      "wgs84": {
+        "lon": 4.8903683,
+        "lat": 52.3720832
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikipedia": "nl:Scheltema (café)",
+        "wikidata": "Q46719869"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q46909830",
+      "name": "Grenspaal",
+      "status": "candidate",
+      "position": {
+        "x": 258.98,
+        "y": 0,
+        "z": 275.69
+      },
+      "wgs84": {
+        "lon": 4.8958648,
+        "lat": 52.3702942
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q46909830"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q473851",
+      "name": "Nationaal Monument",
+      "status": "candidate",
+      "position": {
+        "x": 97.33,
+        "y": 0,
+        "z": 7.01
+      },
+      "wgs84": {
+        "lon": 4.8934837,
+        "lat": 52.3727105
+      },
+      "tags": {
+        "historic": "monument",
+        "wikipedia": "nl:Nationaal Monument op de Dam",
+        "wikidata": "Q473851"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q47472405",
+      "name": "Cromhouthuis",
+      "status": "candidate",
+      "position": {
+        "x": -419.85,
+        "y": 0,
+        "z": 467.62
+      },
+      "wgs84": {
+        "lon": 4.8858654,
+        "lat": 52.3685681
+      },
+      "tags": {
+        "building": "yes",
+        "wikipedia": "nl:Cromhouthuis",
+        "wikidata": "Q47472405"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q474823",
+      "name": "NIOD Instituut voor Oorlogs-, Holocaust- en Genocidestudies",
+      "status": "candidate",
+      "position": {
+        "x": -389.24,
+        "y": 0,
+        "z": 520.38
+      },
+      "wgs84": {
+        "lon": 4.8863164,
+        "lat": 52.3680936
+      },
+      "tags": {
+        "amenity": "library",
+        "wikidata": "Q474823"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q478282",
+      "name": "Centrum",
+      "status": "candidate",
+      "position": {
+        "x": 577.47,
+        "y": 0,
+        "z": 190.61
+      },
+      "wgs84": {
+        "lon": 4.9005563,
+        "lat": 52.3710593
+      },
+      "tags": {
+        "wikipedia": "nl:Amsterdam-Centrum",
+        "wikidata": "Q478282"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q478707",
+      "name": "Grachtengordel van Amsterdam",
+      "status": "candidate",
+      "position": {
+        "x": 340.75,
+        "y": 0,
+        "z": 528.88
+      },
+      "wgs84": {
+        "lon": 4.897069327272726,
+        "lat": 52.36801718181818
+      },
+      "tags": {
+        "historic": "heritage",
+        "wikipedia": "nl:Grachtengordel (Amsterdam)",
+        "wikidata": "Q478707"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q487857",
+      "name": "Meertens Instituut",
+      "status": "candidate",
+      "position": {
+        "x": 585.34,
+        "y": 0,
+        "z": 41.3
+      },
+      "wgs84": {
+        "lon": 4.9006723,
+        "lat": 52.3724021
+      },
+      "tags": {
+        "amenity": "research_institute",
+        "wikipedia": "nl:Meertens Instituut",
+        "wikidata": "Q487857"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q493160",
+      "name": "Ons' Lieve Heer op Solder",
+      "status": "candidate",
+      "position": {
+        "x": 496.64,
+        "y": 0,
+        "z": -266.76
+      },
+      "wgs84": {
+        "lon": 4.8993657,
+        "lat": 52.3751725
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "nl:Museum Ons' Lieve Heer op Solder",
+        "wikidata": "Q493160"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q493160",
+      "name": "Ons' Lieve Heer op Solder",
+      "status": "candidate",
+      "position": {
+        "x": 494.65,
+        "y": 0,
+        "z": -260.05
+      },
+      "wgs84": {
+        "lon": 4.8993364,
+        "lat": 52.3751122
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "wikipedia": "nl:Museum Ons' Lieve Heer op Solder",
+        "wikidata": "Q493160"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5017290",
+      "name": "'t Mandje",
+      "status": "candidate",
+      "position": {
+        "x": 606.43,
+        "y": 0,
+        "z": -227
+      },
+      "wgs84": {
+        "lon": 4.900983,
+        "lat": 52.374815
+      },
+      "tags": {
+        "amenity": "pub",
+        "wikipedia": "nl:Café 't Mandje",
+        "wikidata": "Q5017290"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q5032583",
+      "name": "Cannabis College",
+      "status": "candidate",
+      "position": {
+        "x": 362.41,
+        "y": 0,
+        "z": 63.18
+      },
+      "wgs84": {
+        "lon": 4.8973884,
+        "lat": 52.3722053
+      },
+      "tags": {
+        "tourism": "information",
+        "wikipedia": "en:Cannabis College",
+        "wikidata": "Q5032583"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q50335406",
+      "name": "Wagon Litsbrug",
+      "status": "candidate",
+      "position": {
+        "x": 247.18,
+        "y": 0,
+        "z": -747.81
+      },
+      "wgs84": {
+        "lon": 4.895691,
+        "lat": 52.3794987
+      },
+      "tags": {
+        "man_made": "bridge",
+        "wikipedia": "nl:Brug 387",
+        "wikidata": "Q50335406"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q50719",
+      "name": "Amsterdam Centraal",
+      "status": "candidate",
+      "position": {
+        "x": 446.72,
+        "y": 0,
+        "z": -160.47
+      },
+      "wgs84": {
+        "lon": 4.8986304,
+        "lat": 52.3742166
+      },
+      "tags": {
+        "wikipedia": "nl:Station Amsterdam Centraal",
+        "wikidata": "Q50719"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q50719",
+      "name": "Centraal Station",
+      "status": "candidate",
+      "position": {
+        "x": 506.36,
+        "y": 0,
+        "z": -686.5
+      },
+      "wgs84": {
+        "lon": 4.899508925,
+        "lat": 52.378947350000004
+      },
+      "tags": {
+        "historic": "railway_station",
+        "building": "train_station",
+        "wikipedia": "nl:Station Amsterdam Centraal",
+        "wikidata": "Q50719"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q51411",
+      "name": "Homomonument",
+      "status": "candidate",
+      "position": {
+        "x": -505.64,
+        "y": 0,
+        "z": -205.72
+      },
+      "wgs84": {
+        "lon": 4.8846017,
+        "lat": 52.3746236
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "nl:Homomonument (Amsterdam)",
+        "wikidata": "Q51411"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q52162388",
+      "name": "Mirakelkolom",
+      "status": "candidate",
+      "position": {
+        "x": 21.41,
+        "y": 0,
+        "z": 279.99
+      },
+      "wgs84": {
+        "lon": 4.8923654,
+        "lat": 52.3702555
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "nl:Mirakelkolom",
+        "wikidata": "Q52162388"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q56395617",
+      "name": "Een vertaling, van de ene taal naar de andere",
+      "status": "candidate",
+      "position": {
+        "x": -144.38,
+        "y": 0,
+        "z": 433.77
+      },
+      "wgs84": {
+        "lon": 4.8899232,
+        "lat": 52.3688725
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q56395617"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q56452182",
+      "name": "Embassy of the Free Mind",
+      "status": "candidate",
+      "position": {
+        "x": -312.32,
+        "y": 0,
+        "z": -396.8
+      },
+      "wgs84": {
+        "lon": 4.8874494,
+        "lat": 52.376342
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "nl:Embassy of the Free Mind",
+        "wikidata": "Q56452182"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q57076069",
+      "name": "Bredero",
+      "status": "candidate",
+      "position": {
+        "x": 618.04,
+        "y": 0,
+        "z": -669.73
+      },
+      "wgs84": {
+        "lon": 4.9011539,
+        "lat": 52.3787965
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "nl:Bredero-monument",
+        "wikidata": "Q57076069"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q58459335",
+      "name": "Levensboom",
+      "status": "candidate",
+      "position": {
+        "x": 606.63,
+        "y": 0,
+        "z": 209.29
+      },
+      "wgs84": {
+        "lon": 4.9009859,
+        "lat": 52.3708913
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "nl:Levensboom (Wim Tap)",
+        "wikidata": "Q58459335"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q610402",
+      "name": "Schreierstoren",
+      "status": "candidate",
+      "position": {
+        "x": 691.46,
+        "y": 0,
+        "z": -399.24
+      },
+      "wgs84": {
+        "lon": 4.9022355,
+        "lat": 52.37636395
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "attraction",
+        "wikipedia": "nl:Schreierstoren",
+        "wikidata": "Q610402",
+        "height": "20"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q613854",
+      "name": "Noorderkerk",
+      "status": "candidate",
+      "position": {
+        "x": -398.13,
+        "y": 0,
+        "z": -754.33
+      },
+      "wgs84": {
+        "lon": 4.8861854,
+        "lat": 52.3795573
+      },
+      "tags": {
+        "building": "church",
+        "amenity": "place_of_worship",
+        "wikipedia": "nl:Noorderkerk (Amsterdam)",
+        "wikidata": "Q613854"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q641087",
+      "name": "Amsterdamse Hogeschool voor de Kunsten",
+      "status": "candidate",
+      "position": {
+        "x": 673.34,
+        "y": 0,
+        "z": 356.35
+      },
+      "wgs84": {
+        "lon": 4.9019685,
+        "lat": 52.3695688
+      },
+      "tags": {
+        "amenity": "university",
+        "wikipedia": "nl:Amsterdamse Hogeschool voor de Kunsten",
+        "wikidata": "Q641087"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q643079",
+      "name": "Bloemenmarkt",
+      "status": "candidate",
+      "position": {
+        "x": -158.43,
+        "y": 0,
+        "z": 631.05
+      },
+      "wgs84": {
+        "lon": 4.8897163,
+        "lat": 52.3670983
+      },
+      "tags": {
+        "amenity": "marketplace",
+        "tourism": "attraction",
+        "wikipedia": "nl:Bloemenmarkt",
+        "wikidata": "Q643079"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q673399",
+      "name": "Rokin",
+      "status": "candidate",
+      "position": {
+        "x": 21.31,
+        "y": 0,
+        "z": 413.1
+      },
+      "wgs84": {
+        "lon": 4.8923639,
+        "lat": 52.3690584
+      },
+      "tags": {
+        "wikipedia": "nl:Rokin",
+        "wikidata": "Q673399"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q682020",
+      "name": "Koningsplein",
+      "status": "candidate",
+      "position": {
+        "x": -179.21,
+        "y": 0,
+        "z": 621.67
+      },
+      "wgs84": {
+        "lon": 4.8894101,
+        "lat": 52.3671827
+      },
+      "tags": {
+        "wikidata": "Q682020"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7250999",
+      "name": "Prostitutie Informatie Centrum",
+      "status": "candidate",
+      "position": {
+        "x": 391.97,
+        "y": 0,
+        "z": -217.63
+      },
+      "wgs84": {
+        "lon": 4.8978239,
+        "lat": 52.3747307
+      },
+      "tags": {
+        "tourism": "information",
+        "wikipedia": "nl:Prostitutie Informatie Centrum",
+        "wikidata": "Q7250999"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q727",
+      "name": "Amsterdam",
+      "status": "candidate",
+      "position": {
+        "x": -192.97,
+        "y": 0,
+        "z": 475.65
+      },
+      "wgs84": {
+        "lon": 4.8892075,
+        "lat": 52.3684959
+      },
+      "tags": {
+        "wikipedia": "nl:Amsterdam",
+        "wikidata": "Q727"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7316098",
+      "name": "Vermeer",
+      "status": "candidate",
+      "position": {
+        "x": 377.89,
+        "y": 0,
+        "z": -647.5
+      },
+      "wgs84": {
+        "lon": 4.8976164,
+        "lat": 52.3785966
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikipedia": "nl:Vermeer (restaurant)",
+        "wikidata": "Q7316098"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7476165",
+      "name": "De Bijenkorf",
+      "status": "candidate",
+      "position": {
+        "x": -92.01,
+        "y": 0,
+        "z": -45.08
+      },
+      "wgs84": {
+        "lon": 4.8906946,
+        "lat": 52.3731789
+      },
+      "tags": {
+        "wikipedia": "nl:De Bijenkorf (Amsterdam)",
+        "wikidata": "Q7476165"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q7476165",
+      "name": "De Bijenkorf",
+      "status": "candidate",
+      "position": {
+        "x": 151.75,
+        "y": 0,
+        "z": -112.48
+      },
+      "wgs84": {
+        "lon": 4.8942853,
+        "lat": 52.3737851
+      },
+      "tags": {
+        "building": "retail",
+        "wikipedia": "nl:De Bijenkorf (Amsterdam)",
+        "wikidata": "Q7476165"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q83182491",
+      "name": "Spinoza",
+      "status": "candidate",
+      "position": {
+        "x": 484.13,
+        "y": 0,
+        "z": 539.93
+      },
+      "wgs84": {
+        "lon": 4.8991814,
+        "lat": 52.3679178
+      },
+      "tags": {
+        "tourism": "artwork",
+        "man_made": "yes",
+        "wikipedia": "nl:Spinozamonument",
+        "wikidata": "Q83182491"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q839050",
+      "name": "Dam",
+      "status": "candidate",
+      "position": {
+        "x": 24.86,
+        "y": 0,
+        "z": -34.24
+      },
+      "wgs84": {
+        "lon": 4.89241615,
+        "lat": 52.37308146666666
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "nl:Dam (Amsterdam)",
+        "wikidata": "Q839050"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q84571344",
+      "name": "Brandon",
+      "status": "candidate",
+      "position": {
+        "x": -382.56,
+        "y": 0,
+        "z": -292.13
+      },
+      "wgs84": {
+        "lon": 4.8864147,
+        "lat": 52.3754007
+      },
+      "tags": {
+        "amenity": "pub",
+        "wikipedia": "nl:Café Brandon",
+        "wikidata": "Q84571344"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q851200",
+      "name": "Beurs van Berlage",
+      "status": "candidate",
+      "position": {
+        "x": 251.49,
+        "y": 0,
+        "z": -184.87
+      },
+      "wgs84": {
+        "lon": 4.8957545,
+        "lat": 52.3744361
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "attraction",
+        "wikipedia": "nl:Beurs van Berlage",
+        "wikidata": "Q851200"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86829231",
+      "name": "Woutertje Pieterse &amp; Femke",
+      "status": "candidate",
+      "position": {
+        "x": -310.39,
+        "y": 0,
+        "z": -802.59
+      },
+      "wgs84": {
+        "lon": 4.8874779,
+        "lat": 52.3799914
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q86829231"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q86979687",
+      "name": "Vrouw met stola",
+      "status": "candidate",
+      "position": {
+        "x": -607.93,
+        "y": 0,
+        "z": 35.92
+      },
+      "wgs84": {
+        "lon": 4.8830949,
+        "lat": 52.3724505
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "nl:Vrouw met stola",
+        "wikidata": "Q86979687"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q88262447",
+      "name": "Koninklijke Industrieele Groote Club",
+      "status": "candidate",
+      "position": {
+        "x": 84.96,
+        "y": 0,
+        "z": 30.1
+      },
+      "wgs84": {
+        "lon": 4.8933015,
+        "lat": 52.3725028
+      },
+      "tags": {
+        "wikipedia": "nl:De Industrieele Groote Club",
+        "wikidata": "Q88262447"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q883126",
+      "name": "Blauwbrug",
+      "status": "candidate",
+      "position": {
+        "x": 635.18,
+        "y": 0,
+        "z": 690.83
+      },
+      "wgs84": {
+        "lon": 4.9014064,
+        "lat": 52.3665607
+      },
+      "tags": {
+        "wikipedia": "nl:Blauwbrug",
+        "wikidata": "Q883126"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q883126",
+      "name": "Blauwbrug",
+      "status": "candidate",
+      "position": {
+        "x": 574.14,
+        "y": 0,
+        "z": 728.31
+      },
+      "wgs84": {
+        "lon": 4.9005073,
+        "lat": 52.3662237
+      },
+      "tags": {
+        "wikipedia": "nl:Blauwbrug",
+        "wikidata": "Q883126"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q883126",
+      "name": "Blauwbrug",
+      "status": "candidate",
+      "position": {
+        "x": 570.22,
+        "y": 0,
+        "z": 719.42
+      },
+      "wgs84": {
+        "lon": 4.9004495,
+        "lat": 52.3663036
+      },
+      "tags": {
+        "wikipedia": "nl:Blauwbrug",
+        "wikidata": "Q883126"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q901461",
+      "name": "Damrak",
+      "status": "candidate",
+      "position": {
+        "x": 423.37,
+        "y": 0,
+        "z": -406.23
+      },
+      "wgs84": {
+        "lon": 4.8982864,
+        "lat": 52.37642685
+      },
+      "tags": {
+        "wikidata": "Q901461"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q901461",
+      "name": "Damrak",
+      "status": "candidate",
+      "position": {
+        "x": 451.56,
+        "y": 0,
+        "z": -454.39
+      },
+      "wgs84": {
+        "lon": 4.8987017,
+        "lat": 52.3768599
+      },
+      "tags": {
+        "wikidata": "Q901461"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q97011113",
+      "name": "Bijleveldschesluis",
+      "status": "candidate",
+      "position": {
+        "x": 604,
+        "y": 0,
+        "z": -48.2
+      },
+      "wgs84": {
+        "lon": 4.9009472,
+        "lat": 52.373207
+      },
+      "tags": {
+        "wikipedia": "nl:Bijleveldschesluis",
+        "wikidata": "Q97011113"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q9719923",
+      "name": "Centraal Station",
+      "status": "candidate",
+      "position": {
+        "x": 606.76,
+        "y": 0,
+        "z": -727.99
+      },
+      "wgs84": {
+        "lon": 4.9009878,
+        "lat": 52.3793205
+      },
+      "tags": {
+        "wikipedia": "nl:Metrostation Amsterdam Centraal",
+        "wikidata": "Q9719923"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q9719923",
+      "name": "Centraal Station",
+      "status": "candidate",
+      "position": {
+        "x": 601.19,
+        "y": 0,
+        "z": -714.34
+      },
+      "wgs84": {
+        "lon": 4.9009058,
+        "lat": 52.3791977
+      },
+      "tags": {
+        "wikipedia": "nl:Metrostation Amsterdam Centraal",
+        "wikidata": "Q9719923"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q986143",
+      "name": "Burgwallen-Oude Zijde",
+      "status": "candidate",
+      "position": {
+        "x": 325.6,
+        "y": 0,
+        "z": 259.2
+      },
+      "wgs84": {
+        "lon": 4.896846214285714,
+        "lat": 52.37044242857143
+      },
+      "tags": {
+        "wikipedia": "nl:Oudezijde",
+        "wikidata": "Q986143"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q99385610",
+      "name": "Jordaan Oproer",
+      "status": "candidate",
+      "position": {
+        "x": -215.73,
+        "y": 0,
+        "z": -53.74
+      },
+      "wgs84": {
+        "lon": 4.8888722,
+        "lat": 52.3732568
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q99385610"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    }
+  ]
+}

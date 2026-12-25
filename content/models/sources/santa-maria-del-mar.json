@@ -1,0 +1,42 @@
+{
+  "landmarkId": "santa-maria-del-mar",
+  "cityId": "barcelona-gotic",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-m7-landmarks-v1.0.0",
+  "generator": "tools/author-m7-models.mjs",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 2.6223,
+  "positionLocal": {
+    "x": 391.8,
+    "z": -247.8
+  },
+  "scaleNote": "Catalan Gothic basilica (pure rectangular 68×34 m body, wide low-pitched tile roof, twin crenellated flat-top west towers and large rose window).",
+  "triangleCount": 734,
+  "boundsLocal": {
+    "min": [
+      -17.2,
+      0,
+      -34
+    ],
+    "max": [
+      17.2,
+      45.6,
+      38.6
+    ]
+  },
+  "references": [
+    {
+      "title": "Santa Maria del Mar, Barcelona (built 1329–1383, Catalan Gothic purity of style)",
+      "url": "https://en.wikipedia.org/wiki/Santa_Maria_del_Mar,_Barcelona"
+    },
+    {
+      "title": "OSM Basílica de Santa Maria del Mar way 51260215 footprint (35×83 m)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

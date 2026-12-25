@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": "nelsons-column",
+  "cityId": "london-westminster",
+  "name": "Nelson's Column",
+  "localName": "Nelson's Column",
+  "aliases": [
+    "Nelson Column Trafalgar",
+    "Admiral Nelson's Column"
+  ],
+  "countryCode": "GB",
+  "category": "monument",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 88,
+  "position": {
+    "x": -258.1,
+    "y": 0,
+    "z": -434.4
+  },
+  "wgs84": {
+    "lon": -0.127944,
+    "lat": 51.50775
+  },
+  "labelAnchor": {
+    "x": -258.1,
+    "y": 55.6,
+    "z": -434.4
+  },
+  "footprintRadius": 8.5,
+  "model": {
+    "section": "landmarks/nelsons-column.lmr",
+    "bounds": {
+      "min": [
+        -8.5,
+        0,
+        -8.5
+      ],
+      "max": [
+        8.5,
+        51.64,
+        8.5
+      ]
+    },
+    "sourceRevision": "atlas-m7-landmarks-v1.0.0-a9ff40f46700",
+    "sourceSha256": "a9ff40f46700a7530fd64e40673dbcc1ec026954e41df88ce2c349a69d284002",
+    "validated": true,
+    "yaw": 0.3
+  },
+  "quizCamera": {
+    "target": [
+      -258.1,
+      23.8,
+      -434.4
+    ],
+    "yaw": 2.8,
+    "zoomIndex": 3,
+    "orbitSeconds": 20,
+    "minZoomIndex": 2,
+    "maxZoomIndex": 5,
+    "validated": true
+  },
+  "explorerCamera": {
+    "target": [
+      -258.1,
+      23.8,
+      -434.4
+    ],
+    "yaw": 3.05,
+    "zoomIndex": 2
+  },
+  "summary": "Nelson’s Column stands in Trafalgar Square in central London to commemorate Vice-Admiral Horatio Nelson’s victory over the French and Spanish navies at the Battle of Trafalgar, where he was killed. Constructed from 1840 to 1843 to a design by William Railton, it is a Corinthian column of Dartmoor granite topped by a 5.2-metre statue of Nelson carved from Craigleith sandstone by Edward Hodges Baily. Four bronze lions and relief panels cast from captured French guns surround its pedestal.",
+  "fact": "Its four bronze relief panels, each 5.5 metres square, were cast from captured French guns.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Nelson%27s_Column",
+      "title": "Nelson's Column",
+      "language": "en",
+      "revision": "1391024191",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q842089",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25"
+}
