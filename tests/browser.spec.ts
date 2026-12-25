@@ -1,160 +1,502 @@
-import { expect, test } from '@playwright/test';
-import type { RenderFrame } from '../packages/renderer/src/index';
+import { execFileSync } from 'node:child_process';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { expect, test, type Page } from '@playwright/test';
+import { startStaticServer, type StaticServerHandle } from '../tools/static-server.mjs';
 
-test('both generated OSM maps render, run solo rounds, and accept voxel damage', async ({ page }) => {
-  const errors: string[] = [];
-  page.on('pageerror', (error) => errors.push(error.message));
-  page.on('console', (message) => {
-    if (message.type() === 'error') errors.push(message.text());
+let staticServer: StaticServerHandle;
+
+test.beforeAll(async () => {
+  // Build production bundle, assemble release/atlas-quest.zip and extract the exact archive to serve.
+  execFileSync('node', ['tools/release.mjs'], { cwd: process.cwd(), stdio: 'pipe' });
+  staticServer = await startStaticServer({
+    root: join(process.cwd(), '.cache', 'release-extracted'),
+    mount: '/itch/deep/nested/',
+    port: 0,
   });
+});
 
-  await page.goto('/?map=leipzig-center');
-  await expect(page.locator('#loading-screen')).toBeHidden({ timeout: 90_000 });
+test.afterAll(async () => {
+  await staticServer?.close();
+});
+
+function baseUrl(): string {
+  return staticServer.baseUrl;
+}
+
+async function trackOfflineAndErrors(page: Page): Promise<{ external: string[]; errors: string[] }> {
+  const external: string[] = [];
+  const errors: string[] = [];
+  page.on('pageerror', (err) => errors.push(err.message));
+  page.on('console', (msg) => {
+    if (msg.type() === 'error') errors.push(msg.text());
+  });
+  await page.route('**/*', async (route) => {
+    const url = route.request().url();
+    if (url.startsWith(baseUrl()) || url.startsWith('data:') || url.startsWith('blob:')) {
+      await route.continue();
+    } else {
+      external.push(url);
+      await route.abort('internetdisconnected');
+    }
+  });
+  return { external, errors };
+}
+
+async function openHome(page: Page): Promise<void> {
+  await page.goto(baseUrl());
+  await expect(page.locator('#screen-home')).toBeVisible({ timeout: 60_000 });
   await expect(page.locator('#error-panel')).toBeHidden();
   await expect
-    .poll(() => page.evaluate(() => window.__atlasSession?.snapshot().drawCalls ?? 0), { timeout: 60_000 })
+    .poll(() => page.evaluate<number>(() => window.__atlasSession?.view?.snapshotInfo.drawCalls ?? 0), {
+      timeout: 60_000,
+    })
     .toBeGreaterThan(0);
-  await page.waitForTimeout(2500);
-  await page.screenshot({ path: 'test-results/leipzig-menu.png' });
+}
 
-  await page.selectOption('#map-select', 'prague-old-town');
-  await expect
-    .poll(() => page.evaluate(() => window.__atlasSession?.snapshot().mapId), { timeout: 90_000 })
-    .toBe('prague-old-town');
-  await expect(page.locator('#loading-screen')).toBeHidden({ timeout: 90_000 });
-  await page.waitForTimeout(1500);
+async function startSeededTour(page: Page, seed: string): Promise<void> {
+  const input = page.locator('#tour-seed-input');
+  if (!(await input.isVisible())) await page.locator('.seed-details summary').click();
+  await input.fill(seed);
+  await page.locator('#btn-seed-tour').click();
+  await expect(page.locator('#screen-quiz')).toBeVisible({ timeout: 90_000 });
+  await expect(page.locator('.choice-button').first()).toBeEnabled();
+}
 
-  await page.click('[data-difficulty="medium"]');
-  await expect(page.locator('#menu')).toBeVisible();
-  await expect(page.locator('#play-summary')).toContainText('Medium · Prague Old Town');
-  await expect(page.locator('#play-button')).toBeEnabled();
-  await page.click('#play-button');
-  await expect(page.locator('#top-hud')).toBeVisible();
-  const before = await page.evaluate(() => window.__atlasSession!.snapshot());
-  await page.evaluate(() => window.__atlasSession!.testDrive(1));
-  const afterMove = await page.evaluate(() => window.__atlasSession!.snapshot());
-  expect(
-    Math.hypot(afterMove.player.x - before.player.x, afterMove.player.z - before.player.z),
-  ).toBeGreaterThan(0.15);
+async function correctChoiceId(page: Page): Promise<string> {
+  return page.evaluate(() => window.__atlasSession!.activeTour!.round!.correctChoiceId);
+}
 
-  const changed = await page.evaluate(() => window.__atlasSession!.testBlastAtNearestBuilding());
-  expect(changed).toBe(true);
-  await page.waitForTimeout(1500);
-  const afterBlast = await page.evaluate(() => window.__atlasSession!.snapshot());
-  expect(afterBlast.voxelizedBuildings).toBeGreaterThan(0);
-  await page.keyboard.press('KeyR');
-  await page.keyboard.press('KeyT');
-  await page.keyboard.press('KeyN');
-  await page.waitForTimeout(500);
-  await expect(page.locator('#night-button')).toBeHidden();
-  await expect(page.locator('#weather-label')).not.toContainText('Day');
+test('release ZIP works under nested relative path offline with no combat UI or external requests', async ({
+  page,
+}) => {
+  const { external, errors } = await trackOfflineAndErrors(page);
+  await openHome(page);
+
+  const absoluteAssets = await page.evaluate(() =>
+    Array.from(document.querySelectorAll('script[src], link[href]'))
+      .map((n) => n.getAttribute('src') || n.getAttribute('href') || '')
+      .filter((p) => p.startsWith('/') || p.startsWith('http')),
+  );
+  expect(absoluteAssets).toEqual([]);
+
+  await expect(
+    page.locator('#top-hud, #play-button, [data-difficulty], #weather-button, #smoke-label'),
+  ).toHaveCount(0);
+  const visibleText = await page.locator('body').innerText();
+  expect(visibleText).not.toMatch(
+    /\b(tank|tanks|armour|armor|turret|projectile|smoke screen|damage dealt|destroyed)\b/i,
+  );
+  expect(existsSync(join(process.cwd(), 'packages', 'gameplay'))).toBe(false);
+
+  await page.click('#btn-about');
+  await expect(page.locator('#panel-about')).toBeVisible();
+  await expect(page.locator('#panel-about')).toContainText('How a Grand Tour round works');
+  await expect(page.locator('#panel-about')).toContainText('OpenStreetMap');
   await page.keyboard.press('Escape');
-  await expect(page.locator('#pause-panel')).toBeVisible();
-  await page.click('#resume-button');
-  await expect(page.locator('#pause-panel')).toBeHidden();
-  await page.screenshot({ path: 'test-results/prague-game.png' });
+  await expect(page.locator('#panel-about')).toBeHidden();
 
+  expect(external).toEqual([]);
   expect(errors).toEqual([]);
 });
 
-test('camera-aligned cutouts reveal the player through a tall building', async ({ page }) => {
-  await page.goto('/?map=leipzig-center');
-  await expect(page.locator('#loading-screen')).toBeHidden({ timeout: 90_000 });
-  await page.click('#play-button');
-  await page.mouse.move(640, 400);
+test('completes a full 10-round tour via hints, retry, reveal and keyboard paths, then reviews without a new tour', async ({
+  page,
+}) => {
+  test.setTimeout(180_000);
+  const { external, errors } = await trackOfflineAndErrors(page);
+  await openHome(page);
+
+  await page.click('#btn-settings');
+  await page.selectOption('#setting-choice-count', '5');
+  await page.click('#btn-settings-close');
+
+  await startSeededTour(page, 'atlas-e2e-main');
+  expect(await page.locator('.choice-button').count()).toBe(5);
+  await expect(page.locator('#quiz-round')).toContainText('Round 1 / 10');
+  expect(await page.evaluate(() => window.__atlasSession!.view!.labelsVisible)).toBe(false);
+
+  // Hint sequence: category/country -> wider city view -> eliminate two incorrect choices.
+  await page.click('#btn-hint');
+  await expect(page.locator('#hint-feedback')).toContainText(/Category|Country/);
+  await page.click('#btn-hint');
+  await expect(page.locator('#hint-feedback')).toContainText(/Wider city view|wider/i);
+  await page.click('#btn-hint');
+  await expect(page.locator('#btn-hint')).toBeDisabled();
+  expect(await page.evaluate(() => window.__atlasSession!.snapshot().tour!.eliminatedChoiceIds.length)).toBe(
+    2,
+  );
+
+  // Assisted first-attempt correct = 60 points and unlocks postcard.
+  const r1Correct = await correctChoiceId(page);
+  await page.locator(`.choice-button[data-choice-id="${r1Correct}"]`).click();
+  await expect(page.locator('#fact-card')).toBeVisible();
+  await expect(page.locator('#fact-outcome')).toContainText('+60 points');
+  await expect(page.locator('#fact-outcome')).toContainText('✓');
+  await expect(page.locator('#fact-title')).not.toBeEmpty();
+  await expect(page.locator('#fact-summary')).not.toBeEmpty();
+  await expect(page.locator('#fact-fact-text')).not.toBeEmpty();
+  expect(await page.locator('#fact-sources a').count()).toBeGreaterThan(0);
+  await expect(page.locator('#fact-postcard-badge')).toBeVisible();
+  await page.click('#btn-fact-continue');
+  await expect(page.locator('#quiz-round')).toContainText('Round 2 / 10', { timeout: 90_000 });
+
+  // Round 2: miss once -> clear explanation and eliminated choice -> retry correct = 40.
+  const r2 = await page.evaluate(() => {
+    const rc = window.__atlasSession!.activeTour!.round!;
+    return { correct: rc.correctChoiceId, wrong: rc.choices.find((c) => c.id !== rc.correctChoiceId)!.id };
+  });
+  await page.locator(`.choice-button[data-choice-id="${r2.wrong}"]`).click();
+  await expect(page.locator('#fact-card')).toBeHidden();
+  await expect(page.locator('#quiz-feedback')).toContainText('incorrect');
+  await expect(page.locator('#quiz-feedback')).toContainText('ruled out');
+  await expect(page.locator('.choice-button:not(:disabled)')).toHaveCount(4);
+  await page.locator(`.choice-button[data-choice-id="${r2.correct}"]`).click();
+  await expect(page.locator('#fact-card')).toBeVisible();
+  await expect(page.locator('#fact-outcome')).toContainText('+40 points');
+  await page.click('#btn-fact-continue');
+  await expect(page.locator('#quiz-round')).toContainText('Round 3 / 10', { timeout: 90_000 });
+
+  // Round 3: two misses -> revealed, 0 points, added to review list. Escape closes card without hard-locking tour.
+  const r3 = await page.evaluate(() => {
+    const rc = window.__atlasSession!.activeTour!.round!;
+    const wrongs = rc.choices.filter((c) => c.id !== rc.correctChoiceId).map((c) => c.id);
+    return { correct: rc.correctChoiceId, wrong1: wrongs[0]!, wrong2: wrongs[1]!, landmarkId: rc.target.id };
+  });
+  await page.locator(`.choice-button[data-choice-id="${r3.wrong1}"]`).click();
+  await page.locator(`.choice-button[data-choice-id="${r3.wrong2}"]`).click();
+  await expect(page.locator('#fact-card')).toBeVisible();
+  await expect(page.locator('#fact-outcome')).toContainText('Answer revealed');
+  await expect(page.locator('#fact-outcome')).toContainText('review list');
+  expect(await page.evaluate(() => window.__atlasSession!.snapshot().journal.reviewIds)).toContain(
+    r3.landmarkId,
+  );
+
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#fact-card')).toBeHidden();
+  await expect(page.locator('#btn-quiz-continue')).toBeVisible();
+  await page.click('#btn-quiz-continue');
+  await expect(page.locator('#quiz-round')).toContainText('Round 4 / 10', { timeout: 90_000 });
+
+  // Rounds 4..10: correct first try via number keys 1–5 -> 100 points each.
+  for (let roundNumber = 4; roundNumber <= 10; roundNumber++) {
+    const index = await page.evaluate(() => {
+      const rc = window.__atlasSession!.activeTour!.round!;
+      return rc.choices.findIndex((c) => c.id === rc.correctChoiceId);
+    });
+    await page.keyboard.press(String(index + 1));
+    await expect(page.locator('#fact-card')).toBeVisible();
+    await expect(page.locator('#fact-outcome')).toContainText('+100 points');
+    await page.click('#btn-fact-continue');
+    if (roundNumber < 10) {
+      await expect(page.locator('#quiz-round')).toContainText(`Round ${roundNumber + 1} / 10`, {
+        timeout: 90_000,
+      });
+    }
+  }
+
+  // Total = 60 + 40 + 0 + 7*100 = 800; first-attempt unassisted = 7/10.
+  await expect(page.locator('#screen-summary')).toBeVisible();
+  await expect(page.locator('#summary-score')).toHaveText('800 points');
+  await expect(page.locator('#summary-first-attempt')).toContainText('7 / 10');
+  await expect(page.locator('#summary-route li')).toHaveCount(10);
+  await expect(page.locator('#btn-summary-review')).toBeVisible();
+
+  await page.click('#btn-summary-home');
+  await expect(page.locator('#screen-home')).toBeVisible();
+  await page.click('#btn-journal');
+  await expect(page.locator('#panel-journal')).toBeVisible();
+  const reviewRow = page.locator(
+    `#journal-review-list .review-item[data-landmarkId="${r3.landmarkId}"], #journal-review-list .review-item[data-landmark-id="${r3.landmarkId}"]`,
+  );
+  await expect(reviewRow).toHaveCount(1);
+
+  // Review a missed landmark directly from Journal without starting any tour.
+  await reviewRow.locator('button', { hasText: 'Review fact card' }).click();
+  await expect(page.locator('#fact-card')).toBeVisible();
+  const stateWhileReviewing = await page.evaluate(() => window.__atlasSession!.snapshot());
+  expect(stateWhileReviewing.tour).toBeNull();
+  expect(stateWhileReviewing.screen).toBe('home');
+  await page.click('#btn-fact-close');
+  await expect(page.locator('#panel-journal')).toBeVisible();
+
+  // Reopen same missed landmark in City Explorer straight from Journal.
+  await reviewRow.locator('button', { hasText: 'Open in Explorer' }).click();
+  await expect(page.locator('#screen-explorer')).toBeVisible({ timeout: 90_000 });
+  expect(await page.evaluate(() => window.__atlasSession!.view!.mode)).toBe('explorer');
+
+  expect(external).toEqual([]);
+  expect(errors).toEqual([]);
+});
+
+test('supports 3 choices, reduced motion vs auto-orbit, daily seed reproducibility and reload resume', async ({
+  page,
+}) => {
+  test.setTimeout(150_000);
+  const { external, errors } = await trackOfflineAndErrors(page);
+  await openHome(page);
+
+  // 3-choice setting and reduced motion.
+  await page.click('#btn-settings');
+  await page.selectOption('#setting-choice-count', '3');
+  await page.check('#setting-reduced-motion');
+  await page.click('#btn-settings-close');
+  await startSeededTour(page, 'three-reduced');
+  expect(await page.locator('.choice-button').count()).toBe(3);
+  expect(await page.evaluate(() => document.documentElement.dataset.reducedMotion)).toBe('true');
+  const yawA = await page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.cameraYaw);
+  await page.waitForTimeout(700);
+  const yawB = await page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.cameraYaw);
+  expect(Math.abs(yawB - yawA)).toBeLessThan(0.002);
+
+  // Turn reduced motion off at runtime -> automatic quiz orbit advances yaw.
+  await page.evaluate(() => {
+    const app = window.__atlasSession!;
+    app.journal.updateSettings({ reducedMotion: false });
+    app.view!.setReducedMotion(false);
+  });
+  await page.waitForTimeout(200);
+  const orbitA = await page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.cameraYaw);
+  await page.waitForTimeout(800);
+  const orbitB = await page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.cameraYaw);
+  expect(Math.abs(orbitB - orbitA)).toBeGreaterThan(0.01);
+
+  // Answer round 1 unassisted (100 pts), advance to round 2, reload page and Continue Tour.
+  const rc = await correctChoiceId(page);
+  await page.locator(`.choice-button[data-choice-id="${rc}"]`).click();
+  await expect(page.locator('#fact-card')).toBeVisible();
+  await page.click('#btn-fact-continue');
+  await expect(page.locator('#quiz-round')).toContainText('Round 2 / 10', { timeout: 90_000 });
+  const planBeforeReload = await page.evaluate(() =>
+    window.__atlasSession!.activeTour!.plan.rounds.map((r) => r.landmarkId),
+  );
+
+  await page.reload();
+  await expect(page.locator('#screen-home')).toBeVisible({ timeout: 60_000 });
+  await expect(page.locator('#btn-continue-tour')).toBeVisible();
+  await expect(page.locator('#btn-continue-tour')).toContainText('Round 2');
+  await page.click('#btn-continue-tour');
+  await expect(page.locator('#screen-quiz')).toBeVisible({ timeout: 90_000 });
+  const afterResume = await page.evaluate(() => ({
+    round: window.__atlasSession!.snapshot().tour!.round,
+    score: window.__atlasSession!.snapshot().tour!.score,
+    plan: window.__atlasSession!.activeTour!.plan.rounds.map((r) => r.landmarkId),
+  }));
+  expect(afterResume.round).toBe(2);
+  expect(afterResume.score).toBe(100);
+  expect(afterResume.plan).toEqual(planBeforeReload);
+
+  // Daily tour seed is reproducible across two starts on the same UTC day.
+  await page.keyboard.press('Escape');
+  await page.click('#btn-pause-home');
+  await expect(page.locator('#screen-home')).toBeVisible();
+  await page.click('#btn-daily-tour');
+  await expect(page.locator('#screen-quiz')).toBeVisible({ timeout: 90_000 });
+  const daily1 = await page.evaluate(() => ({
+    mode: window.__atlasSession!.snapshot().tour!.mode,
+    ids: window.__atlasSession!.activeTour!.plan.rounds.map((r) => r.landmarkId),
+  }));
+  expect(daily1.mode).toBe('daily');
+  await page.keyboard.press('Escape');
+  await page.click('#btn-pause-home');
+  await page.click('#btn-daily-tour');
+  await expect(page.locator('#screen-quiz')).toBeVisible({ timeout: 90_000 });
+  const daily2 = await page.evaluate(() =>
+    window.__atlasSession!.activeTour!.plan.rounds.map((r) => r.landmarkId),
+  );
+  expect(daily2).toEqual(daily1.ids);
+
+  expect(external).toEqual([]);
+  expect(errors).toEqual([]);
+});
+
+test('recovers from corrupt localStorage and migrates legacy v1 journal safely', async ({ page }) => {
+  await openHome(page);
+  await page.evaluate(() => localStorage.setItem('atlas-quest:journal', '{not-valid-json'));
+  await page.reload();
+  await expect(page.locator('#screen-home')).toBeVisible({ timeout: 60_000 });
+  await expect(page.locator('#error-panel')).toBeHidden();
+  expect(await page.evaluate(() => window.__atlasSession!.snapshot().journal.version)).toBe(2);
+
+  await page.evaluate(() => {
+    localStorage.setItem(
+      'atlas-quest:journal',
+      JSON.stringify({
+        version: 1,
+        landmarks: { 'brandenburg-gate': { unlocked: true, bestScore: 80 } },
+        reviewQueue: ['brandenburg-gate'],
+        settings: { choiceCount: 99 },
+      }),
+    );
+  });
+  await page.reload();
+  await expect(page.locator('#screen-home')).toBeVisible({ timeout: 60_000 });
+  const migrated = await page.evaluate(() => ({
+    journal: window.__atlasSession!.snapshot().journal,
+    settings: window.__atlasSession!.snapshot().settings,
+  }));
+  expect(migrated.journal.version).toBe(2);
+  expect(migrated.journal.postcardsUnlocked).toBeGreaterThanOrEqual(1);
+  expect(migrated.settings.choiceCount).toBe(4);
+});
+
+test('City Explorer labels, picking, toggles and repeated city switches stay leak- and error-free', async ({
+  page,
+}) => {
+  test.setTimeout(180_000);
+  const { external, errors } = await trackOfflineAndErrors(page);
+  await openHome(page);
+
+  await page.click('#btn-explorer');
+  await expect(page.locator('#screen-explorer')).toBeVisible({ timeout: 90_000 });
+  await page.selectOption('#explorer-city-select', 'berlin-mitte');
   await expect
-    .poll(() => page.evaluate(() => window.__atlasSession?.snapshot().drawCalls ?? 0), { timeout: 60_000 })
+    .poll(() => page.evaluate(() => window.__atlasSession!.snapshot().cityId), { timeout: 90_000 })
+    .toBe('berlin-mitte');
+  await expect(page.locator('#screen-explorer')).toBeVisible();
+
+  expect(await page.evaluate(() => window.__atlasSession!.view!.labelsVisible)).toBe(true);
+  await expect
+    .poll(() => page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.visibleLabels.length))
     .toBeGreaterThan(0);
 
-  const result = await page.evaluate(() => {
-    const session = window.__atlasSession!;
-    const game = session.game!;
-    const internals = session as unknown as {
-      raf: number;
-      cameraTarget: [number, number, number];
-      cameraYaw: number;
-      desiredYaw: number;
-      buildFrame: () => RenderFrame;
-    };
-    cancelAnimationFrame(internals.raf);
+  // Local names toggle changes rendered label strings to German names.
+  const namesEnglish = await page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.visibleLabelTexts);
+  await page.click('#btn-toggle-local-names');
+  await expect
+    .poll(() => page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.visibleLabelTexts))
+    .not.toEqual(namesEnglish);
+  await page.click('#btn-toggle-local-names');
 
-    const building = session.world.buildings
-      .filter(
-        (candidate) =>
-          candidate.maxHeight >= 15 &&
-          candidate.nx >= 10 &&
-          candidate.nz >= 10 &&
-          candidate.nx <= 45 &&
-          candidate.nz <= 45 &&
-          Math.abs(candidate.sin) < 0.08,
-      )
-      .sort(
-        (a, b) =>
-          Math.hypot(a.originX - game.player.x, a.originZ - game.player.z) -
-          Math.hypot(b.originX - game.player.x, b.originZ - game.player.z),
-      )[0];
-    if (!building) throw new Error('No suitable occlusion-test building');
+  // Minimap toggle updates aria-pressed.
+  await expect(page.locator('#btn-toggle-minimap')).toHaveAttribute('aria-pressed', 'true');
+  await page.click('#btn-toggle-minimap');
+  await expect(page.locator('#btn-toggle-minimap')).toHaveAttribute('aria-pressed', 'false');
+  await page.click('#btn-toggle-minimap');
 
-    // With yaw zero the camera is south of the tank, so this building is directly in between.
-    game.player.x = building.originX;
-    game.player.z = building.originZ - building.nz * 0.5 - 4;
-    game.player.y = session.world.terrain.height(game.player.x, game.player.z);
-    game.player.heading = 0;
-    game.player.updateMatrices();
-    internals.cameraTarget = [game.player.x, game.player.y, game.player.z];
-    internals.cameraYaw = 0;
-    internals.desiredYaw = 0;
-    const frame = internals.buildFrame();
-    for (let index = 0; index < 5; index++) session.renderer.render(frame);
+  // Altitude buttons raise and lower target height.
+  const altBefore = await page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.cameraTarget[1]);
+  await page.click('#btn-alt-up');
+  await page.waitForTimeout(400);
+  const altAfter = await page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.cameraTarget[1]);
+  expect(altAfter).toBeGreaterThan(altBefore);
 
-    const capture = (nextFrame: RenderFrame): Uint8ClampedArray => {
-      session.renderer.render(nextFrame);
-      const source = session.renderer.canvas;
-      const canvas = document.createElement('canvas');
-      canvas.width = source.width;
-      canvas.height = source.height;
-      const context = canvas.getContext('2d')!;
-      context.drawImage(source, 0, 0);
-      return context.getImageData(0, 0, canvas.width, canvas.height).data;
-    };
-    const withoutPlayer: RenderFrame = {
-      ...frame,
-      models: frame.models.filter((item) => !item.model.endsWith('0')),
-    };
-    const visible = capture(frame);
-    const visibleWithoutPlayer = capture(withoutPlayer);
-    const occluded = capture({ ...frame, bubbles: [] });
-    const occludedWithoutPlayer = capture({ ...withoutPlayer, bubbles: [] });
+  // Open a landmark from the accessible landmark list -> fact card opens.
+  const firstListItem = page.locator('#explorer-landmark-list .explorer-landmark-item').first();
+  const expectedName = await firstListItem.textContent();
+  await firstListItem.click();
+  await expect(page.locator('#fact-card')).toBeVisible();
+  expect((await page.locator('#fact-title').textContent())?.length).toBeGreaterThan(2);
+  await page.keyboard.press('Escape');
+  await expect(page.locator('#fact-card')).toBeHidden();
+  await page.click('#btn-reset-view');
+  void expectedName;
 
-    const point = session.renderer.project([game.player.x, game.player.y + 1.2, game.player.z]);
-    const ratio = session.renderer.canvas.width / session.renderer.canvas.clientWidth;
-    const difference = (a: Uint8ClampedArray, b: Uint8ClampedArray): number => {
-      let changed = 0;
-      for (let y = -8; y <= 8; y++) {
-        for (let x = -8; x <= 8; x++) {
-          const px = Math.round((point[0] + x) * ratio);
-          const py = Math.round((point[1] + y) * ratio);
-          const offset = (py * session.renderer.canvas.width + px) * 4;
-          if (
-            Math.abs(a[offset]! - b[offset]!) +
-              Math.abs(a[offset + 1]! - b[offset + 1]!) +
-              Math.abs(a[offset + 2]! - b[offset + 2]!) >
-            30
-          )
-            changed++;
-        }
-      }
-      return changed;
-    };
-    return {
-      buildingId: building.id,
-      cutout: difference(visible, occluded),
-      visibleTank: difference(visible, visibleWithoutPlayer),
-      hiddenTank: difference(occluded, occludedWithoutPlayer),
-    };
+  // Click an on-canvas landmark label pill -> label picking opens its fact card.
+  await page.waitForTimeout(300);
+  const targetLabel = await page.evaluate(() => {
+    const app = window.__atlasSession!;
+    const id = app.view!.snapshotInfo.visibleLabels[0]!;
+    const lm = app.landmarks.get(id)!;
+    const [px, py] = app.view!.renderer.project([lm.labelAnchor.x, lm.labelAnchor.y, lm.labelAnchor.z]);
+    return { name: lm.name, px, py };
   });
+  await page.mouse.click(targetLabel.px, targetLabel.py - 10);
+  await expect(page.locator('#fact-card')).toBeVisible({ timeout: 15_000 });
+  await expect(page.locator('#fact-title')).toHaveText(targetLabel.name);
+  await page.click('#btn-fact-close');
+  await page.screenshot({ path: 'test-results/explorer-berlin.png' });
 
-  expect(result.cutout, `building ${result.buildingId} should open around the tank`).toBeGreaterThan(150);
-  expect(result.visibleTank).toBeGreaterThan(80);
-  expect(result.hiddenTank).toBeLessThan(20);
+  // Repeated city switching: memory bundle cache <=2, registered landmark meshes replaced, zero GL errors.
+  const sequence = [
+    'prague-old-town',
+    'leipzig-center',
+    'berlin-mitte',
+    'prague-old-town',
+    'berlin-mitte',
+    'leipzig-center',
+  ];
+  const gpuCounts: number[] = [];
+  for (const cityId of sequence) {
+    await page.selectOption('#explorer-city-select', cityId);
+    await expect
+      .poll(
+        () =>
+          page.evaluate<{
+            screen: string;
+            cityId: string | undefined;
+            draws: number;
+            loadingHidden: boolean;
+          }>(() => ({
+            screen: window.__atlasSession!.screen,
+            cityId: window.__atlasSession!.view?.city.id,
+            draws: window.__atlasSession!.view?.snapshotInfo.drawCalls ?? 0,
+            loadingHidden: document.getElementById('screen-loading')!.hidden,
+          })),
+        { timeout: 90_000 },
+      )
+      .toMatchObject({ screen: 'explorer', cityId, loadingHidden: true });
+    await expect
+      .poll(() => page.evaluate<number>(() => window.__atlasSession!.view!.snapshotInfo.drawCalls), {
+        timeout: 60_000,
+      })
+      .toBeGreaterThan(0);
+    const info = await page.evaluate(() => ({
+      gpu: window.__atlasSession!.view!.renderer.gpuMeshCount,
+      landmarks: window.__atlasSession!.view!.renderer.registeredLandmarkCount,
+      cachedBundles: window.__atlasSession!.bundleCache.resolvedCount,
+      glError: window.__atlasSession!.view!.renderer.gl.getError(),
+    }));
+    expect(info.cachedBundles).toBeLessThanOrEqual(2);
+    expect(info.landmarks).toBe(6); // exactly 6 explicit models per quiz city
+    expect(info.glError).toBe(0);
+    gpuCounts.push(info.gpu);
+  }
+  // GPU mesh count stays bounded and returns near baseline (no linear growth across switches).
+  expect(Math.max(...gpuCounts) - Math.min(...gpuCounts)).toBeLessThan(1200);
+  const finalCount = gpuCounts[gpuCounts.length - 1]!;
+  await page.selectOption('#explorer-city-select', 'leipzig-center');
+  await expect
+    .poll(() => page.evaluate(() => window.__atlasSession!.view?.city.id), { timeout: 90_000 })
+    .toBe('leipzig-center');
+  await page.waitForTimeout(600);
+  const repeatedCityGpu = await page.evaluate(() => window.__atlasSession!.view!.renderer.gpuMeshCount);
+  expect(Math.abs(repeatedCityGpu - finalCount)).toBeLessThan(150);
+
+  expect(external).toEqual([]);
+  expect(errors).toEqual([]);
+});
+
+test('touch mobile layout, resize and keyboard focus targets work at mobile embed size', async ({
+  browser: browserInstance,
+}) => {
+  const context = await browserInstance.newContext({
+    viewport: { width: 390, height: 844 },
+    hasTouch: true,
+    isMobile: true,
+  });
+  try {
+    const page = await context.newPage();
+    await openHome(page);
+    await page.tap('#btn-explorer');
+    await expect(page.locator('#screen-explorer')).toBeVisible({ timeout: 90_000 });
+    const item = page.locator('#explorer-landmark-list .explorer-landmark-item').first();
+    await item.tap();
+    await expect(page.locator('#fact-card')).toBeVisible();
+    for (const selector of ['#btn-fact-continue', '#btn-fact-close']) {
+      const box = await page.locator(selector).boundingBox();
+      expect(box?.height ?? 0).toBeGreaterThanOrEqual(44);
+    }
+    await page.tap('#btn-fact-close');
+    await page.tap('#btn-alt-up');
+    await page.tap('#btn-toggle-labels');
+    expect(await page.evaluate(() => window.__atlasSession!.view!.labelsVisible)).toBe(false);
+
+    // Resize to a different embed aspect ratio without errors.
+    await page.setViewportSize({ width: 700, height: 500 });
+    await page.waitForTimeout(300);
+    await expect(page.locator('#screen-explorer')).toBeVisible();
+  } finally {
+    await context.close();
+  }
 });

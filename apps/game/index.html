@@ -1,103 +1,376 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-text-scale="normal">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Destructible tank duels in cities compiled from OpenStreetMap." />
-    <title>Atlas Duel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Atlas Quest — explore European city dioramas, identify landmarks and collect postcards offline."
+    />
+    <title>Atlas Quest</title>
   </head>
   <body>
-    <main id="arena">
-      <canvas id="world-canvas" aria-label="3D game view"></canvas>
-      <canvas id="overlay-canvas" aria-label="Game HUD"></canvas>
+    <canvas id="world-canvas" aria-label="3D city diorama view"></canvas>
+    <canvas id="overlay-canvas" aria-hidden="true"></canvas>
 
-      <div id="top-hud" class="hud-top" hidden>
-        <span id="round-label">Round 1</span>
-        <strong id="score-label">You 0 : 0 AI</strong>
-        <span id="weather-label">Clear · Day</span>
-      </div>
+    <div id="live-region" class="sr-only" aria-live="polite" aria-atomic="true"></div>
 
-      <div id="center-messages" aria-live="polite">
-        <div id="banner"></div>
-        <div id="reason"></div>
-        <div id="message"></div>
-      </div>
-
-      <div id="status-bar" hidden>
-        <div class="status-row">
-          <span id="reload-label">Ready</span><span id="armor-label">Armor intact</span
-          ><span id="smoke-label">Smoke 2</span>
-        </div>
-        <div class="reload-track"><div id="reload-fill"></div></div>
-      </div>
-
-      <section id="menu" class="panel" aria-label="Main menu">
-        <div class="eyebrow">OPENSTREETMAP · VOXEL DESTRUCTION</div>
-        <h1>Atlas Duel</h1>
+    <!-- Home -->
+    <section id="screen-home" class="screen home-screen" aria-labelledby="home-title">
+      <div class="card home-card">
+        <p class="eyebrow">Offline geography · no combat · no timers</p>
+        <h1 id="home-title">Atlas Quest</h1>
         <p class="lede">
-          Two tanks in a real city. Buildings collapse, craters persist, and every map can be compiled from
-          OpenStreetMap.
+          Read rooftops, rivers and skylines. Explore low-poly European city dioramas, identify famous
+          landmarks, unlock postcards and learn a verified fact on every stop.
         </p>
-        <label class="field-label" for="map-select">Map</label>
-        <div class="map-row">
-          <select id="map-select"></select>
-          <span id="map-status" class="small">Ready</span>
+        <div class="menu-buttons">
+          <button id="btn-continue-tour" type="button" class="btn primary" hidden>Continue Tour</button>
+          <button id="btn-new-tour" type="button" class="btn primary">New Grand Tour</button>
+          <button id="btn-daily-tour" type="button" class="btn">Daily Tour</button>
+          <button id="btn-explorer" type="button" class="btn">City Explorer</button>
+          <button id="btn-journal" type="button" class="btn">Journal</button>
+          <button id="btn-settings" type="button" class="btn">Settings</button>
+          <button id="btn-about" type="button" class="btn subtle">Data, licences &amp; how to play</button>
         </div>
-        <h2>Difficulty</h2>
-        <div class="difficulty-grid" role="group" aria-label="Difficulty">
-          <button type="button" data-difficulty="easy" aria-pressed="false">Easy</button>
-          <button type="button" data-difficulty="medium" class="selected" aria-pressed="true">Medium</button>
-          <button type="button" data-difficulty="hard" aria-pressed="false">Hard</button>
-        </div>
-        <h2>Weather and time</h2>
-        <div class="two-buttons">
-          <button id="weather-button">Weather: Clear</button>
-          <button id="night-button">Time: Day</button>
-        </div>
-        <button id="play-button" class="play-button" type="button">▶ Play game</button>
-        <p id="play-summary" class="play-summary">Medium · Leipzig Centre</p>
-        <h2>Controls</h2>
-        <dl class="controls">
-          <dt>W A S D</dt>
-          <dd>Drive and steer</dd>
-          <dt>Mouse</dt>
-          <dd>Aim turret</dd>
-          <dt>Left click / Space</dt>
-          <dd>Fire</dd>
-          <dt>N</dt>
-          <dd>Smoke screen (twice per round)</dd>
-          <dt>Wheel, Q, E</dt>
-          <dd>Zoom and rotate view</dd>
-          <dt>R, T</dt>
-          <dd>Weather and night</dd>
-          <dt>M, Esc</dt>
-          <dd>Sound and pause</dd>
-        </dl>
-        <p class="armor-note">Front armor absorbs one hit. Side, rear, and plunging hits are fatal.</p>
-        <button id="sound-button" class="text-button">Sound on</button>
-        <footer>
-          <span id="attribution-text">Map data © OpenStreetMap contributors</span>
-          <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">ODbL</a>
-        </footer>
-      </section>
-
-      <section id="pause-panel" class="pause-panel" hidden>
-        <h2>Paused</h2>
-        <button id="resume-button" class="primary">Resume</button>
-        <button id="leave-button">Leave duel</button>
-      </section>
-
-      <div id="error-panel" class="error-panel" hidden role="alert"></div>
-    </main>
-
-    <div id="loading-screen">
-      <div class="loading-content">
-        <div class="eyebrow">ATLAS DUEL</div>
-        <h2 id="loading-title">Compiling the view…</h2>
-        <p id="loading-detail">Loading map pack</p>
-        <div class="loading-track"><div id="loading-fill"></div></div>
+        <details class="seed-details">
+          <summary>Use a custom tour seed</summary>
+          <div class="seed-row">
+            <label for="tour-seed-input" class="sr-only">Tour seed</label>
+            <input
+              id="tour-seed-input"
+              type="text"
+              maxlength="48"
+              placeholder="e.g. berlin-2026"
+              autocomplete="off"
+            />
+            <button id="btn-seed-tour" type="button" class="btn">Start seeded tour</button>
+          </div>
+          <p class="help-text">
+            The same seed, choice count and content version always produce the same 10 rounds.
+          </p>
+        </details>
+        <p id="home-stats" class="muted"></p>
       </div>
-    </div>
-    <script type="module" src="/src/main.ts"></script>
+    </section>
+
+    <!-- Loading -->
+    <section id="screen-loading" class="screen centered-screen" aria-labelledby="loading-title" hidden>
+      <div class="card loading-card">
+        <h1 id="loading-title">Preparing your next stop…</h1>
+        <div
+          id="loading-bar-wrap"
+          class="progress-track"
+          role="progressbar"
+          aria-label="City loading progress"
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="0"
+        >
+          <div id="loading-fill" class="progress-fill"></div>
+        </div>
+        <p id="loading-detail" class="muted">Downloading and verifying city bundle</p>
+        <p id="loading-error" class="feedback error-text" role="alert" hidden></p>
+        <div class="row-buttons">
+          <button id="btn-cancel-loading" type="button" class="btn">Cancel and go Home</button>
+          <button id="btn-retry-loading" type="button" class="btn primary" hidden>Retry</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grand Tour HUD -->
+    <section id="screen-quiz" class="hud-screen" aria-labelledby="quiz-prompt" hidden>
+      <div class="top-bar">
+        <span id="quiz-round" class="pill">Round 1 / 10</span>
+        <span id="quiz-score" class="pill">Score 0</span>
+        <button id="btn-pause-quiz" type="button" class="btn small">Menu</button>
+      </div>
+      <div class="quiz-panel card">
+        <p id="quiz-kicker" class="eyebrow">Look at the architecture, streets and water</p>
+        <h2 id="quiz-prompt">Which landmark is this?</h2>
+        <p class="help-text">
+          Drag to orbit · Right-drag or Shift-drag to pan · Wheel to zoom · Q/E rotate · Number keys 1–5
+          answer
+        </p>
+        <p id="hint-feedback" class="hint-box" aria-live="polite" hidden></p>
+        <div id="quiz-choices" class="choices" role="group" aria-label="Answer choices"></div>
+        <p id="quiz-feedback" class="feedback" role="status"></p>
+        <div class="row-buttons spread">
+          <button id="btn-hint" type="button" class="btn">Hint (0/3)</button>
+          <button id="btn-quiz-continue" type="button" class="btn primary" hidden>Continue →</button>
+        </div>
+        <p class="help-text">
+          Hints affect score only, never progress: first answer 100 → after hint 60, retry 40.
+        </p>
+      </div>
+    </section>
+
+    <!-- City Explorer HUD -->
+    <section id="screen-explorer" class="hud-screen" aria-labelledby="explorer-heading" hidden>
+      <div class="explorer-panel card">
+        <div class="row-buttons spread">
+          <h2 id="explorer-heading">City Explorer</h2>
+          <button id="btn-explorer-home" type="button" class="btn small">Home</button>
+        </div>
+        <label class="field-label" for="explorer-city-select">City</label>
+        <select id="explorer-city-select"></select>
+        <div class="toggle-grid">
+          <button id="btn-toggle-labels" type="button" class="btn small" aria-pressed="true">
+            Labels: on
+          </button>
+          <button id="btn-toggle-local-names" type="button" class="btn small" aria-pressed="false">
+            Local names: off
+          </button>
+          <button id="btn-toggle-minimap" type="button" class="btn small" aria-pressed="true">
+            Minimap: on
+          </button>
+          <button id="btn-reset-view" type="button" class="btn small">Reset view</button>
+          <button id="btn-alt-up" type="button" class="btn small">Altitude +</button>
+          <button id="btn-alt-down" type="button" class="btn small">Altitude −</button>
+        </div>
+        <p class="help-text">
+          WASD / arrows move · Drag orbits · Space / Ctrl altitude · Tap a label or landmark to open its fact
+          card.
+        </p>
+        <h3 class="list-heading">Landmarks in this city</h3>
+        <div id="explorer-landmark-list" class="explorer-landmark-list" role="list"></div>
+      </div>
+      <div id="explorer-status" class="pill explorer-status" aria-live="polite">
+        Free exploration · city boundaries enforced
+      </div>
+    </section>
+
+    <!-- Tour summary -->
+    <section id="screen-summary" class="screen centered-screen" aria-labelledby="summary-title" hidden>
+      <div class="card summary-card">
+        <h1 id="summary-title">Grand Tour complete</h1>
+        <p id="summary-score" class="summary-score">0 points</p>
+        <p id="summary-first-attempt" class="muted"></p>
+        <p id="summary-postcards" class="postcard-summary"></p>
+        <h2 class="list-heading">Route summary</h2>
+        <ol id="summary-route" class="route-list"></ol>
+        <div class="row-buttons wrap">
+          <button id="btn-summary-review" type="button" class="btn primary">Review missed landmarks</button>
+          <button id="btn-summary-explorer" type="button" class="btn">Explore in City Explorer</button>
+          <button id="btn-summary-new" type="button" class="btn">New Grand Tour</button>
+          <button id="btn-summary-home" type="button" class="btn">Home</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fact card modal -->
+    <aside
+      id="fact-card"
+      class="modal fact-card"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="fact-title"
+      hidden
+    >
+      <button id="btn-fact-close" type="button" class="btn icon-close" aria-label="Close fact card">×</button>
+      <div id="fact-outcome" class="outcome-banner" hidden></div>
+      <div id="fact-postcard-badge" class="postcard-badge" hidden>
+        ▣ New postcard unlocked in your journal!
+      </div>
+      <h2 id="fact-title">Landmark</h2>
+      <p id="fact-local-name" class="local-name"></p>
+      <p id="fact-meta" class="muted"></p>
+      <figure id="fact-figure" hidden>
+        <img id="fact-image" alt="" />
+        <figcaption id="fact-image-credit"></figcaption>
+      </figure>
+      <p id="fact-summary" class="fact-summary"></p>
+      <div class="fact-highlight">
+        <strong>★ Memorable fact</strong>
+        <span id="fact-fact-text"></span>
+      </div>
+      <h3 class="list-heading">Sources &amp; licences</h3>
+      <ul id="fact-sources" class="sources-list"></ul>
+      <div class="row-buttons wrap">
+        <button id="btn-fact-continue" type="button" class="btn primary">Continue</button>
+        <button id="btn-fact-explore" type="button" class="btn">Explore in City Explorer</button>
+      </div>
+    </aside>
+
+    <!-- Journal modal -->
+    <section
+      id="panel-journal"
+      class="modal wide-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="journal-title"
+      hidden
+    >
+      <div class="modal-header">
+        <h2 id="journal-title">Travel Journal</h2>
+        <button id="btn-journal-close" type="button" class="btn icon-close" aria-label="Close journal">
+          ×
+        </button>
+      </div>
+      <p id="journal-stats" class="muted"></p>
+      <h3 class="list-heading">Review list</h3>
+      <p class="help-text">
+        Review missed landmarks directly from their fact card, in Explorer, or as a short review quiz — no new
+        tour required.
+      </p>
+      <div class="row-buttons">
+        <button id="btn-practise-review" type="button" class="btn">Practise review list</button>
+      </div>
+      <div id="journal-review-list" class="review-list"></div>
+      <h3 class="list-heading">Postcards</h3>
+      <div id="journal-postcards" class="postcard-grid"></div>
+      <h3 class="list-heading">Completed tours</h3>
+      <div id="journal-history" class="tour-history"></div>
+    </section>
+
+    <!-- Settings modal -->
+    <section
+      id="panel-settings"
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="settings-title"
+      hidden
+    >
+      <div class="modal-header">
+        <h2 id="settings-title">Settings</h2>
+        <button id="btn-settings-close" type="button" class="btn icon-close" aria-label="Close settings">
+          ×
+        </button>
+      </div>
+      <label class="field-label" for="setting-choice-count">Answer choices per question</label>
+      <select id="setting-choice-count">
+        <option value="3">3 choices</option>
+        <option value="4">4 choices (default)</option>
+        <option value="5">5 choices</option>
+      </select>
+      <label class="check-label"
+        ><input id="setting-reduced-motion" type="checkbox" /> Reduced motion (no automatic orbit or camera
+        animation)</label
+      >
+      <label class="check-label"><input id="setting-sound" type="checkbox" /> Sound effects</label>
+      <label class="field-label" for="setting-text-scale">Text size</label>
+      <select id="setting-text-scale">
+        <option value="normal">Normal</option>
+        <option value="large">Large</option>
+        <option value="extra-large">Extra large</option>
+      </select>
+      <label class="check-label"
+        ><input id="setting-labels" type="checkbox" /> Show labels in City Explorer</label
+      >
+      <label class="check-label"
+        ><input id="setting-local-names" type="checkbox" /> Show local-language names in labels</label
+      >
+      <label class="check-label"
+        ><input id="setting-minimap" type="checkbox" /> Show minimap in City Explorer</label
+      >
+      <hr />
+      <button id="btn-reset-progress" type="button" class="btn danger">Reset local progress</button>
+      <button id="btn-confirm-reset" type="button" class="btn danger" hidden>
+        Confirm: erase journal and settings
+      </button>
+      <p class="help-text">
+        Progress is stored only in this browser (localStorage). No account or analytics are used.
+      </p>
+    </section>
+
+    <!-- About / licences / help modal -->
+    <section
+      id="panel-about"
+      class="modal wide-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="about-title"
+      hidden
+    >
+      <div class="modal-header">
+        <h2 id="about-title">How to play, data &amp; licences</h2>
+        <button
+          id="btn-about-close"
+          type="button"
+          class="btn icon-close"
+          aria-label="Close information panel"
+        >
+          ×
+        </button>
+      </div>
+      <h3 class="list-heading">How a Grand Tour round works</h3>
+      <ol class="help-list">
+        <li>
+          Inspect the 3D diorama by dragging to orbit, right-dragging to pan and scrolling to zoom. Automatic
+          orbit pauses while you drag and is disabled for reduced motion.
+        </li>
+        <li>
+          Choose from 3, 4 or 5 options (number keys 1–5 work too). A correct first answer without hints earns
+          100 points, with a hint 60 points, and on your one retry 40 points.
+        </li>
+        <li>
+          A first miss rules out that choice and gives one retry. A second miss reveals the correct answer,
+          adds the landmark to your review list and never locks the tour.
+        </li>
+        <li>
+          Every answered question opens a fact card with verified facts and source links. Correct answers
+          unlock a journal postcard. You can continue whenever you click Continue.
+        </li>
+      </ol>
+      <h3 class="list-heading">Keyboard &amp; touch</h3>
+      <p class="help-text">
+        Tab / Shift+Tab move focus, Enter or Space activates buttons, 1–5 select choices, H uses a hint,
+        Escape closes panels or pauses. Explorer: WASD/arrows move, Space/Ctrl change altitude, touch drag
+        orbits and pinch zooms (plus on-screen altitude buttons).
+      </p>
+      <h3 class="list-heading">Attribution &amp; licences</h3>
+      <p id="about-attribution" class="help-text">
+        Map data © OpenStreetMap contributors, licensed under ODbL 1.0. Leipzig reference map also includes
+        adapted data © GeoSN under dl-de/by-2-0.
+      </p>
+      <ul class="sources-list">
+        <li>
+          <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer"
+            >OpenStreetMap copyright &amp; ODbL 1.0</a
+          >
+        </li>
+        <li>
+          <a href="https://www.geosn.sachsen.de/" target="_blank" rel="noopener noreferrer"
+            >GeoSN Sachsen — dl-de/by-2-0 (Leipzig reference data)</a
+          >
+        </li>
+        <li>
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer"
+            >Wikipedia summaries — CC BY-SA 4.0 (sources linked per fact card)</a
+          >
+        </li>
+        <li>
+          <a href="https://www.wikidata.org/wiki/Wikidata:Licensing" target="_blank" rel="noopener noreferrer"
+            >Wikidata metadata — CC0 1.0</a
+          >
+        </li>
+        <li>
+          Explicit low-poly landmark geometry authored for Atlas Quest — CC0 1.0; game source code MIT
+          licence.
+        </li>
+      </ul>
+    </section>
+
+    <!-- Pause modal -->
+    <section
+      id="pause-panel"
+      class="modal small-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="pause-title"
+      hidden
+    >
+      <h2 id="pause-title">Paused</h2>
+      <p class="muted">Your current tour and journal progress are saved locally in this browser.</p>
+      <div class="menu-buttons">
+        <button id="btn-resume" type="button" class="btn primary">Resume</button>
+        <button id="btn-pause-home" type="button" class="btn">Save and return Home</button>
+      </div>
+    </section>
+
+    <div id="error-panel" class="modal error-panel" role="alert" hidden></div>
+
+    <script type="module" src="./src/main.ts"></script>
   </body>
 </html>

@@ -1,0 +1,712 @@
+import type { Vec3 } from '@atlas/core';
+import { clamp } from '@atlas/core';
+import { decodeLmr1, type Atp1Bundle, type CityContent, type LandmarkContent } from '@atlas/map-format';
+import {
+  computeVisibleLabels,
+  OrbitCameraController,
+  pickLabelAtPoint,
+  pickLandmarkAtRay,
+  type CameraBounds,
+  type LandmarkLabelItem,
+  type LandmarkPickTarget,
+  type ProjectedLabel,
+} from '@atlas/exploration';
+import { AtlasRenderer, type RenderFrame } from '@atlas/renderer';
+import { CityWorld, landmarkWorldBounds, type LandmarkFootprint } from '@atlas/world';
+import { buildMinimapCanvas } from './minimap';
+
+export interface CityViewOptions {
+  reducedMotion: boolean;
+  labelsEnabled: boolean;
+  localNamesEnabled: boolean;
+  minimapEnabled: boolean;
+  onLandmarkPicked: (landmarkId: string) => void;
+}
+
+export interface ContactViewMetrics {
+  cornersInViewportFraction: number;
+  unobstructedSampleFraction: number;
+  minX: number;
+  maxX: number;
+  minY: number;
+  maxY: number;
+  drawCalls: number;
+  glError: number;
+}
+
+/**
+ * Owns one city's GPU renderer, static geometry, landmark meshes and orbit/explorer camera.
+ * Dispose releases every WebGL resource and input listener deterministically before switching cities.
+ */
+export class CityView {
+  readonly city: CityContent;
+  readonly bundle: Atp1Bundle;
+  readonly world: CityWorld;
+  readonly renderer: AtlasRenderer;
+  readonly landmarks: LandmarkContent[];
+  readonly pickTargets: LandmarkPickTarget[] = [];
+  private readonly overlay: HTMLCanvasElement;
+  private readonly ctx: CanvasRenderingContext2D;
+  private readonly options: CityViewOptions;
+  private readonly minimapCanvas: HTMLCanvasElement;
+  private camera: OrbitCameraController;
+  private cameraMode: 'quiz' | 'explorer' | 'preview' = 'preview';
+  private readonly keys = new Set<string>();
+  private readonly pointers = new Map<number, { x: number; y: number; button: number }>();
+  private lastPinchDistance: number | null = null;
+  private downPosition: { x: number; y: number; time: number } | null = null;
+  private multiTouchUsed = false;
+  private raf = 0;
+  private lastFrame = performance.now();
+  private elapsed = 0;
+  private disposed = false;
+  private currentLabels: ProjectedLabel[] = [];
+  private selectedLandmarkId: string | null = null;
+  private readonly labelItems: LandmarkLabelItem[];
+  private readonly footprints: LandmarkFootprint[];
+  private lastMeasuredFps = 60;
+  private lastErrorText = '';
+
+  constructor(
+    bundle: Atp1Bundle,
+    city: CityContent,
+    cityLandmarks: LandmarkContent[],
+    canvas: HTMLCanvasElement,
+    overlay: HTMLCanvasElement,
+    options: CityViewOptions,
+  ) {
+    this.bundle = bundle;
+    this.city = city;
+    this.landmarks = cityLandmarks.filter((lm) => lm.status !== 'disabled' && lm.status !== 'candidate');
+    this.options = options;
+    this.overlay = overlay;
+    const ctx = overlay.getContext('2d');
+    if (!ctx) throw new Error('2D canvas context is required for labels and minimap');
+    this.ctx = ctx;
+
+    this.footprints = [];
+    for (const lm of this.landmarks) {
+      if (!lm.model) continue;
+      this.footprints.push({
+        position: [lm.position.x, lm.position.y, lm.position.z],
+        yaw: lm.model.yaw ?? 0,
+        localMin: lm.model.bounds.min,
+        localMax: lm.model.bounds.max,
+      });
+    }
+    const pack = bundle.loadMapPack();
+    this.world = new CityWorld(pack, this.footprints);
+    this.minimapCanvas = buildMinimapCanvas(this.world);
+    this.renderer = new AtlasRenderer(this.world, canvas, () => {
+      this.lastErrorText = 'WebGL context lost';
+    });
+
+    this.labelItems = [];
+    for (const lm of this.landmarks) {
+      let pickMin: Vec3;
+      let pickMax: Vec3;
+      if (lm.model) {
+        const lmr = decodeLmr1(bundle.section(lm.model.section));
+        this.renderer.registerLandmarkMesh(
+          lm.id,
+          lmr,
+          [lm.position.x, lm.position.y, lm.position.z],
+          lm.model.yaw ?? 0,
+        );
+        const wb = landmarkWorldBounds(
+          [lm.position.x, lm.position.y, lm.position.z],
+          lm.model.yaw ?? 0,
+          lm.model.bounds.min,
+          lm.model.bounds.max,
+        );
+        pickMin = wb.min;
+        pickMax = wb.max;
+      } else {
+        // Exploration-only landmarks without custom meshes still have a pickable volume around their anchor.
+        pickMin = [lm.position.x - 16, lm.position.y, lm.position.z - 16];
+        pickMax = [lm.position.x + 16, lm.position.y + 26, lm.position.z + 16];
+      }
+      this.pickTargets.push({ id: lm.id, min: pickMin, max: pickMax });
+      this.labelItems.push({
+        id: lm.id,
+        name: lm.name,
+        localName: lm.localName,
+        importance: lm.importance,
+        anchor: [lm.labelAnchor.x, lm.labelAnchor.y, lm.labelAnchor.z],
+      });
+    }
+
+    const wb = city.worldBounds;
+    const bounds: CameraBounds = {
+      minX: wb.minX + 15,
+      maxX: wb.maxX - 15,
+      minZ: wb.minZ + 15,
+      maxZ: wb.maxZ - 15,
+      minY: 0,
+      maxY: 200,
+      minZoomIndex: 0,
+      maxZoomIndex: 5,
+    };
+    this.camera = new OrbitCameraController('quiz', bounds, {
+      reducedMotion: options.reducedMotion,
+      pitch: (42 * Math.PI) / 180,
+      orbitSeconds: 60,
+    });
+    this.cameraMode = 'preview';
+    this.camera.setPreset(
+      {
+        target: [(wb.minX + wb.maxX) * 0.5, 12, (wb.minZ + wb.maxZ) * 0.5],
+        yaw: 0.65,
+        zoomIndex: 0,
+      },
+      { animate: false },
+    );
+    this.camera.setAutoOrbit(true);
+
+    this.bindInputs();
+  }
+
+  setQuizPreset(preset: LandmarkContent['quizCamera'], opts: { autoOrbit?: boolean } = {}): void {
+    if (!preset) return;
+    this.cameraMode = 'quiz';
+    const wb = this.city.worldBounds;
+    this.camera = new OrbitCameraController(
+      'quiz',
+      {
+        minX: wb.minX + 15,
+        maxX: wb.maxX - 15,
+        minZ: wb.minZ + 15,
+        maxZ: wb.maxZ - 15,
+        minY: 0,
+        maxY: 200,
+        minZoomIndex: 0,
+        maxZoomIndex: 5,
+      },
+      {
+        reducedMotion: this.options.reducedMotion,
+        orbitSeconds: preset.orbitSeconds,
+        maxPanRadius: 75,
+      },
+    );
+    this.camera.setPreset(preset, {
+      animate: false,
+      minZoomIndex: preset.minZoomIndex,
+      maxZoomIndex: preset.maxZoomIndex,
+    });
+    this.camera.setAutoOrbit(opts.autoOrbit ?? true);
+    this.camera.setUserInteracting(false);
+  }
+
+  setExplorerPreset(
+    preset: { target: [number, number, number]; yaw: number; zoomIndex: number },
+    animate = false,
+  ): void {
+    if (this.cameraMode !== 'explorer') {
+      const wb = this.city.worldBounds;
+      this.cameraMode = 'explorer';
+      this.camera = new OrbitCameraController(
+        'explorer',
+        {
+          minX: wb.minX + 15,
+          maxX: wb.maxX - 15,
+          minZ: wb.minZ + 15,
+          maxZ: wb.maxZ - 15,
+          minY: 2,
+          maxY: 160,
+          minZoomIndex: -3,
+          maxZoomIndex: 5,
+        },
+        { reducedMotion: this.options.reducedMotion, pitch: (40 * Math.PI) / 180 },
+      );
+    }
+    if (animate) this.camera.focusPreset(preset);
+    else
+      this.camera.setPreset(preset, {
+        animate: false,
+        minZoomIndex: -3,
+        maxZoomIndex: 5,
+      });
+  }
+
+  setPreviewOverview(): void {
+    this.cameraMode = 'preview';
+    this.camera.setAutoOrbit(true);
+    this.camera.setReducedMotion(this.options.reducedMotion);
+  }
+
+  setReducedMotion(value: boolean): void {
+    this.options.reducedMotion = value;
+    this.camera.setReducedMotion(value);
+    this.camera.setAutoOrbit(!value && (this.cameraMode === 'quiz' || this.cameraMode === 'preview'));
+  }
+
+  setLabelsOptions(opts: { labels?: boolean; localNames?: boolean; minimap?: boolean }): void {
+    if (opts.labels !== undefined) this.options.labelsEnabled = opts.labels;
+    if (opts.localNames !== undefined) this.options.localNamesEnabled = opts.localNames;
+    if (opts.minimap !== undefined) this.options.minimapEnabled = opts.minimap;
+  }
+
+  get labelsVisible(): boolean {
+    return this.mode === 'explorer' && this.options.labelsEnabled;
+  }
+
+  get mode(): 'quiz' | 'explorer' | 'preview' {
+    return this.cameraMode;
+  }
+
+  setSelectedLandmark(id: string | null): void {
+    this.selectedLandmarkId = id;
+  }
+
+  zoomOutForHint(landmark: LandmarkContent): void {
+    const q = landmark.quizCamera;
+    if (!q) return;
+    const wideZoom = Math.max(0, q.zoomIndex - 1.25);
+    const wideTarget: [number, number, number] = [
+      landmark.position.x,
+      q.target[1] * 0.85 + landmark.position.y * 0.15,
+      landmark.position.z,
+    ];
+    this.camera.setPreset(
+      {
+        target: wideTarget,
+        yaw: this.camera.getRenderState().cameraYaw,
+        zoomIndex: wideZoom,
+      },
+      {
+        minZoomIndex: Math.min(q.minZoomIndex, wideZoom),
+        maxZoomIndex: q.maxZoomIndex,
+      },
+    );
+  }
+
+  resetExplorerView(): void {
+    this.camera.resetView();
+  }
+
+  nudgeAltitude(delta: number): void {
+    this.camera.nudgeAltitude(delta);
+  }
+
+  private buildInputFrame(dt: number): {
+    moveForward?: number;
+    moveRight?: number;
+    raise?: number;
+    lower?: number;
+    orbitYaw?: number;
+    zoomDelta?: number;
+  } {
+    const k = (code: string): number => (this.keys.has(code) ? 1 : 0);
+    if (this.cameraMode === 'explorer') {
+      return {
+        moveForward: k('KeyW') + k('ArrowUp') - k('KeyS') - k('ArrowDown'),
+        moveRight: k('KeyD') + k('ArrowRight') - k('KeyA') - k('ArrowLeft'),
+        raise: k('Space') + k('PageUp'),
+        lower: k('ControlLeft') + k('ControlRight') + k('Control') + k('PageDown'),
+        orbitYaw: (k('KeyQ') - k('KeyE')) * 1.2 * dt,
+      };
+    }
+    if (this.cameraMode === 'quiz') {
+      return {
+        moveForward: k('KeyW') + k('ArrowUp') - k('KeyS') - k('ArrowDown'),
+        moveRight: k('KeyD') - k('KeyA'),
+        orbitYaw: (k('ArrowLeft') + k('KeyQ') - k('ArrowRight') - k('KeyE')) * 1.25 * dt,
+        zoomDelta: (k('Equal') + k('NumpadAdd') - k('Minus') - k('NumpadSubtract')) * 2.2 * dt,
+      };
+    }
+    return {};
+  }
+
+  start(): void {
+    this.lastFrame = performance.now();
+    const loop = (now: number): void => {
+      if (this.disposed) return;
+      this.raf = requestAnimationFrame(loop);
+      const dt = Math.min(0.1, Math.max(0, (now - this.lastFrame) / 1000));
+      this.lastFrame = now;
+      if (dt > 0.0005) this.lastMeasuredFps = this.lastMeasuredFps * 0.95 + (1 / dt) * 0.05;
+      this.stepAndRender(dt);
+    };
+    this.raf = requestAnimationFrame(loop);
+  }
+
+  stepAndRender(dt: number): void {
+    if (this.disposed) return;
+    this.elapsed += dt;
+    const cam = this.camera.update(dt, this.buildInputFrame(dt));
+    const frame: RenderFrame = {
+      cameraTarget: cam.cameraTarget,
+      cameraYaw: cam.cameraYaw,
+      cameraPitch: (cam.cameraPitch * 180) / Math.PI,
+      zoomIndex: cam.zoomIndex,
+      time: this.elapsed,
+      weather: { rain: 0, snow: 0, wet: 0, night: 0 },
+    };
+    this.renderer.render(frame);
+    this.drawOverlay(cam.cameraTarget);
+  }
+
+  /** Synchronously renders a number of steps (used by automated tests and contact sheets). */
+  renderFrames(count: number, dt = 0.05): void {
+    for (let i = 0; i < count; i++) {
+      this.renderer.prewarmMeshes(4);
+      this.stepAndRender(dt);
+    }
+    this.renderer.gl.finish();
+  }
+
+  private drawOverlay(cameraTarget: Vec3): void {
+    const ratio = Math.min(window.devicePixelRatio || 1, 2);
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+    const targetW = Math.round(width * ratio);
+    const targetH = Math.round(height * ratio);
+    if (this.overlay.width !== targetW || this.overlay.height !== targetH) {
+      this.overlay.width = targetW;
+      this.overlay.height = targetH;
+    }
+    const ctx = this.ctx;
+    ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+    ctx.clearRect(0, 0, width, height);
+    this.currentLabels = [];
+
+    if (this.cameraMode === 'explorer') {
+      if (this.options.labelsEnabled) {
+        const labels = computeVisibleLabels(this.labelItems, (p) => this.renderer.project(p), {
+          viewportWidth: width,
+          viewportHeight: height,
+          cameraTarget,
+          localNames: this.options.localNamesEnabled,
+          maxLabels: 36,
+          margin: 16,
+        });
+        this.currentLabels = labels;
+        const byId = new Map(this.landmarks.map((l) => [l.id, l]));
+        ctx.font = '600 13px system-ui, -apple-system, Segoe UI, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        for (const label of labels) {
+          const lm = byId.get(label.id);
+          const isSelected = label.id === this.selectedLandmarkId;
+          const left = label.x - label.width / 2;
+          const top = label.y - label.height;
+          ctx.fillStyle = isSelected ? 'rgba(35, 30, 16, 0.95)' : 'rgba(13, 12, 18, 0.88)';
+          ctx.strokeStyle = isSelected ? '#ffd35a' : lm?.status === 'quiz-ready' ? '#dcd9cc' : '#7c7a7c';
+          ctx.lineWidth = isSelected ? 2.5 : 1.5;
+          ctx.beginPath();
+          ctx.roundRect(left, top, label.width, label.height, 7);
+          ctx.fill();
+          ctx.stroke();
+          ctx.fillStyle = '#f7f4ea';
+          ctx.fillText(label.text, label.x + 5, top + label.height / 2 + 0.5, label.width - 18);
+          // Non-colour-only status marker: filled diamond for quiz-ready, hollow dot for exploration-only.
+          ctx.beginPath();
+          if (lm?.status === 'quiz-ready') {
+            ctx.moveTo(left + 10, top + label.height / 2 - 4);
+            ctx.lineTo(left + 14, top + label.height / 2);
+            ctx.lineTo(left + 10, top + label.height / 2 + 4);
+            ctx.lineTo(left + 6, top + label.height / 2);
+            ctx.closePath();
+            ctx.fillStyle = '#ffd35a';
+            ctx.fill();
+          } else {
+            ctx.arc(left + 10, top + label.height / 2, 3.5, 0, Math.PI * 2);
+            ctx.strokeStyle = '#dcd9cc';
+            ctx.lineWidth = 1.5;
+            ctx.stroke();
+          }
+          // Small pointer line from label to anchor point.
+          ctx.strokeStyle = 'rgba(247, 244, 234, 0.65)';
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(label.x, label.y);
+          ctx.lineTo(label.x, label.y + 7);
+          ctx.stroke();
+        }
+      }
+
+      if (this.options.minimapEnabled) this.drawMinimap(ctx, width, height, cameraTarget);
+    }
+  }
+
+  private drawMinimap(ctx: CanvasRenderingContext2D, width: number, height: number, target: Vec3): void {
+    const size = Math.round(clamp(Math.min(width, height) * 0.2, 110, 180));
+    const mx = width - size - 16;
+    const my = height - size - 16;
+    ctx.fillStyle = 'rgba(13, 12, 18, 0.92)';
+    ctx.fillRect(mx - 4, my - 4, size + 8, size + 8);
+    ctx.strokeStyle = '#dcd9cc';
+    ctx.lineWidth = 1.5;
+    ctx.strokeRect(mx - 4, my - 4, size + 8, size + 8);
+    ctx.drawImage(this.minimapCanvas, mx, my, size, size);
+    const wb = this.city.worldBounds;
+    const toMap = (x: number, z: number): [number, number] => [
+      mx + ((x - wb.minX) / (wb.maxX - wb.minX)) * size,
+      my + ((z - wb.minZ) / (wb.maxZ - wb.minZ)) * size,
+    ];
+    for (const lm of this.landmarks) {
+      const [px, py] = toMap(lm.position.x, lm.position.z);
+      ctx.beginPath();
+      ctx.arc(px, py, lm.id === this.selectedLandmarkId ? 4.5 : 2.8, 0, Math.PI * 2);
+      ctx.fillStyle = lm.status === 'quiz-ready' ? '#ffd35a' : '#a4bccb';
+      ctx.fill();
+      ctx.strokeStyle = '#0d0c12';
+      ctx.lineWidth = 1;
+      ctx.stroke();
+    }
+    const [cx, cy] = toMap(target[0], target[2]);
+    ctx.strokeStyle = '#f7f4ea';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(cx - 7, cy);
+    ctx.lineTo(cx + 7, cy);
+    ctx.moveTo(cx, cy - 7);
+    ctx.lineTo(cx, cy + 7);
+    ctx.stroke();
+    // North indicator (world -z is north, mapped to top of minimap).
+    ctx.fillStyle = '#0d0c12';
+    ctx.fillRect(mx + 3, my + 3, 19, 18);
+    ctx.fillStyle = '#f7f4ea';
+    ctx.font = 'bold 12px system-ui, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('N', mx + 12.5, my + 12.5);
+  }
+
+  private isInteractiveCanvasTarget(target: EventTarget | null): boolean {
+    return target === this.renderer.canvas;
+  }
+
+  private bindInputs(): void {
+    const canvas = this.renderer.canvas;
+    window.addEventListener('keydown', this.onKeyDown);
+    window.addEventListener('keyup', this.onKeyUp);
+    window.addEventListener('blur', this.onBlur);
+    canvas.addEventListener('pointerdown', this.onPointerDown);
+    canvas.addEventListener('pointermove', this.onPointerMove);
+    canvas.addEventListener('pointerup', this.onPointerUp);
+    canvas.addEventListener('pointercancel', this.onPointerUp);
+    canvas.addEventListener('wheel', this.onWheel, { passive: false });
+    canvas.addEventListener('contextmenu', this.onContextMenu);
+  }
+
+  private onContextMenu = (event: Event): void => event.preventDefault();
+
+  private onKeyDown = (event: KeyboardEvent): void => {
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    const target = event.target as HTMLElement | null;
+    const tag = target?.tagName;
+    const isControl = tag === 'BUTTON' || tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA';
+    if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') return;
+    if (isControl && (event.code === 'Space' || event.code.startsWith('Arrow'))) return;
+    if (this.cameraMode === 'quiz' || this.cameraMode === 'explorer') {
+      if (
+        /^(KeyW|KeyA|KeyS|KeyD|KeyQ|KeyE|Space|Arrow|Equal|Minus|NumpadAdd|NumpadSubtract|PageUp|PageDown|Control)/.test(
+          event.code,
+        )
+      ) {
+        if (event.code !== 'Space' || !isControl) event.preventDefault();
+        this.keys.add(event.code);
+        if (event.key === 'Control') this.keys.add('Control');
+      }
+    }
+  };
+
+  private onKeyUp = (event: KeyboardEvent): void => {
+    this.keys.delete(event.code);
+    if (event.key === 'Control') this.keys.delete('Control');
+  };
+
+  private onBlur = (): void => {
+    this.keys.clear();
+    this.pointers.clear();
+  };
+
+  private onPointerDown = (event: PointerEvent): void => {
+    if (!this.isInteractiveCanvasTarget(event.target)) return;
+    this.pointers.set(event.pointerId, { x: event.clientX, y: event.clientY, button: event.button });
+    try {
+      this.renderer.canvas.setPointerCapture(event.pointerId);
+    } catch {
+      // Pointer capture is optional in synthetic test environments.
+    }
+    this.camera.setUserInteracting(true);
+    if (this.pointers.size === 1) {
+      this.downPosition = { x: event.clientX, y: event.clientY, time: performance.now() };
+      this.multiTouchUsed = false;
+    } else if (this.pointers.size >= 2) {
+      this.multiTouchUsed = true;
+      this.lastPinchDistance = this.pinchDistance();
+    }
+  };
+
+  private pinchDistance(): number | null {
+    const pts = [...this.pointers.values()];
+    if (pts.length < 2) return null;
+    return Math.hypot(pts[0]!.x - pts[1]!.x, pts[0]!.y - pts[1]!.y);
+  }
+
+  private onPointerMove = (event: PointerEvent): void => {
+    const prev = this.pointers.get(event.pointerId);
+    if (!prev) return;
+    const dx = event.clientX - prev.x;
+    const dy = event.clientY - prev.y;
+    prev.x = event.clientX;
+    prev.y = event.clientY;
+
+    if (this.pointers.size >= 2) {
+      const dist = this.pinchDistance();
+      if (this.lastPinchDistance !== null && dist !== null)
+        this.camera.zoomBy((dist - this.lastPinchDistance) * 0.012);
+      this.lastPinchDistance = dist;
+      this.camera.panByScreen(dx * 0.5, dy * 0.5, window.innerHeight, this.renderer.getViewHeight());
+      return;
+    }
+
+    const isPan = prev.button === 2 || prev.button === 1 || event.shiftKey;
+    if (isPan) {
+      this.camera.panByScreen(dx, dy, window.innerHeight, this.renderer.getViewHeight());
+    } else if (this.cameraMode === 'explorer') {
+      this.camera.orbitBy(dx * 0.006, dy * 0.003);
+    } else {
+      this.camera.orbitBy(dx * 0.006, 0);
+    }
+  };
+
+  private onPointerUp = (event: PointerEvent): void => {
+    this.pointers.delete(event.pointerId);
+    if (this.pointers.size === 0) this.camera.setUserInteracting(false);
+    if (this.pointers.size < 2) this.lastPinchDistance = null;
+
+    const moved = this.downPosition
+      ? Math.hypot(event.clientX - this.downPosition.x, event.clientY - this.downPosition.y)
+      : Infinity;
+    const elapsed = this.downPosition ? performance.now() - this.downPosition.time : Infinity;
+    const isClick =
+      this.cameraMode === 'explorer' &&
+      event.button === 0 &&
+      !this.multiTouchUsed &&
+      moved < 8 &&
+      elapsed < 700 &&
+      this.isInteractiveCanvasTarget(event.target);
+    this.downPosition = null;
+    if (!isClick) return;
+
+    const rect = this.renderer.canvas.getBoundingClientRect();
+    const x = event.clientX - rect.left;
+    const y = event.clientY - rect.top;
+    const labelHit = this.options.labelsEnabled ? pickLabelAtPoint(this.currentLabels, x, y, 44) : null;
+    if (labelHit) {
+      this.options.onLandmarkPicked(labelHit);
+      return;
+    }
+    const ray = this.renderer.rayFromScreen(x, y);
+    const landmarkHit = pickLandmarkAtRay(ray, this.pickTargets);
+    if (landmarkHit) this.options.onLandmarkPicked(landmarkHit);
+  };
+
+  private onWheel = (event: WheelEvent): void => {
+    event.preventDefault();
+    this.camera.zoomBy(event.deltaY < 0 ? 0.35 : -0.35);
+  };
+
+  /** Offline camera framing and line-of-sight occlusion check for contact-sheet validation. */
+  measureLandmarkView(landmark: LandmarkContent): ContactViewMetrics {
+    const lm = landmark;
+    const min = lm.model
+      ? landmarkWorldBounds(
+          [lm.position.x, lm.position.y, lm.position.z],
+          lm.model.yaw ?? 0,
+          lm.model.bounds.min,
+          lm.model.bounds.max,
+        )
+      : {
+          min: [lm.position.x - 10, lm.position.y, lm.position.z - 10] as Vec3,
+          max: [lm.position.x + 10, lm.position.y + 25, lm.position.z + 10] as Vec3,
+        };
+    const corners: Vec3[] = [];
+    for (const x of [min.min[0], min.max[0]])
+      for (const y of [min.min[1], min.max[1]])
+        for (const z of [min.min[2], min.max[2]]) corners.push([x, y, z]);
+    const projected = corners.map((c) => this.renderer.project(c));
+    const xs = projected.map((p) => p[0]);
+    const ys = projected.map((p) => p[1]);
+    const w = this.renderer.canvas.clientWidth || window.innerWidth;
+    const h = this.renderer.canvas.clientHeight || window.innerHeight;
+    const insideCount = projected.filter((p) => p[0] >= 0 && p[0] <= w && p[1] >= 0 && p[1] <= h).length;
+
+    // Eye position consistent with renderer's orthographic camera placement.
+    const st = this.camera.getRenderState();
+    const eye: Vec3 = [
+      st.cameraTarget[0] + Math.sin(st.cameraYaw) * Math.cos(st.cameraPitch) * 380,
+      st.cameraTarget[1] + Math.sin(st.cameraPitch) * 380,
+      st.cameraTarget[2] + Math.cos(st.cameraYaw) * Math.cos(st.cameraPitch) * 380,
+    ];
+    let sampleCount = 0;
+    let clearCount = 0;
+    // Sample points along the landmark's central core and upper silhouette.
+    const cx = (min.min[0] + min.max[0]) * 0.5;
+    const cz = (min.min[2] + min.max[2]) * 0.5;
+    const heightSpan = min.max[1] - min.min[1];
+    const samples: Vec3[] = [
+      [cx, min.min[1] + heightSpan * 0.95, cz],
+      [cx, min.min[1] + heightSpan * 0.65, cz],
+      [min.min[0] + (min.max[0] - min.min[0]) * 0.2, min.min[1] + heightSpan * 0.6, cz],
+      [min.max[0] - (min.max[0] - min.min[0]) * 0.2, min.min[1] + heightSpan * 0.6, cz],
+      [cx, min.min[1] + heightSpan * 0.8, min.min[2] + (min.max[2] - min.min[2]) * 0.25],
+      [cx, min.min[1] + heightSpan * 0.8, min.max[2] - (min.max[2] - min.min[2]) * 0.25],
+    ];
+    for (const s of samples) {
+      sampleCount++;
+      if (this.world.lineOfSight(eye, s, 1.2)) clearCount++;
+    }
+    return {
+      cornersInViewportFraction: insideCount / corners.length,
+      unobstructedSampleFraction: sampleCount ? clearCount / sampleCount : 1,
+      minX: Math.round(Math.min(...xs)),
+      maxX: Math.round(Math.max(...xs)),
+      minY: Math.round(Math.min(...ys)),
+      maxY: Math.round(Math.max(...ys)),
+      drawCalls: this.renderer.stats.drawCalls,
+      glError: this.renderer.gl.getError(),
+    };
+  }
+
+  get snapshotInfo() {
+    return {
+      cityId: this.city.id,
+      mode: this.mode,
+      labelsVisible: this.labelsVisible,
+      visibleLabels: this.currentLabels.map((l) => l.id),
+      visibleLabelTexts: this.currentLabels.map((l) => l.text),
+      cameraYaw: this.camera.getRenderState().cameraYaw,
+      drawCalls: this.renderer.stats.drawCalls,
+      gpuMeshCount: this.renderer.gpuMeshCount,
+      registeredLandmarks: this.renderer.registeredLandmarkCount,
+      fps: Math.round(this.lastMeasuredFps),
+      cameraTarget: this.camera.getRenderState().cameraTarget,
+      zoomIndex: this.camera.getRenderState().zoomIndex,
+      error: this.lastErrorText,
+    };
+  }
+
+  dispose(): void {
+    if (this.disposed) return;
+    this.disposed = true;
+    cancelAnimationFrame(this.raf);
+    window.removeEventListener('keydown', this.onKeyDown);
+    window.removeEventListener('keyup', this.onKeyUp);
+    window.removeEventListener('blur', this.onBlur);
+    const canvas = this.renderer.canvas;
+    canvas.removeEventListener('pointerdown', this.onPointerDown);
+    canvas.removeEventListener('pointermove', this.onPointerMove);
+    canvas.removeEventListener('pointerup', this.onPointerUp);
+    canvas.removeEventListener('pointercancel', this.onPointerUp);
+    canvas.removeEventListener('wheel', this.onWheel);
+    canvas.removeEventListener('contextmenu', this.onContextMenu);
+    this.renderer.clearLandmarkMeshes();
+    this.renderer.dispose();
+    this.keys.clear();
+    this.pointers.clear();
+  }
+}
