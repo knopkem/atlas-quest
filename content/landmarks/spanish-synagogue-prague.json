@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "spanish-synagogue-prague",
+  "cityId": "prague-old-town",
+  "name": "Spanish Synagogue",
+  "localName": "Španělská synagoga",
+  "aliases": ["Španělská synagoga", "Spanish Synagogue (Prague)"],
+  "countryCode": "CZ",
+  "category": "synagogue",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 80,
+  "position": {
+    "x": 1.4,
+    "y": 0,
+    "z": -285.9
+  },
+  "wgs84": {
+    "lon": 14.420833,
+    "lat": 50.090361
+  },
+  "labelAnchor": {
+    "x": 1.4,
+    "y": 39,
+    "z": -285.9
+  },
+  "explorerCamera": {
+    "target": [1.4, 15, -285.9],
+    "yaw": 0.1,
+    "zoomIndex": 1
+  },
+  "summary": "The Spanish Synagogue is a former Reform synagogue in Prague's Josefov district, completed in 1868 in an ornate Moorish Revival style. It was built on the site of the presumed oldest synagogue in Prague, traditionally known as the Old School. Its cubic block, small domed corner towers and central dome create an unmistakable eastern silhouette among Josefov's streets. Since 1955 it has served as a museum administered by the Jewish Museum in Prague.",
+  "fact": "A small park beside the synagogue holds a modern statue of Franz Kafka created by sculptor Jaroslav Róna.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Spanish_Synagogue_(Prague)",
+      "title": "Spanish Synagogue (Prague)",
+      "language": "en",
+      "revision": "1383366837",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q990003",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 29,
+  "model": {
+    "section": "landmarks/spanish-synagogue-prague.lmr",
+    "bounds": {
+      "min": [-14.3, 0, -13.325],
+      "max": [14.3, 36.6, 22.2]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-f576c0b1031e",
+    "sourceSha256": "f576c0b1031e227d852ff06838e4f2aef0ebd2f7d4b6899bbecb17c5a10e2208",
+    "validated": true,
+    "yaw": 0
+  },
+  "quizCamera": {
+    "target": [1.4, 15, -285.9],
+    "yaw": 0.65,
+    "zoomIndex": 2,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 5,
+    "validated": true
+  }
+}

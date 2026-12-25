@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "berlin-cathedral",
+  "cityId": "berlin-mitte",
+  "name": "Berlin Cathedral",
+  "localName": "Berliner Dom",
+  "aliases": ["Berliner Dom", "Cathedral of Berlin"],
+  "countryCode": "DE",
+  "category": "cathedral",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 97,
+  "position": {
+    "x": 748,
+    "y": 0,
+    "z": -178
+  },
+  "wgs84": {
+    "lon": 13.401111,
+    "lat": 52.519167
+  },
+  "labelAnchor": {
+    "x": 748,
+    "y": 106,
+    "z": -178
+  },
+  "explorerCamera": {
+    "target": [748, 44, -178],
+    "yaw": -1.05,
+    "zoomIndex": 0
+  },
+  "summary": "Berlin Cathedral stands on the Lustgarten on Museum Island as the city’s most monumental domed church silhouette. The present building was erected from 1894 to 1905 under Emperor William II to plans by Julius Raschdorff in Renaissance and Baroque Revival forms, replacing an earlier baroque cathedral. A massive green copper dome on a colonnaded drum rises above four smaller corner cupolas. Described as Germany’s largest Protestant church, it also houses the dynastic burial crypt of the Hohenzollerns.",
+  "fact": "The Hohenzollern crypt beneath Berlin Cathedral covers almost the entire basement of the building.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Berlin_Cathedral",
+      "title": "Berlin Cathedral",
+      "language": "en",
+      "revision": "1392903592",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q154563",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 94,
+  "model": {
+    "section": "landmarks/berlin-cathedral.lmr",
+    "bounds": {
+      "min": [-42, 0, -42],
+      "max": [42, 102.2, 45.22]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-30545acea78a",
+    "sourceSha256": "30545acea78a4b19d23ba17d25da4f81450f83c3b22a019b023d709c56364f6d",
+    "validated": true,
+    "yaw": -1.5708
+  },
+  "quizCamera": {
+    "target": [748, 30, -178],
+    "yaw": -1.38,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "landmarkId": "estates-theatre",
+  "cityId": "prague-old-town",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-landmarks-v1.0.0",
+  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -1.5708,
+  "positionLocal": {
+    "x": 203,
+    "z": 204.5
+  },
+  "scaleNote": "Neoclassical west-front theatre ~40 m wide with 3-arched portico and pediment to 26 m plus rooftop sculpture.",
+  "triangleCount": 1330,
+  "boundsLocal": {
+    "min": [-20.75, 0, -28],
+    "max": [20.75, 28.84, 21.59]
+  },
+  "references": [
+    {
+      "title": "Estates Theatre",
+      "url": "https://en.wikipedia.org/wiki/Estates_Theatre"
+    },
+    {
+      "title": "OSM relation 5012258 Stavovské divadlo footprint centre (203.0, 204.5)",
+      "url": "https://www.openstreetmap.org/relation/5012258"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

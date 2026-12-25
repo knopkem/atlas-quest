@@ -1,0 +1,34 @@
+{
+  "landmarkId": "old-town-hall-tower",
+  "cityId": "prague-old-town",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-landmarks-v1.0.0",
+  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0,
+  "positionLocal": {
+    "x": -9.3,
+    "z": 83.8
+  },
+  "scaleNote": "70 m Gothic tower height; OSM tower footprint 12×12 m centred on tower shaft; local origin at tower base.",
+  "triangleCount": 2478,
+  "boundsLocal": {
+    "min": [-7.2, 0, -7.2],
+    "max": [7.2, 70.7, 7.2]
+  },
+  "references": [
+    {
+      "title": "Old Town Hall (Prague)",
+      "url": "https://en.wikipedia.org/wiki/Old_Town_Hall_(Prague)"
+    },
+    {
+      "title": "OSM Radniční věž footprint (way 391354925 / building parts, height tags 52–60 m plus roof)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

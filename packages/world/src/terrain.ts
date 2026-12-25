@@ -1,5 +1,5 @@
 import type { MapManifest, TerrainChunkData } from '@atlas/map-format';
-import { clamp, type SeededRandom } from '@atlas/core';
+import { clamp } from '@atlas/core';
 import { MeshBuilder, type VertexColor } from './mesh';
 
 export const GroundKind = {
@@ -63,11 +63,8 @@ export class Terrain {
   readonly minX: number;
   readonly minZ: number;
   readonly heights: Float32Array;
-  readonly originalHeights: Float32Array;
-  readonly originalKinds: Uint8Array;
   readonly sourceBrightness: Float32Array;
   readonly kinds: Uint8Array;
-  readonly scorch: Uint8Array;
   readonly dirtyChunks = new Set<string>();
 
   constructor(manifest: MapManifest, chunks: TerrainChunkData[]) {
@@ -80,7 +77,6 @@ export class Terrain {
     const count = this.width * this.rows;
     this.heights = new Float32Array(count);
     this.kinds = new Uint8Array(count);
-    this.scorch = new Uint8Array(count);
     for (const chunk of chunks) {
       const startX = chunk.cx * this.chunkCells;
       const startZ = chunk.cz * this.chunkCells;
@@ -103,8 +99,6 @@ export class Terrain {
         this.sourceBrightness[index] = 0.6 + (source & 15) * 0.05;
       }
     }
-    this.originalHeights = this.heights.slice();
-    this.originalKinds = this.kinds.slice();
     this.markAllDirty();
   }
 
@@ -116,16 +110,6 @@ export class Terrain {
     }
   }
 
-  private markDirtyCells(x0: number, z0: number, x1: number, z1: number): void {
-    const c0x = Math.max(0, Math.floor(x0 / this.chunkCells) - 1);
-    const c1x = Math.min(Math.ceil(this.width / this.chunkCells) - 1, Math.floor(x1 / this.chunkCells) + 1);
-    const c0z = Math.max(0, Math.floor(z0 / this.chunkCells) - 1);
-    const c1z = Math.min(Math.ceil(this.rows / this.chunkCells) - 1, Math.floor(z1 / this.chunkCells) + 1);
-    for (let cz = c0z; cz <= c1z; cz++) {
-      for (let cx = c0x; cx <= c1x; cx++) this.dirtyChunks.add(`${cx},${cz}`);
-    }
-  }
-
   index(x: number, z: number): number {
     const ix = clamp(Math.floor(x), 0, this.width - 1);
     const iz = clamp(Math.floor(z), 0, this.rows - 1);
@@ -133,7 +117,9 @@ export class Terrain {
   }
 
   rawHeight(x: number, z: number): number {
-    return this.heights[this.index(x, z)]!;
+    const gx = Math.floor((x - this.minX) / this.cellSize);
+    const gz = Math.floor((z - this.minZ) / this.cellSize);
+    return this.heights[this.index(gx, gz)]!;
   }
 
   height(x: number, z: number): number {
@@ -157,67 +143,6 @@ export class Terrain {
     if (kind < GroundKind.ReferenceBase) return kind;
     const source = kind - GroundKind.ReferenceBase;
     return REFERENCE_LOGICAL[source] ?? GroundKind.Grass;
-  }
-
-  crater(x: number, z: number, radius: number, depth: number, random: SeededRandom): void {
-    const cx = Math.floor((x - this.minX) / this.cellSize);
-    const cz = Math.floor((z - this.minZ) / this.cellSize);
-    const extent = Math.ceil((radius + 1.5) / this.cellSize);
-    const x0 = Math.max(1, cx - extent);
-    const x1 = Math.min(this.width - 2, cx + extent);
-    const z0 = Math.max(1, cz - extent);
-    const z1 = Math.min(this.rows - 2, cz + extent);
-    for (let j = z0; j <= z1; j++) {
-      for (let i = x0; i <= x1; i++) {
-        const wx = this.minX + (i + 0.5) * this.cellSize;
-        const wz = this.minZ + (j + 0.5) * this.cellSize;
-        const distance = Math.hypot(wx - x, wz - z) + random.range(-0.25, 0.25);
-        const index = j * this.width + i;
-        if (distance < radius) {
-          const falloff = 1 - (distance * distance) / (radius * radius);
-          this.heights[index] = Math.max(-2.5, Math.round((this.heights[index]! - depth * falloff) * 4) / 4);
-          this.scorch[index] = Math.max(
-            this.scorch[index]!,
-            Math.round(220 * (1 - (0.5 * distance) / radius)),
-          );
-        } else if (distance < radius + 0.8) {
-          this.scorch[index] = Math.max(this.scorch[index]!, Math.round(random.range(20, 90)));
-          if (random.next() < 0.45) this.heights[index] = Math.min(20, this.heights[index]! + 0.25);
-        }
-      }
-    }
-    this.markDirtyCells(x0, z0, x1, z1);
-  }
-
-  addRubble(x: number, z: number, radius: number, amount: number): void {
-    const cx = Math.floor((x - this.minX) / this.cellSize);
-    const cz = Math.floor((z - this.minZ) / this.cellSize);
-    const extent = Math.max(1, Math.ceil(radius / this.cellSize));
-    const x0 = Math.max(1, cx - extent);
-    const x1 = Math.min(this.width - 2, cx + extent);
-    const z0 = Math.max(1, cz - extent);
-    const z1 = Math.min(this.rows - 2, cz + extent);
-    for (let j = z0; j <= z1; j++) {
-      for (let i = x0; i <= x1; i++) {
-        const wx = this.minX + (i + 0.5) * this.cellSize;
-        const wz = this.minZ + (j + 0.5) * this.cellSize;
-        const distance = Math.hypot(wx - x, wz - z);
-        if (distance > radius) continue;
-        const index = j * this.width + i;
-        const addition = amount * (1 - distance / (radius + 0.01));
-        this.heights[index] = Math.min(this.originalHeights[index]! + 3.2, this.heights[index]! + addition);
-        if (this.heights[index] > this.originalHeights[index]! + 0.15) this.kinds[index] = GroundKind.Rubble;
-        this.scorch[index] = 0;
-      }
-    }
-    this.markDirtyCells(x0, z0, x1, z1);
-  }
-
-  reset(): void {
-    this.heights.set(this.originalHeights);
-    this.kinds.set(this.originalKinds);
-    this.scorch.fill(0);
-    this.markAllDirty();
   }
 
   chunkMesh(cx: number, cz: number): { vertices: Float32Array; indices: Uint32Array } {
@@ -252,12 +177,7 @@ export class Terrain {
           kind >= GroundKind.ReferenceBase
             ? { r: brightness, g: brightness, b: brightness }
             : (COLORS[kind] ?? COLORS[0]!);
-        const burned = this.scorch[z * this.width + x]! / 255;
-        const color: VertexColor = {
-          r: baseColor.r * (1 - burned * 0.75),
-          g: baseColor.g * (1 - burned * 0.8),
-          b: baseColor.b * (1 - burned * 0.8),
-        };
+        const color: VertexColor = baseColor;
         builder.quad(
           [x0, height, z1],
           [x1, height, z1],

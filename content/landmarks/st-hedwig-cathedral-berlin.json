@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "st-hedwig-cathedral-berlin",
+  "cityId": "berlin-mitte",
+  "name": "St. Hedwig's Cathedral",
+  "localName": "St.-Hedwigs-Kathedrale",
+  "aliases": ["St. Hedwig Kathedrale", "St Hedwig's Cathedral Berlin"],
+  "countryCode": "DE",
+  "category": "cathedral",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 80,
+  "position": {
+    "x": 328,
+    "y": 0,
+    "z": 191.8
+  },
+  "wgs84": {
+    "lon": 13.394722,
+    "lat": 52.515833
+  },
+  "labelAnchor": {
+    "x": 328,
+    "y": 48,
+    "z": 191.8
+  },
+  "explorerCamera": {
+    "target": [328, 19, 191.8],
+    "yaw": -0.4,
+    "zoomIndex": 1
+  },
+  "summary": "St. Hedwig's Cathedral is the Catholic cathedral of the Archdiocese of Berlin, standing on Bebelplatz in the historic centre. Dedicated to Hedwig of Silesia, it was built from 1747 to 1773 on the orders of Frederick the Great to Baroque plans by Georg Wenzeslaus von Knobelsdorff. Its circular domed drum and columned curved portico give it the character of a classical rotunda. Severely damaged during the Second World War, its interior was restored between 1952 and 1963 in a modernist style.",
+  "fact": "Its consecration on 1 November 1773 was officiated by Bishop Ignacy Krasicki, a close friend of Frederick the Great.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/St._Hedwig%27s_Cathedral",
+      "title": "St. Hedwig's Cathedral",
+      "language": "en",
+      "revision": "1388163054",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q170123",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 46,
+  "model": {
+    "section": "landmarks/st-hedwig-cathedral-berlin.lmr",
+    "bounds": {
+      "min": [-20.575, 0, -18.2],
+      "max": [20.575, 44.2, 24.893]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-dd253f14f03c",
+    "sourceSha256": "dd253f14f03ca76a12316e5725044d80d17889e85c262fa34b4974571eaace62",
+    "validated": true,
+    "yaw": 0
+  },
+  "quizCamera": {
+    "target": [328, 19, 191.8],
+    "yaw": 0.35,
+    "zoomIndex": 2,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 4,
+    "validated": true
+  }
+}

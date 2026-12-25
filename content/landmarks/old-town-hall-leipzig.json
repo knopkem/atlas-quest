@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "old-town-hall-leipzig",
+  "cityId": "leipzig-center",
+  "name": "Old Town Hall",
+  "localName": "Altes Rathaus",
+  "aliases": ["Altes Rathaus Leipzig", "Leipzig Old Town Hall"],
+  "countryCode": "DE",
+  "category": "town-hall",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 95,
+  "position": {
+    "x": -80.1,
+    "y": 7.25,
+    "z": -63.8
+  },
+  "wgs84": {
+    "lon": 12.3754,
+    "lat": 51.3403
+  },
+  "labelAnchor": {
+    "x": -80.1,
+    "y": 55.3,
+    "z": -63.8
+  },
+  "explorerCamera": {
+    "target": [-80.1, 23.25, -63.8],
+    "yaw": -1.2,
+    "zoomIndex": 0
+  },
+  "summary": "Leipzig's Old Town Hall dominates the eastern side of the Market square with one of Germany's most celebrated Renaissance civic facades. Its two-storey block is about 93 metres long along the square but only about 21 metres deep, topped by an exceptionally steep roof with dormers and crowned by a clock tower shifted noticeably to one side. A long Latin inscription painted in 1672 runs beneath the roof line. The mayor's administration moved out in 1905.",
+  "fact": "Its market-side facade is roughly 93 metres long yet only about 21 metres deep, making it far longer than it is wide.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Leipzig)",
+      "title": "Altes Rathaus (Leipzig)",
+      "language": "de",
+      "revision": "265683393",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q439431",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 94,
+  "model": {
+    "section": "landmarks/old-town-hall-leipzig.lmr",
+    "bounds": {
+      "min": [-47.1, 0, -10.9],
+      "max": [47.1, 42.7, 12.64]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-0edc68c41c60",
+    "sourceSha256": "0edc68c41c60e312cb7277c0ab073f20ee33388ca51460adc4bdbca5cadfc60e",
+    "validated": true,
+    "yaw": -1.6
+  },
+  "quizCamera": {
+    "target": [-80.1, 24.3, -63.8],
+    "yaw": -1.52,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 3,
+    "validated": true
+  }
+}

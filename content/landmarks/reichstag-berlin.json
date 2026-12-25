@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "reichstag-berlin",
+  "cityId": "berlin-mitte",
+  "name": "Reichstag Building",
+  "localName": "Reichstagsgebäude",
+  "aliases": ["Reichstagsgebäude", "Reichstag"],
+  "countryCode": "DE",
+  "category": "parliament",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 99,
+  "position": {
+    "x": -940.2,
+    "y": 0,
+    "z": -121.7
+  },
+  "wgs84": {
+    "lon": 13.376111,
+    "lat": 52.518611
+  },
+  "labelAnchor": {
+    "x": -940.2,
+    "y": 51.5,
+    "z": -121.7
+  },
+  "explorerCamera": {
+    "target": [-940.2, 20, -121.7],
+    "yaw": -1.2,
+    "zoomIndex": 0
+  },
+  "summary": "The Reichstag building on Platz der Republik is a Neo-Renaissance parliament house constructed between 1884 and 1894 to plans by Paul Wallot and today serves as the seat of the German Bundestag. Four heavy corner towers frame a broad stone facade whose west front is dominated by a columned portico. Above the roof rises a modern walk-in glass dome added during Norman Foster’s reconstruction, offering a panoramic view of Berlin and letting daylight into the plenary chamber below.",
+  "fact": "Its four corner towers symbolise the four German kingdoms at unification: Prussia, Bavaria, Saxony and Württemberg.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Reichstag_building",
+      "title": "Reichstag building",
+      "language": "en",
+      "revision": "1393068683",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q151897",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 112,
+  "model": {
+    "section": "landmarks/reichstag-berlin.lmr",
+    "bounds": {
+      "min": [-56.5, 0, -60.5],
+      "max": [56.5, 48, 60.5]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-f9612d46af5d",
+    "sourceSha256": "f9612d46af5d29731551cd93842e2a895d6ebe6daf5fc491e94d15bd27ce9d18",
+    "validated": true,
+    "yaw": -1.5708
+  },
+  "quizCamera": {
+    "target": [-940.2, 8, -121.7],
+    "yaw": -1.46,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 4,
+    "validated": true
+  }
+}

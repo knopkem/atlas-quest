@@ -1,0 +1,34 @@
+{
+  "landmarkId": "st-thomas-church-leipzig",
+  "cityId": "leipzig-center",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-landmarks-v1.0.0",
+  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.12,
+  "positionLocal": {
+    "x": -272,
+    "z": 52.5
+  },
+  "scaleNote": "Late-Gothic hall church 76 m long, nave width 25 m, 68 m west tower with pointed Baroque spire (verified heights).",
+  "triangleCount": 928,
+  "boundsLocal": {
+    "min": [-33.6, 0, -13.25],
+    "max": [49, 68.3, 13.25]
+  },
+  "references": [
+    {
+      "title": "St. Thomas Church, Leipzig (76 m length, tower 68 m, 25 m wide nave)",
+      "url": "https://en.wikipedia.org/wiki/St._Thomas_Church,_Leipzig"
+    },
+    {
+      "title": "OSM Thomaskirche way 41803555 footprint",
+      "url": "https://www.openstreetmap.org/way/41803555"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

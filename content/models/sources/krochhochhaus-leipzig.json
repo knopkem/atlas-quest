@@ -1,0 +1,34 @@
+{
+  "landmarkId": "krochhochhaus-leipzig",
+  "cityId": "leipzig-center",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-landmarks-v1.0.0",
+  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -1.5708,
+  "positionLocal": {
+    "x": 234.8,
+    "z": -14.1
+  },
+  "scaleNote": "12-storey 22×16 m block to 43 m with rooftop clock pavilion, three bells and two bellmen figures.",
+  "triangleCount": 2794,
+  "boundsLocal": {
+    "min": [-11.7, 0, -8.7],
+    "max": [11.7, 43.1, 8.7]
+  },
+  "references": [
+    {
+      "title": "Kroch High-rise (43 m, 12 storeys, 1927/28, clock, bells and two 3.3 m bellmen figures)",
+      "url": "https://en.wikipedia.org/wiki/Kroch_High-rise"
+    },
+    {
+      "title": "OSM Kroch-Hochhaus way 125212973 footprint (22×16 m)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "church-of-our-lady-before-tyn",
+  "cityId": "prague-old-town",
+  "name": "Church of Our Lady before Týn",
+  "localName": "Kostel Panny Marie před Týnem",
+  "aliases": ["Kostel Matky Boží před Týnem", "Týn Church"],
+  "countryCode": "CZ",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 98,
+  "position": {
+    "x": 135.75,
+    "y": 0,
+    "z": 9.11
+  },
+  "wgs84": {
+    "lon": 14.4227,
+    "lat": 50.08771
+  },
+  "labelAnchor": {
+    "x": 135.75,
+    "y": 84,
+    "z": 9.11
+  },
+  "explorerCamera": {
+    "target": [135.75, 32, 9.11],
+    "yaw": -0.85,
+    "zoomIndex": 0
+  },
+  "summary": "The Church of Our Lady before Týn is a Gothic church and one of the most recognisable silhouettes of Prague's Old Town. It has served as the principal church of this quarter since the fourteenth century. Its two monumental spires rise about 80 metres above the narrow streets around Týn, framing a steeply pitched roof and pointed front gable. From almost anywhere on Old Town Square, its twin dark Gothic crowns dominate the surrounding Baroque and Renaissance rooftops.",
+  "fact": "Each of Týn's 80-metre towers is crowned by eight smaller spires arranged in two layers of four.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_before_T%C3%BDn",
+      "title": "Church of Our Lady before Týn",
+      "language": "en",
+      "revision": "1387176792",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1453427",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 58,
+  "model": {
+    "section": "landmarks/church-of-our-lady-before-tyn.lmr",
+    "bounds": {
+      "min": [-15.75, 0, -27],
+      "max": [15.75, 81.3, 27]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-e6d7203c28c3",
+    "sourceSha256": "e6d7203c28c38062714e41a47aa882f75ab8aaf3149df1291a6175e34e9d8c80",
+    "validated": true,
+    "yaw": -1.244
+  },
+  "quizCamera": {
+    "target": [135.75, 38, 9.11],
+    "yaw": -1.1,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 4,
+    "validated": true
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "old-town-hall-tower",
+  "cityId": "prague-old-town",
+  "name": "Old Town Hall Tower",
+  "localName": "Staroměstská radnice",
+  "aliases": ["Staroměstská radnice", "Prague Old Town Hall Tower"],
+  "countryCode": "CZ",
+  "category": "tower",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 100,
+  "position": {
+    "x": -9.3,
+    "y": 0,
+    "z": 83.8
+  },
+  "wgs84": {
+    "lon": 14.420607,
+    "lat": 50.087108
+  },
+  "labelAnchor": {
+    "x": -9.3,
+    "y": 74,
+    "z": 83.8
+  },
+  "explorerCamera": {
+    "target": [-9.3, 30, 83.8],
+    "yaw": 0.4,
+    "zoomIndex": 1
+  },
+  "summary": "The Old Town Hall Tower rises above Prague's Old Town Square as part of the medieval town hall complex assembled from former patrician houses. Completed in 1364 and once the highest tower in Prague, its Gothic stone shaft was left largely unchanged through later centuries. It carries the town hall's famous medieval astronomical clock, whose mechanical figures still perform at the stroke of every hour. Fire in May 1945 destroyed adjoining wings, leaving the tower as the complex's defining landmark.",
+  "fact": "The tower was completed in 1364 and was the highest tower in Prague in the Middle Ages.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Old_Town_Hall_(Prague)",
+      "title": "Old Town Hall (Prague)",
+      "language": "en",
+      "revision": "1382561100",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2332231",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 20,
+  "model": {
+    "section": "landmarks/old-town-hall-tower.lmr",
+    "bounds": {
+      "min": [-7.2, 0, -7.2],
+      "max": [7.2, 70.7, 7.2]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-43e434e7b947",
+    "sourceSha256": "43e434e7b947ed7f3984f179b1b6963413ea4b104bb2d9e877c92e63766b806c",
+    "validated": true,
+    "yaw": 0
+  },
+  "quizCamera": {
+    "target": [-9.3, 29, 83.8],
+    "yaw": 0.82,
+    "zoomIndex": 2,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 4,
+    "validated": true
+  }
+}

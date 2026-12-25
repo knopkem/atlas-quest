@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "museum-of-fine-arts-leipzig",
+  "cityId": "leipzig-center",
+  "name": "Museum of Fine Arts, Leipzig",
+  "localName": "Museum der bildenden Künste",
+  "aliases": ["Museum der Bildenden Künste Leipzig", "Leipzig Fine Arts Museum"],
+  "countryCode": "DE",
+  "category": "museum",
+  "status": "exploration-only",
+  "difficulty": 4,
+  "importance": 70,
+  "position": {
+    "x": -58.21,
+    "y": 4.75,
+    "z": -294.67
+  },
+  "wgs84": {
+    "lon": 12.375662,
+    "lat": 51.34245
+  },
+  "labelAnchor": {
+    "x": -58.21,
+    "y": 36.75,
+    "z": -294.67
+  },
+  "explorerCamera": {
+    "target": [-58.21, 18.75, -294.67],
+    "yaw": 0.7,
+    "zoomIndex": 1
+  },
+  "summary": "The Museum der bildenden Künste, or Museum of Fine Arts, is a major art museum in Leipzig, Saxony, whose collections cover artworks from the Late Middle Ages through to modern art. In the city model its anchor marks the museum complex north of Leipzig’s historic Market square, where a large modern glazed block contrasts with the older surrounding streets and merchant courtyards. Together with the nearby churches and civic halls, it marks the cultural heart of Leipzig’s city centre.",
+  "fact": "The museum’s collections range chronologically from the Late Middle Ages all the way to modern art.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Museum_der_bildenden_K%C3%BCnste",
+      "title": "Museum der bildenden Künste",
+      "language": "en",
+      "revision": "1392049388",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q566661",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 22
+}

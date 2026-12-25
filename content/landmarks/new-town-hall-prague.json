@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "new-town-hall-prague",
+  "cityId": "prague-old-town",
+  "name": "New Town Hall, Prague",
+  "localName": "Nová radnice",
+  "aliases": ["Nová radnice (Praha)", "Prague New City Hall"],
+  "countryCode": "CZ",
+  "category": "town-hall",
+  "status": "exploration-only",
+  "difficulty": 3,
+  "importance": 75,
+  "position": {
+    "x": -206.9,
+    "y": 0,
+    "z": 66.72
+  },
+  "wgs84": {
+    "lon": 14.4179,
+    "lat": 50.0872
+  },
+  "labelAnchor": {
+    "x": -206.9,
+    "y": 32,
+    "z": 66.72
+  },
+  "explorerCamera": {
+    "target": [-206.9, 14, 66.72],
+    "yaw": 0.7,
+    "zoomIndex": 1
+  },
+  "summary": "Prague's New City Hall (Nová radnice) is the central administrative building of the Czech capital, standing on the east side of Mariánské náměstí in the Old Town directly opposite the historic Clementinum complex. Despite its name, it should not be confused with the older town hall of Prague's New Town. Since 1945 it has served as the seat of Prague City Hall, the City Council, the City Assembly and the Mayor of Prague.",
+  "fact": "Nová radnice stands on the east side of Mariánské náměstí, directly across from the Clementinum.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/New_City_Hall_(Prague)",
+      "title": "New City Hall (Prague)",
+      "language": "en",
+      "revision": "1364545740",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q12041278",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 22
+}

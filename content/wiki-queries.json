@@ -1,0 +1,230 @@
+{
+  "queries": [
+    {
+      "id": "old-town-hall-tower",
+      "qid": "Q2332231",
+      "name": "Old Town Hall Tower",
+      "enTitle": "Old Town Hall (Prague)",
+      "localLang": "cs",
+      "category": "tower",
+      "difficulty": 1,
+      "importance": 100
+    },
+    {
+      "id": "church-of-our-lady-before-tyn",
+      "qid": "Q1453427",
+      "name": "Church of Our Lady before Týn",
+      "localLang": "cs",
+      "category": "church",
+      "difficulty": 1,
+      "importance": 98
+    },
+    {
+      "id": "st-nicholas-church-old-town",
+      "qid": "Q2595999",
+      "name": "Church of St. Nicholas, Old Town",
+      "localLang": "cs",
+      "category": "church",
+      "difficulty": 2,
+      "importance": 88
+    },
+    {
+      "id": "estates-theatre",
+      "qid": "Q521155",
+      "name": "Estates Theatre",
+      "localLang": "cs",
+      "category": "theatre",
+      "difficulty": 3,
+      "importance": 84
+    },
+    {
+      "id": "st-james-church-prague",
+      "qid": "Q970834",
+      "name": "Church of Saint James the Greater",
+      "localLang": "cs",
+      "category": "church",
+      "difficulty": 2,
+      "importance": 82
+    },
+    {
+      "id": "spanish-synagogue-prague",
+      "qid": "Q990003",
+      "name": "Spanish Synagogue",
+      "localLang": "cs",
+      "category": "synagogue",
+      "difficulty": 3,
+      "importance": 80
+    },
+    {
+      "id": "new-town-hall-prague",
+      "qid": "Q12041278",
+      "name": "New Town Hall, Prague",
+      "localLang": "cs",
+      "category": "town-hall",
+      "difficulty": 3,
+      "importance": 75
+    },
+    {
+      "id": "rudolfinum-prague",
+      "qid": "Q1130137",
+      "name": "Rudolfinum",
+      "localLang": "cs",
+      "category": "concert-hall",
+      "difficulty": 3,
+      "importance": 76
+    },
+
+    {
+      "id": "old-town-hall-leipzig",
+      "qid": "Q439431",
+      "name": "Old Town Hall",
+      "enTitle": "Old Town Hall, Leipzig",
+      "localLang": "de",
+      "category": "town-hall",
+      "difficulty": 2,
+      "importance": 95
+    },
+    {
+      "id": "st-thomas-church-leipzig",
+      "qid": "Q170402",
+      "name": "St. Thomas Church",
+      "enTitle": "St. Thomas Church, Leipzig",
+      "localLang": "de",
+      "category": "church",
+      "difficulty": 2,
+      "importance": 94
+    },
+    {
+      "id": "st-nicholas-church-leipzig",
+      "qid": "Q694286",
+      "name": "St. Nicholas Church",
+      "enTitle": "St. Nicholas Church, Leipzig",
+      "localLang": "de",
+      "category": "church",
+      "difficulty": 2,
+      "importance": 92
+    },
+    {
+      "id": "krochhochhaus-leipzig",
+      "qid": "Q1789670",
+      "name": "Kroch High-rise",
+      "localLang": "de",
+      "category": "tower",
+      "difficulty": 3,
+      "importance": 78
+    },
+    {
+      "id": "city-hochhaus-leipzig",
+      "qid": "Q471329",
+      "name": "City-Hochhaus Leipzig",
+      "localLang": "de",
+      "category": "tower",
+      "difficulty": 2,
+      "importance": 86
+    },
+    {
+      "id": "paulinum-leipzig",
+      "qid": "Q2063901",
+      "name": "Paulinum",
+      "localLang": "de",
+      "category": "university",
+      "difficulty": 4,
+      "importance": 76
+    },
+    {
+      "id": "museum-of-fine-arts-leipzig",
+      "qid": "Q566661",
+      "name": "Museum of Fine Arts, Leipzig",
+      "enTitle": "Museum der bildenden Künste",
+      "localLang": "de",
+      "category": "museum",
+      "difficulty": 4,
+      "importance": 70
+    },
+    {
+      "id": "alte-handelsboerse-leipzig",
+      "qid": "Q435606",
+      "name": "Old Stock Exchange, Leipzig",
+      "enTitle": "Alte Handelsbörse",
+      "localLang": "de",
+      "category": "historic-building",
+      "difficulty": 4,
+      "importance": 68
+    },
+
+    {
+      "id": "brandenburg-gate",
+      "qid": "Q82425",
+      "name": "Brandenburg Gate",
+      "localLang": "de",
+      "category": "city-gate",
+      "difficulty": 1,
+      "importance": 100
+    },
+    {
+      "id": "reichstag-berlin",
+      "qid": "Q151897",
+      "name": "Reichstag Building",
+      "enTitle": "Reichstag building",
+      "localLang": "de",
+      "category": "parliament",
+      "difficulty": 1,
+      "importance": 99
+    },
+    {
+      "id": "berlin-cathedral",
+      "qid": "Q154563",
+      "name": "Berlin Cathedral",
+      "localLang": "de",
+      "category": "cathedral",
+      "difficulty": 1,
+      "importance": 97
+    },
+    {
+      "id": "french-cathedral-berlin",
+      "qid": "Q315694",
+      "name": "French Cathedral",
+      "localLang": "de",
+      "category": "church",
+      "difficulty": 2,
+      "importance": 86
+    },
+    {
+      "id": "konzerthaus-berlin",
+      "qid": "Q702548",
+      "name": "Konzerthaus Berlin",
+      "localLang": "de",
+      "category": "concert-hall",
+      "difficulty": 3,
+      "importance": 84
+    },
+    {
+      "id": "st-hedwig-cathedral-berlin",
+      "qid": "Q170123",
+      "name": "St. Hedwig's Cathedral",
+      "enTitle": "St. Hedwig's Cathedral",
+      "localLang": "de",
+      "category": "cathedral",
+      "difficulty": 3,
+      "importance": 80
+    },
+    {
+      "id": "altes-museum-berlin",
+      "qid": "Q156722",
+      "name": "Altes Museum",
+      "localLang": "de",
+      "category": "museum",
+      "difficulty": 3,
+      "importance": 82
+    },
+    {
+      "id": "alte-nationalgalerie-berlin",
+      "qid": "Q162111",
+      "name": "Alte Nationalgalerie",
+      "localLang": "de",
+      "category": "museum",
+      "difficulty": 4,
+      "importance": 78
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "konzerthaus-berlin",
+  "cityId": "berlin-mitte",
+  "name": "Konzerthaus Berlin",
+  "localName": "Konzerthaus Berlin",
+  "aliases": ["Schauspielhaus Berlin", "Konzerthaus am Gendarmenmarkt"],
+  "countryCode": "DE",
+  "category": "concert-hall",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 84,
+  "position": {
+    "x": 125.5,
+    "y": 0,
+    "z": 435.8
+  },
+  "wgs84": {
+    "lon": 13.392222,
+    "lat": 52.513611
+  },
+  "labelAnchor": {
+    "x": 125.5,
+    "y": 36,
+    "z": 435.8
+  },
+  "explorerCamera": {
+    "target": [125.5, 13, 435.8],
+    "yaw": -1.5,
+    "zoomIndex": 1
+  },
+  "summary": "The Konzerthaus Berlin stands on the Gendarmenmarkt square in the Mitte district and is the home of the Konzerthausorchester Berlin. It was originally built as a theatre and operated from 1818 to 1821 as the Schauspielhaus Berlin, later bearing names including Theater am Gendarmenmarkt and Komödie. Its temple-like portico, triangular pediment and rooftop sculpture group reflect its neoclassical origins. After the Second World War it became a concert hall, receiving its present name in 1994.",
+  "fact": "It began life in 1818 as the Schauspielhaus and did not receive its present name, Konzerthaus Berlin, until 1994.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Konzerthaus_Berlin",
+      "title": "Konzerthaus Berlin",
+      "language": "en",
+      "revision": "1389957958",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q702548",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 62,
+  "model": {
+    "section": "landmarks/konzerthaus-berlin.lmr",
+    "bounds": {
+      "min": [-40.1, 0, -26],
+      "max": [40.1, 32.22, 25.5]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-d64ea0135162",
+    "sourceSha256": "d64ea01351626be9c33c6142e4631f0e05a998e2525f808f6ad795d40fe5243d",
+    "validated": true,
+    "yaw": -1.5708
+  },
+  "quizCamera": {
+    "target": [125.5, 13, 435.8],
+    "yaw": -1.18,
+    "zoomIndex": 2,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 4,
+    "validated": true
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "landmarkId": "reichstag-berlin",
+  "cityId": "berlin-mitte",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-landmarks-v1.0.0",
+  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -1.5708,
+  "positionLocal": {
+    "x": -940.2,
+    "z": -121.7
+  },
+  "scaleNote": "Parliament block ~110×80 m oriented N–S, west portico facing Platz der Republik (local +z), glass dome to ~47 m.",
+  "triangleCount": 2624,
+  "boundsLocal": {
+    "min": [-56.5, 0, -60.5],
+    "max": [56.5, 48, 60.5]
+  },
+  "references": [
+    {
+      "title": "Reichstag building (Neo-Renaissance 1884–1894 by Paul Wallot, four corner towers, Foster glass dome)",
+      "url": "https://en.wikipedia.org/wiki/Reichstag_building"
+    },
+    {
+      "title": "OSM corner tower and dome footprint (dome centre -940.7, -121.3)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

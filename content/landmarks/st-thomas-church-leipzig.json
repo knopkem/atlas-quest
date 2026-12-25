@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "st-thomas-church-leipzig",
+  "cityId": "leipzig-center",
+  "name": "St. Thomas Church",
+  "localName": "Thomaskirche",
+  "aliases": ["Thomaskirche Leipzig", "St. Thomas Church (Leipzig)"],
+  "countryCode": "DE",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 94,
+  "position": {
+    "x": -272,
+    "y": 6.5,
+    "z": 52.5
+  },
+  "wgs84": {
+    "lon": 12.372586,
+    "lat": 51.339292
+  },
+  "labelAnchor": {
+    "x": -272,
+    "y": 78.5,
+    "z": 52.5
+  },
+  "explorerCamera": {
+    "target": [-272, 32.5, 52.5],
+    "yaw": -2.8,
+    "zoomIndex": 0
+  },
+  "summary": "St. Thomas Church is a Lutheran late-Gothic hall church on the western side of central Leipzig. Measuring about 76 metres in length with a 25-metre-wide nave and an 18-metre wall height, its most prominent vertical accent is a 68-metre western tower crowned by a pointed Baroque spire. Martin Luther preached here in 1539. The church is closely linked with Johann Sebastian Bach and the Thomanerchor, a boys' choir likely founded as early as 1212.",
+  "fact": "Johann Sebastian Bach served as Thomaskantor here from 1723 until his death in 1750 and is buried inside the church.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/St._Thomas_Church,_Leipzig",
+      "title": "St. Thomas Church, Leipzig",
+      "language": "en",
+      "revision": "1392892538",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q170402",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 76,
+  "model": {
+    "section": "landmarks/st-thomas-church-leipzig.lmr",
+    "bounds": {
+      "min": [-33.6, 0, -13.25],
+      "max": [49, 68.3, 13.25]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-f0c85b0cf151",
+    "sourceSha256": "f0c85b0cf1517e8ab08029624140387d2d86f9dc7b3fc2f4d3e489e5b4ee7455",
+    "validated": true,
+    "yaw": 0.12
+  },
+  "quizCamera": {
+    "target": [-272, 33.5, 52.5],
+    "yaw": 2.95,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 4,
+    "validated": true
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "brandenburg-gate",
+  "cityId": "berlin-mitte",
+  "name": "Brandenburg Gate",
+  "localName": "Brandenburger Tor",
+  "aliases": ["Brandenburger Tor", "Brandenburg Gate Berlin"],
+  "countryCode": "DE",
+  "category": "city-gate",
+  "status": "quiz-ready",
+  "difficulty": 1,
+  "importance": 100,
+  "position": {
+    "x": -832.1,
+    "y": 0,
+    "z": 136.2
+  },
+  "wgs84": {
+    "lon": 13.377722,
+    "lat": 52.516272
+  },
+  "labelAnchor": {
+    "x": -832.1,
+    "y": 30,
+    "z": 136.2
+  },
+  "explorerCamera": {
+    "target": [-832.1, 12, 136.2],
+    "yaw": 1.25,
+    "zoomIndex": 2
+  },
+  "summary": "The Brandenburg Gate is an eighteenth-century neoclassical monument built from 1788 to 1791 on the orders of King Frederick William II to designs by royal architect Carl Gotthard Langhans. Five arched passages are framed by Doric columns, and the attic is crowned by the bronze quadriga sculpture of Johann Gottfried Schadow. The gate separates Pariser Platz on the east from Platz des 18. März and the Tiergarten on the west, marking the western end of Unter den Linden.",
+  "fact": "The Berlin Wall closed the Brandenburg Gate for nearly three decades until the crossing reopened on 22 December 1989.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Brandenburg_Gate",
+      "title": "Brandenburg Gate",
+      "language": "en",
+      "revision": "1393177690",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q82425",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 74,
+  "model": {
+    "section": "landmarks/brandenburg-gate.lmr",
+    "bounds": {
+      "min": [-45.6, 0, -8.9],
+      "max": [45.6, 26.1, 6.9]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-0f6520fc6bc0",
+    "sourceSha256": "0f6520fc6bc0ca7e8d3ef0bd504134338de087b447be769fef4ac3525b7ed29c",
+    "validated": true,
+    "yaw": 1.5708
+  },
+  "quizCamera": {
+    "target": [-832.1, 12, 136.2],
+    "yaw": 1.44,
+    "zoomIndex": 2,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 5,
+    "validated": true
+  }
+}

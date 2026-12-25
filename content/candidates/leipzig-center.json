@@ -1,0 +1,3571 @@
+{
+  "cityId": "leipzig-center",
+  "generatedAt": "2026-12-25T09:49:46.986Z",
+  "policy": "candidates-only: human review and explicit modelling required",
+  "count": 184,
+  "candidates": [
+    {
+      "id": "osm-node-13840500870",
+      "name": "Aussichtsplattform Panorama-Tower",
+      "status": "candidate",
+      "position": {
+        "x": -182.92,
+        "y": 0,
+        "z": 176.9
+      },
+      "wgs84": {
+        "lon": 12.3738667,
+        "lat": 51.3382091
+      },
+      "tags": {
+        "tourism": "viewpoint"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-1442588243",
+      "name": "Fürstenerker",
+      "status": "candidate",
+      "position": {
+        "x": -108.72,
+        "y": 0,
+        "z": 14.59
+      },
+      "wgs84": {
+        "lon": 12.3749348,
+        "lat": 51.3396688
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-1449130154",
+      "name": "mb",
+      "status": "candidate",
+      "position": {
+        "x": 196.98,
+        "y": 0,
+        "z": 255.62
+      },
+      "wgs84": {
+        "lon": 12.3793358,
+        "lat": 51.3375012
+      },
+      "tags": {
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-401788374",
+      "name": "Central Kabarett",
+      "status": "candidate",
+      "position": {
+        "x": -203.85,
+        "y": 0,
+        "z": -132.84
+      },
+      "wgs84": {
+        "lon": 12.3735653,
+        "lat": 51.3409947
+      },
+      "tags": {
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-5268705221",
+      "name": "ehem. Bowlingtreff",
+      "status": "candidate",
+      "position": {
+        "x": 12.11,
+        "y": 0,
+        "z": 460.58
+      },
+      "wgs84": {
+        "lon": 12.3766744,
+        "lat": 51.3356579
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-5274867224",
+      "name": "Goldener Schuh",
+      "status": "candidate",
+      "position": {
+        "x": -70.62,
+        "y": 0,
+        "z": 7.46
+      },
+      "wgs84": {
+        "lon": 12.3754833,
+        "lat": 51.3397329
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-5938243885",
+      "name": "Kupfersaal",
+      "status": "candidate",
+      "position": {
+        "x": 35.29,
+        "y": 0,
+        "z": 200.42
+      },
+      "wgs84": {
+        "lon": 12.377008,
+        "lat": 51.3379976
+      },
+      "tags": {
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-891854876",
+      "name": "Kabarett Theater SanftWut",
+      "status": "candidate",
+      "position": {
+        "x": -71.67,
+        "y": 0,
+        "z": 84.61
+      },
+      "wgs84": {
+        "lon": 12.3754683,
+        "lat": 51.3390391
+      },
+      "tags": {
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-node-9967383917",
+      "name": "Specks Hof",
+      "status": "candidate",
+      "position": {
+        "x": 64.62,
+        "y": 0,
+        "z": -60.48
+      },
+      "wgs84": {
+        "lon": 12.3774302,
+        "lat": 51.3403439
+      },
+      "tags": {
+        "tourism": "attraction"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-1111197571",
+      "name": "Grimmaischer Steinweg",
+      "status": "candidate",
+      "position": {
+        "x": 488.54,
+        "y": 0,
+        "z": 167.62
+      },
+      "wgs84": {
+        "lon": 12.383533100000001,
+        "lat": 51.3382926
+      },
+      "tags": {
+        "wikipedia": "de:Grimmaischer Steinweg"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-11826268",
+      "name": "Grimmaischer Steinweg",
+      "status": "candidate",
+      "position": {
+        "x": 399.73,
+        "y": 0,
+        "z": 138.45
+      },
+      "wgs84": {
+        "lon": 12.3822545,
+        "lat": 51.3385549
+      },
+      "tags": {
+        "wikipedia": "de:Grimmaischer Steinweg"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-1203908574",
+      "name": "Gottschedstraße",
+      "status": "candidate",
+      "position": {
+        "x": -381.18,
+        "y": 0,
+        "z": -0.24
+      },
+      "wgs84": {
+        "lon": 12.3710125,
+        "lat": 51.3398022
+      },
+      "tags": {
+        "wikipedia": "de:Gottschedstraße (Leipzig)"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-1229272276",
+      "name": "Martin-Luther-Ring",
+      "status": "candidate",
+      "position": {
+        "x": -119.21,
+        "y": 0,
+        "z": 401.07
+      },
+      "wgs84": {
+        "lon": 12.3747839,
+        "lat": 51.3361931
+      },
+      "tags": {
+        "wikipedia": "de:Petersstraße (Leipzig)"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-1323054890",
+      "name": "Pleißemühlgraben",
+      "status": "candidate",
+      "position": {
+        "x": -438.92,
+        "y": 0,
+        "z": 188.03
+      },
+      "wgs84": {
+        "lon": 12.3701813,
+        "lat": 51.338109
+      },
+      "tags": {
+        "wikipedia": "de:Pleißemühlgraben"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-1323054891",
+      "name": "Pleißemühlgraben",
+      "status": "candidate",
+      "position": {
+        "x": -432.42,
+        "y": 0,
+        "z": 226.19
+      },
+      "wgs84": {
+        "lon": 12.3702748,
+        "lat": 51.3377658
+      },
+      "tags": {
+        "wikipedia": "de:Pleißemühlgraben"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-206892574",
+      "name": "Gottschedstraße",
+      "status": "candidate",
+      "position": {
+        "x": -368.21,
+        "y": 0,
+        "z": 8.9
+      },
+      "wgs84": {
+        "lon": 12.3711992,
+        "lat": 51.33972
+      },
+      "tags": {
+        "wikipedia": "de:Gottschedstraße (Leipzig)"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-210446463",
+      "name": "Grimmaischer Steinweg",
+      "status": "candidate",
+      "position": {
+        "x": 486.22,
+        "y": 0,
+        "z": 167
+      },
+      "wgs84": {
+        "lon": 12.3834996,
+        "lat": 51.3382981
+      },
+      "tags": {
+        "wikipedia": "de:Grimmaischer Steinweg"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-22946719",
+      "name": "Petersstraße",
+      "status": "candidate",
+      "position": {
+        "x": -98.31,
+        "y": 0,
+        "z": 318.5
+      },
+      "wgs84": {
+        "lon": 12.3750847,
+        "lat": 51.3369357
+      },
+      "tags": {
+        "wikipedia": "de:Petersstraße (Leipzig)"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-23040430",
+      "name": "Pleißemühlgraben",
+      "status": "candidate",
+      "position": {
+        "x": -388.5,
+        "y": 0,
+        "z": 33.09
+      },
+      "wgs84": {
+        "lon": 12.3709072,
+        "lat": 51.3395024
+      },
+      "tags": {
+        "wikipedia": "de:Pleißemühlgraben"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-253313623",
+      "name": "Petersstraße",
+      "status": "candidate",
+      "position": {
+        "x": -140.43,
+        "y": 0,
+        "z": -13.03
+      },
+      "wgs84": {
+        "lon": 12.3744784,
+        "lat": 51.3399172
+      },
+      "tags": {
+        "wikipedia": "de:Petersstraße (Leipzig)"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-253332005",
+      "name": "Hainstraße",
+      "status": "candidate",
+      "position": {
+        "x": -187.44,
+        "y": 0,
+        "z": -214.91
+      },
+      "wgs84": {
+        "lon": 12.3738016,
+        "lat": 51.3417327
+      },
+      "tags": {
+        "wikipedia": "de:Hainstraße (Leipzig)"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-269782735",
+      "name": "Ranstädter Steinweg",
+      "status": "candidate",
+      "position": {
+        "x": -418.04,
+        "y": 0,
+        "z": -481.52
+      },
+      "wgs84": {
+        "lon": 12.3704819,
+        "lat": 51.3441304
+      },
+      "tags": {
+        "wikipedia": "de:Ranstädter Steinweg"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-326302337",
+      "name": "Gottschedstraße",
+      "status": "candidate",
+      "position": {
+        "x": -396.24,
+        "y": 0,
+        "z": -6.89
+      },
+      "wgs84": {
+        "lon": 12.3707957,
+        "lat": 51.33986193333334
+      },
+      "tags": {
+        "wikipedia": "de:Gottschedstraße (Leipzig)"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-380114014",
+      "name": "Martin-Luther-Ring",
+      "status": "candidate",
+      "position": {
+        "x": -113.7,
+        "y": 0,
+        "z": 384.66
+      },
+      "wgs84": {
+        "lon": 12.374863233333334,
+        "lat": 51.33634063333333
+      },
+      "tags": {
+        "wikipedia": "de:Petersstraße (Leipzig)"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-4293847",
+      "name": "Gottschedstraße",
+      "status": "candidate",
+      "position": {
+        "x": -441.72,
+        "y": 0,
+        "z": -26.6
+      },
+      "wgs84": {
+        "lon": 12.370141,
+        "lat": 51.3400392
+      },
+      "tags": {
+        "wikipedia": "de:Gottschedstraße (Leipzig)"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-4310323",
+      "name": "Hainstraße",
+      "status": "candidate",
+      "position": {
+        "x": -161.14,
+        "y": 0,
+        "z": -151.51
+      },
+      "wgs84": {
+        "lon": 12.3741802,
+        "lat": 51.3411626
+      },
+      "tags": {
+        "wikipedia": "de:Hainstraße (Leipzig)"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-4493056",
+      "name": "Ranstädter Steinweg",
+      "status": "candidate",
+      "position": {
+        "x": -404.04,
+        "y": 0,
+        "z": -510.22
+      },
+      "wgs84": {
+        "lon": 12.3706835,
+        "lat": 51.3443885
+      },
+      "tags": {
+        "wikipedia": "de:Ranstädter Steinweg"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-45444562",
+      "name": "Theaterhaus „Schille“",
+      "status": "candidate",
+      "position": {
+        "x": -479.88,
+        "y": 0,
+        "z": 221.27
+      },
+      "wgs84": {
+        "lon": 12.3695917,
+        "lat": 51.3378101
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "theatre"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-49603104",
+      "name": "Gottschedstraße",
+      "status": "candidate",
+      "position": {
+        "x": -369.13,
+        "y": 0,
+        "z": 4.53
+      },
+      "wgs84": {
+        "lon": 12.371186,
+        "lat": 51.3397593
+      },
+      "tags": {
+        "wikipedia": "de:Gottschedstraße (Leipzig)"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-502801678",
+      "name": "Pleißemühlgraben",
+      "status": "candidate",
+      "position": {
+        "x": -374.7,
+        "y": 0,
+        "z": -35.77
+      },
+      "wgs84": {
+        "lon": 12.37110585,
+        "lat": 51.34012165
+      },
+      "tags": {
+        "wikipedia": "de:Pleißemühlgraben"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-503139479",
+      "name": "Ranstädter Steinweg",
+      "status": "candidate",
+      "position": {
+        "x": -494.07,
+        "y": 0,
+        "z": -485.7
+      },
+      "wgs84": {
+        "lon": 12.3693874,
+        "lat": 51.344168
+      },
+      "tags": {
+        "wikipedia": "de:Ranstädter Steinweg"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-640856872",
+      "name": "Gottschedstraße",
+      "status": "candidate",
+      "position": {
+        "x": -431.21,
+        "y": 0,
+        "z": -22.04
+      },
+      "wgs84": {
+        "lon": 12.3702923,
+        "lat": 51.33999825
+      },
+      "tags": {
+        "wikipedia": "de:Gottschedstraße (Leipzig)"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-642998827",
+      "name": "Ranstädter Steinweg",
+      "status": "candidate",
+      "position": {
+        "x": -496.16,
+        "y": 0,
+        "z": -471.68
+      },
+      "wgs84": {
+        "lon": 12.3693573,
+        "lat": 51.3440419
+      },
+      "tags": {
+        "wikipedia": "de:Ranstädter Steinweg"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-676888623",
+      "name": "Thüringer Hof",
+      "status": "candidate",
+      "position": {
+        "x": -187.52,
+        "y": 0,
+        "z": 160.97
+      },
+      "wgs84": {
+        "lon": 12.3738005,
+        "lat": 51.33835235
+      },
+      "tags": {
+        "building": "apartments",
+        "wikipedia": "de:Thüringer Hof (Leipzig)"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-7947556",
+      "name": "Petersstraße",
+      "status": "candidate",
+      "position": {
+        "x": -102.41,
+        "y": 0,
+        "z": 287.71
+      },
+      "wgs84": {
+        "lon": 12.3750257,
+        "lat": 51.3372126
+      },
+      "tags": {
+        "wikipedia": "de:Petersstraße (Leipzig)"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "osm-way-866753890",
+      "name": "Ranstädter Steinweg",
+      "status": "candidate",
+      "position": {
+        "x": -496.16,
+        "y": 0,
+        "z": -471.68
+      },
+      "wgs84": {
+        "lon": 12.3693573,
+        "lat": 51.3440419
+      },
+      "tags": {
+        "wikipedia": "de:Ranstädter Steinweg"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q101406570",
+      "name": "Wirtschaftswissenschaftliche Fakultät",
+      "status": "candidate",
+      "position": {
+        "x": 146.73,
+        "y": 0,
+        "z": 50.83
+      },
+      "wgs84": {
+        "lon": 12.37861235,
+        "lat": 51.33934287500001
+      },
+      "tags": {
+        "building": "university",
+        "wikidata": "Q101406570"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1025601",
+      "name": "Café Felsche",
+      "status": "candidate",
+      "position": {
+        "x": 212.85,
+        "y": 0,
+        "z": 51.44
+      },
+      "wgs84": {
+        "lon": 12.37956425,
+        "lat": 51.33933735
+      },
+      "tags": {
+        "building": "office",
+        "wikidata": "Q1025601",
+        "height": "28"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q103896581",
+      "name": "academixer-Keller",
+      "status": "candidate",
+      "position": {
+        "x": 55.1,
+        "y": 0,
+        "z": 203.9
+      },
+      "wgs84": {
+        "lon": 12.3772932,
+        "lat": 51.3379663
+      },
+      "tags": {
+        "amenity": "theatre",
+        "wikidata": "Q103896581"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q104640976",
+      "name": "Max Reger",
+      "status": "candidate",
+      "position": {
+        "x": 254.35,
+        "y": 0,
+        "z": 341.99
+      },
+      "wgs84": {
+        "lon": 12.3801617,
+        "lat": 51.3367244
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q104640976"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q106872154",
+      "name": "Sparkassenmuseum",
+      "status": "candidate",
+      "position": {
+        "x": -172.84,
+        "y": 0,
+        "z": 413.17
+      },
+      "wgs84": {
+        "lon": 12.3740118,
+        "lat": 51.3360843
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikidata": "Q106872154"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111125193",
+      "name": "Groners Hostel",
+      "status": "candidate",
+      "position": {
+        "x": -130.95,
+        "y": 0,
+        "z": -257.38
+      },
+      "wgs84": {
+        "lon": 12.3746149,
+        "lat": 51.3421147
+      },
+      "tags": {
+        "tourism": "hostel",
+        "wikidata": "Q111125193"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111388036",
+      "name": "NH Leipzig Zentrum",
+      "status": "candidate",
+      "position": {
+        "x": -207.23,
+        "y": 0,
+        "z": 353.71
+      },
+      "wgs84": {
+        "lon": 12.3735167,
+        "lat": 51.336619
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111388036"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111388178",
+      "name": "Adina Apartment Hotel Leipzig",
+      "status": "candidate",
+      "position": {
+        "x": 72.84,
+        "y": 0,
+        "z": -327.46
+      },
+      "wgs84": {
+        "lon": 12.3775486,
+        "lat": 51.3427449
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111388178"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111388524",
+      "name": "Seaside Park",
+      "status": "candidate",
+      "position": {
+        "x": 177.53,
+        "y": 0,
+        "z": -13.82
+      },
+      "wgs84": {
+        "lon": 12.3790557,
+        "lat": 51.3399243
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111388524"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111389949",
+      "name": "Marriott",
+      "status": "candidate",
+      "position": {
+        "x": 32.18,
+        "y": 0,
+        "z": -393.07
+      },
+      "wgs84": {
+        "lon": 12.3769632,
+        "lat": 51.343335
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111389949"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111389950",
+      "name": "Motel One Leipzig-Nikolaikirche",
+      "status": "candidate",
+      "position": {
+        "x": 83.31,
+        "y": 0,
+        "z": -114.24
+      },
+      "wgs84": {
+        "lon": 12.377699400000001,
+        "lat": 51.34082735
+      },
+      "tags": {
+        "building": "hotel",
+        "tourism": "hotel",
+        "wikidata": "Q111389950"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q111851628",
+      "name": "Capri by Fraser",
+      "status": "candidate",
+      "position": {
+        "x": 272.31,
+        "y": 0,
+        "z": -247.04
+      },
+      "wgs84": {
+        "lon": 12.3804202,
+        "lat": 51.3420217
+      },
+      "tags": {
+        "tourism": "hotel",
+        "wikidata": "Q111851628"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q115773747",
+      "name": "Wünschmanns Hof",
+      "status": "candidate",
+      "position": {
+        "x": -341.81,
+        "y": 0,
+        "z": -154.91
+      },
+      "wgs84": {
+        "lon": 12.37157925,
+        "lat": 51.3411931
+      },
+      "tags": {
+        "building": "office",
+        "wikidata": "Q115773747"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q117027787",
+      "name": "Trias",
+      "status": "candidate",
+      "position": {
+        "x": -340.55,
+        "y": 0,
+        "z": 262.18
+      },
+      "wgs84": {
+        "lon": 12.37159745,
+        "lat": 51.33744215
+      },
+      "tags": {
+        "building": "office",
+        "wikidata": "Q117027787"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1194590",
+      "name": "Jahrhundertschritt",
+      "status": "candidate",
+      "position": {
+        "x": 20.47,
+        "y": 0,
+        "z": -214.91
+      },
+      "wgs84": {
+        "lon": 12.3767947,
+        "lat": 51.3417327
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikipedia": "de:Der Jahrhundertschritt",
+        "wikidata": "Q1194590"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q125422917",
+      "name": "Schrödterhaus",
+      "status": "candidate",
+      "position": {
+        "x": -6.01,
+        "y": 0,
+        "z": 261.28
+      },
+      "wgs84": {
+        "lon": 12.376413549999999,
+        "lat": 51.3374503
+      },
+      "tags": {
+        "building": "office",
+        "wikidata": "Q125422917"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q125879424",
+      "name": "Gerhard Rudolf Deußing",
+      "status": "candidate",
+      "position": {
+        "x": -304.84,
+        "y": 0,
+        "z": -262.85
+      },
+      "wgs84": {
+        "lon": 12.3721115,
+        "lat": 51.3421639
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q125879424"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q125879461",
+      "name": "Frieda Loni Deußing",
+      "status": "candidate",
+      "position": {
+        "x": -304.85,
+        "y": 0,
+        "z": -262.68
+      },
+      "wgs84": {
+        "lon": 12.3721114,
+        "lat": 51.3421623
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q125879461"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q125879856",
+      "name": "Günther Frankenthal",
+      "status": "candidate",
+      "position": {
+        "x": -380.89,
+        "y": 0,
+        "z": -22.91
+      },
+      "wgs84": {
+        "lon": 12.3710167,
+        "lat": 51.340006
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q125879856"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q125879862",
+      "name": "Wolfgang Frankenthal",
+      "status": "candidate",
+      "position": {
+        "x": -380.96,
+        "y": 0,
+        "z": -22.81
+      },
+      "wgs84": {
+        "lon": 12.3710157,
+        "lat": 51.3400051
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q125879862"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q125879864",
+      "name": "Ilse Frankenthal",
+      "status": "candidate",
+      "position": {
+        "x": -381.06,
+        "y": 0,
+        "z": -22.85
+      },
+      "wgs84": {
+        "lon": 12.3710142,
+        "lat": 51.3400055
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q125879864"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1260885",
+      "name": "Matthäikirchdenkmal",
+      "status": "candidate",
+      "position": {
+        "x": -391.89,
+        "y": 0,
+        "z": -16.31
+      },
+      "wgs84": {
+        "lon": 12.3708583,
+        "lat": 51.3399467
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "de:Matthäikirche (Leipzig)",
+        "wikidata": "Q1260885"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q126679458",
+      "name": "Stein-Geschosse",
+      "status": "candidate",
+      "position": {
+        "x": 186.05,
+        "y": 0,
+        "z": 246.05
+      },
+      "wgs84": {
+        "lon": 12.3791784,
+        "lat": 51.3375872
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q126679458"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1344232",
+      "name": "SBK",
+      "status": "candidate",
+      "position": {
+        "x": 234.36,
+        "y": 0,
+        "z": -320.18
+      },
+      "wgs84": {
+        "lon": 12.3798739,
+        "lat": 51.3426794
+      },
+      "tags": {
+        "wikipedia": "de:Siemens-Betriebskrankenkasse",
+        "wikidata": "Q1344232"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q140839150",
+      "name": "forum thomanum Leipzig e.V.",
+      "status": "candidate",
+      "position": {
+        "x": -298.91,
+        "y": 0,
+        "z": 82.78
+      },
+      "wgs84": {
+        "lon": 12.3721969,
+        "lat": 51.3390555
+      },
+      "tags": {
+        "wikidata": "Q140839150"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q140839284",
+      "name": "forum thomanum Schulen GmbH",
+      "status": "candidate",
+      "position": {
+        "x": -499.11,
+        "y": 0,
+        "z": -201.73
+      },
+      "wgs84": {
+        "lon": 12.3693148,
+        "lat": 51.3416142
+      },
+      "tags": {
+        "wikidata": "Q140839284"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q140839572",
+      "name": "forum thomanum accademia GmbH",
+      "status": "candidate",
+      "position": {
+        "x": -302.88,
+        "y": 0,
+        "z": 83.15
+      },
+      "wgs84": {
+        "lon": 12.3721397,
+        "lat": 51.3390522
+      },
+      "tags": {
+        "wikidata": "Q140839572"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1414455",
+      "name": "Musikschule Johann Sebastian Bach",
+      "status": "candidate",
+      "position": {
+        "x": -88.73,
+        "y": 0,
+        "z": 322.7
+      },
+      "wgs84": {
+        "lon": 12.3752226,
+        "lat": 51.33689785
+      },
+      "tags": {
+        "building": "school",
+        "amenity": "music_school",
+        "wikipedia": "de:Musikschule Leipzig „Johann Sebastian Bach“",
+        "wikidata": "Q1414455",
+        "height": "15"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1491479",
+      "name": "Mädlerpassage",
+      "status": "candidate",
+      "position": {
+        "x": -51.97,
+        "y": 0,
+        "z": 53.7
+      },
+      "wgs84": {
+        "lon": 12.375751842857142,
+        "lat": 51.33931702857143
+      },
+      "tags": {
+        "building": "retail",
+        "tourism": "attraction",
+        "wikipedia": "de:Mädlerpassage",
+        "wikidata": "Q1491479"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1491479",
+      "name": "Mädlerpassage",
+      "status": "candidate",
+      "position": {
+        "x": -43.52,
+        "y": 0,
+        "z": 77.2
+      },
+      "wgs84": {
+        "lon": 12.37587355,
+        "lat": 51.339105700000005
+      },
+      "tags": {
+        "wikidata": "Q1491479"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1493519",
+      "name": "Ratskeller Leipzig",
+      "status": "candidate",
+      "position": {
+        "x": -241.18,
+        "y": 0,
+        "z": 359.85
+      },
+      "wgs84": {
+        "lon": 12.373028,
+        "lat": 51.3365638
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikipedia": "de:Ratskeller Leipzig",
+        "wikidata": "Q1493519"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1497540",
+      "name": "Museum in der &quot;Runden Ecke&quot;",
+      "status": "candidate",
+      "position": {
+        "x": -451.64,
+        "y": 0,
+        "z": -217.06
+      },
+      "wgs84": {
+        "lon": 12.3699982,
+        "lat": 51.3417521
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "de:Gedenkstätte Museum in der „Runden Ecke“",
+        "wikidata": "Q1497540"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q14975930",
+      "name": "Demokratieglocke",
+      "status": "candidate",
+      "position": {
+        "x": 262.75,
+        "y": 0,
+        "z": 42.52
+      },
+      "wgs84": {
+        "lon": 12.3802826,
+        "lat": 51.3394176
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "de:Demokratieglocke",
+        "wikidata": "Q14975930",
+        "height": "1.5"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q15117026",
+      "name": "Fürstenkollegium",
+      "status": "candidate",
+      "position": {
+        "x": 234.19,
+        "y": 0,
+        "z": -162.75
+      },
+      "wgs84": {
+        "lon": 12.379871399999999,
+        "lat": 51.34126365
+      },
+      "tags": {
+        "building": "university",
+        "tourism": "attraction",
+        "wikipedia": "de:Kleines Kolleg (Leipzig)",
+        "wikidata": "Q15117026"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q15117896",
+      "name": "Universität Leipzig, Rektorat, Königliches Palais",
+      "status": "candidate",
+      "position": {
+        "x": 252.31,
+        "y": 0,
+        "z": -163.92
+      },
+      "wgs84": {
+        "lon": 12.380132233333333,
+        "lat": 51.341274133333336
+      },
+      "tags": {
+        "building": "university",
+        "amenity": "university",
+        "wikipedia": "de:Königliches Palais (Leipzig)",
+        "wikidata": "Q15117896"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q15126396",
+      "name": "Rotes Colleg",
+      "status": "candidate",
+      "position": {
+        "x": 219.1,
+        "y": 0,
+        "z": -129.88
+      },
+      "wgs84": {
+        "lon": 12.379654225,
+        "lat": 51.340968049999994
+      },
+      "tags": {
+        "building": "office",
+        "wikipedia": "de:Rotes Kolleg",
+        "wikidata": "Q15126396"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q15140168",
+      "name": "Leipzig Markt",
+      "status": "candidate",
+      "position": {
+        "x": -78.79,
+        "y": 0,
+        "z": -17.79
+      },
+      "wgs84": {
+        "lon": 12.3753658,
+        "lat": 51.33996
+      },
+      "tags": {
+        "wikipedia": "en:Leipzig Markt station",
+        "wikidata": "Q15140168"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q154804",
+      "name": "Universität Leipzig",
+      "status": "candidate",
+      "position": {
+        "x": 156.36,
+        "y": 0,
+        "z": 136.72
+      },
+      "wgs84": {
+        "lon": 12.378751026666668,
+        "lat": 51.33857045333333
+      },
+      "tags": {
+        "amenity": "university",
+        "wikipedia": "de:Universität Leipzig",
+        "wikidata": "Q154804"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1554654",
+      "name": "Roßplatz",
+      "status": "candidate",
+      "position": {
+        "x": -149.13,
+        "y": 0,
+        "z": 468.45
+      },
+      "wgs84": {
+        "lon": 12.37435305,
+        "lat": 51.3355871
+      },
+      "tags": {
+        "wikipedia": "de:Roßplatz",
+        "wikidata": "Q1554654"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1554654",
+      "name": "Roßplatz",
+      "status": "candidate",
+      "position": {
+        "x": -77.59,
+        "y": 0,
+        "z": 456.51
+      },
+      "wgs84": {
+        "lon": 12.375383,
+        "lat": 51.3356945
+      },
+      "tags": {
+        "wikipedia": "de:Roßplatz",
+        "wikidata": "Q1554654"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1554654",
+      "name": "Roßplatz",
+      "status": "candidate",
+      "position": {
+        "x": -101.48,
+        "y": 0,
+        "z": 433.96
+      },
+      "wgs84": {
+        "lon": 12.37503905,
+        "lat": 51.3358973
+      },
+      "tags": {
+        "wikipedia": "de:Roßplatz",
+        "wikidata": "Q1554654"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1554654",
+      "name": "Roßplatz",
+      "status": "candidate",
+      "position": {
+        "x": 14.76,
+        "y": 0,
+        "z": 416.7
+      },
+      "wgs84": {
+        "lon": 12.376712466666666,
+        "lat": 51.33605253333334
+      },
+      "tags": {
+        "wikipedia": "de:Roßplatz",
+        "wikidata": "Q1554654"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1554654",
+      "name": "Roßplatz",
+      "status": "candidate",
+      "position": {
+        "x": -80.61,
+        "y": 0,
+        "z": 457.07
+      },
+      "wgs84": {
+        "lon": 12.3753395,
+        "lat": 51.3356895
+      },
+      "tags": {
+        "wikipedia": "de:Roßplatz",
+        "wikidata": "Q1554654"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q15629531",
+      "name": "Leipzig Wilhelm-Leuschner-Platz",
+      "status": "candidate",
+      "position": {
+        "x": -80.81,
+        "y": 0,
+        "z": 484.99
+      },
+      "wgs84": {
+        "lon": 12.3753366,
+        "lat": 51.3354384
+      },
+      "tags": {
+        "wikipedia": "en:Leipzig Wilhelm-Leuschner-Platz station",
+        "wikidata": "Q15629531"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q15981307",
+      "name": "Geschwister Scholl-Haus, Institut für Kunstpädagogik",
+      "status": "candidate",
+      "position": {
+        "x": 192.42,
+        "y": 0,
+        "z": -45.01
+      },
+      "wgs84": {
+        "lon": 12.379270049999999,
+        "lat": 51.34020475
+      },
+      "tags": {
+        "building": "yes",
+        "amenity": "university",
+        "wikipedia": "de:Geschwister-Scholl-Haus (Leipzig)",
+        "wikidata": "Q15981307"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1643122",
+      "name": "Hôtel de Pologne",
+      "status": "candidate",
+      "position": {
+        "x": -215.23,
+        "y": 0,
+        "z": -296.1
+      },
+      "wgs84": {
+        "lon": 12.373401600000001,
+        "lat": 51.342462850000004
+      },
+      "tags": {
+        "building": "hotel",
+        "tourism": "attraction",
+        "wikipedia": "de:Hôtel de Pologne",
+        "wikidata": "Q1643122"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1674439",
+      "name": "Krystallpalast Varieté Leipzig",
+      "status": "candidate",
+      "position": {
+        "x": 19.07,
+        "y": 0,
+        "z": 278.57
+      },
+      "wgs84": {
+        "lon": 12.3767746,
+        "lat": 51.3372948
+      },
+      "tags": {
+        "amenity": "theatre",
+        "wikipedia": "de:Krystallpalast (Leipzig)",
+        "wikidata": "Q1674439"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q16801737",
+      "name": "Löwen Apotheke Leipzig",
+      "status": "candidate",
+      "position": {
+        "x": 105.94,
+        "y": 0,
+        "z": -320.2
+      },
+      "wgs84": {
+        "lon": 12.3780251,
+        "lat": 51.3426796
+      },
+      "tags": {
+        "amenity": "pharmacy",
+        "wikidata": "Q16801737"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q170402",
+      "name": "Thomaskirche",
+      "status": "candidate",
+      "position": {
+        "x": -259.24,
+        "y": 0,
+        "z": 50.32
+      },
+      "wgs84": {
+        "lon": 12.372767974999999,
+        "lat": 51.3393475
+      },
+      "tags": {
+        "historic": "church",
+        "building": "church",
+        "amenity": "place_of_worship",
+        "tourism": "attraction",
+        "wikipedia": "de:Thomaskirche (Leipzig)",
+        "wikidata": "Q170402",
+        "height": "0"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1789670",
+      "name": "Kroch-Hochhaus",
+      "status": "candidate",
+      "position": {
+        "x": 223.88,
+        "y": 0,
+        "z": -6.89
+      },
+      "wgs84": {
+        "lon": 12.379723,
+        "lat": 51.339862
+      },
+      "tags": {
+        "building": "office",
+        "tourism": "attraction",
+        "wikipedia": "de:Krochhochhaus",
+        "wikidata": "Q1789670",
+        "height": "43"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1792676",
+      "name": "Kunstverein Leipzig",
+      "status": "candidate",
+      "position": {
+        "x": -373.48,
+        "y": 0,
+        "z": -470.44
+      },
+      "wgs84": {
+        "lon": 12.3711233,
+        "lat": 51.3440308
+      },
+      "tags": {
+        "amenity": "arts_centre",
+        "wikipedia": "de:Kunstverein Leipzig",
+        "wikidata": "Q1792676"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1815571",
+      "name": "Pfeffermühle",
+      "status": "candidate",
+      "position": {
+        "x": -152.26,
+        "y": 0,
+        "z": -293.5
+      },
+      "wgs84": {
+        "lon": 12.374308,
+        "lat": 51.3424395
+      },
+      "tags": {
+        "amenity": "theatre",
+        "wikipedia": "de:Leipziger Pfeffermühle",
+        "wikidata": "Q1815571"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q186043",
+      "name": "Zeitgeschichtliches Forum",
+      "status": "candidate",
+      "position": {
+        "x": -2.7,
+        "y": 0,
+        "z": -243.86
+      },
+      "wgs84": {
+        "lon": 12.3764612,
+        "lat": 51.3419931
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "de:Zeitgeschichtliches Forum Leipzig",
+        "wikidata": "Q186043"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q18748122",
+      "name": "Bach-Museum Leipzig",
+      "status": "candidate",
+      "position": {
+        "x": -415.68,
+        "y": 0,
+        "z": -304.13
+      },
+      "wgs84": {
+        "lon": 12.3705159,
+        "lat": 51.3425351
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikipedia": "de:Bach-Museum Leipzig",
+        "wikidata": "Q18748122"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1881298",
+      "name": "MDR-Kubus",
+      "status": "candidate",
+      "position": {
+        "x": 194.47,
+        "y": 0,
+        "z": 189.93
+      },
+      "wgs84": {
+        "lon": 12.379299525,
+        "lat": 51.338091950000006
+      },
+      "tags": {
+        "building": "office",
+        "wikipedia": "de:MDR-Kubus",
+        "wikidata": "Q1881298",
+        "height": "20"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1881303",
+      "name": "MDR KLASSIK",
+      "status": "candidate",
+      "position": {
+        "x": 192.63,
+        "y": 0,
+        "z": 207
+      },
+      "wgs84": {
+        "lon": 12.3792731,
+        "lat": 51.3379384
+      },
+      "tags": {
+        "amenity": "studio",
+        "wikipedia": "de:MDR Klassik",
+        "wikidata": "Q1881303"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q19284391",
+      "name": "Großer Blumenberg",
+      "status": "candidate",
+      "position": {
+        "x": -281.85,
+        "y": 0,
+        "z": -377.59
+      },
+      "wgs84": {
+        "lon": 12.372442450000001,
+        "lat": 51.34319575
+      },
+      "tags": {
+        "building": "apartments",
+        "wikipedia": "de:Großer Blumenberg",
+        "wikidata": "Q19284391"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q1980313",
+      "name": "Neues Bach-Denkmal",
+      "status": "candidate",
+      "position": {
+        "x": -269.55,
+        "y": 0,
+        "z": 75.63
+      },
+      "wgs84": {
+        "lon": 12.3726196,
+        "lat": 51.3391198
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "de:Neues Bach-Denkmal in Leipzig",
+        "wikidata": "Q1980313"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2063901",
+      "name": "Paulinum",
+      "status": "candidate",
+      "position": {
+        "x": 203.94,
+        "y": 0,
+        "z": 93.83
+      },
+      "wgs84": {
+        "lon": 12.3794359,
+        "lat": 51.3389562
+      },
+      "tags": {
+        "building": "university",
+        "wikipedia": "de:Paulinum (Universität Leipzig)",
+        "wikidata": "Q2063901"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q20644733",
+      "name": "Ez-Chaim-Synagoge",
+      "status": "candidate",
+      "position": {
+        "x": -474.73,
+        "y": 0,
+        "z": 182.79
+      },
+      "wgs84": {
+        "lon": 12.3696658,
+        "lat": 51.3381561
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "de:Ez-Chaim-Synagoge",
+        "wikidata": "Q20644733"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q20899767",
+      "name": "Goethedenkmal",
+      "status": "candidate",
+      "position": {
+        "x": -55.76,
+        "y": 0,
+        "z": -65.02
+      },
+      "wgs84": {
+        "lon": 12.3756973,
+        "lat": 51.3403847
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "de:Goethedenkmal (Leipzig)",
+        "wikidata": "Q20899767",
+        "height": "5.15"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q21008785",
+      "name": "Schulmuseum",
+      "status": "candidate",
+      "position": {
+        "x": -381.89,
+        "y": 0,
+        "z": -479.71
+      },
+      "wgs84": {
+        "lon": 12.3710023,
+        "lat": 51.3441141
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikidata": "Q21008785"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2248606",
+      "name": "Schola Cantorum Leipzig",
+      "status": "candidate",
+      "position": {
+        "x": -342.68,
+        "y": 0,
+        "z": 393.37
+      },
+      "wgs84": {
+        "lon": 12.3715668,
+        "lat": 51.3362623
+      },
+      "tags": {
+        "amenity": "music_school",
+        "wikipedia": "de:Schola Cantorum Leipzig",
+        "wikidata": "Q2248606"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q22675134",
+      "name": "Hiller-Denkmal",
+      "status": "candidate",
+      "position": {
+        "x": -400.92,
+        "y": 0,
+        "z": -106.64
+      },
+      "wgs84": {
+        "lon": 12.3707283,
+        "lat": 51.340759
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "de:Hiller-Denkmal",
+        "wikidata": "Q22675134"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2307533",
+      "name": "Sparkasse",
+      "status": "candidate",
+      "position": {
+        "x": -102.41,
+        "y": 0,
+        "z": 287.71
+      },
+      "wgs84": {
+        "lon": 12.3750257,
+        "lat": 51.3372126
+      },
+      "tags": {
+        "amenity": "bank",
+        "man_made": "surveillance",
+        "wikipedia": "de:Sparkasse Leipzig",
+        "wikidata": "Q2307533"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2307533",
+      "name": "Sparkasse",
+      "status": "candidate",
+      "position": {
+        "x": -188.23,
+        "y": 0,
+        "z": -368.85
+      },
+      "wgs84": {
+        "lon": 12.3737903,
+        "lat": 51.3431171
+      },
+      "tags": {
+        "amenity": "atm",
+        "wikipedia": "de:Sparkasse Leipzig",
+        "wikidata": "Q2307533"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2307533",
+      "name": "Sparkasse",
+      "status": "candidate",
+      "position": {
+        "x": 118.97,
+        "y": 0,
+        "z": 110.12
+      },
+      "wgs84": {
+        "lon": 12.3782127,
+        "lat": 51.3388097
+      },
+      "tags": {
+        "amenity": "bank",
+        "wikipedia": "de:Sparkasse Leipzig",
+        "wikidata": "Q2307533"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q2307533",
+      "name": "SB-Sparkasse",
+      "status": "candidate",
+      "position": {
+        "x": 252.18,
+        "y": 0,
+        "z": 106.98
+      },
+      "wgs84": {
+        "lon": 12.3801304,
+        "lat": 51.3388379
+      },
+      "tags": {
+        "wikipedia": "de:Sparkasse Leipzig",
+        "wikidata": "Q2307533"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q23787561",
+      "name": "G2 Kunsthalle",
+      "status": "candidate",
+      "position": {
+        "x": -390.65,
+        "y": 0,
+        "z": -38.28
+      },
+      "wgs84": {
+        "lon": 12.37087615,
+        "lat": 51.340144249999994
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "museum",
+        "wikidata": "Q23787561"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q24038965",
+      "name": "Richard-Wagner-Denkmal",
+      "status": "candidate",
+      "position": {
+        "x": -425.35,
+        "y": 0,
+        "z": -303.71
+      },
+      "wgs84": {
+        "lon": 12.3703767,
+        "lat": 51.3425313
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "de:Richard-Wagner-Denkmal (Leipzig)",
+        "wikidata": "Q24038965"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q25089769",
+      "name": "Drei Könige",
+      "status": "candidate",
+      "position": {
+        "x": -131.64,
+        "y": 0,
+        "z": 198.77
+      },
+      "wgs84": {
+        "lon": 12.3746049,
+        "lat": 51.3380124
+      },
+      "tags": {
+        "building": "apartments",
+        "wikipedia": "de:Haus Drei Könige (Leipzig)",
+        "wikidata": "Q25089769"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q25089824",
+      "name": "Merkurhaus",
+      "status": "candidate",
+      "position": {
+        "x": -125.34,
+        "y": 0,
+        "z": 338.18
+      },
+      "wgs84": {
+        "lon": 12.374695566666666,
+        "lat": 51.33675866666666
+      },
+      "tags": {
+        "historic": "heritage",
+        "building": "yes",
+        "wikipedia": "de:Merkurhaus",
+        "wikidata": "Q25089824",
+        "height": "15"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q25473863",
+      "name": "Felix-Mendelssohn-Bartholdy-Denkmal",
+      "status": "candidate",
+      "position": {
+        "x": -345.07,
+        "y": 0,
+        "z": 36.69
+      },
+      "wgs84": {
+        "lon": 12.3715323,
+        "lat": 51.33947
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q25473863"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q27857525",
+      "name": "Thomashaus",
+      "status": "candidate",
+      "position": {
+        "x": -310.88,
+        "y": 0,
+        "z": 76.9
+      },
+      "wgs84": {
+        "lon": 12.3720246,
+        "lat": 51.3391084
+      },
+      "tags": {
+        "building": "civic",
+        "wikipedia": "de:Thomashaus",
+        "wikidata": "Q27857525"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q27881511",
+      "name": "Lipsiabrunnen",
+      "status": "candidate",
+      "position": {
+        "x": -270.03,
+        "y": 0,
+        "z": -139.69
+      },
+      "wgs84": {
+        "lon": 12.3726127,
+        "lat": 51.341056233333326
+      },
+      "tags": {
+        "historic": "fountain",
+        "amenity": "fountain",
+        "wikipedia": "de:Lipsia-Brunnen",
+        "wikidata": "Q27881511"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q27921604",
+      "name": "Schinkel-Tor",
+      "status": "candidate",
+      "position": {
+        "x": 223.88,
+        "y": 0,
+        "z": -6.89
+      },
+      "wgs84": {
+        "lon": 12.379723,
+        "lat": 51.339862
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "de:Schinkeltor",
+        "wikidata": "Q27921604"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q28053081",
+      "name": "Leibnizdenkmal",
+      "status": "candidate",
+      "position": {
+        "x": 110.27,
+        "y": 0,
+        "z": 63.91
+      },
+      "wgs84": {
+        "lon": 12.3780874,
+        "lat": 51.3392252
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "de:Leibnizdenkmal (Leipzig)",
+        "wikidata": "Q28053081"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q28194732",
+      "name": "Strohsackpassage",
+      "status": "candidate",
+      "position": {
+        "x": 150.15,
+        "y": 0,
+        "z": -143.45
+      },
+      "wgs84": {
+        "lon": 12.3786616,
+        "lat": 51.3410901
+      },
+      "tags": {
+        "wikidata": "Q28194732"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q284771",
+      "name": "Neues Augusteum",
+      "status": "candidate",
+      "position": {
+        "x": 185.94,
+        "y": 0,
+        "z": 120.31
+      },
+      "wgs84": {
+        "lon": 12.379176816666664,
+        "lat": 51.33871801666667
+      },
+      "tags": {
+        "building": "university",
+        "wikipedia": "de:Augusteum (Universität Leipzig)",
+        "wikidata": "Q284771",
+        "height": "0"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q28738081",
+      "name": "K. G. Saur Verlag GmbH &amp; Co. KG",
+      "status": "candidate",
+      "position": {
+        "x": 201.25,
+        "y": 0,
+        "z": -67.9
+      },
+      "wgs84": {
+        "lon": 12.3793972,
+        "lat": 51.3404106
+      },
+      "tags": {
+        "amenity": "library",
+        "wikidata": "Q28738081"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q28738088",
+      "name": "Bibliothek des Stadtgeschichtlichen Museums",
+      "status": "candidate",
+      "position": {
+        "x": -7.65,
+        "y": 0,
+        "z": -239.65
+      },
+      "wgs84": {
+        "lon": 12.3763898,
+        "lat": 51.3419552
+      },
+      "tags": {
+        "amenity": "library",
+        "wikidata": "Q28738088"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q29031599",
+      "name": "Oelßners Hof",
+      "status": "candidate",
+      "position": {
+        "x": 144.69,
+        "y": 0,
+        "z": -217.73
+      },
+      "wgs84": {
+        "lon": 12.37858302,
+        "lat": 51.34175808
+      },
+      "tags": {
+        "building": "office",
+        "wikipedia": "de:Oelßners Hof",
+        "wikidata": "Q29031599"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q29367148",
+      "name": "Reichshof",
+      "status": "candidate",
+      "position": {
+        "x": 21.31,
+        "y": 0,
+        "z": -20.15
+      },
+      "wgs84": {
+        "lon": 12.3768068,
+        "lat": 51.339981249999994
+      },
+      "tags": {
+        "historic": "building",
+        "building": "office",
+        "wikipedia": "de:Reichshof (Leipzig)",
+        "wikidata": "Q29367148"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q29639258",
+      "name": "Petershof",
+      "status": "candidate",
+      "position": {
+        "x": -199.19,
+        "y": 0,
+        "z": 132.22
+      },
+      "wgs84": {
+        "lon": 12.373632483333333,
+        "lat": 51.33861088333333
+      },
+      "tags": {
+        "building": "retail",
+        "wikipedia": "de:Petershof (Leipzig)",
+        "wikidata": "Q29639258"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q318798",
+      "name": "Universitätskirche St. Pauli",
+      "status": "candidate",
+      "position": {
+        "x": 203.64,
+        "y": 0,
+        "z": 87.24
+      },
+      "wgs84": {
+        "lon": 12.3794316,
+        "lat": 51.3390154
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "wikidata": "Q318798"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q33127853",
+      "name": "Reichsstraße",
+      "status": "candidate",
+      "position": {
+        "x": 16.71,
+        "y": 0,
+        "z": -126.56
+      },
+      "wgs84": {
+        "lon": 12.376740575,
+        "lat": 51.340938175
+      },
+      "tags": {
+        "wikidata": "Q33127853"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q33127853",
+      "name": "Reichsstraße",
+      "status": "candidate",
+      "position": {
+        "x": 15.55,
+        "y": 0,
+        "z": -52.71
+      },
+      "wgs84": {
+        "lon": 12.3767239,
+        "lat": 51.340274
+      },
+      "tags": {
+        "wikidata": "Q33127853"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q33127853",
+      "name": "Reichsstraße",
+      "status": "candidate",
+      "position": {
+        "x": 16.19,
+        "y": 0,
+        "z": -64.71
+      },
+      "wgs84": {
+        "lon": 12.376733,
+        "lat": 51.34038193333333
+      },
+      "tags": {
+        "wikidata": "Q33127853"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q33127853",
+      "name": "Reichsstraße",
+      "status": "candidate",
+      "position": {
+        "x": 17.57,
+        "y": 0,
+        "z": -103.39
+      },
+      "wgs84": {
+        "lon": 12.3767529,
+        "lat": 51.3407298
+      },
+      "tags": {
+        "wikidata": "Q33127853"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q33127853",
+      "name": "Reichsstraße",
+      "status": "candidate",
+      "position": {
+        "x": 1.81,
+        "y": 0,
+        "z": -357.1
+      },
+      "wgs84": {
+        "lon": 12.3765261,
+        "lat": 51.3430115
+      },
+      "tags": {
+        "wikidata": "Q33127853"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q33127853",
+      "name": "Reichsstraße",
+      "status": "candidate",
+      "position": {
+        "x": 6.6,
+        "y": 0,
+        "z": -232.71
+      },
+      "wgs84": {
+        "lon": 12.376595,
+        "lat": 51.3418928
+      },
+      "tags": {
+        "wikidata": "Q33127853"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q33127853",
+      "name": "Reichsstraße",
+      "status": "candidate",
+      "position": {
+        "x": 16.84,
+        "y": 0,
+        "z": -79.44
+      },
+      "wgs84": {
+        "lon": 12.3767424,
+        "lat": 51.3405144
+      },
+      "tags": {
+        "wikidata": "Q33127853"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q33165482",
+      "name": "Lipanum",
+      "status": "candidate",
+      "position": {
+        "x": -396.63,
+        "y": 0,
+        "z": 235.41
+      },
+      "wgs84": {
+        "lon": 12.370790166666666,
+        "lat": 51.33768286666666
+      },
+      "tags": {
+        "building": "office",
+        "wikipedia": "de:Lipanum",
+        "wikidata": "Q33165482"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q36693860",
+      "name": "Jägerhof",
+      "status": "candidate",
+      "position": {
+        "x": -290.33,
+        "y": 0,
+        "z": -256.99
+      },
+      "wgs84": {
+        "lon": 12.372320366666665,
+        "lat": 51.3421112
+      },
+      "tags": {
+        "building": "retail",
+        "wikipedia": "de:Jägerhof (Leipzig)",
+        "wikidata": "Q36693860"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q37730940",
+      "name": "Zills Tunnel",
+      "status": "candidate",
+      "position": {
+        "x": -225.22,
+        "y": 0,
+        "z": -110.86
+      },
+      "wgs84": {
+        "lon": 12.3732577,
+        "lat": 51.340797
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "tourism": "guest_house",
+        "wikidata": "Q37730940"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q42332387",
+      "name": "Apotheken Museum",
+      "status": "candidate",
+      "position": {
+        "x": -246.33,
+        "y": 0,
+        "z": 110.33
+      },
+      "wgs84": {
+        "lon": 12.3729538,
+        "lat": 51.3388078
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikidata": "Q42332387"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q435606",
+      "name": "Alte Handelsbörse",
+      "status": "candidate",
+      "position": {
+        "x": -54.41,
+        "y": 0,
+        "z": -86.03
+      },
+      "wgs84": {
+        "lon": 12.3757167,
+        "lat": 51.3405737
+      },
+      "tags": {
+        "historic": "building",
+        "building": "civic",
+        "tourism": "attraction",
+        "wikipedia": "de:Alte Handelsbörse (Leipzig)",
+        "wikidata": "Q435606",
+        "height": "12"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q436052",
+      "name": "Alte Nikolaischule",
+      "status": "candidate",
+      "position": {
+        "x": 124.8,
+        "y": 0,
+        "z": -103.72
+      },
+      "wgs84": {
+        "lon": 12.3782966,
+        "lat": 51.3407328
+      },
+      "tags": {
+        "historic": "yes",
+        "building": "yes",
+        "tourism": "attraction",
+        "wikipedia": "de:Alte Nikolaischule (Leipzig)",
+        "wikidata": "Q436052"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q436368",
+      "name": "Alte Waage",
+      "status": "candidate",
+      "position": {
+        "x": -107.49,
+        "y": 0,
+        "z": -167.25
+      },
+      "wgs84": {
+        "lon": 12.3749525,
+        "lat": 51.34130415
+      },
+      "tags": {
+        "building": "office",
+        "tourism": "attraction",
+        "wikipedia": "de:Alte Waage (Leipzig)",
+        "wikidata": "Q436368"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q43651660",
+      "name": "Dr. Ludwig Frankenthal",
+      "status": "candidate",
+      "position": {
+        "x": -380.99,
+        "y": 0,
+        "z": -22.97
+      },
+      "wgs84": {
+        "lon": 12.3710153,
+        "lat": 51.3400066
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q43651660"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q439130",
+      "name": "Altes Bach-Denkmal",
+      "status": "candidate",
+      "position": {
+        "x": -351.37,
+        "y": 0,
+        "z": 115.94
+      },
+      "wgs84": {
+        "lon": 12.3714416,
+        "lat": 51.3387573
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikipedia": "de:Altes Bach-Denkmal in Leipzig",
+        "wikidata": "Q439130"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q439431",
+      "name": "Altes Rathaus",
+      "status": "candidate",
+      "position": {
+        "x": -81.32,
+        "y": 0,
+        "z": -36.56
+      },
+      "wgs84": {
+        "lon": 12.375329266666666,
+        "lat": 51.340128833333324
+      },
+      "tags": {
+        "building": "civic",
+        "amenity": "townhall",
+        "tourism": "attraction",
+        "wikipedia": "de:Altes Rathaus (Leipzig)",
+        "wikidata": "Q439431"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q471329",
+      "name": "City-Hochhaus",
+      "status": "candidate",
+      "position": {
+        "x": 179.4,
+        "y": 0,
+        "z": 213.06
+      },
+      "wgs84": {
+        "lon": 12.379082700000001,
+        "lat": 51.33788392499999
+      },
+      "tags": {
+        "building": "office",
+        "wikipedia": "de:City-Hochhaus Leipzig",
+        "wikidata": "Q471329"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q48200271",
+      "name": "König-Albert-Haus",
+      "status": "candidate",
+      "position": {
+        "x": -183.34,
+        "y": 0,
+        "z": -126.07
+      },
+      "wgs84": {
+        "lon": 12.3738606,
+        "lat": 51.3409338
+      },
+      "tags": {
+        "building": "retail",
+        "wikipedia": "de:König-Albert-Haus",
+        "wikidata": "Q48200271"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q48200382",
+      "name": "ehem. Pfeiffers Weinstuben",
+      "status": "candidate",
+      "position": {
+        "x": -304.83,
+        "y": 0,
+        "z": 134.84
+      },
+      "wgs84": {
+        "lon": 12.3721116,
+        "lat": 51.3385874
+      },
+      "tags": {
+        "historic": "heritage",
+        "building": "yes",
+        "wikidata": "Q48200382"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q48200602",
+      "name": "Dresdner Hof",
+      "status": "candidate",
+      "position": {
+        "x": 14.31,
+        "y": 0,
+        "z": 197.42
+      },
+      "wgs84": {
+        "lon": 12.376705999999999,
+        "lat": 51.33802456666666
+      },
+      "tags": {
+        "building": "apartments",
+        "wikipedia": "de:Dresdner Hof (Leipzig)",
+        "wikidata": "Q48200602"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q48200705",
+      "name": "Löwenbrunnen",
+      "status": "candidate",
+      "position": {
+        "x": 20.76,
+        "y": 0,
+        "z": -9.34
+      },
+      "wgs84": {
+        "lon": 12.3767988,
+        "lat": 51.339884
+      },
+      "tags": {
+        "historic": "fountain",
+        "amenity": "fountain",
+        "wikidata": "Q48200705"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q48200793",
+      "name": "Predigerhaus",
+      "status": "candidate",
+      "position": {
+        "x": 156.61,
+        "y": 0,
+        "z": -100.08
+      },
+      "wgs84": {
+        "lon": 12.3787546,
+        "lat": 51.3407
+      },
+      "tags": {
+        "building": "yes",
+        "tourism": "attraction",
+        "wikipedia": "de:Predigerhaus (Leipzig)",
+        "wikidata": "Q48200793"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q48200837",
+      "name": "Haus &quot;Zwei Reiter&quot;",
+      "status": "candidate",
+      "position": {
+        "x": 117.87,
+        "y": 0,
+        "z": -284.51
+      },
+      "wgs84": {
+        "lon": 12.3781968,
+        "lat": 51.3423587
+      },
+      "tags": {
+        "building": "apartments",
+        "wikidata": "Q48200837"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q48200858",
+      "name": "Schwarzes Hufeisen",
+      "status": "candidate",
+      "position": {
+        "x": 122.46,
+        "y": 0,
+        "z": -351.01
+      },
+      "wgs84": {
+        "lon": 12.3782629,
+        "lat": 51.3429567
+      },
+      "tags": {
+        "building": "office",
+        "wikipedia": "de:Das schwarze Hufeisen",
+        "wikidata": "Q48200858"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q48200916",
+      "name": "Klingerhaus",
+      "status": "candidate",
+      "position": {
+        "x": -117.44,
+        "y": 0,
+        "z": 305.27
+      },
+      "wgs84": {
+        "lon": 12.3748094,
+        "lat": 51.337054675
+      },
+      "tags": {
+        "building": "office",
+        "tourism": "attraction",
+        "wikipedia": "de:Klingerhaus",
+        "wikidata": "Q48200916"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q48200942",
+      "name": "Junges Paar",
+      "status": "candidate",
+      "position": {
+        "x": 8.54,
+        "y": 0,
+        "z": -137.1
+      },
+      "wgs84": {
+        "lon": 12.376623,
+        "lat": 51.341033
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q48200942"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q48201014",
+      "name": "Dr.-Otto-Koch-Denkmal",
+      "status": "candidate",
+      "position": {
+        "x": 223.33,
+        "y": 0,
+        "z": 259.8
+      },
+      "wgs84": {
+        "lon": 12.379715,
+        "lat": 51.3374636
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q48201014"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q48201017",
+      "name": "Robert-Schumann-Denkmal",
+      "status": "candidate",
+      "position": {
+        "x": 173.76,
+        "y": 0,
+        "z": 317.34
+      },
+      "wgs84": {
+        "lon": 12.3790015,
+        "lat": 51.3369461
+      },
+      "tags": {
+        "historic": "memorial",
+        "man_made": "obelisk",
+        "wikidata": "Q48201017",
+        "height": "3"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q48201023",
+      "name": "Gellert-Denkmal",
+      "status": "candidate",
+      "position": {
+        "x": 85.04,
+        "y": 0,
+        "z": 355.51
+      },
+      "wgs84": {
+        "lon": 12.3777243,
+        "lat": 51.3366028
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q48201023"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q48201045",
+      "name": "Riquethaus",
+      "status": "candidate",
+      "position": {
+        "x": 36.46,
+        "y": 0,
+        "z": -92.94
+      },
+      "wgs84": {
+        "lon": 12.377024933333333,
+        "lat": 51.34063586666667
+      },
+      "tags": {
+        "building": "apartments",
+        "wikidata": "Q48201045"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q48201118",
+      "name": "Commerzbank",
+      "status": "candidate",
+      "position": {
+        "x": -249.34,
+        "y": 0,
+        "z": -5.63
+      },
+      "wgs84": {
+        "lon": 12.3729105,
+        "lat": 51.3398506
+      },
+      "tags": {
+        "amenity": "bank",
+        "wikidata": "Q48201118"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q49235514",
+      "name": "Grieg-Begegnungsstätte",
+      "status": "candidate",
+      "position": {
+        "x": 404.21,
+        "y": 0,
+        "z": 273.98
+      },
+      "wgs84": {
+        "lon": 12.382319,
+        "lat": 51.337336
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikidata": "Q49235514"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q50843795",
+      "name": "CineStar",
+      "status": "candidate",
+      "position": {
+        "x": 145.58,
+        "y": 0,
+        "z": 439.08
+      },
+      "wgs84": {
+        "lon": 12.3785958,
+        "lat": 51.3358513
+      },
+      "tags": {
+        "amenity": "cinema",
+        "wikidata": "Q50843795"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q50843798",
+      "name": "Passage Kinos",
+      "status": "candidate",
+      "position": {
+        "x": -438.92,
+        "y": 0,
+        "z": 188.03
+      },
+      "wgs84": {
+        "lon": 12.3701813,
+        "lat": 51.338109
+      },
+      "tags": {
+        "amenity": "cinema",
+        "wikidata": "Q50843798"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q51415712",
+      "name": "Bauwens-Haus",
+      "status": "candidate",
+      "position": {
+        "x": -253.74,
+        "y": 0,
+        "z": 282.28
+      },
+      "wgs84": {
+        "lon": 12.3728472,
+        "lat": 51.3372614
+      },
+      "tags": {
+        "building": "office",
+        "wikidata": "Q51415712"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q523117",
+      "name": "Auerbachs Keller",
+      "status": "candidate",
+      "position": {
+        "x": -209.53,
+        "y": 0,
+        "z": 228.76
+      },
+      "wgs84": {
+        "lon": 12.3734836,
+        "lat": 51.3377427
+      },
+      "tags": {
+        "amenity": "restaurant",
+        "wikipedia": "de:Auerbachs Keller",
+        "wikidata": "Q523117"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q531625",
+      "name": "Markt",
+      "status": "candidate",
+      "position": {
+        "x": -138.08,
+        "y": 0,
+        "z": -97.62
+      },
+      "wgs84": {
+        "lon": 12.374512147058823,
+        "lat": 51.34067788235294
+      },
+      "tags": {
+        "tourism": "yes",
+        "wikipedia": "de:Markt (Leipzig)",
+        "wikidata": "Q531625"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q55853688",
+      "name": "Messehof",
+      "status": "candidate",
+      "position": {
+        "x": -51.25,
+        "y": 0,
+        "z": 102.11
+      },
+      "wgs84": {
+        "lon": 12.375762233333333,
+        "lat": 51.33888173333333
+      },
+      "tags": {
+        "building": "retail",
+        "tourism": "attraction",
+        "wikipedia": "de:Messehof",
+        "wikidata": "Q55853688"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q56607434",
+      "name": "Treppenturm",
+      "status": "candidate",
+      "position": {
+        "x": -256.64,
+        "y": 0,
+        "z": 134.28
+      },
+      "wgs84": {
+        "lon": 12.37280535,
+        "lat": 51.338592399999996
+      },
+      "tags": {
+        "tourism": "attraction",
+        "wikipedia": "de:Goldene Fahne",
+        "wikidata": "Q56607434"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q566661",
+      "name": "Museum der Bildenden Künste",
+      "status": "candidate",
+      "position": {
+        "x": -30.76,
+        "y": 0,
+        "z": -287.14
+      },
+      "wgs84": {
+        "lon": 12.3760572,
+        "lat": 51.3423823
+      },
+      "tags": {
+        "building": "museum",
+        "tourism": "museum",
+        "wikipedia": "de:Museum der bildenden Künste",
+        "wikidata": "Q566661"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q576074",
+      "name": "Antikenmuseum der Universität Leipzig",
+      "status": "candidate",
+      "position": {
+        "x": -77.37,
+        "y": 0,
+        "z": -236.53
+      },
+      "wgs84": {
+        "lon": 12.3753862,
+        "lat": 51.3419272
+      },
+      "tags": {
+        "tourism": "museum",
+        "wikidata": "Q576074"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q60568139",
+      "name": "NEO",
+      "status": "candidate",
+      "position": {
+        "x": -71.73,
+        "y": 0,
+        "z": 199.65
+      },
+      "wgs84": {
+        "lon": 12.375467433333334,
+        "lat": 51.33800451666667
+      },
+      "tags": {
+        "building": "commercial",
+        "wikidata": "Q60568139"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q61050548",
+      "name": "Königsbau",
+      "status": "candidate",
+      "position": {
+        "x": 223.88,
+        "y": 0,
+        "z": -6.89
+      },
+      "wgs84": {
+        "lon": 12.379723,
+        "lat": 51.339862
+      },
+      "tags": {
+        "building": "office",
+        "wikipedia": "de:Königsbau (Leipzig)",
+        "wikidata": "Q61050548"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q65964230",
+      "name": "Burgplatz-Passage",
+      "status": "candidate",
+      "position": {
+        "x": -198.95,
+        "y": 0,
+        "z": 275.55
+      },
+      "wgs84": {
+        "lon": 12.3736359,
+        "lat": 51.3373219
+      },
+      "tags": {
+        "building": "hotel",
+        "wikipedia": "de:Burgplatz-Passage",
+        "wikidata": "Q65964230"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q694286",
+      "name": "Nikolaikirche",
+      "status": "candidate",
+      "position": {
+        "x": 146.88,
+        "y": 0,
+        "z": -46.49
+      },
+      "wgs84": {
+        "lon": 12.37861455,
+        "lat": 51.3402181
+      },
+      "tags": {
+        "historic": "church",
+        "building": "church",
+        "amenity": "place_of_worship",
+        "wikipedia": "de:Nikolaikirche (Leipzig)",
+        "wikidata": "Q694286",
+        "height": "0"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q74177575",
+      "name": "Unzeitgemäße Zeitgenossen",
+      "status": "candidate",
+      "position": {
+        "x": 222.66,
+        "y": 0,
+        "z": -228.74
+      },
+      "wgs84": {
+        "lon": 12.3797054,
+        "lat": 51.3418571
+      },
+      "tags": {
+        "tourism": "artwork",
+        "wikidata": "Q74177575"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q76871664",
+      "name": "Nikolaisäule;09 Oktober 1989",
+      "status": "candidate",
+      "position": {
+        "x": 26.37,
+        "y": 0,
+        "z": -95.12
+      },
+      "wgs84": {
+        "lon": 12.3768796,
+        "lat": 51.3406554
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q76871664"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q798038",
+      "name": "Bach-Archiv Leipzig",
+      "status": "candidate",
+      "position": {
+        "x": -293.96,
+        "y": 0,
+        "z": 127.87
+      },
+      "wgs84": {
+        "lon": 12.3722682,
+        "lat": 51.33865
+      },
+      "tags": {
+        "amenity": "library",
+        "wikipedia": "de:Bach-Archiv Leipzig",
+        "wikidata": "Q798038"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q80174992",
+      "name": "Plato-Dolz-Denkmal",
+      "status": "candidate",
+      "position": {
+        "x": -357.92,
+        "y": 0,
+        "z": 158.41
+      },
+      "wgs84": {
+        "lon": 12.3713474,
+        "lat": 51.3383754
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q80174992"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q809277",
+      "name": "Barthels Hof",
+      "status": "candidate",
+      "position": {
+        "x": -166.02,
+        "y": 0,
+        "z": -147.72
+      },
+      "wgs84": {
+        "lon": 12.374109950000001,
+        "lat": 51.34112845
+      },
+      "tags": {
+        "historic": "yes",
+        "building": "yes",
+        "wikipedia": "de:Barthels Hof",
+        "wikidata": "Q809277"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q917567",
+      "name": "Königshaus",
+      "status": "candidate",
+      "position": {
+        "x": -102.07,
+        "y": 0,
+        "z": 7.92
+      },
+      "wgs84": {
+        "lon": 12.375030533333332,
+        "lat": 51.33972873333334
+      },
+      "tags": {
+        "historic": "yes",
+        "building": "office",
+        "tourism": "attraction",
+        "wikipedia": "de:Königshaus (Leipzig)",
+        "wikidata": "Q917567"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q95995241",
+      "name": "Gedenkstein Arthur Nikisch",
+      "status": "candidate",
+      "position": {
+        "x": -269.48,
+        "y": 0,
+        "z": -140.09
+      },
+      "wgs84": {
+        "lon": 12.3726205,
+        "lat": 51.3410599
+      },
+      "tags": {
+        "historic": "memorial",
+        "wikidata": "Q95995241"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q996919",
+      "name": "Brühl",
+      "status": "candidate",
+      "position": {
+        "x": -188.23,
+        "y": 0,
+        "z": -368.85
+      },
+      "wgs84": {
+        "lon": 12.3737903,
+        "lat": 51.3431171
+      },
+      "tags": {
+        "wikipedia": "de:Brühl (Leipzig)",
+        "wikidata": "Q996919"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q996919",
+      "name": "Brühl",
+      "status": "candidate",
+      "position": {
+        "x": 1.81,
+        "y": 0,
+        "z": -357.1
+      },
+      "wgs84": {
+        "lon": 12.3765261,
+        "lat": 51.3430115
+      },
+      "tags": {
+        "wikipedia": "de:Brühl (Leipzig)",
+        "wikidata": "Q996919"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q996919",
+      "name": "Brühl",
+      "status": "candidate",
+      "position": {
+        "x": -31.96,
+        "y": 0,
+        "z": -357.93
+      },
+      "wgs84": {
+        "lon": 12.376039866666668,
+        "lat": 51.34301893333333
+      },
+      "tags": {
+        "wikipedia": "de:Brühl (Leipzig)",
+        "wikidata": "Q996919"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q996919",
+      "name": "Brühl",
+      "status": "candidate",
+      "position": {
+        "x": 124.9,
+        "y": 0,
+        "z": -325.38
+      },
+      "wgs84": {
+        "lon": 12.378298,
+        "lat": 51.3427262
+      },
+      "tags": {
+        "tourism": "street",
+        "wikipedia": "de:Brühl (Leipzig)",
+        "wikidata": "Q996919"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q996919",
+      "name": "Brühl",
+      "status": "candidate",
+      "position": {
+        "x": 124.9,
+        "y": 0,
+        "z": -325.38
+      },
+      "wgs84": {
+        "lon": 12.378298,
+        "lat": 51.3427262
+      },
+      "tags": {
+        "tourism": "street",
+        "wikipedia": "de:Brühl (Leipzig)",
+        "wikidata": "Q996919"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q996919",
+      "name": "Brühl",
+      "status": "candidate",
+      "position": {
+        "x": -1.09,
+        "y": 0,
+        "z": -357.17
+      },
+      "wgs84": {
+        "lon": 12.3764843,
+        "lat": 51.3430121
+      },
+      "tags": {
+        "wikipedia": "de:Brühl (Leipzig)",
+        "wikidata": "Q996919"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q99738808",
+      "name": "Otto-Schill-Straße",
+      "status": "candidate",
+      "position": {
+        "x": -494.32,
+        "y": 0,
+        "z": 184.29
+      },
+      "wgs84": {
+        "lon": 12.3693837,
+        "lat": 51.3381426
+      },
+      "tags": {
+        "wikidata": "Q99738808"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q99738808",
+      "name": "Otto-Schill-Straße",
+      "status": "candidate",
+      "position": {
+        "x": -434.06,
+        "y": 0,
+        "z": 179.65
+      },
+      "wgs84": {
+        "lon": 12.3702512,
+        "lat": 51.3381844
+      },
+      "tags": {
+        "wikidata": "Q99738808"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q99738808",
+      "name": "Otto-Schill-Straße",
+      "status": "candidate",
+      "position": {
+        "x": -477.47,
+        "y": 0,
+        "z": 183
+      },
+      "wgs84": {
+        "lon": 12.3696263,
+        "lat": 51.3381542
+      },
+      "tags": {
+        "wikidata": "Q99738808"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "id": "wd-q99738808",
+      "name": "Otto-Schill-Straße",
+      "status": "candidate",
+      "position": {
+        "x": -434.06,
+        "y": 0,
+        "z": 179.65
+      },
+      "wgs84": {
+        "lon": 12.3702512,
+        "lat": 51.3381844
+      },
+      "tags": {
+        "wikidata": "Q99738808"
+      },
+      "source": "https://www.openstreetmap.org/copyright"
+    }
+  ]
+}

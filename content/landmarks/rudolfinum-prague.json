@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "rudolfinum-prague",
+  "cityId": "prague-old-town",
+  "name": "Rudolfinum",
+  "localName": "Rudolfinum",
+  "aliases": ["Rudolfinum Praha", "Dvořák Hall building"],
+  "countryCode": "CZ",
+  "category": "concert-hall",
+  "status": "exploration-only",
+  "difficulty": 3,
+  "importance": 76,
+  "position": {
+    "x": -370.99,
+    "y": 0,
+    "z": -244.63
+  },
+  "wgs84": {
+    "lon": 14.4156,
+    "lat": 50.09
+  },
+  "labelAnchor": {
+    "x": -370.99,
+    "y": 32,
+    "z": -244.63
+  },
+  "explorerCamera": {
+    "target": [-370.99, 14, -244.63],
+    "yaw": 0.7,
+    "zoomIndex": 1
+  },
+  "summary": "The Rudolfinum is a neo-Renaissance cultural building in Prague, set on Jan Palach Square beside the Vltava river near the northern edge of the Old Town. Opened in 1885 and dedicated to music and art, its balanced, palace-like front and corner skyline are characteristic of nineteenth-century historicism along the riverfront. It is home today to the Czech Philharmonic Orchestra and Galerie Rudolfinum, and its Dvořák Hall is admired for its acoustics.",
+  "fact": "The Rudolfinum's Dvořák Hall is one of the principal venues of the Prague Spring International Music Festival.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Rudolfinum",
+      "title": "Rudolfinum",
+      "language": "en",
+      "revision": "1388620732",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1130137",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 22
+}

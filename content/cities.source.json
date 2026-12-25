@@ -1,0 +1,29 @@
+{
+  "contentVersion": "2026.12.25.1",
+  "cities": [
+    {
+      "id": "prague-old-town",
+      "name": "Prague",
+      "countryCode": "CZ",
+      "mapDir": "public/maps/prague-old-town",
+      "bundlePath": "cities/prague-old-town.pack",
+      "previewPath": "previews/prague-old-town.png"
+    },
+    {
+      "id": "leipzig-center",
+      "name": "Leipzig",
+      "countryCode": "DE",
+      "mapDir": "public/maps/leipzig-center",
+      "bundlePath": "cities/leipzig-center.pack",
+      "previewPath": "previews/leipzig-center.png"
+    },
+    {
+      "id": "berlin-mitte",
+      "name": "Berlin",
+      "countryCode": "DE",
+      "mapDir": ".cache/maps/berlin-mitte",
+      "bundlePath": "cities/berlin-mitte.pack",
+      "previewPath": "previews/berlin-mitte.png"
+    }
+  ]
+}

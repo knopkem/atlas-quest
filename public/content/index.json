@@ -1,0 +1,1868 @@
+{
+  "formatVersion": 1,
+  "contentVersion": "2026.12.25.1",
+  "cities": [
+    {
+      "id": "prague-old-town",
+      "name": "Prague",
+      "countryCode": "CZ",
+      "bundlePath": "cities/prague-old-town.pack",
+      "mapManifestId": "prague-old-town",
+      "center": {
+        "lon": 14.4208,
+        "lat": 50.0878
+      },
+      "worldBounds": {
+        "minX": -499.5,
+        "maxX": 499.5,
+        "minZ": -503,
+        "maxZ": 503
+      },
+      "previewPath": "previews/prague-old-town.png",
+      "sha256": "49042f95f2a7d173d3ebd6bab87e465e6ecbde448f111452b5d1998c22e6d174",
+      "byteLength": 20031208
+    },
+    {
+      "id": "leipzig-center",
+      "name": "Leipzig",
+      "countryCode": "DE",
+      "bundlePath": "cities/leipzig-center.pack",
+      "mapManifestId": "leipzig-center",
+      "center": {
+        "lon": 12.3765,
+        "lat": 51.3398
+      },
+      "worldBounds": {
+        "minX": -512,
+        "maxX": 512,
+        "minZ": -512,
+        "maxZ": 512
+      },
+      "previewPath": "previews/leipzig-center.png",
+      "sha256": "fed34b5518e6f1d3732d78cc5f088d6daa34079873c65e70e053069d30f5d389",
+      "byteLength": 17833184
+    },
+    {
+      "id": "berlin-mitte",
+      "name": "Berlin",
+      "countryCode": "DE",
+      "bundlePath": "cities/berlin-mitte.pack",
+      "mapManifestId": "berlin-mitte",
+      "center": {
+        "lon": 13.39,
+        "lat": 52.5175
+      },
+      "worldBounds": {
+        "minX": -1049,
+        "maxX": 1049,
+        "minZ": -1056,
+        "maxZ": 1056
+      },
+      "previewPath": "previews/berlin-mitte.png",
+      "sha256": "fafe37cc2b56cb7b08364921a90b25beedf3ecc45af5bca45e9ff4bed6b5576e",
+      "byteLength": 39742070
+    }
+  ],
+  "landmarks": [
+    {
+      "schemaVersion": 1,
+      "id": "alte-handelsboerse-leipzig",
+      "cityId": "leipzig-center",
+      "name": "Old Stock Exchange, Leipzig",
+      "localName": "Alte Handelsbörse",
+      "aliases": ["Alte Börse Leipzig", "Old Stock Exchange Leipzig"],
+      "countryCode": "DE",
+      "category": "historic-building",
+      "status": "exploration-only",
+      "difficulty": 4,
+      "importance": 68,
+      "position": {
+        "x": -55.57,
+        "y": 7.5,
+        "z": -88.96
+      },
+      "wgs84": {
+        "lon": 12.3757,
+        "lat": 51.3406
+      },
+      "labelAnchor": {
+        "x": -55.57,
+        "y": 39.5,
+        "z": -88.96
+      },
+      "explorerCamera": {
+        "target": [-55.57, 21.5, -88.96],
+        "yaw": 0.7,
+        "zoomIndex": 1
+      },
+      "summary": "The Alte Handelsbörse, also called the Alte Börse, is the Old Stock Exchange of Leipzig and stands a short distance north of the Old Town Hall. Built in 1678, it is both the oldest Baroque building in Leipzig and the city’s oldest surviving assembly building for merchants. Its compact, symmetrical Baroque body and mansard-style roof form a historic counterpoint to the Renaissance town hall nearby. Today the historic building is used as an event venue.",
+      "fact": "Built in 1678, it is both the oldest Baroque building in Leipzig and its oldest assembly hall for merchants.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alte_Handelsb%C3%B6rse",
+          "title": "Alte Handelsbörse",
+          "language": "en",
+          "revision": "1371484348",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q435606",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 22
+    },
+    {
+      "schemaVersion": 1,
+      "id": "alte-nationalgalerie-berlin",
+      "cityId": "berlin-mitte",
+      "name": "Alte Nationalgalerie",
+      "localName": "Alte Nationalgalerie",
+      "aliases": ["Old National Gallery Berlin", "National Gallery Museum Island"],
+      "countryCode": "DE",
+      "category": "museum",
+      "status": "exploration-only",
+      "difficulty": 4,
+      "importance": 78,
+      "position": {
+        "x": 565.2,
+        "y": 0,
+        "z": -368.06
+      },
+      "wgs84": {
+        "lon": 13.398353,
+        "lat": 52.52081
+      },
+      "labelAnchor": {
+        "x": 565.2,
+        "y": 32,
+        "z": -368.06
+      },
+      "explorerCamera": {
+        "target": [565.2, 14, -368.06],
+        "yaw": 0.7,
+        "zoomIndex": 1
+      },
+      "summary": "The Alte Nationalgalerie is a nineteenth-century art gallery on Museum Island in Berlin, erected from 1862 to 1876 under King Frederick William IV to plans by Friedrich August Stüler and Johann Heinrich Strack. Designed in a blend of Neoclassical and Renaissance Revival forms, its temple-like body rises above a tall outside staircase. Today it displays nineteenth-century paintings and sculptures. Like the other museums on Museum Island, it was inscribed on the UNESCO World Heritage List in 1999.",
+      "fact": "Its exterior staircase features a memorial to King Frederick William IV, who commissioned the gallery.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alte_Nationalgalerie",
+          "title": "Alte Nationalgalerie",
+          "language": "en",
+          "revision": "1372550614",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q162111",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 22
+    },
+    {
+      "schemaVersion": 1,
+      "id": "altes-museum-berlin",
+      "cityId": "berlin-mitte",
+      "name": "Altes Museum",
+      "localName": "Altes Museum",
+      "aliases": ["Old Museum Berlin", "Altes Museum Berlin"],
+      "countryCode": "DE",
+      "category": "museum",
+      "status": "exploration-only",
+      "difficulty": 3,
+      "importance": 82,
+      "position": {
+        "x": 601.47,
+        "y": 0,
+        "z": -216.16
+      },
+      "wgs84": {
+        "lon": 13.398889,
+        "lat": 52.519444
+      },
+      "labelAnchor": {
+        "x": 601.47,
+        "y": 32,
+        "z": -216.16
+      },
+      "explorerCamera": {
+        "target": [601.47, 14, -216.16],
+        "yaw": 0.7,
+        "zoomIndex": 1
+      },
+      "summary": "The Altes Museum is a Neoclassical museum building on Berlin’s Museum Island, built from 1825 to 1830 on the orders of King Frederick William III to designs by Karl Friedrich Schinkel. Considered a major work of German Neoclassical architecture, it faces the Lustgarten with a long classical colonnade. It stands close to Berlin Cathedral to the east and the former palace site to the south. Since 1999 it has belonged to the Museum Island UNESCO World Heritage Site.",
+      "fact": "Karl Friedrich Schinkel designed the Altes Museum, which was built between 1825 and 1830 for King Frederick William III.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Altes_Museum",
+          "title": "Altes Museum",
+          "language": "en",
+          "revision": "1388180224",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q156722",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 22
+    },
+    {
+      "schemaVersion": 1,
+      "id": "berlin-cathedral",
+      "cityId": "berlin-mitte",
+      "name": "Berlin Cathedral",
+      "localName": "Berliner Dom",
+      "aliases": ["Berliner Dom", "Cathedral of Berlin"],
+      "countryCode": "DE",
+      "category": "cathedral",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 97,
+      "position": {
+        "x": 748,
+        "y": 0,
+        "z": -178
+      },
+      "wgs84": {
+        "lon": 13.401111,
+        "lat": 52.519167
+      },
+      "labelAnchor": {
+        "x": 748,
+        "y": 106,
+        "z": -178
+      },
+      "explorerCamera": {
+        "target": [748, 44, -178],
+        "yaw": -1.05,
+        "zoomIndex": 0
+      },
+      "summary": "Berlin Cathedral stands on the Lustgarten on Museum Island as the city’s most monumental domed church silhouette. The present building was erected from 1894 to 1905 under Emperor William II to plans by Julius Raschdorff in Renaissance and Baroque Revival forms, replacing an earlier baroque cathedral. A massive green copper dome on a colonnaded drum rises above four smaller corner cupolas. Described as Germany’s largest Protestant church, it also houses the dynastic burial crypt of the Hohenzollerns.",
+      "fact": "The Hohenzollern crypt beneath Berlin Cathedral covers almost the entire basement of the building.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Berlin_Cathedral",
+          "title": "Berlin Cathedral",
+          "language": "en",
+          "revision": "1392903592",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q154563",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 94,
+      "model": {
+        "section": "landmarks/berlin-cathedral.lmr",
+        "bounds": {
+          "min": [-42, 0, -42],
+          "max": [42, 102.2, 45.22]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-30545acea78a",
+        "sourceSha256": "30545acea78a4b19d23ba17d25da4f81450f83c3b22a019b023d709c56364f6d",
+        "validated": true,
+        "yaw": -1.5708
+      },
+      "quizCamera": {
+        "target": [748, 30, -178],
+        "yaw": -1.38,
+        "zoomIndex": 1,
+        "orbitSeconds": 20,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 3,
+        "validated": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "brandenburg-gate",
+      "cityId": "berlin-mitte",
+      "name": "Brandenburg Gate",
+      "localName": "Brandenburger Tor",
+      "aliases": ["Brandenburger Tor", "Brandenburg Gate Berlin"],
+      "countryCode": "DE",
+      "category": "city-gate",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 100,
+      "position": {
+        "x": -832.1,
+        "y": 0,
+        "z": 136.2
+      },
+      "wgs84": {
+        "lon": 13.377722,
+        "lat": 52.516272
+      },
+      "labelAnchor": {
+        "x": -832.1,
+        "y": 30,
+        "z": 136.2
+      },
+      "explorerCamera": {
+        "target": [-832.1, 12, 136.2],
+        "yaw": 1.25,
+        "zoomIndex": 2
+      },
+      "summary": "The Brandenburg Gate is an eighteenth-century neoclassical monument built from 1788 to 1791 on the orders of King Frederick William II to designs by royal architect Carl Gotthard Langhans. Five arched passages are framed by Doric columns, and the attic is crowned by the bronze quadriga sculpture of Johann Gottfried Schadow. The gate separates Pariser Platz on the east from Platz des 18. März and the Tiergarten on the west, marking the western end of Unter den Linden.",
+      "fact": "The Berlin Wall closed the Brandenburg Gate for nearly three decades until the crossing reopened on 22 December 1989.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Brandenburg_Gate",
+          "title": "Brandenburg Gate",
+          "language": "en",
+          "revision": "1393177690",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q82425",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 74,
+      "model": {
+        "section": "landmarks/brandenburg-gate.lmr",
+        "bounds": {
+          "min": [-45.6, 0, -8.9],
+          "max": [45.6, 26.1, 6.9]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-0f6520fc6bc0",
+        "sourceSha256": "0f6520fc6bc0ca7e8d3ef0bd504134338de087b447be769fef4ac3525b7ed29c",
+        "validated": true,
+        "yaw": 1.5708
+      },
+      "quizCamera": {
+        "target": [-832.1, 12, 136.2],
+        "yaw": 1.44,
+        "zoomIndex": 2,
+        "orbitSeconds": 20,
+        "minZoomIndex": 1,
+        "maxZoomIndex": 5,
+        "validated": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "church-of-our-lady-before-tyn",
+      "cityId": "prague-old-town",
+      "name": "Church of Our Lady before Týn",
+      "localName": "Kostel Panny Marie před Týnem",
+      "aliases": ["Kostel Matky Boží před Týnem", "Týn Church"],
+      "countryCode": "CZ",
+      "category": "church",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 98,
+      "position": {
+        "x": 135.75,
+        "y": 0,
+        "z": 9.11
+      },
+      "wgs84": {
+        "lon": 14.4227,
+        "lat": 50.08771
+      },
+      "labelAnchor": {
+        "x": 135.75,
+        "y": 84,
+        "z": 9.11
+      },
+      "explorerCamera": {
+        "target": [135.75, 32, 9.11],
+        "yaw": -0.85,
+        "zoomIndex": 0
+      },
+      "summary": "The Church of Our Lady before Týn is a Gothic church and one of the most recognisable silhouettes of Prague's Old Town. It has served as the principal church of this quarter since the fourteenth century. Its two monumental spires rise about 80 metres above the narrow streets around Týn, framing a steeply pitched roof and pointed front gable. From almost anywhere on Old Town Square, its twin dark Gothic crowns dominate the surrounding Baroque and Renaissance rooftops.",
+      "fact": "Each of Týn's 80-metre towers is crowned by eight smaller spires arranged in two layers of four.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_before_T%C3%BDn",
+          "title": "Church of Our Lady before Týn",
+          "language": "en",
+          "revision": "1387176792",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1453427",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 58,
+      "model": {
+        "section": "landmarks/church-of-our-lady-before-tyn.lmr",
+        "bounds": {
+          "min": [-15.75, 0, -27],
+          "max": [15.75, 81.3, 27]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-e6d7203c28c3",
+        "sourceSha256": "e6d7203c28c38062714e41a47aa882f75ab8aaf3149df1291a6175e34e9d8c80",
+        "validated": true,
+        "yaw": -1.244
+      },
+      "quizCamera": {
+        "target": [135.75, 38, 9.11],
+        "yaw": -1.1,
+        "zoomIndex": 1,
+        "orbitSeconds": 20,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 4,
+        "validated": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "city-hochhaus-leipzig",
+      "cityId": "leipzig-center",
+      "name": "City-Hochhaus Leipzig",
+      "localName": "City-Hochhaus Leipzig",
+      "aliases": ["Uniriese", "Weisheitszahn"],
+      "countryCode": "DE",
+      "category": "tower",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 86,
+      "position": {
+        "x": 190,
+        "y": 11.75,
+        "z": 210
+      },
+      "wgs84": {
+        "lon": 12.379444,
+        "lat": 51.3375
+      },
+      "labelAnchor": {
+        "x": 190,
+        "y": 158.3,
+        "z": 210
+      },
+      "explorerCamera": {
+        "target": [190, 79.75, 210],
+        "yaw": 0.5,
+        "zoomIndex": 0
+      },
+      "summary": "City-Hochhaus Leipzig is a 142.5-metre, 36-storey skyscraper beside the eastern part of Leipzig's inner city ring road. Designed by Hermann Henselmann and built between 1968 and 1972, it was shaped conceptually like an open book and was originally part of the University of Leipzig campus. Its slender, vertically striped slabs and notched crown stand far above Leipzig's church spires. Renovated between 1999 and 2002, its exterior was refaced in grey granite.",
+      "fact": "Its open-book silhouette and nickname \"Weisheitszahn\" (wisdom tooth) come from architect Hermann Henselmann’s 142.5-metre tower design.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/City-Hochhaus_Leipzig",
+          "title": "City-Hochhaus Leipzig",
+          "language": "en",
+          "revision": "1391936846",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q471329",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 40,
+      "model": {
+        "section": "landmarks/city-hochhaus-leipzig.lmr",
+        "bounds": {
+          "min": [-18.102, 0, -14.567],
+          "max": [18.102, 142.5, 11.954]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-93d40c9218a5",
+        "sourceSha256": "93d40c9218a5f00977a7e4620f3b80c334052031fc1ff0fcdf7eaac1e2c2f0f8",
+        "validated": true,
+        "yaw": 0.18
+      },
+      "quizCamera": {
+        "target": [190, 73.8, 210],
+        "yaw": 0.72,
+        "zoomIndex": 0,
+        "orbitSeconds": 20,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 2,
+        "validated": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "estates-theatre",
+      "cityId": "prague-old-town",
+      "name": "Estates Theatre",
+      "localName": "Stavovské divadlo",
+      "aliases": ["Stavovské divadlo", "Estates Theatre Prague"],
+      "countryCode": "CZ",
+      "category": "theatre",
+      "status": "quiz-ready",
+      "difficulty": 3,
+      "importance": 84,
+      "position": {
+        "x": 203,
+        "y": 0,
+        "z": 204.5
+      },
+      "wgs84": {
+        "lon": 14.423889,
+        "lat": 50.086111
+      },
+      "labelAnchor": {
+        "x": 203,
+        "y": 33,
+        "z": 204.5
+      },
+      "explorerCamera": {
+        "target": [203, 13, 204.5],
+        "yaw": -1.05,
+        "zoomIndex": 2
+      },
+      "summary": "The Estates Theatre is a neoclassical theatre in Prague's Old Town, built in the late eighteenth century in response to Enlightenment ideas about wider public access to the performing arts. Its calm cream facade is centred on a triple-arched ground floor, a columned upper order and a triangular pediment. Since 1948 it has belonged to the National Theatre group, today hosting opera, ballet and drama alongside productions at the National and Kolowrat theatres.",
+      "fact": "Wolfgang Amadeus Mozart personally conducted the world premiere of his opera Don Giovanni here on 29 October 1787.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Estates_Theatre",
+          "title": "Estates Theatre",
+          "language": "en",
+          "revision": "1383442279",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q521155",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 52,
+      "model": {
+        "section": "landmarks/estates-theatre.lmr",
+        "bounds": {
+          "min": [-20.75, 0, -28],
+          "max": [20.75, 28.84, 21.59]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-bb294d18899f",
+        "sourceSha256": "bb294d18899f61b2ced7b861be347e63ee86476d8456d8e6da3c11e8d88dd925",
+        "validated": true,
+        "yaw": -1.5708
+      },
+      "quizCamera": {
+        "target": [203, 12, 204.5],
+        "yaw": -1.36,
+        "zoomIndex": 3,
+        "orbitSeconds": 20,
+        "minZoomIndex": 1,
+        "maxZoomIndex": 5,
+        "validated": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "french-cathedral-berlin",
+      "cityId": "berlin-mitte",
+      "name": "French Cathedral",
+      "localName": "Französischer Dom",
+      "aliases": ["Französischer Dom", "French Church of Friedrichstadt"],
+      "countryCode": "DE",
+      "category": "church",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 86,
+      "position": {
+        "x": 159.9,
+        "y": 0,
+        "z": 345.1
+      },
+      "wgs84": {
+        "lon": 13.392222,
+        "lat": 52.514444
+      },
+      "labelAnchor": {
+        "x": 159.9,
+        "y": 56,
+        "z": 345.1
+      },
+      "explorerCamera": {
+        "target": [159.9, 23, 345.1],
+        "yaw": 0.1,
+        "zoomIndex": 1
+      },
+      "summary": "The French Cathedral on Berlin’s Gendarmenmarkt square is the popular name for the French Reformed Church of Friedrichstadt, officially known in German as the Französische Friedrichstadtkirche. Its earliest parts date back to 1701, with later expansions giving the ensemble its characteristic church hall and domed tower. Standing opposite the Konzerthaus and near the so-called German Cathedral, it forms one side of Berlin’s most harmonious neoclassical square. After heavy damage in the Second World War it was rebuilt.",
+      "fact": "Its earliest parts date back to 1701, more than a century before the neighbouring Konzerthaus opened.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/French_Cathedral,_Berlin",
+          "title": "French Cathedral, Berlin",
+          "language": "en",
+          "revision": "1390382765",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q315694",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 40,
+      "model": {
+        "section": "landmarks/french-cathedral-berlin.lmr",
+        "bounds": {
+          "min": [-17, 0, -10.5],
+          "max": [11.2, 51.5, 10.5]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-3bf3c939daf7",
+        "sourceSha256": "3bf3c939daf7cf80b502b510224f5fe0bd58803bcaa8239bfc4339d22a0a48bc",
+        "validated": true,
+        "yaw": 0.25
+      },
+      "quizCamera": {
+        "target": [159.9, 21, 345.1],
+        "yaw": -1.02,
+        "zoomIndex": 2,
+        "orbitSeconds": 20,
+        "minZoomIndex": 1,
+        "maxZoomIndex": 4,
+        "validated": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "konzerthaus-berlin",
+      "cityId": "berlin-mitte",
+      "name": "Konzerthaus Berlin",
+      "localName": "Konzerthaus Berlin",
+      "aliases": ["Schauspielhaus Berlin", "Konzerthaus am Gendarmenmarkt"],
+      "countryCode": "DE",
+      "category": "concert-hall",
+      "status": "quiz-ready",
+      "difficulty": 3,
+      "importance": 84,
+      "position": {
+        "x": 125.5,
+        "y": 0,
+        "z": 435.8
+      },
+      "wgs84": {
+        "lon": 13.392222,
+        "lat": 52.513611
+      },
+      "labelAnchor": {
+        "x": 125.5,
+        "y": 36,
+        "z": 435.8
+      },
+      "explorerCamera": {
+        "target": [125.5, 13, 435.8],
+        "yaw": -1.5,
+        "zoomIndex": 1
+      },
+      "summary": "The Konzerthaus Berlin stands on the Gendarmenmarkt square in the Mitte district and is the home of the Konzerthausorchester Berlin. It was originally built as a theatre and operated from 1818 to 1821 as the Schauspielhaus Berlin, later bearing names including Theater am Gendarmenmarkt and Komödie. Its temple-like portico, triangular pediment and rooftop sculpture group reflect its neoclassical origins. After the Second World War it became a concert hall, receiving its present name in 1994.",
+      "fact": "It began life in 1818 as the Schauspielhaus and did not receive its present name, Konzerthaus Berlin, until 1994.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Konzerthaus_Berlin",
+          "title": "Konzerthaus Berlin",
+          "language": "en",
+          "revision": "1389957958",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q702548",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 62,
+      "model": {
+        "section": "landmarks/konzerthaus-berlin.lmr",
+        "bounds": {
+          "min": [-40.1, 0, -26],
+          "max": [40.1, 32.22, 25.5]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-d64ea0135162",
+        "sourceSha256": "d64ea01351626be9c33c6142e4631f0e05a998e2525f808f6ad795d40fe5243d",
+        "validated": true,
+        "yaw": -1.5708
+      },
+      "quizCamera": {
+        "target": [125.5, 13, 435.8],
+        "yaw": -1.18,
+        "zoomIndex": 2,
+        "orbitSeconds": 20,
+        "minZoomIndex": 1,
+        "maxZoomIndex": 4,
+        "validated": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "krochhochhaus-leipzig",
+      "cityId": "leipzig-center",
+      "name": "Kroch High-rise",
+      "localName": "Krochhochhaus",
+      "aliases": ["Kroch-Hochhaus", "Kroch Building"],
+      "countryCode": "DE",
+      "category": "tower",
+      "status": "quiz-ready",
+      "difficulty": 3,
+      "importance": 78,
+      "position": {
+        "x": 234.8,
+        "y": 8.25,
+        "z": -14.1
+      },
+      "wgs84": {
+        "lon": 12.38,
+        "lat": 51.3399
+      },
+      "labelAnchor": {
+        "x": 234.8,
+        "y": 55.3,
+        "z": -14.1
+      },
+      "explorerCamera": {
+        "target": [234.8, 30.25, -14.1],
+        "yaw": -1.1,
+        "zoomIndex": 2
+      },
+      "summary": "The Kroch High-rise on the west side of Leipzig's Augustusplatz was built in 1927 and 1928 as the headquarters of the Kroch Banking House and is celebrated as Leipzig's first high-rise building. Its compact, stone-clad twelve-storey block rises to about 43 metres, deliberately restrained so it would fit among the city's historic rooflines. Above the cornice sits a distinctive clock and bell pavilion, topped by bells and sculpted figures that make its roofline instantly recognisable.",
+      "fact": "Its rooftop clock mechanism features three bells struck by two 3.3-metre-tall bellmen figures beneath the motto 'Omnia vincit labor'.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kroch_High-rise",
+          "title": "Kroch High-rise",
+          "language": "en",
+          "revision": "1391936973",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1789670",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 22,
+      "model": {
+        "section": "landmarks/krochhochhaus-leipzig.lmr",
+        "bounds": {
+          "min": [-11.7, 0, -8.7],
+          "max": [11.7, 43.1, 8.7]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-8547613e18cc",
+        "sourceSha256": "8547613e18ccb2950a400ccb11fe6a988fb9204c8a107f973a8d857ba264881a",
+        "validated": true,
+        "yaw": -1.5708
+      },
+      "quizCamera": {
+        "target": [234.8, 30.3, -14.1],
+        "yaw": -1.35,
+        "zoomIndex": 2,
+        "orbitSeconds": 20,
+        "minZoomIndex": 1,
+        "maxZoomIndex": 5,
+        "validated": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "museum-of-fine-arts-leipzig",
+      "cityId": "leipzig-center",
+      "name": "Museum of Fine Arts, Leipzig",
+      "localName": "Museum der bildenden Künste",
+      "aliases": ["Museum der Bildenden Künste Leipzig", "Leipzig Fine Arts Museum"],
+      "countryCode": "DE",
+      "category": "museum",
+      "status": "exploration-only",
+      "difficulty": 4,
+      "importance": 70,
+      "position": {
+        "x": -58.21,
+        "y": 4.75,
+        "z": -294.67
+      },
+      "wgs84": {
+        "lon": 12.375662,
+        "lat": 51.34245
+      },
+      "labelAnchor": {
+        "x": -58.21,
+        "y": 36.75,
+        "z": -294.67
+      },
+      "explorerCamera": {
+        "target": [-58.21, 18.75, -294.67],
+        "yaw": 0.7,
+        "zoomIndex": 1
+      },
+      "summary": "The Museum der bildenden Künste, or Museum of Fine Arts, is a major art museum in Leipzig, Saxony, whose collections cover artworks from the Late Middle Ages through to modern art. In the city model its anchor marks the museum complex north of Leipzig’s historic Market square, where a large modern glazed block contrasts with the older surrounding streets and merchant courtyards. Together with the nearby churches and civic halls, it marks the cultural heart of Leipzig’s city centre.",
+      "fact": "The museum’s collections range chronologically from the Late Middle Ages all the way to modern art.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Museum_der_bildenden_K%C3%BCnste",
+          "title": "Museum der bildenden Künste",
+          "language": "en",
+          "revision": "1392049388",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q566661",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 22
+    },
+    {
+      "schemaVersion": 1,
+      "id": "new-town-hall-prague",
+      "cityId": "prague-old-town",
+      "name": "New Town Hall, Prague",
+      "localName": "Nová radnice",
+      "aliases": ["Nová radnice (Praha)", "Prague New City Hall"],
+      "countryCode": "CZ",
+      "category": "town-hall",
+      "status": "exploration-only",
+      "difficulty": 3,
+      "importance": 75,
+      "position": {
+        "x": -206.9,
+        "y": 0,
+        "z": 66.72
+      },
+      "wgs84": {
+        "lon": 14.4179,
+        "lat": 50.0872
+      },
+      "labelAnchor": {
+        "x": -206.9,
+        "y": 32,
+        "z": 66.72
+      },
+      "explorerCamera": {
+        "target": [-206.9, 14, 66.72],
+        "yaw": 0.7,
+        "zoomIndex": 1
+      },
+      "summary": "Prague's New City Hall (Nová radnice) is the central administrative building of the Czech capital, standing on the east side of Mariánské náměstí in the Old Town directly opposite the historic Clementinum complex. Despite its name, it should not be confused with the older town hall of Prague's New Town. Since 1945 it has served as the seat of Prague City Hall, the City Council, the City Assembly and the Mayor of Prague.",
+      "fact": "Nová radnice stands on the east side of Mariánské náměstí, directly across from the Clementinum.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/New_City_Hall_(Prague)",
+          "title": "New City Hall (Prague)",
+          "language": "en",
+          "revision": "1364545740",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12041278",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 22
+    },
+    {
+      "schemaVersion": 1,
+      "id": "old-town-hall-leipzig",
+      "cityId": "leipzig-center",
+      "name": "Old Town Hall",
+      "localName": "Altes Rathaus",
+      "aliases": ["Altes Rathaus Leipzig", "Leipzig Old Town Hall"],
+      "countryCode": "DE",
+      "category": "town-hall",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 95,
+      "position": {
+        "x": -80.1,
+        "y": 7.25,
+        "z": -63.8
+      },
+      "wgs84": {
+        "lon": 12.3754,
+        "lat": 51.3403
+      },
+      "labelAnchor": {
+        "x": -80.1,
+        "y": 55.3,
+        "z": -63.8
+      },
+      "explorerCamera": {
+        "target": [-80.1, 23.25, -63.8],
+        "yaw": -1.2,
+        "zoomIndex": 0
+      },
+      "summary": "Leipzig's Old Town Hall dominates the eastern side of the Market square with one of Germany's most celebrated Renaissance civic facades. Its two-storey block is about 93 metres long along the square but only about 21 metres deep, topped by an exceptionally steep roof with dormers and crowned by a clock tower shifted noticeably to one side. A long Latin inscription painted in 1672 runs beneath the roof line. The mayor's administration moved out in 1905.",
+      "fact": "Its market-side facade is roughly 93 metres long yet only about 21 metres deep, making it far longer than it is wide.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://de.wikipedia.org/wiki/Altes_Rathaus_(Leipzig)",
+          "title": "Altes Rathaus (Leipzig)",
+          "language": "de",
+          "revision": "265683393",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q439431",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 94,
+      "model": {
+        "section": "landmarks/old-town-hall-leipzig.lmr",
+        "bounds": {
+          "min": [-47.1, 0, -10.9],
+          "max": [47.1, 42.7, 12.64]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-0edc68c41c60",
+        "sourceSha256": "0edc68c41c60e312cb7277c0ab073f20ee33388ca51460adc4bdbca5cadfc60e",
+        "validated": true,
+        "yaw": -1.6
+      },
+      "quizCamera": {
+        "target": [-80.1, 24.3, -63.8],
+        "yaw": -1.52,
+        "zoomIndex": 1,
+        "orbitSeconds": 20,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 3,
+        "validated": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "old-town-hall-tower",
+      "cityId": "prague-old-town",
+      "name": "Old Town Hall Tower",
+      "localName": "Staroměstská radnice",
+      "aliases": ["Staroměstská radnice", "Prague Old Town Hall Tower"],
+      "countryCode": "CZ",
+      "category": "tower",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 100,
+      "position": {
+        "x": -9.3,
+        "y": 0,
+        "z": 83.8
+      },
+      "wgs84": {
+        "lon": 14.420607,
+        "lat": 50.087108
+      },
+      "labelAnchor": {
+        "x": -9.3,
+        "y": 74,
+        "z": 83.8
+      },
+      "explorerCamera": {
+        "target": [-9.3, 30, 83.8],
+        "yaw": 0.4,
+        "zoomIndex": 1
+      },
+      "summary": "The Old Town Hall Tower rises above Prague's Old Town Square as part of the medieval town hall complex assembled from former patrician houses. Completed in 1364 and once the highest tower in Prague, its Gothic stone shaft was left largely unchanged through later centuries. It carries the town hall's famous medieval astronomical clock, whose mechanical figures still perform at the stroke of every hour. Fire in May 1945 destroyed adjoining wings, leaving the tower as the complex's defining landmark.",
+      "fact": "The tower was completed in 1364 and was the highest tower in Prague in the Middle Ages.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Old_Town_Hall_(Prague)",
+          "title": "Old Town Hall (Prague)",
+          "language": "en",
+          "revision": "1382561100",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2332231",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 20,
+      "model": {
+        "section": "landmarks/old-town-hall-tower.lmr",
+        "bounds": {
+          "min": [-7.2, 0, -7.2],
+          "max": [7.2, 70.7, 7.2]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-43e434e7b947",
+        "sourceSha256": "43e434e7b947ed7f3984f179b1b6963413ea4b104bb2d9e877c92e63766b806c",
+        "validated": true,
+        "yaw": 0
+      },
+      "quizCamera": {
+        "target": [-9.3, 29, 83.8],
+        "yaw": 0.82,
+        "zoomIndex": 2,
+        "orbitSeconds": 20,
+        "minZoomIndex": 1,
+        "maxZoomIndex": 4,
+        "validated": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "paulinum-leipzig",
+      "cityId": "leipzig-center",
+      "name": "Paulinum",
+      "localName": "Paulinum",
+      "aliases": ["Paulinum Leipzig", "Paulinerkirche replacement"],
+      "countryCode": "DE",
+      "category": "university",
+      "status": "quiz-ready",
+      "difficulty": 4,
+      "importance": 76,
+      "position": {
+        "x": 187.7,
+        "y": 9.75,
+        "z": 84
+      },
+      "wgs84": {
+        "lon": 12.37931,
+        "lat": 51.33903
+      },
+      "labelAnchor": {
+        "x": 187.7,
+        "y": 68.8,
+        "z": 84
+      },
+      "explorerCamera": {
+        "target": [187.7, 31.75, 84],
+        "yaw": 0.7,
+        "zoomIndex": 1
+      },
+      "summary": "The Paulinum is a university building of the University of Leipzig near Augustusplatz, designed by architect Erick van Egeraat with construction beginning in 2007. It stands on the exact site of the former Paulinerkirche, the university church destroyed in 1968 under East German communist rule. Its pale vertical piers and steep roof deliberately recall collegiate Gothic church forms, while a tall, clean-lined tower rises beside the hall. Inside, the assembly hall includes a place for common prayer and memorial objects.",
+      "fact": "Its assembly hall was built on the exact site of Leipzig's former university church, which was demolished in 1968.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paulinum_(University_of_Leipzig)",
+          "title": "Paulinum (University of Leipzig)",
+          "language": "en",
+          "revision": "1391936427",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2063901",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 54,
+      "model": {
+        "section": "landmarks/paulinum-leipzig.lmr",
+        "bounds": {
+          "min": [-21, 0, -12.5],
+          "max": [21.57, 55, 21]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-721d31caeedf",
+        "sourceSha256": "721d31caeedfd37bb336a0dad3632e7f21d49a577d9cb0b91429a00f3e48abf5",
+        "validated": true,
+        "yaw": -0.23
+      },
+      "quizCamera": {
+        "target": [187.7, 30.8, 84],
+        "yaw": 0.88,
+        "zoomIndex": 1,
+        "orbitSeconds": 20,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 4,
+        "validated": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "reichstag-berlin",
+      "cityId": "berlin-mitte",
+      "name": "Reichstag Building",
+      "localName": "Reichstagsgebäude",
+      "aliases": ["Reichstagsgebäude", "Reichstag"],
+      "countryCode": "DE",
+      "category": "parliament",
+      "status": "quiz-ready",
+      "difficulty": 1,
+      "importance": 99,
+      "position": {
+        "x": -940.2,
+        "y": 0,
+        "z": -121.7
+      },
+      "wgs84": {
+        "lon": 13.376111,
+        "lat": 52.518611
+      },
+      "labelAnchor": {
+        "x": -940.2,
+        "y": 51.5,
+        "z": -121.7
+      },
+      "explorerCamera": {
+        "target": [-940.2, 20, -121.7],
+        "yaw": -1.2,
+        "zoomIndex": 0
+      },
+      "summary": "The Reichstag building on Platz der Republik is a Neo-Renaissance parliament house constructed between 1884 and 1894 to plans by Paul Wallot and today serves as the seat of the German Bundestag. Four heavy corner towers frame a broad stone facade whose west front is dominated by a columned portico. Above the roof rises a modern walk-in glass dome added during Norman Foster’s reconstruction, offering a panoramic view of Berlin and letting daylight into the plenary chamber below.",
+      "fact": "Its four corner towers symbolise the four German kingdoms at unification: Prussia, Bavaria, Saxony and Württemberg.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Reichstag_building",
+          "title": "Reichstag building",
+          "language": "en",
+          "revision": "1393068683",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q151897",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 112,
+      "model": {
+        "section": "landmarks/reichstag-berlin.lmr",
+        "bounds": {
+          "min": [-56.5, 0, -60.5],
+          "max": [56.5, 48, 60.5]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-f9612d46af5d",
+        "sourceSha256": "f9612d46af5d29731551cd93842e2a895d6ebe6daf5fc491e94d15bd27ce9d18",
+        "validated": true,
+        "yaw": -1.5708
+      },
+      "quizCamera": {
+        "target": [-940.2, 8, -121.7],
+        "yaw": -1.46,
+        "zoomIndex": 1,
+        "orbitSeconds": 20,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 4,
+        "validated": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "rudolfinum-prague",
+      "cityId": "prague-old-town",
+      "name": "Rudolfinum",
+      "localName": "Rudolfinum",
+      "aliases": ["Rudolfinum Praha", "Dvořák Hall building"],
+      "countryCode": "CZ",
+      "category": "concert-hall",
+      "status": "exploration-only",
+      "difficulty": 3,
+      "importance": 76,
+      "position": {
+        "x": -370.99,
+        "y": 0,
+        "z": -244.63
+      },
+      "wgs84": {
+        "lon": 14.4156,
+        "lat": 50.09
+      },
+      "labelAnchor": {
+        "x": -370.99,
+        "y": 32,
+        "z": -244.63
+      },
+      "explorerCamera": {
+        "target": [-370.99, 14, -244.63],
+        "yaw": 0.7,
+        "zoomIndex": 1
+      },
+      "summary": "The Rudolfinum is a neo-Renaissance cultural building in Prague, set on Jan Palach Square beside the Vltava river near the northern edge of the Old Town. Opened in 1885 and dedicated to music and art, its balanced, palace-like front and corner skyline are characteristic of nineteenth-century historicism along the riverfront. It is home today to the Czech Philharmonic Orchestra and Galerie Rudolfinum, and its Dvořák Hall is admired for its acoustics.",
+      "fact": "The Rudolfinum's Dvořák Hall is one of the principal venues of the Prague Spring International Music Festival.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rudolfinum",
+          "title": "Rudolfinum",
+          "language": "en",
+          "revision": "1388620732",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1130137",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 22
+    },
+    {
+      "schemaVersion": 1,
+      "id": "spanish-synagogue-prague",
+      "cityId": "prague-old-town",
+      "name": "Spanish Synagogue",
+      "localName": "Španělská synagoga",
+      "aliases": ["Španělská synagoga", "Spanish Synagogue (Prague)"],
+      "countryCode": "CZ",
+      "category": "synagogue",
+      "status": "quiz-ready",
+      "difficulty": 3,
+      "importance": 80,
+      "position": {
+        "x": 1.4,
+        "y": 0,
+        "z": -285.9
+      },
+      "wgs84": {
+        "lon": 14.420833,
+        "lat": 50.090361
+      },
+      "labelAnchor": {
+        "x": 1.4,
+        "y": 39,
+        "z": -285.9
+      },
+      "explorerCamera": {
+        "target": [1.4, 15, -285.9],
+        "yaw": 0.1,
+        "zoomIndex": 1
+      },
+      "summary": "The Spanish Synagogue is a former Reform synagogue in Prague's Josefov district, completed in 1868 in an ornate Moorish Revival style. It was built on the site of the presumed oldest synagogue in Prague, traditionally known as the Old School. Its cubic block, small domed corner towers and central dome create an unmistakable eastern silhouette among Josefov's streets. Since 1955 it has served as a museum administered by the Jewish Museum in Prague.",
+      "fact": "A small park beside the synagogue holds a modern statue of Franz Kafka created by sculptor Jaroslav Róna.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Spanish_Synagogue_(Prague)",
+          "title": "Spanish Synagogue (Prague)",
+          "language": "en",
+          "revision": "1383366837",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q990003",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 29,
+      "model": {
+        "section": "landmarks/spanish-synagogue-prague.lmr",
+        "bounds": {
+          "min": [-14.3, 0, -13.325],
+          "max": [14.3, 36.6, 22.2]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-f576c0b1031e",
+        "sourceSha256": "f576c0b1031e227d852ff06838e4f2aef0ebd2f7d4b6899bbecb17c5a10e2208",
+        "validated": true,
+        "yaw": 0
+      },
+      "quizCamera": {
+        "target": [1.4, 15, -285.9],
+        "yaw": 0.65,
+        "zoomIndex": 2,
+        "orbitSeconds": 20,
+        "minZoomIndex": 1,
+        "maxZoomIndex": 5,
+        "validated": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "st-hedwig-cathedral-berlin",
+      "cityId": "berlin-mitte",
+      "name": "St. Hedwig's Cathedral",
+      "localName": "St.-Hedwigs-Kathedrale",
+      "aliases": ["St. Hedwig Kathedrale", "St Hedwig's Cathedral Berlin"],
+      "countryCode": "DE",
+      "category": "cathedral",
+      "status": "quiz-ready",
+      "difficulty": 3,
+      "importance": 80,
+      "position": {
+        "x": 328,
+        "y": 0,
+        "z": 191.8
+      },
+      "wgs84": {
+        "lon": 13.394722,
+        "lat": 52.515833
+      },
+      "labelAnchor": {
+        "x": 328,
+        "y": 48,
+        "z": 191.8
+      },
+      "explorerCamera": {
+        "target": [328, 19, 191.8],
+        "yaw": -0.4,
+        "zoomIndex": 1
+      },
+      "summary": "St. Hedwig's Cathedral is the Catholic cathedral of the Archdiocese of Berlin, standing on Bebelplatz in the historic centre. Dedicated to Hedwig of Silesia, it was built from 1747 to 1773 on the orders of Frederick the Great to Baroque plans by Georg Wenzeslaus von Knobelsdorff. Its circular domed drum and columned curved portico give it the character of a classical rotunda. Severely damaged during the Second World War, its interior was restored between 1952 and 1963 in a modernist style.",
+      "fact": "Its consecration on 1 November 1773 was officiated by Bishop Ignacy Krasicki, a close friend of Frederick the Great.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/St._Hedwig%27s_Cathedral",
+          "title": "St. Hedwig's Cathedral",
+          "language": "en",
+          "revision": "1388163054",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q170123",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 46,
+      "model": {
+        "section": "landmarks/st-hedwig-cathedral-berlin.lmr",
+        "bounds": {
+          "min": [-20.575, 0, -18.2],
+          "max": [20.575, 44.2, 24.893]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-dd253f14f03c",
+        "sourceSha256": "dd253f14f03ca76a12316e5725044d80d17889e85c262fa34b4974571eaace62",
+        "validated": true,
+        "yaw": 0
+      },
+      "quizCamera": {
+        "target": [328, 19, 191.8],
+        "yaw": 0.35,
+        "zoomIndex": 2,
+        "orbitSeconds": 20,
+        "minZoomIndex": 1,
+        "maxZoomIndex": 4,
+        "validated": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "st-james-church-prague",
+      "cityId": "prague-old-town",
+      "name": "Church of Saint James the Greater",
+      "localName": "Bazilika svatého Jakuba Většího",
+      "aliases": ["Kostel svatého Jakuba Většího", "St. James Basilica Prague"],
+      "countryCode": "CZ",
+      "category": "church",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 82,
+      "position": {
+        "x": 307.7,
+        "y": 0,
+        "z": -60.5
+      },
+      "wgs84": {
+        "lon": 14.424647,
+        "lat": 50.088371
+      },
+      "labelAnchor": {
+        "x": 307.7,
+        "y": 78,
+        "z": -60.5
+      },
+      "explorerCamera": {
+        "target": [307.7, 28, -60.5],
+        "yaw": 2.1,
+        "zoomIndex": 0
+      },
+      "summary": "The Basilica of St. James in Prague was founded in 1232 for the Minorites and rebuilt in Gothic form after a fire in 1366. After another devastating fire in 1689 it was reconstructed in Baroque style, with stucco figures on its facade and more than twenty altars inside. The long hall-like body is punctuated by a massive bell tower that stands out above the streets east of Old Town Square. In 1974 Pope Paul VI granted it the honorary title of minor basilica.",
+      "fact": "Its historic organ by Abraham Starka, dating from 1705, has four manuals, 91 stops and 8,277 pipes.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Church_of_St._James_the_Greater_(Prague)",
+          "title": "Church of St. James the Greater (Prague)",
+          "language": "en",
+          "revision": "1376994839",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q970834",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 72,
+      "model": {
+        "section": "landmarks/st-james-church-prague.lmr",
+        "bounds": {
+          "min": [-35.1, 0, -12],
+          "max": [35, 75.3, 12]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-0d3de4454732",
+        "sourceSha256": "0d3de445473201389b589504296ab68a05d0b50f68758922f21028663c24ed05",
+        "validated": true,
+        "yaw": 0.0937
+      },
+      "quizCamera": {
+        "target": [307.7, 35, -60.5],
+        "yaw": 1.52,
+        "zoomIndex": 1,
+        "orbitSeconds": 20,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 4,
+        "validated": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "st-nicholas-church-leipzig",
+      "cityId": "leipzig-center",
+      "name": "St. Nicholas Church",
+      "localName": "Nikolaikirche",
+      "aliases": ["Nikolaikirche Leipzig", "St. Nicholas Church (Leipzig)"],
+      "countryCode": "DE",
+      "category": "church",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 92,
+      "position": {
+        "x": 132,
+        "y": 7.25,
+        "z": -57.5
+      },
+      "wgs84": {
+        "lon": 12.378564,
+        "lat": 51.340264
+      },
+      "labelAnchor": {
+        "x": 132,
+        "y": 89.3,
+        "z": -57.5
+      },
+      "explorerCamera": {
+        "target": [132, 35.25, -57.5],
+        "yaw": 2.4,
+        "zoomIndex": 0
+      },
+      "summary": "St. Nicholas Church is one of Leipzig's largest historic churches, begun in Romanesque style in 1165 and converted into a Gothic hall church in the sixteenth century. Its western tower, enriched with Baroque forms in the eighteenth century and topped by a slender spire, rises above the streets near Augustusplatz. Johann Sebastian Bach premiered works here while serving in Leipzig. In 1989 the church became the focal point of the peaceful Monday Demonstrations against East Germany's communist rule.",
+      "fact": "St. Nicholas Church became a national symbol in 1989 as the centre of Leipzig's peaceful Monday Demonstrations.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/St._Nicholas_Church,_Leipzig",
+          "title": "St. Nicholas Church, Leipzig",
+          "language": "en",
+          "revision": "1391936171",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q694286",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 58,
+      "model": {
+        "section": "landmarks/st-nicholas-church-leipzig.lmr",
+        "bounds": {
+          "min": [-20.2, 0, -14.25],
+          "max": [30.5, 78.3, 14.25]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-2b4efe9db121",
+        "sourceSha256": "2b4efe9db1212935bb2a97ad22b279fb9081007898243ddf670eecf89921659b",
+        "validated": true,
+        "yaw": 0.12
+      },
+      "quizCamera": {
+        "target": [132, 39.3, -57.5],
+        "yaw": -2.85,
+        "zoomIndex": 1,
+        "orbitSeconds": 20,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 4,
+        "validated": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "st-nicholas-church-old-town",
+      "cityId": "prague-old-town",
+      "name": "Church of St. Nicholas, Old Town",
+      "localName": "Kostel svatého Mikuláše",
+      "aliases": ["St. Nicholas Church (Old Town)", "Kostel svatého Mikuláše (Staré Město)"],
+      "countryCode": "CZ",
+      "category": "church",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 88,
+      "position": {
+        "x": -62,
+        "y": 0,
+        "z": -10
+      },
+      "wgs84": {
+        "lon": 14.419861,
+        "lat": 50.087778
+      },
+      "labelAnchor": {
+        "x": -62,
+        "y": 49,
+        "z": -10
+      },
+      "explorerCamera": {
+        "target": [-62, 20, -10],
+        "yaw": 1.1,
+        "zoomIndex": 1
+      },
+      "summary": "The Church of St. Nicholas on Prague's Old Town side is a Late-Gothic and Baroque church built between 1732 and 1737 on the site of an earlier Gothic church dedicated to the same saint. Its pale stucco walls are crowned by a broad Baroque dome and a separate bell tower, creating a rounded silhouette quite distinct from nearby Gothic spires. Since 1920 it has been the main church of the Czechoslovak Hussite Church and its Prague diocese.",
+      "fact": "During the Prague uprising in 1945, the church sheltered a concealed site for Radio Prague while the main radio building was under attack.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/St._Nicholas_Church_(Star%C3%A9_M%C4%9Bsto)",
+          "title": "St. Nicholas Church (Staré Město)",
+          "language": "en",
+          "revision": "1370574945",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2595999",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 40,
+      "model": {
+        "section": "landmarks/st-nicholas-church-old-town.lmr",
+        "bounds": {
+          "min": [-18.6, 0, -12.5],
+          "max": [18.6, 46.1, 19.1]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-663b4be9f396",
+        "sourceSha256": "663b4be9f3966dd2562bc92002b39dcc96cd200efda9f09773326477a80e8fc8",
+        "validated": true,
+        "yaw": 0.19
+      },
+      "quizCamera": {
+        "target": [-62, 21, -10],
+        "yaw": 0.62,
+        "zoomIndex": 2,
+        "orbitSeconds": 20,
+        "minZoomIndex": 1,
+        "maxZoomIndex": 4,
+        "validated": true
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "id": "st-thomas-church-leipzig",
+      "cityId": "leipzig-center",
+      "name": "St. Thomas Church",
+      "localName": "Thomaskirche",
+      "aliases": ["Thomaskirche Leipzig", "St. Thomas Church (Leipzig)"],
+      "countryCode": "DE",
+      "category": "church",
+      "status": "quiz-ready",
+      "difficulty": 2,
+      "importance": 94,
+      "position": {
+        "x": -272,
+        "y": 6.5,
+        "z": 52.5
+      },
+      "wgs84": {
+        "lon": 12.372586,
+        "lat": 51.339292
+      },
+      "labelAnchor": {
+        "x": -272,
+        "y": 78.5,
+        "z": 52.5
+      },
+      "explorerCamera": {
+        "target": [-272, 32.5, 52.5],
+        "yaw": -2.8,
+        "zoomIndex": 0
+      },
+      "summary": "St. Thomas Church is a Lutheran late-Gothic hall church on the western side of central Leipzig. Measuring about 76 metres in length with a 25-metre-wide nave and an 18-metre wall height, its most prominent vertical accent is a 68-metre western tower crowned by a pointed Baroque spire. Martin Luther preached here in 1539. The church is closely linked with Johann Sebastian Bach and the Thomanerchor, a boys' choir likely founded as early as 1212.",
+      "fact": "Johann Sebastian Bach served as Thomaskantor here from 1723 until his death in 1750 and is buried inside the church.",
+      "sources": [
+        {
+          "type": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/St._Thomas_Church,_Leipzig",
+          "title": "St. Thomas Church, Leipzig",
+          "language": "en",
+          "revision": "1392892538",
+          "accessedAt": "2026-12-25",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "type": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q170402",
+          "accessedAt": "2026-12-25",
+          "license": "CC0-1.0"
+        },
+        {
+          "type": "osm",
+          "url": "https://www.openstreetmap.org/copyright",
+          "accessedAt": "2026-12-25",
+          "license": "ODbL-1.0"
+        }
+      ],
+      "reviewedBy": "atlas-quest-content-review",
+      "reviewedAt": "2026-12-25",
+      "footprintRadius": 76,
+      "model": {
+        "section": "landmarks/st-thomas-church-leipzig.lmr",
+        "bounds": {
+          "min": [-33.6, 0, -13.25],
+          "max": [49, 68.3, 13.25]
+        },
+        "sourceRevision": "atlas-landmarks-v1.0.0-f0c85b0cf151",
+        "sourceSha256": "f0c85b0cf1517e8ab08029624140387d2d86f9dc7b3fc2f4d3e489e5b4ee7455",
+        "validated": true,
+        "yaw": 0.12
+      },
+      "quizCamera": {
+        "target": [-272, 33.5, 52.5],
+        "yaw": 2.95,
+        "zoomIndex": 1,
+        "orbitSeconds": 20,
+        "minZoomIndex": 0,
+        "maxZoomIndex": 4,
+        "validated": true
+      }
+    }
+  ]
+}

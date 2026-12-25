@@ -1,16 +1,21 @@
-use std::path::PathBuf;
+use std::collections::BTreeSet;
+use std::fs;
+use std::path::{Path, PathBuf};
 
 use clap::{Parser, Subcommand};
+use mapforge::atp1::{Atp1InputSection, sections_from_map_dir, write_atp1};
 use mapforge::fetch::fetch_overpass;
+use mapforge::lmr1::{LandmarkCompileOptions, compile_glb, validate_lmr1};
 use mapforge::reference::{ReferenceBakeOptions, bake_reference};
 use mapforge::{BakeOptions, bake, bounds_from_center, ensure_parent, parse_bbox};
+use serde::Deserialize;
 use tracing_subscriber::EnvFilter;
 
 #[derive(Debug, Parser)]
 #[command(
     name = "mapforge",
     version,
-    about = "Compile OpenStreetMap extracts into Atlas Duel map packs"
+    about = "Offline compiler for Atlas Quest city packs, landmark models and ATP1 bundles"
 )]
 struct Cli {
     #[command(subcommand)]
@@ -82,6 +87,57 @@ enum Command {
         #[arg(long)]
         force: bool,
     },
+    /// Compile and validate curated GLB landmark models into compact LMR1 meshes.
+    Landmark {
+        /// Single source GLB (conflicts with --batch).
+        #[arg(long, conflicts_with = "batch")]
+        input: Option<PathBuf>,
+        #[arg(long, requires = "input")]
+        output: Option<PathBuf>,
+        /// JSON file with items: [{input, output, expectedHeight?, toleranceRatio?, maxExtent?}].
+        #[arg(long)]
+        batch: Option<PathBuf>,
+        #[arg(long)]
+        expected_height: Option<f32>,
+        #[arg(long, default_value_t = 0.2)]
+        tolerance_ratio: f32,
+        #[arg(long, default_value_t = 600.0)]
+        max_extent: f32,
+    },
+    /// Consolidate a map pack directory, reviewed landmark metadata and LMR1 models into one ATP1 bundle.
+    Bundle {
+        #[arg(long)]
+        map_dir: PathBuf,
+        #[arg(long)]
+        landmarks_json: PathBuf,
+        #[arg(long)]
+        models_dir: PathBuf,
+        #[arg(long)]
+        city_id: String,
+        #[arg(long)]
+        name: String,
+        #[arg(long)]
+        country: Option<String>,
+        #[arg(long)]
+        output: PathBuf,
+        #[arg(long)]
+        report: Option<PathBuf>,
+    },
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(rename_all = "camelCase")]
+struct LandmarkBatchItem {
+    input: PathBuf,
+    output: PathBuf,
+    expected_height: Option<f32>,
+    tolerance_ratio: Option<f32>,
+    max_extent: Option<f32>,
+}
+
+#[derive(Debug, Deserialize)]
+struct LandmarkBatch {
+    items: Vec<LandmarkBatchItem>,
 }
 
 fn selected_bounds(
@@ -110,6 +166,22 @@ fn main() {
         eprintln!("error: {error}");
         std::process::exit(1);
     }
+}
+
+fn collect_lmr_files(dir: &Path, out: &mut Vec<PathBuf>) -> Result<(), String> {
+    if !dir.exists() {
+        return Ok(());
+    }
+    let entries = fs::read_dir(dir).map_err(|e| format!("read {}: {e}", dir.display()))?;
+    for entry in entries {
+        let path = entry.map_err(|e| e.to_string())?.path();
+        if path.is_dir() {
+            collect_lmr_files(&path, out)?;
+        } else if path.extension().is_some_and(|ext| ext == "lmr") {
+            out.push(path);
+        }
+    }
+    Ok(())
 }
 
 fn run(cli: Cli) -> Result<(), String> {
@@ -193,6 +265,161 @@ fn run(cli: Cli) -> Result<(), String> {
                 force,
             )?;
             println!("Downloaded OSM XML to {}", path.display());
+        }
+        Command::Landmark {
+            input,
+            output,
+            batch,
+            expected_height,
+            tolerance_ratio,
+            max_extent,
+        } => {
+            if let Some(batch_path) = batch {
+                let raw = fs::read(&batch_path)
+                    .map_err(|e| format!("read {}: {e}", batch_path.display()))?;
+                let spec: LandmarkBatch = serde_json::from_slice(&raw)
+                    .map_err(|e| format!("parse batch {}: {e}", batch_path.display()))?;
+                let mut compiled = Vec::new();
+                for item in spec.items {
+                    let report = compile_glb(
+                        &item.input,
+                        &item.output,
+                        &LandmarkCompileOptions {
+                            expected_height: item.expected_height,
+                            height_tolerance_ratio: item.tolerance_ratio.unwrap_or(0.2),
+                            max_extent_metres: item.max_extent.unwrap_or(600.0),
+                        },
+                    )?;
+                    println!(
+                        "LMR1 {}: {} tris, {} materials, {} bytes, height {:.1} m",
+                        item.input.display(),
+                        report.triangle_count,
+                        report.material_count,
+                        report.byte_length,
+                        report.height_metres
+                    );
+                    compiled.push(report);
+                }
+                println!("Compiled {} landmark models", compiled.len());
+            } else {
+                let input = input.ok_or("landmark requires --input or --batch")?;
+                let output = output.ok_or("landmark --output is required with --input")?;
+                let report = compile_glb(
+                    &input,
+                    &output,
+                    &LandmarkCompileOptions {
+                        expected_height,
+                        height_tolerance_ratio: tolerance_ratio,
+                        max_extent_metres: max_extent,
+                    },
+                )?;
+                println!(
+                    "Compiled {} -> {} ({} tris, {} bytes)",
+                    input.display(),
+                    output.display(),
+                    report.triangle_count,
+                    report.byte_length
+                );
+            }
+        }
+        Command::Bundle {
+            map_dir,
+            landmarks_json,
+            models_dir,
+            city_id,
+            name,
+            country,
+            output,
+            report,
+        } => {
+            let mut sections = sections_from_map_dir(&map_dir)?;
+            let metadata_raw = fs::read(&landmarks_json)
+                .map_err(|e| format!("read {}: {e}", landmarks_json.display()))?;
+            let metadata_value: serde_json::Value = serde_json::from_slice(&metadata_raw)
+                .map_err(|e| format!("parse {}: {e}", landmarks_json.display()))?;
+            let landmarks_array = metadata_value
+                .as_array()
+                .or_else(|| metadata_value.get("landmarks").and_then(|v| v.as_array()))
+                .ok_or("landmarks-json must be an array or {landmarks: [...]}")?;
+
+            let mut referenced_models = BTreeSet::new();
+            for lm in landmarks_array {
+                if let Some(model) = lm.get("model") {
+                    let section = model
+                        .get("section")
+                        .and_then(|s| s.as_str())
+                        .ok_or("landmark model.section must be a string")?;
+                    mapforge::atp1::assert_safe_section_path(section)?;
+                    let rel_in_models = section.strip_prefix("landmarks/").unwrap_or(section);
+                    let path = models_dir.join(rel_in_models);
+                    let bytes = fs::read(&path).map_err(|e| {
+                        format!(
+                            "missing landmark model {} (section {section}): {e}",
+                            path.display()
+                        )
+                    })?;
+                    validate_lmr1(&bytes)?;
+                    let key = path.canonicalize().map_err(|e| e.to_string())?;
+                    referenced_models.insert(key);
+                    sections.push(Atp1InputSection {
+                        path: section.to_owned(),
+                        bytes,
+                        content_type: Some("application/octet-stream".into()),
+                    });
+                }
+            }
+
+            let mut all_lmr = Vec::new();
+            collect_lmr_files(&models_dir, &mut all_lmr)?;
+            for path in all_lmr {
+                let canonical = path.canonicalize().map_err(|e| e.to_string())?;
+                if !referenced_models.contains(&canonical) {
+                    return Err(format!(
+                        "unreferenced LMR1 model in production models dir: {}",
+                        path.display()
+                    ));
+                }
+            }
+
+            let canonical_landmarks = serde_json::to_vec_pretty(&serde_json::json!({
+                "landmarks": landmarks_array,
+            }))
+            .map_err(|e| e.to_string())?;
+            sections.push(Atp1InputSection {
+                path: "content/landmarks.json".into(),
+                bytes: canonical_landmarks,
+                content_type: Some("application/json".into()),
+            });
+
+            let mut manifest = serde_json::json!({
+                "bundleVersion": 1,
+                "cityId": city_id,
+                "mapId": city_id,
+                "name": name,
+                "mapManifestPath": "map/manifest.json",
+                "attributionPath": "attribution.json",
+                "landmarksPath": "content/landmarks.json",
+            });
+            if let Some(cc) = country {
+                manifest["countryCode"] = serde_json::json!(cc);
+            }
+            let stats = write_atp1(&output, &manifest, sections)?;
+            println!(
+                "ATP1 {}: {} sections, {:.2} MB uncompressed, {:.2} MB gzip -> {}",
+                stats.city_id,
+                stats.section_count,
+                stats.uncompressed_bytes as f64 / (1024.0 * 1024.0),
+                stats.gzip_bytes as f64 / (1024.0 * 1024.0),
+                output.display()
+            );
+            if let Some(report_path) = report {
+                ensure_parent(&report_path)?;
+                fs::write(
+                    &report_path,
+                    format!("{}\n", serde_json::to_string_pretty(&stats).unwrap()),
+                )
+                .map_err(|e| format!("write report {}: {e}", report_path.display()))?;
+            }
         }
     }
     Ok(())

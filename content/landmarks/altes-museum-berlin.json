@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "altes-museum-berlin",
+  "cityId": "berlin-mitte",
+  "name": "Altes Museum",
+  "localName": "Altes Museum",
+  "aliases": ["Old Museum Berlin", "Altes Museum Berlin"],
+  "countryCode": "DE",
+  "category": "museum",
+  "status": "exploration-only",
+  "difficulty": 3,
+  "importance": 82,
+  "position": {
+    "x": 601.47,
+    "y": 0,
+    "z": -216.16
+  },
+  "wgs84": {
+    "lon": 13.398889,
+    "lat": 52.519444
+  },
+  "labelAnchor": {
+    "x": 601.47,
+    "y": 32,
+    "z": -216.16
+  },
+  "explorerCamera": {
+    "target": [601.47, 14, -216.16],
+    "yaw": 0.7,
+    "zoomIndex": 1
+  },
+  "summary": "The Altes Museum is a Neoclassical museum building on Berlin’s Museum Island, built from 1825 to 1830 on the orders of King Frederick William III to designs by Karl Friedrich Schinkel. Considered a major work of German Neoclassical architecture, it faces the Lustgarten with a long classical colonnade. It stands close to Berlin Cathedral to the east and the former palace site to the south. Since 1999 it has belonged to the Museum Island UNESCO World Heritage Site.",
+  "fact": "Karl Friedrich Schinkel designed the Altes Museum, which was built between 1825 and 1830 for King Frederick William III.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Altes_Museum",
+      "title": "Altes Museum",
+      "language": "en",
+      "revision": "1388180224",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q156722",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 22
+}

@@ -1,0 +1,34 @@
+{
+  "landmarkId": "st-nicholas-church-leipzig",
+  "cityId": "leipzig-center",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-landmarks-v1.0.0",
+  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.12,
+  "positionLocal": {
+    "x": 132,
+    "z": -57.5
+  },
+  "scaleNote": "Hall church with western Baroque tower (1730) rising to ~75 m overall spire height.",
+  "triangleCount": 910,
+  "boundsLocal": {
+    "min": [-20.2, 0, -14.25],
+    "max": [30.5, 78.3, 14.25]
+  },
+  "references": [
+    {
+      "title": "St. Nicholas Church, Leipzig (Gothic hall church, Baroque main tower added 1730)",
+      "url": "https://en.wikipedia.org/wiki/St._Nicholas_Church,_Leipzig"
+    },
+    {
+      "title": "OSM tower part at (117.7, -58.7) (61 m upper part) and Nikolaikirche way 24606979",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

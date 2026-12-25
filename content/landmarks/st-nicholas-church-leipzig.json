@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "st-nicholas-church-leipzig",
+  "cityId": "leipzig-center",
+  "name": "St. Nicholas Church",
+  "localName": "Nikolaikirche",
+  "aliases": ["Nikolaikirche Leipzig", "St. Nicholas Church (Leipzig)"],
+  "countryCode": "DE",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 92,
+  "position": {
+    "x": 132,
+    "y": 7.25,
+    "z": -57.5
+  },
+  "wgs84": {
+    "lon": 12.378564,
+    "lat": 51.340264
+  },
+  "labelAnchor": {
+    "x": 132,
+    "y": 89.3,
+    "z": -57.5
+  },
+  "explorerCamera": {
+    "target": [132, 35.25, -57.5],
+    "yaw": 2.4,
+    "zoomIndex": 0
+  },
+  "summary": "St. Nicholas Church is one of Leipzig's largest historic churches, begun in Romanesque style in 1165 and converted into a Gothic hall church in the sixteenth century. Its western tower, enriched with Baroque forms in the eighteenth century and topped by a slender spire, rises above the streets near Augustusplatz. Johann Sebastian Bach premiered works here while serving in Leipzig. In 1989 the church became the focal point of the peaceful Monday Demonstrations against East Germany's communist rule.",
+  "fact": "St. Nicholas Church became a national symbol in 1989 as the centre of Leipzig's peaceful Monday Demonstrations.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/St._Nicholas_Church,_Leipzig",
+      "title": "St. Nicholas Church, Leipzig",
+      "language": "en",
+      "revision": "1391936171",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q694286",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 58,
+  "model": {
+    "section": "landmarks/st-nicholas-church-leipzig.lmr",
+    "bounds": {
+      "min": [-20.2, 0, -14.25],
+      "max": [30.5, 78.3, 14.25]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-2b4efe9db121",
+    "sourceSha256": "2b4efe9db1212935bb2a97ad22b279fb9081007898243ddf670eecf89921659b",
+    "validated": true,
+    "yaw": 0.12
+  },
+  "quizCamera": {
+    "target": [132, 39.3, -57.5],
+    "yaw": -2.85,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 4,
+    "validated": true
+  }
+}

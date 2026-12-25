@@ -1,0 +1,34 @@
+{
+  "landmarkId": "st-hedwig-cathedral-berlin",
+  "cityId": "berlin-mitte",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-landmarks-v1.0.0",
+  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0,
+  "positionLocal": {
+    "x": 328,
+    "z": 191.8
+  },
+  "scaleNote": "Pantheon-inspired circular domed rotunda (~36 m diameter) with curved columned portico to ~46 m.",
+  "triangleCount": 1730,
+  "boundsLocal": {
+    "min": [-20.575, 0, -18.2],
+    "max": [20.575, 44.2, 24.893]
+  },
+  "references": [
+    {
+      "title": "St. Hedwig's Cathedral (erected 1747–1773 by Knobelsdorff in Baroque style, modelled on Roman Pantheon form)",
+      "url": "https://en.wikipedia.org/wiki/St._Hedwig%27s_Cathedral"
+    },
+    {
+      "title": "OSM St. Hedwigs-Kathedrale footprint centre (327.9, 191.8), ~39 m diameter rotunda",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "alte-handelsboerse-leipzig",
+  "cityId": "leipzig-center",
+  "name": "Old Stock Exchange, Leipzig",
+  "localName": "Alte Handelsbörse",
+  "aliases": ["Alte Börse Leipzig", "Old Stock Exchange Leipzig"],
+  "countryCode": "DE",
+  "category": "historic-building",
+  "status": "exploration-only",
+  "difficulty": 4,
+  "importance": 68,
+  "position": {
+    "x": -55.57,
+    "y": 7.5,
+    "z": -88.96
+  },
+  "wgs84": {
+    "lon": 12.3757,
+    "lat": 51.3406
+  },
+  "labelAnchor": {
+    "x": -55.57,
+    "y": 39.5,
+    "z": -88.96
+  },
+  "explorerCamera": {
+    "target": [-55.57, 21.5, -88.96],
+    "yaw": 0.7,
+    "zoomIndex": 1
+  },
+  "summary": "The Alte Handelsbörse, also called the Alte Börse, is the Old Stock Exchange of Leipzig and stands a short distance north of the Old Town Hall. Built in 1678, it is both the oldest Baroque building in Leipzig and the city’s oldest surviving assembly building for merchants. Its compact, symmetrical Baroque body and mansard-style roof form a historic counterpoint to the Renaissance town hall nearby. Today the historic building is used as an event venue.",
+  "fact": "Built in 1678, it is both the oldest Baroque building in Leipzig and its oldest assembly hall for merchants.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alte_Handelsb%C3%B6rse",
+      "title": "Alte Handelsbörse",
+      "language": "en",
+      "revision": "1371484348",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q435606",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 22
+}

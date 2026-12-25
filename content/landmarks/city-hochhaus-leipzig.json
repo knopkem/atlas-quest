@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "city-hochhaus-leipzig",
+  "cityId": "leipzig-center",
+  "name": "City-Hochhaus Leipzig",
+  "localName": "City-Hochhaus Leipzig",
+  "aliases": ["Uniriese", "Weisheitszahn"],
+  "countryCode": "DE",
+  "category": "tower",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 86,
+  "position": {
+    "x": 190,
+    "y": 11.75,
+    "z": 210
+  },
+  "wgs84": {
+    "lon": 12.379444,
+    "lat": 51.3375
+  },
+  "labelAnchor": {
+    "x": 190,
+    "y": 158.3,
+    "z": 210
+  },
+  "explorerCamera": {
+    "target": [190, 79.75, 210],
+    "yaw": 0.5,
+    "zoomIndex": 0
+  },
+  "summary": "City-Hochhaus Leipzig is a 142.5-metre, 36-storey skyscraper beside the eastern part of Leipzig's inner city ring road. Designed by Hermann Henselmann and built between 1968 and 1972, it was shaped conceptually like an open book and was originally part of the University of Leipzig campus. Its slender, vertically striped slabs and notched crown stand far above Leipzig's church spires. Renovated between 1999 and 2002, its exterior was refaced in grey granite.",
+  "fact": "Its open-book silhouette and nickname \"Weisheitszahn\" (wisdom tooth) come from architect Hermann Henselmann’s 142.5-metre tower design.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/City-Hochhaus_Leipzig",
+      "title": "City-Hochhaus Leipzig",
+      "language": "en",
+      "revision": "1391936846",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q471329",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 40,
+  "model": {
+    "section": "landmarks/city-hochhaus-leipzig.lmr",
+    "bounds": {
+      "min": [-18.102, 0, -14.567],
+      "max": [18.102, 142.5, 11.954]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-93d40c9218a5",
+    "sourceSha256": "93d40c9218a5f00977a7e4620f3b80c334052031fc1ff0fcdf7eaac1e2c2f0f8",
+    "validated": true,
+    "yaw": 0.18
+  },
+  "quizCamera": {
+    "target": [190, 73.8, 210],
+    "yaw": 0.72,
+    "zoomIndex": 0,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 2,
+    "validated": true
+  }
+}

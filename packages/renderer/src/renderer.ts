@@ -15,8 +15,8 @@ import {
   type Mat4,
   type Vec3,
 } from '@atlas/core';
-import type { PropRecord } from '@atlas/map-format';
-import type { GameWorld } from '@atlas/world';
+import type { LmrMesh, PropRecord } from '@atlas/map-format';
+import type { CityWorld } from '@atlas/world';
 import { PropKind } from '@atlas/map-format';
 import {
   createProgram,
@@ -176,6 +176,8 @@ export interface HeadlightInput {
 export interface RenderFrame {
   cameraTarget: Vec3;
   cameraYaw: number;
+  /** Optional camera elevation in degrees (default 42°, matching the classic diorama view). */
+  cameraPitch?: number;
   zoomIndex: number;
   time: number;
   weather: {
@@ -184,11 +186,11 @@ export interface RenderFrame {
     wet: number;
     night: number;
   };
-  models: ModelDraw[];
-  instances: InstanceDraw[];
-  headlights: HeadlightInput[];
-  bubbles: VisibilityBubble[];
-  particles: ParticleDraw[];
+  models?: ModelDraw[];
+  instances?: InstanceDraw[];
+  headlights?: HeadlightInput[];
+  bubbles?: VisibilityBubble[];
+  particles?: ParticleDraw[];
 }
 
 export interface RendererStats {
@@ -303,6 +305,10 @@ export class AtlasRenderer {
   private readonly models = new Map<string, GpuMesh>();
   private readonly buildingMeshes = new Map<number, { gpu: GpuMesh; version: number }>();
   private readonly terrainMeshes = new Map<string, GpuMesh>();
+  private readonly landmarkMeshes = new Map<
+    string,
+    { gpu: GpuMesh; position: Vec3; yaw: number; radius: number }
+  >();
   private readonly shadowTexture: WebGLTexture;
   private readonly shadowFbo: WebGLFramebuffer;
   private readonly lampTexture: WebGLTexture;
@@ -324,9 +330,10 @@ export class AtlasRenderer {
   private cameraForward: Vec3 = [0, -0.6, -0.8];
   private cameraRight: Vec3 = [1, 0, 0];
   private cameraUp: Vec3 = [0, 0.8, -0.6];
+  private pitchRadians = PITCH;
 
   constructor(
-    private readonly world: GameWorld,
+    private readonly world: CityWorld,
     canvas: HTMLCanvasElement,
     private readonly onContextLost: () => void,
   ) {
@@ -599,7 +606,7 @@ export class AtlasRenderer {
     const halfWidth = halfHeight * this.aspect;
     return (
       Math.hypot(x - this.focus[0], (z - this.focus[2]) * 0.8) <
-      Math.hypot(halfWidth, halfHeight / Math.sin(PITCH)) + radius + extra
+      Math.hypot(halfWidth, halfHeight / Math.sin(this.pitchRadians)) + radius + extra
     );
   }
 
@@ -627,16 +634,24 @@ export class AtlasRenderer {
       if (performance.now() - start > 5) break;
     }
 
-    let newBuildings = 0;
+    const pending: Array<(typeof this.world.buildings)[number]> = [];
     for (const building of this.world.buildings) {
+      if (this.buildingMeshes.has(building.id)) continue;
       if (!this.isVisible(building.originX, building.originZ, building.boundingRadius)) continue;
-      if (this.buildingMeshes.has(building.id) || newBuildings >= 12) continue;
+      pending.push(building);
+    }
+    // Mesh nearby buildings around the current focus first so the question landmark's context appears promptly.
+    pending.sort(
+      (a, b) =>
+        Math.hypot(a.originX - this.focus[0], a.originZ - this.focus[2]) -
+        Math.hypot(b.originX - this.focus[0], b.originZ - this.focus[2]),
+    );
+    for (const building of pending.slice(0, 12)) {
       const data = building.mesh();
       this.buildingMeshes.set(building.id, {
         gpu: uploadMesh(gl, data.vertices, data.indices, false),
         version: building.voxelVersion,
       });
-      newBuildings++;
     }
 
     for (const key of [...this.world.terrain.dirtyChunks]) {
@@ -691,46 +706,35 @@ export class AtlasRenderer {
       if (list) list.push(...values);
       else groups.set(model, [...values]);
     };
-    for (let index = 0; index < this.world.props.length; index++) {
-      const prop = this.world.props[index]!;
+    for (const prop of this.world.props) {
       if (!this.isVisible(prop.x, prop.z, 8, 10)) continue;
       const model = this.propModel(prop);
-      const occupied = this.world.isPropOccupied(index);
-      const tilt = this.world.propTiltAt(index);
-      const fallX = this.world.propFallDirectionXAt(index);
-      const fallZ = this.world.propFallDirectionZAt(index);
-      const cos = Math.cos(prop.yaw);
-      const sin = Math.sin(prop.yaw);
-      const localFallX = cos * fallX - sin * fallZ;
-      const localFallZ = sin * fallX + cos * fallZ;
-      const fallDirection = tilt > 0 ? Math.atan2(localFallZ, -localFallX) : 0;
       const y = prop.baseHeight;
       if (prop.kind === PropKind.Tree) {
         const size = prop.scale;
         const width = prop.colorIndex > 0 ? prop.colorIndex / 4 : size * 0.58;
         const depth = prop.colorIndex > 0 && prop.flags > 0 ? width * (prop.flags / 16) : width;
-        push(model, [prop.x, y, prop.z, prop.yaw, width, size, depth, tilt, 1, 1, 1, fallDirection]);
+        push(model, [prop.x, y, prop.z, prop.yaw, width, size, depth, 0, 1, 1, 1, 0]);
       } else if (prop.kind === PropKind.Car) {
         const color = CAR_COLORS[prop.colorIndex % CAR_COLORS.length]!;
-        const brightness = occupied ? 0.55 : 1;
         push(model, [
           prop.x,
           y,
           prop.z,
           prop.yaw,
           prop.scale,
-          occupied ? prop.scale * 0.42 : prop.scale,
+          prop.scale,
           prop.scale,
           0,
-          color[0] * brightness,
-          color[1] * brightness,
-          color[2] * brightness,
+          color[0],
+          color[1],
+          color[2],
           0,
         ]);
       } else if (prop.kind === PropKind.Lamp) {
-        push(model, [prop.x, y, prop.z, prop.yaw, 1, 1, 1, tilt, 1, 1, 1, fallDirection]);
+        push(model, [prop.x, y, prop.z, prop.yaw, 1, 1, 1, 0, 1, 1, 1, 0]);
       } else {
-        push(model, [prop.x, y, prop.z, prop.yaw, 1, occupied ? 0.42 : 1, 1, 0, 1, 1, 1, 0]);
+        push(model, [prop.x, y, prop.z, prop.yaw, 1, 1, 1, 0, 1, 1, 1, 0]);
       }
     }
     for (const instance of extra) {
@@ -805,7 +809,7 @@ export class AtlasRenderer {
       const headPosition = new Float32Array(8);
       const headDirection = new Float32Array(8);
       for (let index = 0; index < 2; index++) {
-        const headlight = frame.headlights[index];
+        const headlight = frame.headlights?.[index];
         if (!headlight) continue;
         headPosition.set([...headlight.position, 1], index * 4);
         headDirection.set(
@@ -817,7 +821,7 @@ export class AtlasRenderer {
       gl.uniform4fv(this.uniform(info, 'uHeadDirection'), headDirection);
       const bubbles = new Float32Array(8);
       for (let index = 0; index < 2; index++) {
-        const bubble = frame.bubbles[index];
+        const bubble = frame.bubbles?.[index];
         if (bubble) bubbles.set([...bubble.position, bubble.radius], index * 4);
       }
       gl.uniform4fv(this.uniform(info, 'uBubbles'), bubbles);
@@ -853,8 +857,25 @@ export class AtlasRenderer {
     }
     gl.uniform1i(this.uniform(info, 'uBubbleOccluder'), 0);
 
-    // Model matrices for tanks and other individual objects.
-    for (const item of frame.models) {
+    // Explicit landmark models share the same shadow and colour pipeline as city geometry.
+    for (const item of this.landmarkMeshes.values()) {
+      if (!this.isVisible(item.position[0], item.position[2], item.radius, shadow ? 40 : 0)) continue;
+      const matrix = modelMatrix(item.position[0], item.position[1], item.position[2], item.yaw);
+      this.setMatrices(info, shadow ? this.lightSpace : this.renderViewProj, matrix, this.lightSpace);
+      gl.uniform1i(this.uniform(info, 'uInstanced'), 0);
+      gl.uniform1i(this.uniform(info, 'uStyle'), 0);
+      gl.uniform1f(this.uniform(info, 'uBuildingHeight'), 20);
+      gl.uniform1i(this.uniform(info, 'uPropKind'), 0);
+      gl.uniform1i(this.uniform(info, 'uBubbleOccluder'), 0);
+      gl.uniform3fv(this.uniform(info, 'uTint'), new Float32Array([1, 1, 1]));
+      gl.uniform1f(this.uniform(info, 'uTintStrength'), 0);
+      gl.uniform1f(this.uniform(info, 'uCharred'), 0);
+      gl.uniform1f(this.uniform(info, 'uHighlight'), 0);
+      this.drawMesh(item.gpu);
+    }
+
+    // Individual instanced-model matrices (props or UI highlights).
+    for (const item of frame.models ?? []) {
       const mesh = this.models.get(item.model);
       if (!mesh) continue;
       this.setMatrices(info, shadow ? this.lightSpace : this.renderViewProj, item.matrix, this.lightSpace);
@@ -903,13 +924,26 @@ export class AtlasRenderer {
     this.stats.triangleEstimate = 0;
     this.resizeTargets();
     const scene = this.sceneTarget!;
-    this.zoomIndex = clamp(Math.round(frame.zoomIndex), 0, ZOOM_LEVELS.length - 1);
-    this.viewHeight = (scene.height * Math.SQRT2) / ZOOM_LEVELS[this.zoomIndex]!;
+    const zFloat = clamp(frame.zoomIndex, -4, ZOOM_LEVELS.length - 1);
+    // Negative zoom indices extend the diorama zoom range outwards for Explorer overviews while keeping
+    // non-negative preset zoom indices identical to the classic ZOOM_LEVELS table.
+    this.zoomIndex =
+      zFloat >= 0
+        ? (() => {
+            const zBase = Math.floor(zFloat);
+            const zFrac = zFloat - zBase;
+            const z0 = ZOOM_LEVELS[zBase]!;
+            const z1 = ZOOM_LEVELS[Math.min(ZOOM_LEVELS.length - 1, zBase + 1)]!;
+            return z0 * (1 - zFrac) + z1 * zFrac;
+          })()
+        : ZOOM_LEVELS[0]! * Math.pow(0.72, -zFloat);
+    this.viewHeight = (scene.height * Math.SQRT2) / this.zoomIndex;
     this.aspect = this.canvas.clientWidth / Math.max(1, this.canvas.clientHeight);
     this.focus = frame.cameraTarget;
+    this.pitchRadians = ((frame.cameraPitch ?? 42) * Math.PI) / 180;
 
-    const cp = Math.cos(PITCH),
-      sp = Math.sin(PITCH);
+    const cp = Math.cos(this.pitchRadians),
+      sp = Math.sin(this.pitchRadians);
     const eye: Vec3 = [
       this.focus[0] + Math.sin(frame.cameraYaw) * cp * 400,
       this.focus[1] + sp * 400,
@@ -924,7 +958,7 @@ export class AtlasRenderer {
       ortho4(-halfWidth, halfWidth, -halfHeight, halfHeight, 1, 900),
       lookAt4(eye, this.focus),
     );
-    const worldPixel = Math.SQRT2 / ZOOM_LEVELS[this.zoomIndex]!;
+    const worldPixel = Math.SQRT2 / this.zoomIndex;
     const pixelX = dot3(this.focus, this.cameraRight) / worldPixel;
     const pixelY = dot3(this.focus, this.cameraUp) / worldPixel;
     const roundedX = Math.round(pixelX);
@@ -963,7 +997,7 @@ export class AtlasRenderer {
     );
 
     this.syncWorldMeshes();
-    const propGroups = this.collectPropInstances(frame.instances);
+    const propGroups = this.collectPropInstances(frame.instances ?? []);
     const gl = this.gl;
 
     gl.enable(gl.DEPTH_TEST);
@@ -983,7 +1017,7 @@ export class AtlasRenderer {
     gl.clearColor(0.16, 0.17, 0.19, 0);
     gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
     this.drawWorldPass(false, frame, propGroups);
-    this.drawParticles(frame.particles);
+    this.drawParticles(frame.particles ?? []);
 
     gl.disable(gl.DEPTH_TEST);
     gl.bindVertexArray(this.emptyVao);
@@ -1149,8 +1183,44 @@ export class AtlasRenderer {
     };
   }
 
+  /** Registers or replaces an explicit landmark mesh in local metre coordinates. */
+  registerLandmarkMesh(id: string, mesh: LmrMesh, position: Vec3, yaw = 0): void {
+    const existing = this.landmarkMeshes.get(id);
+    if (existing) destroyGpuMesh(this.gl, existing.gpu);
+    const gpu = uploadMesh(this.gl, mesh.vertices, mesh.indices, false);
+    const radius =
+      Math.hypot(mesh.bounds.max[0] - mesh.bounds.min[0], mesh.bounds.max[2] - mesh.bounds.min[2]) * 0.65 +
+      10;
+    this.landmarkMeshes.set(id, { gpu, position: [...position] as Vec3, yaw, radius });
+  }
+
+  /** Deterministically deletes all registered landmark GPU meshes. */
+  clearLandmarkMeshes(): void {
+    for (const item of this.landmarkMeshes.values()) destroyGpuMesh(this.gl, item.gpu);
+    this.landmarkMeshes.clear();
+  }
+
+  get gpuMeshCount(): number {
+    return this.models.size + this.buildingMeshes.size + this.terrainMeshes.size + this.landmarkMeshes.size;
+  }
+
+  get registeredLandmarkCount(): number {
+    return this.landmarkMeshes.size;
+  }
+
+  /** Current orthographic view height in metres (used to convert screen pan deltas). */
+  getViewHeight(): number {
+    return this.viewHeight;
+  }
+
+  /** Uploads nearby terrain and building meshes around the current camera focus without drawing frames. */
+  prewarmMeshes(iterations = 70): void {
+    for (let i = 0; i < iterations; i++) this.syncWorldMeshes();
+  }
+
   dispose(): void {
     const gl = this.gl;
+    this.clearLandmarkMeshes();
     for (const mesh of this.models.values()) destroyGpuMesh(gl, mesh);
     for (const entry of this.buildingMeshes.values()) destroyGpuMesh(gl, entry.gpu);
     for (const mesh of this.terrainMeshes.values()) destroyGpuMesh(gl, mesh);

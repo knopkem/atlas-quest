@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "french-cathedral-berlin",
+  "cityId": "berlin-mitte",
+  "name": "French Cathedral",
+  "localName": "Französischer Dom",
+  "aliases": ["Französischer Dom", "French Church of Friedrichstadt"],
+  "countryCode": "DE",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 86,
+  "position": {
+    "x": 159.9,
+    "y": 0,
+    "z": 345.1
+  },
+  "wgs84": {
+    "lon": 13.392222,
+    "lat": 52.514444
+  },
+  "labelAnchor": {
+    "x": 159.9,
+    "y": 56,
+    "z": 345.1
+  },
+  "explorerCamera": {
+    "target": [159.9, 23, 345.1],
+    "yaw": 0.1,
+    "zoomIndex": 1
+  },
+  "summary": "The French Cathedral on Berlin’s Gendarmenmarkt square is the popular name for the French Reformed Church of Friedrichstadt, officially known in German as the Französische Friedrichstadtkirche. Its earliest parts date back to 1701, with later expansions giving the ensemble its characteristic church hall and domed tower. Standing opposite the Konzerthaus and near the so-called German Cathedral, it forms one side of Berlin’s most harmonious neoclassical square. After heavy damage in the Second World War it was rebuilt.",
+  "fact": "Its earliest parts date back to 1701, more than a century before the neighbouring Konzerthaus opened.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/French_Cathedral,_Berlin",
+      "title": "French Cathedral, Berlin",
+      "language": "en",
+      "revision": "1390382765",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q315694",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 40,
+  "model": {
+    "section": "landmarks/french-cathedral-berlin.lmr",
+    "bounds": {
+      "min": [-17, 0, -10.5],
+      "max": [11.2, 51.5, 10.5]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-3bf3c939daf7",
+    "sourceSha256": "3bf3c939daf7cf80b502b510224f5fe0bd58803bcaa8239bfc4339d22a0a48bc",
+    "validated": true,
+    "yaw": 0.25
+  },
+  "quizCamera": {
+    "target": [159.9, 21, 345.1],
+    "yaw": -1.02,
+    "zoomIndex": 2,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 4,
+    "validated": true
+  }
+}

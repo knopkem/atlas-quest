@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "estates-theatre",
+  "cityId": "prague-old-town",
+  "name": "Estates Theatre",
+  "localName": "Stavovské divadlo",
+  "aliases": ["Stavovské divadlo", "Estates Theatre Prague"],
+  "countryCode": "CZ",
+  "category": "theatre",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 84,
+  "position": {
+    "x": 203,
+    "y": 0,
+    "z": 204.5
+  },
+  "wgs84": {
+    "lon": 14.423889,
+    "lat": 50.086111
+  },
+  "labelAnchor": {
+    "x": 203,
+    "y": 33,
+    "z": 204.5
+  },
+  "explorerCamera": {
+    "target": [203, 13, 204.5],
+    "yaw": -1.05,
+    "zoomIndex": 2
+  },
+  "summary": "The Estates Theatre is a neoclassical theatre in Prague's Old Town, built in the late eighteenth century in response to Enlightenment ideas about wider public access to the performing arts. Its calm cream facade is centred on a triple-arched ground floor, a columned upper order and a triangular pediment. Since 1948 it has belonged to the National Theatre group, today hosting opera, ballet and drama alongside productions at the National and Kolowrat theatres.",
+  "fact": "Wolfgang Amadeus Mozart personally conducted the world premiere of his opera Don Giovanni here on 29 October 1787.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Estates_Theatre",
+      "title": "Estates Theatre",
+      "language": "en",
+      "revision": "1383442279",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q521155",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 52,
+  "model": {
+    "section": "landmarks/estates-theatre.lmr",
+    "bounds": {
+      "min": [-20.75, 0, -28],
+      "max": [20.75, 28.84, 21.59]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-bb294d18899f",
+    "sourceSha256": "bb294d18899f61b2ced7b861be347e63ee86476d8456d8e6da3c11e8d88dd925",
+    "validated": true,
+    "yaw": -1.5708
+  },
+  "quizCamera": {
+    "target": [203, 12, 204.5],
+    "yaw": -1.36,
+    "zoomIndex": 3,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 5,
+    "validated": true
+  }
+}

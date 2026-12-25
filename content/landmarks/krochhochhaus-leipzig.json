@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "krochhochhaus-leipzig",
+  "cityId": "leipzig-center",
+  "name": "Kroch High-rise",
+  "localName": "Krochhochhaus",
+  "aliases": ["Kroch-Hochhaus", "Kroch Building"],
+  "countryCode": "DE",
+  "category": "tower",
+  "status": "quiz-ready",
+  "difficulty": 3,
+  "importance": 78,
+  "position": {
+    "x": 234.8,
+    "y": 8.25,
+    "z": -14.1
+  },
+  "wgs84": {
+    "lon": 12.38,
+    "lat": 51.3399
+  },
+  "labelAnchor": {
+    "x": 234.8,
+    "y": 55.3,
+    "z": -14.1
+  },
+  "explorerCamera": {
+    "target": [234.8, 30.25, -14.1],
+    "yaw": -1.1,
+    "zoomIndex": 2
+  },
+  "summary": "The Kroch High-rise on the west side of Leipzig's Augustusplatz was built in 1927 and 1928 as the headquarters of the Kroch Banking House and is celebrated as Leipzig's first high-rise building. Its compact, stone-clad twelve-storey block rises to about 43 metres, deliberately restrained so it would fit among the city's historic rooflines. Above the cornice sits a distinctive clock and bell pavilion, topped by bells and sculpted figures that make its roofline instantly recognisable.",
+  "fact": "Its rooftop clock mechanism features three bells struck by two 3.3-metre-tall bellmen figures beneath the motto 'Omnia vincit labor'.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kroch_High-rise",
+      "title": "Kroch High-rise",
+      "language": "en",
+      "revision": "1391936973",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1789670",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 22,
+  "model": {
+    "section": "landmarks/krochhochhaus-leipzig.lmr",
+    "bounds": {
+      "min": [-11.7, 0, -8.7],
+      "max": [11.7, 43.1, 8.7]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-8547613e18cc",
+    "sourceSha256": "8547613e18ccb2950a400ccb11fe6a988fb9204c8a107f973a8d857ba264881a",
+    "validated": true,
+    "yaw": -1.5708
+  },
+  "quizCamera": {
+    "target": [234.8, 30.3, -14.1],
+    "yaw": -1.35,
+    "zoomIndex": 2,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 5,
+    "validated": true
+  }
+}

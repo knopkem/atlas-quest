@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "alte-nationalgalerie-berlin",
+  "cityId": "berlin-mitte",
+  "name": "Alte Nationalgalerie",
+  "localName": "Alte Nationalgalerie",
+  "aliases": ["Old National Gallery Berlin", "National Gallery Museum Island"],
+  "countryCode": "DE",
+  "category": "museum",
+  "status": "exploration-only",
+  "difficulty": 4,
+  "importance": 78,
+  "position": {
+    "x": 565.2,
+    "y": 0,
+    "z": -368.06
+  },
+  "wgs84": {
+    "lon": 13.398353,
+    "lat": 52.52081
+  },
+  "labelAnchor": {
+    "x": 565.2,
+    "y": 32,
+    "z": -368.06
+  },
+  "explorerCamera": {
+    "target": [565.2, 14, -368.06],
+    "yaw": 0.7,
+    "zoomIndex": 1
+  },
+  "summary": "The Alte Nationalgalerie is a nineteenth-century art gallery on Museum Island in Berlin, erected from 1862 to 1876 under King Frederick William IV to plans by Friedrich August Stüler and Johann Heinrich Strack. Designed in a blend of Neoclassical and Renaissance Revival forms, its temple-like body rises above a tall outside staircase. Today it displays nineteenth-century paintings and sculptures. Like the other museums on Museum Island, it was inscribed on the UNESCO World Heritage List in 1999.",
+  "fact": "Its exterior staircase features a memorial to King Frederick William IV, who commissioned the gallery.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Alte_Nationalgalerie",
+      "title": "Alte Nationalgalerie",
+      "language": "en",
+      "revision": "1372550614",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q162111",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 22
+}

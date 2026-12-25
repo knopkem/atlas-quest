@@ -2,23 +2,7 @@ import type { BuildingRecord } from '@atlas/map-format';
 import type { Vec3 } from '@atlas/core';
 import { MeshBuilder, type VertexColor } from './mesh';
 
-export const Material = {
-  Air: 0,
-  Wall: 1,
-  Ceiling: 2,
-  Interior: 3,
-  Pillar: 4,
-  Glass: 5,
-  Room: 9,
-} as const;
-
-export type MaterialValue = (typeof Material)[keyof typeof Material];
-
-export const EFFECT = [0, 1.3, 1.05, 1.35, 0.72, 2.9, 1, 1, 1, 1] as const;
 export const STORY = { masonry: 3, skeleton: 4 } as const;
-
-const isSolidMaterial = (material: number): boolean =>
-  material !== Material.Air && material !== Material.Room;
 
 const REFERENCE_CORNERS = [
   [0, 1, 2, 3, 0, -1],
@@ -76,13 +60,6 @@ export class Building {
   readonly storyHeight: number;
   readonly skeleton: boolean;
   readonly boundingRadius: number;
-  voxels: Uint8Array | null = null;
-  collapsed = false;
-  removedMass = 0;
-  initialMass = 1;
-  initialSupport = 1;
-  currentSupport = 1;
-  private initialMassComputed = false;
   meshDirty = true;
   voxelVersion = 0;
 
@@ -141,99 +118,12 @@ export class Building {
     return this.initialHeights[Math.floor(z) * this.nx + Math.floor(x)]!;
   }
 
-  ensureVoxels(): Uint8Array {
-    if (this.voxels) return this.voxels;
-    const count = this.nx * this.nz * this.maxHeight;
-    const voxels = new Uint8Array(count);
-    const grid = this.nx * this.nz;
-    let initialMass = 0;
-    let initialSupport = 0;
-    for (let z = 0; z < this.nz; z++) {
-      for (let x = 0; x < this.nx; x++) {
-        const cell = z * this.nx + x;
-        const height = this.initialHeights[cell]!;
-        if (height === 0) continue;
-        let minimumNeighbour = height;
-        for (const [dx, dz] of [
-          [1, 0],
-          [-1, 0],
-          [0, 1],
-          [0, -1],
-        ] as const) {
-          const neighbour = this.columnHeight(x + dx, z + dz);
-          minimumNeighbour = Math.min(minimumNeighbour, neighbour);
-        }
-        const longHall = this.style === 4 || this.style === 5;
-        const fx = longHall ? 9 : 7;
-        const fz = longHall ? 9 : 6;
-        let interior = x % fx === 0 || z % fz === 0;
-        let pillar = false;
-        if (this.skeleton) {
-          const edgeX = this.columnHeight(x - 1, z) === 0 || this.columnHeight(x + 1, z) === 0;
-          const edgeZ = this.columnHeight(x, z - 1) === 0 || this.columnHeight(x, z + 1) === 0;
-          pillar =
-            (x % 7 === 0 && z % 6 === 0) ||
-            (edgeZ && x % 7 === 0) ||
-            (edgeX && z % 6 === 0) ||
-            (edgeX && edgeZ);
-          interior =
-            x % 21 >= 7 &&
-            x % 21 <= 14 &&
-            z % 18 >= 6 &&
-            z % 18 <= 12 &&
-            (x % 21 === 7 || x % 21 === 14 || z % 18 === 6 || z % 18 === 12);
-        }
-        for (let y = 0; y < height; y++) {
-          let material: number = Material.Room;
-          if (pillar) material = Material.Pillar;
-          else if (y >= minimumNeighbour && (minimumNeighbour === 0 || height - minimumNeighbour > 2)) {
-            material = this.skeleton && y > 0 && y < height - 1 ? Material.Glass : Material.Wall;
-          } else if (
-            y >= minimumNeighbour ||
-            y === height - 1 ||
-            y === 0 ||
-            (y % this.storyHeight === 0 && !longHall)
-          ) {
-            material = Material.Ceiling;
-          } else if (interior) material = Material.Interior;
-          voxels[y * grid + cell] = material;
-          if (material !== Material.Room && material !== Material.Glass) initialMass++;
-          if (y === 1 && material !== Material.Room && material !== Material.Glass) initialSupport++;
-        }
-      }
-    }
-    this.voxels = voxels;
-    this.initialMassComputed = true;
-    this.initialMass = Math.max(1, initialMass);
-    this.initialSupport = Math.max(1, initialSupport);
-    this.currentSupport = this.initialSupport;
-    return voxels;
-  }
-
-  get hasGeneratedInterior(): boolean {
-    return this.initialMassComputed;
-  }
-
-  materialAtLocal(u: number, y: number, v: number): number {
-    if (!this.containsLocal(Math.floor(u), Math.floor(v)) || y < 0 || y >= this.maxHeight)
-      return Material.Air;
-    const x = Math.floor(u);
-    const z = Math.floor(v);
-    if (this.voxels) return this.voxels[Math.floor(y) * this.nx * this.nz + z * this.nx + x]!;
-    const height = this.initialHeights[z * this.nx + x]!;
-    return y < height ? Material.Wall : Material.Air;
-  }
-
-  solidLocal(u: number, y: number, v: number): boolean {
-    return isSolidMaterial(this.materialAtLocal(u, y, v));
-  }
-
   solidWorld(x: number, y: number, z: number): boolean {
     const [u, v] = this.toLocal(x, z);
     if (!this.containsLocal(Math.floor(u), Math.floor(v))) return false;
     const localY = y - this.baseY;
-    if (localY < 0 || localY >= this.maxHeight + 2) return false;
-    return this.solidLocal(u, localY, v);
+    if (localY < 0 || localY > this.columnHeight(u, v)) return false;
+    return true;
   }
 
   private referenceRoofHeight(x: number, z: number, edge: number): number {
@@ -419,174 +309,76 @@ export class Building {
   }
 
   mesh(): { vertices: Float32Array; indices: Uint32Array } {
-    if (!this.voxels && (this.flags & 1) !== 0 && this.roofEdges && this.roofMaterials && this.roofPalette) {
+    if ((this.flags & 1) !== 0 && this.roofEdges && this.roofMaterials && this.roofPalette) {
       return this.referenceMesh();
     }
     const builder = new MeshBuilder();
-    if (!this.voxels) {
-      const cornerTop = (x: number, z: number, fallback: number): number => {
-        let sum = 0;
-        let count = 0;
-        for (let dz = -1; dz <= 0; dz++) {
-          for (let dx = -1; dx <= 0; dx++) {
-            const height = this.columnHeight(x + dx, z + dz);
-            if (height > 0) {
-              sum += height;
-              count++;
-            }
-          }
-        }
-        return count > 0 ? sum / count : fallback;
-      };
-      for (let z = 0; z < this.nz; z++) {
-        for (let x = 0; x < this.nx; x++) {
-          const height = this.initialHeights[z * this.nx + x]!;
-          if (height === 0) continue;
-          const h00 = cornerTop(x, z, height);
-          const h10 = cornerTop(x + 1, z, height);
-          const h11 = cornerTop(x + 1, z + 1, height);
-          const h01 = cornerTop(x, z + 1, height);
-          const emitWall = (
-            u0: number,
-            v0: number,
-            u1: number,
-            v1: number,
-            top0: number,
-            top1: number,
-            nx: number,
-            nz: number,
-            neighbourHeight: number,
-          ): void => {
-            if (top0 <= neighbourHeight && top1 <= neighbourHeight) return;
-            builder.quad(
-              this.toWorld(u0, v0, neighbourHeight),
-              this.toWorld(u1, v1, neighbourHeight),
-              this.toWorld(u1, v1, top1),
-              this.toWorld(u0, v0, top0),
-              this.localDirection(nx, nz),
-              this.color,
-              16,
-            );
-          };
-          const topA = this.toWorld(x, z + 1, h01);
-          const topB = this.toWorld(x + 1, z + 1, h11);
-          const topC = this.toWorld(x + 1, z, h10);
-          const topD = this.toWorld(x, z, h00);
-          const e1 = [topB[0] - topA[0], topB[1] - topA[1], topB[2] - topA[2]] as Vec3;
-          const e2 = [topD[0] - topA[0], topD[1] - topA[1], topD[2] - topA[2]] as Vec3;
-          let normal: Vec3 = [
-            e1[1] * e2[2] - e1[2] * e2[1],
-            e1[2] * e2[0] - e1[0] * e2[2],
-            e1[0] * e2[1] - e1[1] * e2[0],
-          ];
-          if (normal[1] < 0) normal = [-normal[0], -normal[1], -normal[2]];
-          const length = Math.hypot(...normal) || 1;
-          normal = [normal[0] / length, normal[1] / length, normal[2] / length];
-          builder.quad(topA, topB, topC, topD, normal, this.roofColor, 17);
-          emitWall(x, z, x + 1, z, h00, h10, 0, -1, this.columnHeight(x, z - 1));
-          emitWall(x + 1, z + 1, x, z + 1, h11, h01, 0, 1, this.columnHeight(x, z + 1));
-          emitWall(x, z + 1, x, z, h01, h00, -1, 0, this.columnHeight(x - 1, z));
-          emitWall(x + 1, z, x + 1, z + 1, h10, h11, 1, 0, this.columnHeight(x + 1, z));
-        }
-      }
-      if ((this.flags & 1) === 0) this.addRoofDetails(builder);
-      return builder.finish();
-    }
-
-    const voxels = this.voxels;
-    const grid = this.nx * this.nz;
-    const get = (x: number, y: number, z: number): number => {
-      if (!this.containsLocal(x, z) || y < 0 || y >= this.maxHeight) return Material.Air;
-      return voxels[y * grid + z * this.nx + x]!;
-    };
-    const faceColors: Record<number, VertexColor> = {
-      [Material.Wall]: this.color,
-      [Material.Ceiling]: { r: 0.09, g: 0.085, b: 0.08 },
-      [Material.Interior]: { r: 0.22, g: 0.19, b: 0.14 },
-      [Material.Pillar]: { r: 0.15, g: 0.145, b: 0.14 },
-      [Material.Glass]: { r: 0.06, g: 0.14, b: 0.17 },
-    };
-    for (let y = 0; y < this.maxHeight; y++) {
-      for (let z = 0; z < this.nz; z++) {
-        for (let x = 0; x < this.nx; x++) {
-          const material = get(x, y, z);
-          if (!isSolidMaterial(material)) continue;
-          const color = faceColors[material] ?? this.color;
-          const kind =
-            material === Material.Glass
-              ? 20
-              : material === Material.Wall && y < (this.initialHeights[z * this.nx + x] ?? 0) - 1
-                ? 21
-                : 18;
-          if (!isSolidMaterial(get(x, y, z + 1))) {
-            builder.quad(
-              this.toWorld(x, z + 1, y),
-              this.toWorld(x + 1, z + 1, y),
-              this.toWorld(x + 1, z + 1, y + 1),
-              this.toWorld(x, z + 1, y + 1),
-              this.localDirection(0, 1),
-              color,
-              kind,
-            );
-          }
-          if (!isSolidMaterial(get(x, y, z - 1))) {
-            builder.quad(
-              this.toWorld(x + 1, z, y),
-              this.toWorld(x, z, y),
-              this.toWorld(x, z, y + 1),
-              this.toWorld(x + 1, z, y + 1),
-              this.localDirection(0, -1),
-              color,
-              kind,
-            );
-          }
-          if (!isSolidMaterial(get(x - 1, y, z))) {
-            builder.quad(
-              this.toWorld(x, z + 1, y),
-              this.toWorld(x, z, y),
-              this.toWorld(x, z, y + 1),
-              this.toWorld(x, z + 1, y + 1),
-              this.localDirection(-1, 0),
-              color,
-              kind,
-            );
-          }
-          if (!isSolidMaterial(get(x + 1, y, z))) {
-            builder.quad(
-              this.toWorld(x + 1, z, y),
-              this.toWorld(x + 1, z + 1, y),
-              this.toWorld(x + 1, z + 1, y + 1),
-              this.toWorld(x + 1, z, y + 1),
-              this.localDirection(1, 0),
-              color,
-              kind,
-            );
-          }
-          if (!isSolidMaterial(get(x, y + 1, z))) {
-            builder.quad(
-              this.toWorld(x, z + 1, y + 1),
-              this.toWorld(x + 1, z + 1, y + 1),
-              this.toWorld(x + 1, z, y + 1),
-              this.toWorld(x, z, y + 1),
-              [0, 1, 0],
-              material === Material.Ceiling ? color : this.roofColor,
-              19,
-            );
-          }
-          if (y > 0 && !isSolidMaterial(get(x, y - 1, z))) {
-            builder.quad(
-              this.toWorld(x, z, y),
-              this.toWorld(x + 1, z, y),
-              this.toWorld(x + 1, z + 1, y),
-              this.toWorld(x, z + 1, y),
-              [0, -1, 0],
-              color,
-              19,
-            );
+    const cornerTop = (x: number, z: number, fallback: number): number => {
+      let sum = 0;
+      let count = 0;
+      for (let dz = -1; dz <= 0; dz++) {
+        for (let dx = -1; dx <= 0; dx++) {
+          const height = this.columnHeight(x + dx, z + dz);
+          if (height > 0) {
+            sum += height;
+            count++;
           }
         }
       }
+      return count > 0 ? sum / count : fallback;
+    };
+    for (let z = 0; z < this.nz; z++) {
+      for (let x = 0; x < this.nx; x++) {
+        const height = this.initialHeights[z * this.nx + x]!;
+        if (height === 0) continue;
+        const h00 = cornerTop(x, z, height);
+        const h10 = cornerTop(x + 1, z, height);
+        const h11 = cornerTop(x + 1, z + 1, height);
+        const h01 = cornerTop(x, z + 1, height);
+        const emitWall = (
+          u0: number,
+          v0: number,
+          u1: number,
+          v1: number,
+          top0: number,
+          top1: number,
+          nx: number,
+          nz: number,
+          neighbourHeight: number,
+        ): void => {
+          if (top0 <= neighbourHeight && top1 <= neighbourHeight) return;
+          builder.quad(
+            this.toWorld(u0, v0, neighbourHeight),
+            this.toWorld(u1, v1, neighbourHeight),
+            this.toWorld(u1, v1, top1),
+            this.toWorld(u0, v0, top0),
+            this.localDirection(nx, nz),
+            this.color,
+            16,
+          );
+        };
+        const topA = this.toWorld(x, z + 1, h01);
+        const topB = this.toWorld(x + 1, z + 1, h11);
+        const topC = this.toWorld(x + 1, z, h10);
+        const topD = this.toWorld(x, z, h00);
+        const e1 = [topB[0] - topA[0], topB[1] - topA[1], topB[2] - topA[2]] as Vec3;
+        const e2 = [topD[0] - topA[0], topD[1] - topA[1], topD[2] - topA[2]] as Vec3;
+        let normal: Vec3 = [
+          e1[1] * e2[2] - e1[2] * e2[1],
+          e1[2] * e2[0] - e1[0] * e2[2],
+          e1[0] * e2[1] - e1[1] * e2[0],
+        ];
+        if (normal[1] < 0) normal = [-normal[0], -normal[1], -normal[2]];
+        const length = Math.hypot(...normal) || 1;
+        normal = [normal[0] / length, normal[1] / length, normal[2] / length];
+        builder.quad(topA, topB, topC, topD, normal, this.roofColor, 17);
+        emitWall(x, z, x + 1, z, h00, h10, 0, -1, this.columnHeight(x, z - 1));
+        emitWall(x + 1, z + 1, x, z + 1, h11, h01, 0, 1, this.columnHeight(x, z + 1));
+        emitWall(x, z + 1, x, z, h01, h00, -1, 0, this.columnHeight(x - 1, z));
+        emitWall(x + 1, z, x + 1, z + 1, h10, h11, 1, 0, this.columnHeight(x + 1, z));
+      }
     }
+    if ((this.flags & 1) === 0) this.addRoofDetails(builder);
     return builder.finish();
   }
 
@@ -675,17 +467,5 @@ export class Building {
         }
       }
     }
-  }
-
-  reset(): void {
-    this.voxels = null;
-    this.collapsed = false;
-    this.removedMass = 0;
-    this.initialMass = 1;
-    this.initialSupport = 1;
-    this.currentSupport = 1;
-    this.initialMassComputed = false;
-    this.meshDirty = true;
-    this.voxelVersion++;
   }
 }

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "paulinum-leipzig",
+  "cityId": "leipzig-center",
+  "name": "Paulinum",
+  "localName": "Paulinum",
+  "aliases": ["Paulinum Leipzig", "Paulinerkirche replacement"],
+  "countryCode": "DE",
+  "category": "university",
+  "status": "quiz-ready",
+  "difficulty": 4,
+  "importance": 76,
+  "position": {
+    "x": 187.7,
+    "y": 9.75,
+    "z": 84
+  },
+  "wgs84": {
+    "lon": 12.37931,
+    "lat": 51.33903
+  },
+  "labelAnchor": {
+    "x": 187.7,
+    "y": 68.8,
+    "z": 84
+  },
+  "explorerCamera": {
+    "target": [187.7, 31.75, 84],
+    "yaw": 0.7,
+    "zoomIndex": 1
+  },
+  "summary": "The Paulinum is a university building of the University of Leipzig near Augustusplatz, designed by architect Erick van Egeraat with construction beginning in 2007. It stands on the exact site of the former Paulinerkirche, the university church destroyed in 1968 under East German communist rule. Its pale vertical piers and steep roof deliberately recall collegiate Gothic church forms, while a tall, clean-lined tower rises beside the hall. Inside, the assembly hall includes a place for common prayer and memorial objects.",
+  "fact": "Its assembly hall was built on the exact site of Leipzig's former university church, which was demolished in 1968.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Paulinum_(University_of_Leipzig)",
+      "title": "Paulinum (University of Leipzig)",
+      "language": "en",
+      "revision": "1391936427",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2063901",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 54,
+  "model": {
+    "section": "landmarks/paulinum-leipzig.lmr",
+    "bounds": {
+      "min": [-21, 0, -12.5],
+      "max": [21.57, 55, 21]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-721d31caeedf",
+    "sourceSha256": "721d31caeedfd37bb336a0dad3632e7f21d49a577d9cb0b91429a00f3e48abf5",
+    "validated": true,
+    "yaw": -0.23
+  },
+  "quizCamera": {
+    "target": [187.7, 30.8, 84],
+    "yaw": 0.88,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 4,
+    "validated": true
+  }
+}

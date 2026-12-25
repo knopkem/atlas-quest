@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "st-james-church-prague",
+  "cityId": "prague-old-town",
+  "name": "Church of Saint James the Greater",
+  "localName": "Bazilika svatého Jakuba Většího",
+  "aliases": ["Kostel svatého Jakuba Většího", "St. James Basilica Prague"],
+  "countryCode": "CZ",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 82,
+  "position": {
+    "x": 307.7,
+    "y": 0,
+    "z": -60.5
+  },
+  "wgs84": {
+    "lon": 14.424647,
+    "lat": 50.088371
+  },
+  "labelAnchor": {
+    "x": 307.7,
+    "y": 78,
+    "z": -60.5
+  },
+  "explorerCamera": {
+    "target": [307.7, 28, -60.5],
+    "yaw": 2.1,
+    "zoomIndex": 0
+  },
+  "summary": "The Basilica of St. James in Prague was founded in 1232 for the Minorites and rebuilt in Gothic form after a fire in 1366. After another devastating fire in 1689 it was reconstructed in Baroque style, with stucco figures on its facade and more than twenty altars inside. The long hall-like body is punctuated by a massive bell tower that stands out above the streets east of Old Town Square. In 1974 Pope Paul VI granted it the honorary title of minor basilica.",
+  "fact": "Its historic organ by Abraham Starka, dating from 1705, has four manuals, 91 stops and 8,277 pipes.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Church_of_St._James_the_Greater_(Prague)",
+      "title": "Church of St. James the Greater (Prague)",
+      "language": "en",
+      "revision": "1376994839",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q970834",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 72,
+  "model": {
+    "section": "landmarks/st-james-church-prague.lmr",
+    "bounds": {
+      "min": [-35.1, 0, -12],
+      "max": [35, 75.3, 12]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-0d3de4454732",
+    "sourceSha256": "0d3de445473201389b589504296ab68a05d0b50f68758922f21028663c24ed05",
+    "validated": true,
+    "yaw": 0.0937
+  },
+  "quizCamera": {
+    "target": [307.7, 35, -60.5],
+    "yaw": 1.52,
+    "zoomIndex": 1,
+    "orbitSeconds": 20,
+    "minZoomIndex": 0,
+    "maxZoomIndex": 4,
+    "validated": true
+  }
+}

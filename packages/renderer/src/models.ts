@@ -9,7 +9,6 @@ export interface ModelGeometry {
 type Color = VertexColor;
 const C = (r: number, g: number, b: number): Color => ({ r, g, b });
 const PAINT: Color = C(1, 1, 1);
-const DETAIL_KIND = 104;
 
 function addFace(
   builder: MeshBuilder,
@@ -168,63 +167,6 @@ function crown(
       );
     }
   }
-}
-
-function tankModel(part: 'hull' | 'turret' | 'gun', player: boolean): ModelGeometry {
-  const builder = new MeshBuilder();
-  const L2: Color = player ? C(0.2288, 0.185, 0.0884) : C(0.104, 0.095, 0.0936);
-  const L3: Color = player ? C(0.594, 0.4995, 0.2295) : C(0.27, 0.2565, 0.243);
-  const P: Color = player ? C(0.86, 0.5, 0.05) : C(0.62, 0.05, 0.04);
-  const G: Color = C(0.03, 0.029, 0.03);
-  const M: Color = C(0.13, 0.125, 0.12);
-  if (part === 'hull') {
-    trapez(builder, 0.45, 1.1, -2.7, 3.0, 1.05, 1.1, -3.35, 3.35, L2, DETAIL_KIND);
-    trapez(builder, 1.0, 1.7, -3.45, 3.35, 1.3, 1.35, -1.75, 3.25, PAINT, 101);
-    box(builder, -1.1, 1.6, 1.95, 1.1, 1.72, 3.1, L2, DETAIL_KIND);
-    box(builder, -0.85, 1.72, 2.15, 0.85, 1.76, 2.9, G);
-    for (const side of [-1, 1]) {
-      trapez(builder, 0, 0.42, -2.45, 2.55, 1.12, 0.42, -3.5, 3.5, G, 100, side * 1.55);
-      for (let wheel = 0; wheel < 5; wheel++) {
-        const z = -2.2 + wheel * 1.1;
-        frustum(builder, [side * 1.96, 0.46, z], [side * 2.02, 0.46, z], 0.36, 0.36, 8, M);
-      }
-      box(builder, side * 1.6 - 0.44, 1.12, -3.3, side * 1.6 + 0.44, 1.34, 3.4, L3, DETAIL_KIND);
-      box(builder, side * 1.6 - 0.44, 1.12, -3.52, side * 1.6 + 0.44, 1.35, -2.75, P);
-      box(builder, side * 0.85 - 0.28, 0.75, 3.3, side * 0.85 + 0.28, 1.15, 3.45, M);
-    }
-  } else if (part === 'turret') {
-    box(builder, -1.78, 0.1, -1.95, 1.78, 0.16, 2.35, G);
-    addBody(
-      builder,
-      [
-        [-0.85, 0.14, -1.85],
-        [0.85, 0.14, -1.85],
-        [1.55, 0.14, 1.3],
-        [-1.55, 0.14, 1.3],
-      ],
-      [
-        [-0.7, 0.85, -1.35],
-        [0.7, 0.85, -1.35],
-        [1.25, 0.98, 1.25],
-        [-1.25, 0.98, 1.25],
-      ],
-      L3,
-      DETAIL_KIND,
-    );
-    box(builder, -1.3, 0.25, 1.3, 1.3, 0.8, 2.15, L2, DETAIL_KIND);
-    box(builder, -1.05, 0.97, 0.72, 1.05, 1.03, 1.22, P);
-    frustum(builder, [0.52, 0.85, 0.05], [0.52, 1.22, 0.05], 0.44, 0.4, 8, L2, DETAIL_KIND);
-    frustum(builder, [0.52, 1.22, 0.05], [0.52, 1.27, 0.05], 0.28, 0.26, 8, G);
-    box(builder, -0.85, 0.85, -0.75, -0.4, 1.15, -0.3, M);
-    box(builder, -1.08, 0.7, 1.75, -0.96, 2.5, 1.87, G);
-  } else {
-    box(builder, -0.48, -0.3, -0.45, 0.48, 0.32, 0.3, L2, DETAIL_KIND);
-    frustum(builder, [0, 0, -0.3], [0, 0, -2.1], 0.2, 0.19, 8, PAINT, 101);
-    frustum(builder, [0, 0, -2.0], [0, 0, -2.8], 0.27, 0.27, 8, L2, DETAIL_KIND);
-    frustum(builder, [0, 0, -2.8], [0, 0, -4.9], 0.17, 0.17, 8, PAINT, 101);
-    frustum(builder, [0, 0, -4.4], [0, 0, -4.92], 0.24, 0.24, 8, G);
-  }
-  return builder.finish();
 }
 
 function seeded(seed: number): { next: () => number; range: (a: number, b: number) => number } {
@@ -434,13 +376,5 @@ export function createModels(): Map<string, ModelGeometry> {
   for (let variant = 0; variant < 5; variant++) models.set(`car${variant}`, carModel(variant));
   models.set('lamp', lampModel());
   models.set('bench', benchModel());
-  const cube = new MeshBuilder();
-  cube.box([-0.5, -0.5, -0.5], [0.5, 0.5, 0.5], C(1, 1, 1), 102);
-  models.set('cube', cube.finish());
-  for (let team = 0; team < 2; team++) {
-    models.set(`hull${team}`, tankModel('hull', team === 0));
-    models.set(`turret${team}`, tankModel('turret', team === 0));
-    models.set(`gun${team}`, tankModel('gun', team === 0));
-  }
   return models;
 }

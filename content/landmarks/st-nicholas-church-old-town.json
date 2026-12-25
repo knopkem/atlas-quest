@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "id": "st-nicholas-church-old-town",
+  "cityId": "prague-old-town",
+  "name": "Church of St. Nicholas, Old Town",
+  "localName": "Kostel svatého Mikuláše",
+  "aliases": ["St. Nicholas Church (Old Town)", "Kostel svatého Mikuláše (Staré Město)"],
+  "countryCode": "CZ",
+  "category": "church",
+  "status": "quiz-ready",
+  "difficulty": 2,
+  "importance": 88,
+  "position": {
+    "x": -62,
+    "y": 0,
+    "z": -10
+  },
+  "wgs84": {
+    "lon": 14.419861,
+    "lat": 50.087778
+  },
+  "labelAnchor": {
+    "x": -62,
+    "y": 49,
+    "z": -10
+  },
+  "explorerCamera": {
+    "target": [-62, 20, -10],
+    "yaw": 1.1,
+    "zoomIndex": 1
+  },
+  "summary": "The Church of St. Nicholas on Prague's Old Town side is a Late-Gothic and Baroque church built between 1732 and 1737 on the site of an earlier Gothic church dedicated to the same saint. Its pale stucco walls are crowned by a broad Baroque dome and a separate bell tower, creating a rounded silhouette quite distinct from nearby Gothic spires. Since 1920 it has been the main church of the Czechoslovak Hussite Church and its Prague diocese.",
+  "fact": "During the Prague uprising in 1945, the church sheltered a concealed site for Radio Prague while the main radio building was under attack.",
+  "sources": [
+    {
+      "type": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/St._Nicholas_Church_(Star%C3%A9_M%C4%9Bsto)",
+      "title": "St. Nicholas Church (Staré Město)",
+      "language": "en",
+      "revision": "1370574945",
+      "accessedAt": "2026-12-25",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "type": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2595999",
+      "accessedAt": "2026-12-25",
+      "license": "CC0-1.0"
+    },
+    {
+      "type": "osm",
+      "url": "https://www.openstreetmap.org/copyright",
+      "accessedAt": "2026-12-25",
+      "license": "ODbL-1.0"
+    }
+  ],
+  "reviewedBy": "atlas-quest-content-review",
+  "reviewedAt": "2026-12-25",
+  "footprintRadius": 40,
+  "model": {
+    "section": "landmarks/st-nicholas-church-old-town.lmr",
+    "bounds": {
+      "min": [-18.6, 0, -12.5],
+      "max": [18.6, 46.1, 19.1]
+    },
+    "sourceRevision": "atlas-landmarks-v1.0.0-663b4be9f396",
+    "sourceSha256": "663b4be9f3966dd2562bc92002b39dcc96cd200efda9f09773326477a80e8fc8",
+    "validated": true,
+    "yaw": 0.19
+  },
+  "quizCamera": {
+    "target": [-62, 21, -10],
+    "yaw": 0.62,
+    "zoomIndex": 2,
+    "orbitSeconds": 20,
+    "minZoomIndex": 1,
+    "maxZoomIndex": 4,
+    "validated": true
+  }
+}

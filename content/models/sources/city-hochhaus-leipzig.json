@@ -1,0 +1,34 @@
+{
+  "landmarkId": "city-hochhaus-leipzig",
+  "cityId": "leipzig-center",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-landmarks-v1.0.0",
+  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.18,
+  "positionLocal": {
+    "x": 190,
+    "z": 210
+  },
+  "scaleNote": "142.5 m tower formed from two slightly angled slabs (\"open book\" plan) with vertical granite/glass stripes and split crown.",
+  "triangleCount": 810,
+  "boundsLocal": {
+    "min": [-18.102, 0, -14.567],
+    "max": [18.102, 142.5, 11.954]
+  },
+  "references": [
+    {
+      "title": "City-Hochhaus Leipzig (142.5 m, 36 storeys, Hermann Henselmann, shaped like an open book)",
+      "url": "https://en.wikipedia.org/wiki/City-Hochhaus_Leipzig"
+    },
+    {
+      "title": "OSM building parts with height=142 m near (190, 210)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

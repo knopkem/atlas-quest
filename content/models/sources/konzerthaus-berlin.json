@@ -1,0 +1,34 @@
+{
+  "landmarkId": "konzerthaus-berlin",
+  "cityId": "berlin-mitte",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-landmarks-v1.0.0",
+  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": -1.5708,
+  "positionLocal": {
+    "x": 125.5,
+    "z": 435.8
+  },
+  "scaleNote": "Neoclassical concert hall ~60 m wide along facade with Ionic portico, pediment and roof sculpture group to ~31 m.",
+  "triangleCount": 1002,
+  "boundsLocal": {
+    "min": [-40.1, 0, -26],
+    "max": [40.1, 32.22, 25.5]
+  },
+  "references": [
+    {
+      "title": "Konzerthaus Berlin (built 1818–1821 as Schauspielhaus; Schinkel neoclassical design on Gendarmenmarkt)",
+      "url": "https://en.wikipedia.org/wiki/Konzerthaus_Berlin"
+    },
+    {
+      "title": "OSM Konzerthaus Berlin way 217512230 footprint centre (125.5, 435.8)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}

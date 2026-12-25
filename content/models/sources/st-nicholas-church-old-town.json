@@ -1,0 +1,34 @@
+{
+  "landmarkId": "st-nicholas-church-old-town",
+  "cityId": "prague-old-town",
+  "modelType": "explicit-authored-low-poly",
+  "specVersion": "atlas-landmarks-v1.0.0",
+  "generator": "tools/author-models.mjs (Atlas Quest curated architectural primitives)",
+  "author": "Atlas Quest contributors",
+  "geometryLicense": "CC0-1.0",
+  "units": "metres",
+  "upAxis": "Y",
+  "origin": "ground-level footprint centre",
+  "localYawRadians": 0.19,
+  "positionLocal": {
+    "x": -62,
+    "z": -10
+  },
+  "scaleNote": "Baroque dome-and-tower silhouette ~45 m tall on measured 40×28 m church footprint.",
+  "triangleCount": 1546,
+  "boundsLocal": {
+    "min": [-18.6, 0, -12.5],
+    "max": [18.6, 46.1, 19.1]
+  },
+  "references": [
+    {
+      "title": "St. Nicholas Church (Staré Město)",
+      "url": "https://en.wikipedia.org/wiki/St._Nicholas_Church_(Star%C3%A9_M%C4%9Bsto)"
+    },
+    {
+      "title": "OSM building parts: dome drum near (-66.4, -12.3), bell tower near (-52.8, -6.2)",
+      "url": "https://www.openstreetmap.org/"
+    }
+  ],
+  "rightsNote": "Geometry authored from scratch from architectural reference proportions; no scan or third-party mesh redistribution."
+}
