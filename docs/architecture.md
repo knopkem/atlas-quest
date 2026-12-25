@@ -1,62 +1,83 @@
-# Architecture notes
+# Architecture notes — Atlas Quest
 
-## Boundary between compiler and runtime
+Atlas Quest is an offline-capable, static HTML5 geography game. It replaces the earlier Atlas Duel tank game: there are no tanks, projectiles, armour, damage, destruction, AI enemies, rounds based on combat or multiplayer systems. Combat-only packages and runtime paths were removed rather than kept as hidden modes.
 
-`mapforge` is a pure producer of versioned static assets. The TypeScript application has no compiler dependency, no OSM library, and no native runtime component. Its only build-time relationship to `mapforge` is the documented binary format.
+The authoritative product scope is [PLAN.md](../PLAN.md), and the initial removal inventory is in [migration-inventory.md](migration-inventory.md).
 
-The manifest is validated before any chunk is fetched. Every chunk is length-checked, SHA-256-checked, and decoded with bounds-checked `DataView` accessors. Records cannot allocate more than their containing buffer permits.
+## Boundary between build-time compiler and runtime
 
-`mapforge reference-bake` is an optional offline importer for the licensed Leipzig source dataset. It reuses the same static pack writer and hash validation, preserving directional roof data, source colour palettes, exact prop placement, and original ground bytes. `features.referenceGround` selects the reference ground decoder and shader rules; generic OSM packs omit it. The original source directory is never a runtime dependency. See `docs/visual-fidelity.md` for the comparison harness and measured baselines.
+`crates/mapforge` is a pure static-asset producer. The browser has no Rust, OSM parser, Overpass client, encyclopedia client or backend dependency. Network access for OSM (Overpass), Wikidata and Wikipedia happens **only** in explicit build-time tools and is cached on disk.
 
-Generic OSM bakes emit the same directional roof and palette payload. Roof profiles are derived from tags or seeded class defaults, wall/roof colours use the reference saturation-aware transform, and tree crowns use tag/height-derived proportions. This keeps the fidelity improvements automatic for new cities without copying Leipzig geometry or colours.
+Build-time pipeline:
 
-## Determinism boundaries
+1. **Generic city geometry:** `mapforge fetch` downloads a local `.osm` extract into `.cache/osm/` (only step that touches Overpass). `mapforge bake` compiles it into a versioned map pack (`TRN1` terrain chunks, `BLD1` directional-roof building chunks, `PRP1` prop chunks, `manifest.json`, `attribution.json`). Existing fixture maps in `public/maps/` (Prague and Leipzig reference) are preserved for unit tests and visual baselines. Seven additional OSM maps live in `.cache/maps/` and are reproducible from `content/city-bake-sources.json` via `pnpm bake:cities`.
+2. **Candidate discovery:** `pnpm content -- candidates --osm <file.osm> --city <id>` writes `content/candidates/<id>.json` with `status: "candidate"` records only. Candidates never enter release builds directly.
+3. **Verified facts and licences:** `pnpm content -- fetch-wiki [--queries <file>]` fetches MediaWiki summaries and Wikidata claims with a descriptive User-Agent, timeouts, retries, 429 `Retry-After` handling and a >=2 s request interval, caching responses in `.cache/wiki/`. Human/agent review writes curated 40–90 word summaries and memorable facts with exact Wikipedia `lastrevid`, URL, language, access date and `CC BY-SA 4.0` / `CC0-1.0` / `ODbL-1.0` licences into `content/landmarks/<id>.json`.
+4. **Explicit landmark models:** curated architectural models are authored from scratch in metre units (Y-up, local origin at ground footprint centre) via `tools/author-models.mjs` and `tools/author-m7-models.mjs`, written as standard `.glb` files under `content/models/src/` with per-model provenance records in `content/models/sources/`. `mapforge landmark` validates scale, bounds, materials and indices and compiles GLB to compact `LMR1` payloads.
+5. **Consolidated city bundles:** `mapforge bundle` packs a map pack's manifest/chunks/attribution, reviewed `content/landmarks.json` and all referenced `.lmr` models into one contiguous `ATP1` file in `public/cities/<cityId>.pack`. It rejects missing or unreferenced `.lmr` files. `tools/build-bundles.mjs` then computes whole-bundle SHA-256 and byte length and writes `public/content/index.json`.
+6. **Validation and contact sheets:** `pnpm content:validate` runs release-profile schema/source/licence/model-section checks (`>=6` quiz-ready landmarks per city). `pnpm contact-sheets` renders every quiz and explorer camera preset in real WebGL2 under a nested relative base path, saves per-preset and per-city labelled contact sheets, and measures framing, occlusion and `gl.getError()`. `pnpm cameras:optimize` searches candidate yaws by line-of-sight visibility of landmark mesh vertices and records reviewed presets in `content/camera-presets.json`.
 
-Compiler output and gameplay physics use seeded PRNGs (`SeededRandom`, Mulberry32) and stable iteration order. Damage takes an explicit numeric seed. Modelled state that influences hits includes:
+## Runtime asset packaging and loading
 
-- Terrain heights and building voxels.
-- Tank position, heading, turret angle, gun elevation, armour, and reload.
-- Projectile positions and velocities.
-- Smoke-screen positions and lifetimes.
-- Navigation occupancy.
+- Vite is configured with `base: './'`. `apps/game/index.html` references built assets as `./assets/...`, and all runtime fetches use `assetUrl(relativePath)` built from `document.baseURI` (normalised with a trailing slash). No root-absolute `/...` URLs are used.
+- At boot the app fetches only `content/index.json` (~181 KB uncompressed, ~33 KB gzip). Root metadata contains lightweight city entries (bundle path, byte length, SHA-256, world bounds) and all reviewed landmark question/fact/camera metadata. Question selection therefore never downloads city packs.
+- City bundles are downloaded whole through `loadCityBundle` (no HTTP `Range` requests). Loading streams bytes via `ReadableStream.getReader()` to report determinate progress (or indeterminate state when `Content-Length` is absent), honours `AbortSignal`, verifies whole-bundle byte length and SHA-256 (from root index), verifies ATP1 structure and every section's SHA-256, and only then constructs world state.
+- `CityBundleCache` (`packages/map-format/src/bundle-cache.ts`) caches **at most two resolved bundles** in LRU order, deduplicates concurrent requests, and aborts downloads when their last subscriber cancels. While a fact card is shown, the next tour city is preloaded in the background.
+- When switching cities, the previous `CityView.dispose()` cancels its animation frame, removes all window/canvas input listeners and calls `AtlasRenderer.dispose()`, which deletes landmark meshes, building meshes, terrain meshes, instanced model meshes, textures, framebuffers, programs and particle buffers. A fresh `CityView` and `AtlasRenderer` are then installed on the same canvas. Browser tests switch cities repeatedly and assert bounded GPU mesh counts and `gl.getError() === 0`.
+- Map chunks are decoded directly from local section slices (`Atp1Bundle.loadMapPack()` -> `decodeTerrainChunk` / `decodeBuildingChunk` / `decodePropChunk`), reusing the versioned map-format decoders with unchanged length checks.
 
-Cosmetic effects use `Math.random()` and never feed simulation state. They can differ between runs without changing game outcomes.
+## Runtime ownership
 
-## Voxel and support model
+```text
+apps/game/src/main.ts      Screen flow (home, loading, quiz, summary, modals), tour state machine,
+                           journal/settings/about UI, focus trapping, keyboard shortcuts,
+                           sound unlock, global error UI and test/contact-sheet API.
+apps/game/src/city-view.ts Per-city session: owns CityWorld, AtlasRenderer, OrbitCameraController,
+                           pointer/touch/wheel/keyboard input, label layout on overlay canvas,
+                           minimap, label and geometry picking, vertex-visibility camera checks.
+apps/game/src/sound.ts     Small non-combat WebAudio chimes (correct/wrong/reveal/hint/postcard).
+apps/game/src/minimap.ts   Static top-down palette minimap builder.
 
-Buildings start with compact 1 m column heights. An intact building renders only exposed shell walls and roofs. Interiors are generated lazily on the first damaging hit. Material values distinguish wall, slab, interior partition, pillar, glass, room air, and exterior air.
+packages/core              Vec/mat math, SeededRandom (Mulberry32), hash32, SpatialHash,
+                           versioned JournalStore (v2 with migrations and corrupt-JSON recovery),
+                           AsyncLruCache with per-entry AbortController.
+packages/map-format        Manifest and binary chunk decoders, ATP1 reader/writer, LMR1 reader,
+                           content schemas & validator, CityBundleCache.
+packages/world             Static Terrain (height, kind, sourceBrightness), Building envelope and
+                           reference meshing, CityWorld spatial queries, landmark footprint
+                           suppression (2D oriented-box SAT) and world bounds.
+packages/renderer          Custom WebGL2 orthographic diorama renderer (2048² shadow map, low-res
+                           colour/depth targets, 64-colour palette post-process, Bayer dither,
+                           nearest upscale). Registered LMR1 meshes render in the same shadow
+                           and colour passes. Supports cameraPitch and continuous zoom index
+                           (including negative wide-explorer zoom indices down to -4).
+packages/quiz              Seeded createTourPlan, buildChoices (landmark and city questions,
+                           alias-collision filtering, curated European city fallback labels
+                           when playable map count is below choiceCount), scoring (100/60/40/0),
+                           RoundController hints/retry/reveal state machine, dailyTourSeed.
+packages/exploration       OrbitCameraController (quiz auto-orbit, bounded quiz pan/zoom, explorer
+                           WASD/altitude, reduced-motion snap), computeVisibleLabels (priority +
+                           greedy overlap reduction), label and ray-AABB geometry picking.
+```
 
-A blast carves an ellipsoidal footprint in building-local space, scaled by material vulnerability and deterministic variance. Glass fragments and large areas shatter more readily; pillars resist.
+## Determinism and content invariants
 
-Support is solved layer-by-layer using bounded-cost BFS:
+- Question selection, tour order, distractor choice and choice position order all use `SeededRandom` seeded from tour seed and round index. `Math.random()` is not used for quiz or tour outcomes. A tour's planned rounds are stored in `savedSession` so reloading mid-tour resumes the exact same rounds and choices.
+- A standard tour has 10 rounds from `quiz-ready` landmarks only. `candidate`, `needs-model`, `exploration-only` and `disabled` landmarks never enter question pools. Repeat avoidance does not repeat a landmark until the active pool is exhausted and avoids consecutive cities when pool composition permits. Custom seeds and UTC daily seeds (`YYYY-MM-DD` + content version) are reproducible.
+- Explicit landmark models are placed at measured OSM footprint centres (and tower parts placed with inverse-transformed measured offsets). Generic OSM building envelopes overlapping the landmark's oriented model bounds (plus 15% clearance) are excluded from `CityWorld` so generic shells never double-render or interpenetrate explicit models. `tests/content-integration.test.ts` also asserts no two explicit landmark model rectangles overlap within a city.
 
-- Ground and region boundary cells act as supports for partial analyses.
-- Vertical continuation preserves previous-layer support.
-- Masonry/partitions cost 2 to hang from, slabs/glass cost 1 to propagate through.
-- Masonry span is 4 cells; skeleton/concrete span is 5.
-- Glass cannot support material above it.
+## Gameplay flow without combat
 
-Disconnected voxels are removed and returned to rubble masses. When initial ground support drops below 55% or cumulative removed mass exceeds 42%, full-building failure is triggered.
+- **Grand Tour:** `TourPlan` + `RoundController` drive rounds. Correct first attempt without hints = 100 points, after hints = 60, correct on the one retry = 40, revealed = 0. A wrong first submission disables and names the ruled-out choice and allows one retry; a second miss reveals the answer and adds the landmark to `reviewQueue`. Hints run in order: category/country -> wider city view (instant under reduced motion) -> eliminate two incorrect choices. Hints affect score only and never block progress.
+- Every completed round opens a fact card with outcome banner (icon + text, never colour alone), English and local names, city/country/category, 40–90 word summary, memorable fact, source/licence links and (when a correct answer unlocks one) a non-colour-only postcard-unlocked badge. Fact card Continue and the HUD's Continue button both advance; Escape closes the modal without trapping progress.
+- **City Explorer:** non-combat orbit/free-flight camera with WASD/arrow movement, Space/Ctrl altitude (plus on-screen altitude buttons), drag orbit, pinch/wheel zoom, soft ground/city bounds, labels (overlap-reduced, distance/importance prioritised), local-name/label/minimap toggles, reset view and label/geometry/landmark-list fact card access.
+- **Journal & persistence:** `JournalStore` persists version-2 JSON under `atlas-quest:journal` in `localStorage`, migrating v1 shapes and recovering safely from corrupt JSON. It stores per-landmark best result/postcard, review queue and recent errors, recent landmarks, completed tours and daily results, saved active-tour session and settings. Reviewing from the journal (fact card, Explorer, or review quiz) does not require starting a new standard tour.
 
-## Rendering frame
+## Rendering frame and landmark material integration
 
-1. Shadow pass: directional light, 2048² depth map with comparison filtering, texel-snapped light frustum, polygon offset.
-2. Scene pass: orthographic camera at 42° pitch, low-resolution colour and depth targets. Camera height is `lowResolutionHeight × √2 / zoom`; the scene camera snaps to whole low-resolution pixels. Terrain, buildings, model matrices, and instanced props share one vertex format and three small model programs.
-   Camera-aligned visibility cylinders cut soft ordered-dither openings through occluding buildings and tree crowns; they never discard ground or tank meshes. The cylinder test removes foreground geometry at any building height rather than only fragments close to the tank in 3D space.
-3. Post pass: sRGB conversion, depth/object outlines, cloud shade reconstructed at world positions using the seeded 512² noise texture, screen/world-locked style weather, camera-offset Bayer dithering, and a 64-colour weighted palette search. Clouds and dithering therefore remain attached to the city during camera travel instead of crawling across the ground.
-4. Upscale pass: nearest-neighbour sampling with the fractional camera translation applied at output resolution, matching the snapped scene camera.
+1. Shadow pass: 2048² depth comparison map with texel-snapped light frustum, rendering terrain, generic building meshes, registered landmark meshes and static instanced props.
+2. Scene pass: orthographic camera (default 42° pitch, adjustable via `cameraPitch`), low-resolution targets with pixel snapping and continuous zoom scale.
+3. Post pass: sRGB conversion, outlines, cloud shade, weather/brightness adjustments, Bayer dithering and weighted 64-colour palette mapping.
+4. Upscale pass: nearest-neighbour upscale with fractional camera shift.
 
-All GPU objects belong to `AtlasRenderer` or are replaced atomically in mesh maps. `dispose()` deletes VAOs, VBOs, EBOs, instance buffers, textures, framebuffers, and programs. A context-loss handler stops rendering and shows a readable error instead of leaving a frozen screen.
-
-## Performance behaviour
-
-- Terrain chunks are merged horizontally and rebuilt only when dirty and visible.
-- Damaged buildings are queued by ID and rebuilt with a per-frame millisecond budget.
-- Intact buildings get lazy mesh creation limited to a few buildings per frame.
-- Props and physical debris are grouped into one instanced draw per model type. Tank tracks crush cars and benches with debris feedback; trees and lamps store an impact direction and advance through an accelerating fall animation in the fixed simulation step. Smoke, fire, flashes, and dust use a separate instanced camera-facing quad pass with quantized pixel cells and Bayer-dithered fade, avoiding solid cube-shaped smoke.
-- Collision uses a 16 m spatial hash and oriented local voxel lookups rather than iterating every city building.
-- Navigation uses a 4 m grid and binary-heap A*, with local dirty-cell updates after impacts.
-
-## Why there is no multiplayer or backend
-
-The requested scope is solo gameplay. Static map packs and client-side simulation avoid a server dependency and make offline play trivial. Multiplayer would require an explicit deterministic lockstep protocol and input/timestamp sequencing, not simply exposing simulation methods over WebSockets.
+`LMR1` meshes expand to the renderer's 12-float vertex layout with material kind `120` (`>=102`, not `101` tank tint and not ground/building style kinds). The fragment shader therefore preserves each vertex's palette colour while retaining normal directional lighting, shadows and outlines. Landmark local colours use the renderer's palette hex values linearised and quantised by the compiler to a compact <=256-entry material table.

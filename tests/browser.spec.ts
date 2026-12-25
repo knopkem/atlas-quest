@@ -89,6 +89,11 @@ test('release ZIP works under nested relative path offline with no combat UI or 
   );
   expect(existsSync(join(process.cwd(), 'packages', 'gameplay'))).toBe(false);
 
+  await page.click('#btn-settings');
+  await page.click('#btn-fullscreen');
+  await page.waitForTimeout(200);
+  await page.click('#btn-settings-close');
+
   await page.click('#btn-about');
   await expect(page.locator('#panel-about')).toBeVisible();
   await expect(page.locator('#panel-about')).toContainText('How a Grand Tour round works');

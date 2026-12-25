@@ -24,7 +24,8 @@ pnpm exec playwright test tests/browser.spec.ts
 ```
 
 - Vitest discovers only `packages/**/*.test.ts` and `tests/**/*.test.ts`; tests under `apps/` are not included.
-- Playwright starts or reuses the dev server on port 5173 and runs serially with real WebGL2 through SwiftShader. Use it for renderer/shader and map-loading changes; unit tests do not compile the shaders.
+- Playwright matches only `tests/**/*.spec.ts` (configured via `testMatch` so Vitest `*.test.ts` files never run inside Playwright) and runs serially with real WebGL2 through SwiftShader. `tests/browser.spec.ts` builds `release/atlas-quest.zip` itself in `beforeAll` and serves the extracted archive under a nested path via `tools/static-server.mjs` (no dev server required).
+- `pnpm test:browser` expects Chromium installed (`pnpm exec playwright install chromium` once per machine).
 - Tests are offline. Rust integration tests create temporary XML/PBF fixtures, while `packages/map-format/src/binary.test.ts` reads the committed Leipzig and Prague map packs. Do not replace these fixtures with live OSM downloads.
 
 ## Architecture and invariants
@@ -40,7 +41,7 @@ Atlas Quest replaces the Atlas Duel tank game. Combat is not part of the product
 
 ## Map packs and format changes
 
-`public/maps/` contains committed generated deployment assets and test fixtures, not disposable build output. Avoid routine rebakes or hand-editing generated chunks. Unit and browser tests expect both existing maps.
+`public/maps/` contains committed map pack fixtures used by unit tests (`prague-old-town`, `leipzig-center`). Avoid routine rebakes or hand-editing those chunks. Production runtime loads consolidated `ATP1` bundles in `public/cities/` plus `public/content/index.json` (committed so `pnpm verify`, `pnpm test:browser` and `pnpm release:zip` work offline without `.cache`). Regenerate those bundles with `pnpm bake:cities` (OSM maps into `.cache/maps`), `pnpm models:build` and `pnpm contact-sheets` for previews, then commit updated `.pack` files and `public/content/index.json` together.
 
 The versioned map format is a cross-language contract. When changing it, update the Rust writer (`crates/mapforge/src/pack.rs`), TypeScript manifest/binary readers (`packages/map-format/`), `docs/map-format.md`, tests, and affected packs together. Preserve length/digest validation and version checks.
 

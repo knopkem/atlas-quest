@@ -2,6 +2,8 @@
 
 Atlas Quest is an offline-capable, static HTML5 game for learning European cities and landmarks. It turns OpenStreetMap and curated architectural models into low-resolution, palette-rendered 3D city dioramas in which you inspect skylines, answer questions, read verified facts, collect postcards, and explore freely.
 
+The release content build ships **9 bundled cities** (Berlin, Vienna, Paris, Amsterdam, Barcelona, Copenhagen, Prague, London plus Leipzig as a bonus high-fidelity city) with **54 explicitly modelled, reviewed quiz-ready landmarks** (6 per city — 48 across the eight initial release cities) and 6 additional `exploration-only` landmark records. Every fact card cites verified sources, licences and exact Wikipedia revisions.
+
 The authoritative product and engineering roadmap is [PLAN.md](PLAN.md). Atlas Quest supersedes the earlier Atlas Duel combat prototype: there are no tanks, weapons, health, or destruction mechanics.
 
 ## Game modes
@@ -40,11 +42,16 @@ Reviewed metadata and model sources live under `content/`. Common commands:
 
 ```bash
 pnpm content validate                       # schema, source/licence and model reference checks
-pnpm content validate -- --profile release  # enforce 6+ quiz-ready landmarks per release city
+pnpm content:validate                       # release-profile check (>=6 quiz-ready landmarks per city)
+pnpm bake:cities -- --offline               # rebuild intermediate OSM maps from cached extracts (omit --offline to fetch)
 pnpm models:build                           # author GLBs -> mapforge LMR1 -> ATP1 city bundles + content index
+pnpm cameras:optimize                       # line-of-sight camera yaw selection in real WebGL2 -> content/camera-presets.json
+pnpm build && pnpm contact-sheets           # render quiz/explorer contact sheets, previews and occlusion metrics
 cargo run -p mapforge --release -- landmark --help
 cargo run -p mapforge --release -- bundle --help
 ```
+
+See [docs/architecture.md](docs/architecture.md) for runtime ownership and pipeline details, [docs/map-format.md](docs/map-format.md) for `ATP1`/`LMR1` binary layouts, and [docs/release-readiness.md](docs/release-readiness.md) for measured budgets and itch release checks.
 
 ### OpenStreetMap compilation (build-time only)
 
@@ -118,8 +125,9 @@ pnpm verify:all      # all of the above
 - `packages/quiz`: seeded tours, distractors, scoring, hints, retry/reveal flow.
 - `packages/exploration`: bounded orbit and free-flight cameras, label layout, picking.
 - `crates/mapforge`: OSM bake, reference import, GLB→LMR1 compiler, ATP1 bundle writer.
-- `content`: human-reviewed landmark metadata and authored GLB model source records.
-- `tools`: content validation/fetch helpers, model authoring, bundle build, release ZIP, servers.
+- `content`: human-reviewed landmark metadata, candidate lists, camera presets and authored GLB model source records.
+- `public/cities`: generated static ATP1 city bundles committed for offline tests and release builds.
+- `tools`: content validation/fetch helpers, model authoring, bundle build, camera optimisation, contact sheets, release ZIP and static servers.
 
 ## Data and model licences
 
