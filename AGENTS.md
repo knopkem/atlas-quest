@@ -29,11 +29,14 @@ pnpm exec playwright test tests/browser.spec.ts
 
 ## Architecture and invariants
 
-- `crates/mapforge` is a separate static-asset producer. The browser has no Rust, OSM-library, backend, or runtime-Overpass dependency. The app flow is `apps/game/src/main.ts` -> `session.ts` -> `GameWorld` + `SoloGame` + `AtlasRenderer`.
-- Workspace packages export TypeScript directly from `src/index.ts`; there is no per-package build step. Keep the existing custom TypeScript/WebGL2 design: `PLAN.md` explicitly excludes UI frameworks, game engines, and ECS frameworks.
-- Gameplay steps at a fixed 60 Hz. Simulation, damage, AI, spawning, and compiler output must use seeded randomness and stable iteration; `Math.random()` is only for cosmetic effects that cannot affect game outcomes.
-- World coordinates are x=east, z=south, y=up; tank forward is -z. The binary format is little-endian.
-- Prefer `GameWorld` damage/explosion APIs from gameplay rather than mutating voxel or terrain arrays directly: those APIs also maintain dirty mesh state, rubble, and navigation.
+Atlas Quest replaces the Atlas Duel tank game. Combat is not part of the product and must not be kept as a hidden mode. Read `PLAN.md` and `docs/migration-inventory.md` for the migration boundaries.
+
+- `crates/mapforge` is a separate static-asset producer (OSM bake, reference import, GLB->LMR1 landmark compiler, ATP1 bundle writer). The browser has no Rust, OSM-library, backend, or runtime-Overpass/Wikipedia dependency.
+- App flow: `apps/game/src/main.ts` -> UI screens and `CityView` session -> `CityWorld` (static geometry + landmark meshes) + `AtlasRenderer`, with `packages/quiz` (Grand Tour), `packages/exploration` (camera, labels, picking), and `packages/core` (journal persistence and LRU cache).
+- Workspace packages export TypeScript directly from `src/index.ts`; there is no per-package build step. Keep the existing custom TypeScript/WebGL2 design: no UI frameworks, game engines, Three.js, or ECS frameworks.
+- Seeded question selection, tour plans, choices, and compiler output must use seeded randomness (`SeededRandom`, `hash32`) and stable iteration; never use `Math.random()` for quiz or tour outcomes.
+- World coordinates are x=east, z=south, y=up, in metres. Binary formats are little-endian and versioned (`TRN1`, `BLD1`, `PRP1`, `LMR1`, `ATP1`).
+- Runtime asset URLs must be relative (`new URL('...', document.baseURI)` with Vite `base: './'`) so the game works from any nested path inside itch's iframe. Never hotlink external services.
 
 ## Map packs and format changes
 

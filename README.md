@@ -1,166 +1,126 @@
-# Atlas Duel
+# Atlas Quest
 
-Atlas Duel turns OpenStreetMap data into a playable, destructible 3D tank game. It is a new repository: a Rust map compiler produces versioned static map packs, and a strict TypeScript/WebGL2 engine renders and simulates them.
+Atlas Quest is an offline-capable, static HTML5 game for learning European cities and landmarks. It turns OpenStreetMap and curated architectural models into low-resolution, palette-rendered 3D city dioramas in which you inspect skylines, answer questions, read verified facts, collect postcards, and explore freely.
 
-The look combines low-resolution 3D rendering, directional shadows, a fixed colour palette, ordered dithering, and pixelated nearest-neighbour scaling. Buildings are irregular 1 m voxel envelopes with lazy interiors, material-weighted blast damage, a structural support solver, collapse, craters, and rubble.
+The authoritative product and engineering roadmap is [PLAN.md](PLAN.md). Atlas Quest supersedes the earlier Atlas Duel combat prototype: there are no tanks, weapons, health, or destruction mechanics.
 
-**Built-in maps:** Leipzig Centre (560 buildings from the licensed Leipzig reference dataset) and Prague Old Town (1,331 buildings compiled from real OpenStreetMap data). The generic `mapforge bake` workflow remains OSM-driven; Leipzig uses a separate offline reference importer for close visual fidelity.
+## Game modes
+
+- **Grand Tour:** a seeded 10-round journey of landmark and city recognition questions. You can orbit, pan within limits, zoom, and take up to three score-affecting hints. A wrong first answer gives one retry; a second miss reveals the answer and adds the landmark to your review list. Every answered question opens a fact card.
+- **City Explorer:** free, non-combat exploration of a city with clickable landmark labels, a minimap, fact cards, and a reset-view control. Keyboard, mouse, and touch controls are supported.
+- **Journal & Settings:** postcards, missed-landmark review, tour history, daily seeded tours, and accessibility settings (choice count, reduced motion, text size, sound) are stored locally in your browser. No account, login, or analytics is used.
 
 ## Quick start
 
 Requirements:
 
 - Node.js 22.12 or newer (24 recommended)
-- pnpm 10 (`npm install -g pnpm@10.15.0` if needed)
-- Rust stable with Cargo
+- pnpm 10.15 (`npm install -g pnpm@10.15.0` if needed)
+- Rust stable (>= 1.85) with Cargo
 
 ```bash
 pnpm install
 pnpm dev
 ```
 
-Open `http://127.0.0.1:5173/`. Choose a map, difficulty, and weather, then click **▶ Play game**. The game runs entirely offline after map packs exist; it never contacts OSM while playing.
+Open `http://127.0.0.1:5173/`. All runtime assets (city bundles, landmark models, facts, and the content index) are static files served from the same origin. The game never contacts OSM, Overpass, Wikidata, Wikipedia, or Wikimedia at runtime.
 
-For the browser test suite, install Chromium once:
+For browser tests (real WebGL2 via SwiftShader):
 
 ```bash
-pnpm exec playwright install chromium
+pnpm exec playwright install chromium   # once per machine
 pnpm test:browser
 ```
 
-## Compile any OpenStreetMap area
+## Content tools and static bundles
 
-### 1. Download an extract with `mapforge`
+Cities ship as single indexed `ATP1` bundles (`public/cities/<cityId>.pack`) so a release ZIP stays well under itch.io's 1,000-file limit. Each bundle consolidates the city manifest, terrain, building and prop chunks, attribution, compiled `LMR1` landmark models, and reviewed landmark metadata. The browser downloads a whole city bundle on demand, verifies SHA-256 digests, and caches at most two cities in memory.
+
+Reviewed metadata and model sources live under `content/`. Common commands:
 
 ```bash
+pnpm content validate                       # schema, source/licence and model reference checks
+pnpm content validate -- --profile release  # enforce 6+ quiz-ready landmarks per release city
+pnpm models:build                           # author GLBs -> mapforge LMR1 -> ATP1 city bundles + content index
+cargo run -p mapforge --release -- landmark --help
+cargo run -p mapforge --release -- bundle --help
+```
+
+### OpenStreetMap compilation (build-time only)
+
+`mapforge` compiles local `.osm` or `.osm.pbf` extracts offline:
+
+```bash
+# Only `fetch` accesses the network. It caches responses and sends a descriptive User-Agent.
 cargo run -p mapforge --release -- fetch \
-  --center 2.1734,41.3851 \
-  --radius 512 \
-  --output .cache/osm/barcelona.osm
-```
+  --center 13.391,52.5175 --radius 1200 \
+  --output .cache/osm/berlin.osm
 
-`--center lon,lat --radius metres` accepts radii up to 5 km. Alternatively use `--bbox west,south,east,north`. Downloads are cached by query hash under `.cache/overpass` and bounded to 128 MB by default.
-
-### 2. Bake a map pack
-
-```bash
 cargo run -p mapforge --release -- bake \
-  --input .cache/osm/barcelona.osm \
-  --output public/maps/barcelona \
-  --id barcelona \
-  --name "Barcelona Centre" \
-  --center 2.1734,41.3851 \
-  --radius 512 \
-  --resolution 1
+  --input .cache/osm/berlin.osm \
+  --output public/maps/berlin-mitte \
+  --id berlin-mitte \
+  --name "Berlin Mitte" \
+  --center 13.391,52.5175 --radius 1200 --resolution 1
 ```
 
-`bake` accepts `.osm` XML or `.osm.pbf` input, and `--resolution` can be `0.5`, `1`, or `2` metres. Baking updates `public/maps/index.json` atomically; refresh the browser to see the new map.
+Committed directories in `public/maps/` are also unit-test fixtures. Leipzig's reference map can be rebuilt offline with `mapforge reference-bake` from the licensed source files described in `docs/visual-fidelity.md`.
 
-Output is written through a staging directory so an interrupted build does not leave a half-written map pack. Chunks have binary headers and SHA-256 digests, which the browser validates before use.
-
-### Using an existing PBF or XML file
+## Release packaging
 
 ```bash
-cargo run -p mapforge --release -- bake \
-  --input data/my-city.osm.pbf \
-  --output public/maps/my-city \
-  --id my-city \
-  --name "My City" \
-  --bbox 13.36,51.33,13.38,51.35
+pnpm build
+pnpm release:zip
 ```
 
-`--bbox` uses geographic degrees. Keep bounding boxes small (at most 2 degrees wide/high, and normally a few kilometres): `mapforge` projects the extract into a local tangent plane for consistent metre-based physics. Input files are capped at 512 MB.
+`tools/release.mjs` builds `release/atlas-quest.zip` with `index.html` at the ZIP root, relative (`./`) asset URLs, and only production files. It verifies itch.io limits: at most 1,000 extracted files, at most 500 MB total extracted bytes, at most 200 MB per extracted file, safe relative case-sensitive paths with no case collisions, and reasonable path lengths. Bundles inside the ZIP stay uncompressed (`.pack`) so playback never depends on a host sending `Content-Encoding: gzip`; gzip-compressed transfer sizes are measured and reported separately.
 
-## Leipzig reference import and visual comparison
-
-The built-in Leipzig pack can be regenerated offline from the licensed source directory containing `karte.json`, `boden.png`, `hoehe.png`, and `haus.png`:
+To test the exact build under a nested relative path offline:
 
 ```bash
-cargo run -p mapforge --release -- reference-bake \
-  --input ../daten \
-  --output public/maps/leipzig-center \
-  --id leipzig-center \
-  --name "Leipzig Centre"
+node tools/static-server.mjs --root dist --mount /nested/atlas/ --port 4173
+# open http://127.0.0.1:4173/nested/atlas/
 ```
-
-To produce paired original/Atlas screenshots, image diffs, registration overlays, regional heatmaps, and SSIM/RGB/palette metrics:
-
-```bash
-pnpm compare:visual
-```
-
-See [docs/visual-fidelity.md](docs/visual-fidelity.md) for endpoint configuration, metrics, baselines, and the measured fidelity ledger. The external original is development-only and is never contacted by the game.
-
-## What comes from OSM vs what is inferred
-
-Observed where present:
-
-- Building footprints, multipolygon outer/inner rings, building parts.
-- Height, building levels, colour, roof height, roof shape, and materials/colours.
-- Roads and widths, waterways, water, forests, parks, land use, parking, and railway ways.
-- Trees, lamps, and benches.
-
-Inferred deterministically where missing:
-
-- Building heights and facade style defaults.
-- Directional roof profiles, per-cell materials, and seeded roof palettes.
-- Tree crown dimensions and variant proportions when crown-diameter tags are absent.
-- Some parked cars on parking polygons and street lamps on major roads.
-
-Terrain elevation defaults to **flat**, because OSM does not provide a general elevation raster. The runtime already models heightfields and craters; the compiler’s terrain stage is the seam for an optional DEM provider.
-
-See [docs/tagging.md](docs/tagging.md) and [docs/map-format.md](docs/map-format.md).
 
 ## Controls
 
-| Input                | Action                      |
-| -------------------- | --------------------------- |
-| W A S D / Arrow keys | Drive and steer             |
-| Mouse                | Aim turret                  |
-| Left click / Space   | Fire                        |
-| N                    | Smoke screen (2 per round)  |
-| Mouse wheel, Q, E    | Zoom, rotate view           |
-| R, T                 | Cycle weather, toggle night |
-| M, Esc               | Toggle sound, pause         |
-
-Front armour absorbs one hit and becomes damaged. A second front hit or any side, rear, or plunging hit destroys the tank. Damage, craters, rubble, and wrecks persist between rounds.
+| Context    | Input                              | Action                                   |
+| ---------- | ---------------------------------- | ---------------------------------------- |
+| Grand Tour | Left drag / Q, E                   | Orbit camera                             |
+| Grand Tour | Right drag or Shift + drag         | Pan within allowed area                  |
+| Grand Tour | Mouse wheel / +, -                 | Zoom within preset limits                |
+| Quiz       | 1–5 / Enter / click                | Select a choice                          |
+| Quiz       | H                                  | Use next hint                            |
+| Explorer   | W A S D / Arrow keys               | Move horizontally                        |
+| Explorer   | Mouse drag / one-finger drag       | Orbit view                               |
+| Explorer   | Mouse wheel / two-finger pinch     | Zoom                                     |
+| Explorer   | Space / Ctrl (or altitude buttons) | Raise / lower camera                     |
+| Anywhere   | Escape                             | Close fact card, pause panel, or go Home |
 
 ## Quality gates
 
 ```bash
-# Format, lint, typecheck, unit tests, and production build
-pnpm verify
-
-# Rust tests and lints
+pnpm verify          # format:check -> lint -> typecheck -> Vitest -> production build
 cargo test --workspace
 cargo fmt --all -- --check
 cargo clippy --workspace --all-targets -- -D warnings
-
-# Real WebGL browser checks
 pnpm test:browser
+pnpm verify:all      # all of the above
 ```
-
-CI runs these checks on every push and pull request. It never downloads live OSM data during tests; parser and binary tests use offline fixtures.
-
-## Production build and deployment
-
-```bash
-pnpm build
-```
-
-The static deployment directory is `dist/` and includes the built JS/CSS and every map pack under `public/maps`. Deploy it to any static HTTPS host. The browser verifies chunk lengths and SHA-256 hashes when Web Crypto is available. Correct `Content-Type` values and Brotli/gzip compression improve loading but are not required for correctness.
 
 ## Repository layout
 
-- `crates/mapforge`: CLI, PBF/XML parsing, geometry, tag inference, rasterization, binary writers, Overpass download.
-- `packages/core`: matrices, vectors, deterministic RNG, fixed-step clock, heaps, spatial hashes.
-- `packages/map-format`: manifest validation and chunk binary readers.
-- `packages/world`: terrain, building voxels, support/collapse, collision, A* navigation.
-- `packages/renderer`: custom WebGL2 renderer, shaders, models, instancing, shadows, post-processing.
-- `packages/gameplay`: tanks, projectiles, armour, AI, weather, effects, rounds.
-- `apps/game`: Vite entry point, UI, controls, HUD/minimap, sound.
-- `public/maps`: generated, ready-to-play map packs.
+- `apps/game`: start, tour, explorer, journal, settings, fact-card UI, input, and sound.
+- `packages/core`: math, matrices, seeded RNG, journal persistence/migrations, async LRU cache.
+- `packages/map-format`: binary readers, ATP1 city bundles, LMR1 landmark meshes, content schemas.
+- `packages/world`: static terrain/building geometry and meshing (no combat or damage).
+- `packages/renderer`: custom WebGL2 renderer, depth/shadow pipeline, custom landmark meshes.
+- `packages/quiz`: seeded tours, distractors, scoring, hints, retry/reveal flow.
+- `packages/exploration`: bounded orbit and free-flight cameras, label layout, picking.
+- `crates/mapforge`: OSM bake, reference import, GLB→LMR1 compiler, ATP1 bundle writer.
+- `content`: human-reviewed landmark metadata and authored GLB model source records.
+- `tools`: content validation/fetch helpers, model authoring, bundle build, release ZIP, servers.
 
-## Data licence
+## Data and model licences
 
-Own source code is available under the MIT licence (`LICENSE`). OSM map data is © OpenStreetMap contributors and licensed under ODbL 1.0. The Leipzig reference pack also contains adapted building, elevation, tree and aerial data © GeoSN under dl-de/by-2-0. The UI and `attribution.json` in each map pack carry the required attribution and links. Inferred data does not remove attribution obligations for source data.
+Own source code is available under the MIT licence (`LICENSE`). OSM map data is © OpenStreetMap contributors and licensed under ODbL 1.0. The Leipzig reference pack also contains adapted building, elevation, tree, and aerial data © GeoSN under dl-de/by-2-0. Attribution is embedded in every city bundle and shown in the app's attribution screen. Landmark facts carry source and licence records in `content/` and on every fact card. Model source records in `content/models/sources/` document architectural references and authorship.
