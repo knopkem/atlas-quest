@@ -47,12 +47,15 @@ importers:
       '@atlas/core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@atlas/gameplay':
+      '@atlas/exploration':
         specifier: workspace:*
-        version: link:../../packages/gameplay
+        version: link:../../packages/exploration
       '@atlas/map-format':
         specifier: workspace:*
         version: link:../../packages/map-format
+      '@atlas/quiz':
+        specifier: workspace:*
+        version: link:../../packages/quiz
       '@atlas/renderer':
         specifier: workspace:*
         version: link:../../packages/renderer
@@ -62,19 +65,19 @@ importers:
 
   packages/core: {}
 
-  packages/gameplay:
+  packages/exploration:
     dependencies:
       '@atlas/core':
         specifier: workspace:*
         version: link:../core
-      '@atlas/map-format':
-        specifier: workspace:*
-        version: link:../map-format
-      '@atlas/world':
-        specifier: workspace:*
-        version: link:../world
 
   packages/map-format: {}
+
+  packages/quiz:
+    dependencies:
+      '@atlas/core':
+        specifier: workspace:*
+        version: link:../core
 
   packages/renderer:
     dependencies:

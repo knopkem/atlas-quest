@@ -1,5 +1,5 @@
 {
-  "name": "atlas-duel",
+  "name": "atlas-quest",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -21,7 +21,14 @@
     "bake": "cargo run -p mapforge --release -- bake",
     "fetch-osm": "cargo run -p mapforge --release -- fetch",
     "verify": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test && pnpm build",
-    "verify:all": "pnpm verify && cargo test --workspace && cargo fmt --all -- --check && cargo clippy --workspace --all-targets -- -D warnings && pnpm test:browser"
+    "verify:all": "pnpm verify && cargo test --workspace && cargo fmt --all -- --check && cargo clippy --workspace --all-targets -- -D warnings && pnpm test:browser",
+    "content": "node tools/content.mjs",
+    "content:validate": "node tools/content.mjs validate",
+    "models:build": "node tools/author-models.mjs && node tools/build-bundles.mjs",
+    "bundles:build": "node tools/build-bundles.mjs",
+    "release:zip": "node tools/release.mjs",
+    "contact-sheets": "node tools/contact-sheets.mjs",
+    "release:smoke": "node tools/release.mjs"
   },
   "pnpm": {
     "onlyBuiltDependencies": [

@@ -2,12 +2,13 @@ import { defineConfig } from '@playwright/test';
 
 export default defineConfig({
   testDir: './tests',
+  // Vitest unit/integration tests use *.test.ts; Playwright browser specs use *.spec.ts.
+  testMatch: '**/*.spec.ts',
   timeout: 120_000,
   expect: { timeout: 30_000 },
   fullyParallel: false,
   workers: 1,
   use: {
-    baseURL: 'http://127.0.0.1:5173',
     viewport: { width: 1280, height: 800 },
     launchOptions: {
       args: [
@@ -18,11 +19,5 @@ export default defineConfig({
       ],
     },
     screenshot: 'only-on-failure',
-  },
-  webServer: {
-    command: 'pnpm dev',
-    url: 'http://127.0.0.1:5173',
-    reuseExistingServer: true,
-    timeout: 60_000,
   },
 });

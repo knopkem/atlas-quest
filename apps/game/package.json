@@ -5,8 +5,9 @@
   "type": "module",
   "dependencies": {
     "@atlas/core": "workspace:*",
-    "@atlas/gameplay": "workspace:*",
+    "@atlas/exploration": "workspace:*",
     "@atlas/map-format": "workspace:*",
+    "@atlas/quiz": "workspace:*",
     "@atlas/renderer": "workspace:*",
     "@atlas/world": "workspace:*"
   }
