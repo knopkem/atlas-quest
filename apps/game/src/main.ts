@@ -892,9 +892,7 @@ export class AtlasQuestApp {
     this.sound.play('hint');
     const lm = this.landmarks.get(round.target.id)!;
     this.lastHintText = hint.text;
-    if (hint.kind === 'zoom-out' && this.view) {
-      this.view.zoomOutForHint(lm);
-    }
+    void lm;
     this.renderQuizHud();
     const note = `${hint.text} Hints affect score only: maximum first-answer score is now 60 points.`;
     this.announce(note);
@@ -968,7 +966,7 @@ export class AtlasQuestApp {
 
     const hintBtn = el<HTMLButtonElement>('btn-hint');
     hintBtn.disabled = finished || round.hintsUsed >= 3;
-    const nextHintNames = ['category or country', 'wider city view', 'eliminate two choices'];
+    const nextHintNames = ['architectural detail', 'specific clue', 'eliminate two choices'];
     hintBtn.textContent =
       round.hintsUsed >= 3
         ? 'Hints used (3/3)'
@@ -1274,16 +1272,9 @@ export class AtlasQuestApp {
 
   private syncExplorerToggleButtons(): void {
     const s = this.journal.data.settings;
-    const pairs: Array<[string, boolean, string]> = [
-      ['btn-toggle-labels', s.labelsEnabled, 'Labels'],
-      ['btn-toggle-local-names', s.localNamesEnabled, 'Local names'],
-      ['btn-toggle-minimap', s.minimapEnabled, 'Minimap'],
-    ];
-    for (const [id, on, label] of pairs) {
-      const b = el<HTMLButtonElement>(id);
-      b.setAttribute('aria-pressed', String(on));
-      b.textContent = `${label}: ${on ? 'on' : 'off'}`;
-    }
+    const b = el<HTMLButtonElement>('btn-toggle-local-names');
+    b.setAttribute('aria-pressed', String(s.localNamesEnabled));
+    b.textContent = `Local names: ${s.localNamesEnabled ? 'on' : 'off'}`;
   }
 
   private onExplorerLandmarkPicked(landmarkId: string, focusCamera = false): void {
@@ -1450,30 +1441,21 @@ export class AtlasQuestApp {
 
   private syncSettingsForm(): void {
     const s = this.journal.data.settings;
-    el<HTMLSelectElement>('setting-choice-count').value = String(s.choiceCount);
     el<HTMLInputElement>('setting-reduced-motion').checked = s.reducedMotion;
     el<HTMLInputElement>('setting-sound').checked = s.soundEnabled;
     el<HTMLInputElement>('setting-photo-blend').checked = s.photoBlendEnabled;
     el<HTMLSelectElement>('setting-text-scale').value = s.textScale;
-    el<HTMLInputElement>('setting-labels').checked = s.labelsEnabled;
-    el<HTMLInputElement>('setting-local-names').checked = s.localNamesEnabled;
-    el<HTMLInputElement>('setting-minimap').checked = s.minimapEnabled;
   }
 
   private applySettingsFromForm(): void {
-    const choiceCountRaw = Number(el<HTMLSelectElement>('setting-choice-count').value);
-    const choiceCount = choiceCountRaw === 3 || choiceCountRaw === 5 ? choiceCountRaw : 4;
     const textRaw = el<HTMLSelectElement>('setting-text-scale').value;
     const textScale = textRaw === 'large' || textRaw === 'extra-large' ? textRaw : 'normal';
     this.journal.updateSettings({
-      choiceCount,
+      choiceCount: 5,
       reducedMotion: el<HTMLInputElement>('setting-reduced-motion').checked,
       soundEnabled: el<HTMLInputElement>('setting-sound').checked,
       photoBlendEnabled: el<HTMLInputElement>('setting-photo-blend').checked,
       textScale,
-      labelsEnabled: el<HTMLInputElement>('setting-labels').checked,
-      localNamesEnabled: el<HTMLInputElement>('setting-local-names').checked,
-      minimapEnabled: el<HTMLInputElement>('setting-minimap').checked,
     });
     this.applySettingsSideEffects();
   }
@@ -1585,14 +1567,10 @@ export class AtlasQuestApp {
 
     el('btn-settings-close').addEventListener('click', () => this.closeAllModals());
     for (const id of [
-      'setting-choice-count',
       'setting-reduced-motion',
       'setting-sound',
       'setting-photo-blend',
       'setting-text-scale',
-      'setting-labels',
-      'setting-local-names',
-      'setting-minimap',
     ]) {
       el(id).addEventListener('change', () => this.applySettingsFromForm());
     }
@@ -1630,16 +1608,8 @@ export class AtlasQuestApp {
       const id = el<HTMLSelectElement>('explorer-city-select').value;
       void this.startExplorer(id);
     });
-    el('btn-toggle-labels').addEventListener('click', () => {
-      this.journal.updateSettings({ labelsEnabled: !this.journal.data.settings.labelsEnabled });
-      this.applySettingsSideEffects();
-    });
     el('btn-toggle-local-names').addEventListener('click', () => {
       this.journal.updateSettings({ localNamesEnabled: !this.journal.data.settings.localNamesEnabled });
-      this.applySettingsSideEffects();
-    });
-    el('btn-toggle-minimap').addEventListener('click', () => {
-      this.journal.updateSettings({ minimapEnabled: !this.journal.data.settings.minimapEnabled });
       this.applySettingsSideEffects();
     });
     el('btn-reset-view').addEventListener('click', () => {

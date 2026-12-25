@@ -10,6 +10,7 @@ import type {
   RoundResult,
 } from './types';
 import { buildChoices } from './choices';
+import { buildDescriptionHints } from './hints';
 import { computePoints } from './scoring';
 import { shuffled } from './random-utils';
 
@@ -108,6 +109,7 @@ export class RoundController {
   private currentEliminated: string[] = [];
   private currentResult: RoundResult | null = null;
   private currentHintStage = 0;
+  private cachedDescriptionHints: { detail: string; specific: string } | null = null;
 
   constructor(
     landmarks: readonly QuizLandmark[],
@@ -150,7 +152,7 @@ export class RoundController {
     return this.currentHintStage;
   }
 
-  /** Consume the next hint (category/country -> zoom out -> eliminate up to two wrong choices). */
+  /** Consume the next hint (description detail -> specific description clue -> eliminate up to two wrong choices). */
   useHint(): HintResult | null {
     if (this.currentPhase === 'finished' || this.currentHintsUsed >= 3) {
       return null;
@@ -160,16 +162,13 @@ export class RoundController {
     this.currentHintsUsed += 1;
     this.currentHintStage = stage + 1;
 
-    if (stage === 0) {
-      const text =
-        this.planned.questionType === 'landmark'
-          ? `Category: ${formatCategory(this.target.category)}`
-          : `Country: ${countryName(this.target.countryCode)}`;
-      return { kind: 'category', text };
-    }
-
-    if (stage === 1) {
-      return { kind: 'zoom-out', text: 'Wider city view revealed.' };
+    if (stage === 0 || stage === 1) {
+      if (!this.cachedDescriptionHints) {
+        this.cachedDescriptionHints = buildDescriptionHints(this.target);
+      }
+      return stage === 0
+        ? { kind: 'description', text: this.cachedDescriptionHints.detail }
+        : { kind: 'feature', text: this.cachedDescriptionHints.specific };
     }
 
     const pool = this.choices

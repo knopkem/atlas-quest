@@ -14,7 +14,7 @@ describe('journal', () => {
   it('creates defaults with expected settings and shape', () => {
     const settings = createDefaultSettings(true);
     expect(settings).toEqual({
-      choiceCount: 4,
+      choiceCount: 5,
       reducedMotion: true,
       soundEnabled: true,
       textScale: 'normal',
@@ -135,7 +135,7 @@ describe('journal', () => {
     expect(migrated.reviewQueue[1]?.missedCount).toBe(3);
     expect(migrated.completedTours).toHaveLength(1);
     expect(migrated.settings).toEqual({
-      choiceCount: 4,
+      choiceCount: 5,
       reducedMotion: true,
       soundEnabled: false,
       textScale: 'normal',
@@ -157,7 +157,7 @@ describe('journal', () => {
     );
     expect(noisy.recentErrors).toHaveLength(30);
     expect(noisy.recentLandmarks).toHaveLength(30);
-    expect(noisy.settings.choiceCount).toBe(3);
+    expect(noisy.settings.choiceCount).toBe(5);
     expect(migrateJournal(null, '1')).toEqual(createDefaultJournal('1'));
     expect(migrateJournal('bad', '1')).toEqual(createDefaultJournal('1'));
   });
@@ -169,9 +169,9 @@ describe('journal', () => {
     const now = new Date('2026-05-01T12:00:00.000Z');
 
     store.updateSettings({ choiceCount: 3, textScale: 'extra-large' });
-    expect(store.data.settings.choiceCount).toBe(3);
+    expect(store.data.settings.choiceCount).toBe(5);
     store.updateSettings({ choiceCount: 99 as unknown as 3 });
-    expect(store.data.settings.choiceCount).toBe(4);
+    expect(store.data.settings.choiceCount).toBe(5);
 
     // Revealed does not unlock postcard, adds reviewQueue and recentErrors.
     store.recordLandmarkResult('rome', { points: 10, outcome: 'revealed' }, now);
@@ -247,7 +247,7 @@ describe('journal', () => {
     expect(store.data.dailyResults).toEqual({});
 
     store.reset();
-    expect(store.data.settings.choiceCount).toBe(4);
+    expect(store.data.settings.choiceCount).toBe(5);
     const fresh = new JournalStore(storage);
     fresh.load();
     expect(fresh.data.landmarks).toEqual({});

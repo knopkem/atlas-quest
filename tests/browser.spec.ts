@@ -110,8 +110,9 @@ test('completes a full 10-round tour via hints, retry, reveal and keyboard paths
   const { external, errors } = await trackOfflineAndErrors(page);
   await openHome(page);
 
+  // 5 answer choices are the fixed default (no choice-count setting in Settings UI).
   await page.click('#btn-settings');
-  await page.selectOption('#setting-choice-count', '5');
+  await expect(page.locator('#setting-choice-count')).toHaveCount(0);
   await page.click('#btn-settings-close');
 
   await startSeededTour(page, 'atlas-e2e-main');
@@ -119,11 +120,42 @@ test('completes a full 10-round tour via hints, retry, reveal and keyboard paths
   await expect(page.locator('#quiz-round')).toContainText('Round 1 / 10');
   expect(await page.evaluate(() => window.__atlasSession!.view!.labelsVisible)).toBe(false);
 
-  // Hint sequence: category/country -> wider city view -> eliminate two incorrect choices.
+  // Horizontal orbit direction: dragging right moves foreground scene content to the right.
+  const orbitShift = await page.evaluate(() => {
+    const app = window.__atlasSession!;
+    const v = app.view!;
+    const target = v.snapshotInfo.cameraTarget;
+    // Point in front of target toward camera ground direction so foreground shift is measurable.
+    const yaw = v.snapshotInfo.cameraYaw;
+    const point: [number, number, number] = [
+      target[0] + Math.sin(yaw) * 80,
+      target[1] + 10,
+      target[2] + Math.cos(yaw) * 80,
+    ];
+    const [beforeX] = v.renderer.project(point);
+    return { point, beforeX };
+  });
+  await page.mouse.move(600, 360);
+  await page.mouse.down();
+  await page.mouse.move(740, 360, { steps: 5 });
+  await page.mouse.up();
+  await page.waitForTimeout(400);
+  const afterOrbitX = await page.evaluate(
+    (p) => window.__atlasSession!.view!.renderer.project(p)[0],
+    orbitShift.point,
+  );
+  expect(afterOrbitX).toBeGreaterThan(orbitShift.beforeX + 20);
+
+  // Hints: description-derived detail -> specific description clue -> eliminate two incorrect choices.
   await page.click('#btn-hint');
-  await expect(page.locator('#hint-feedback')).toContainText(/Category|Country/);
+  await expect(page.locator('#hint-feedback')).toBeVisible();
+  const h1Text = (await page.locator('#hint-feedback').textContent()) ?? '';
+  expect(h1Text).toMatch(/description|detail/i);
   await page.click('#btn-hint');
-  await expect(page.locator('#hint-feedback')).toContainText(/Wider city view|wider/i);
+  await expect(page.locator('#hint-feedback')).toBeVisible();
+  const h2Text = (await page.locator('#hint-feedback').textContent()) ?? '';
+  expect(h2Text.length).toBeGreaterThan(20);
+  expect(h2Text).not.toBe(h1Text);
   await page.click('#btn-hint');
   await expect(page.locator('#btn-hint')).toBeDisabled();
   expect(await page.evaluate(() => window.__atlasSession!.snapshot().tour!.eliminatedChoiceIds.length)).toBe(
@@ -293,20 +325,19 @@ test('quiz reference photo crossfades in, resolves for ~3 seconds and fades out 
   expect(errors).toEqual([]);
 });
 
-test('supports 3 choices, reduced motion vs auto-orbit, daily seed reproducibility and reload resume', async ({
+test('reduced motion vs auto-orbit, daily seed reproducibility and reload resume with 5 choices', async ({
   page,
 }) => {
   test.setTimeout(150_000);
   const { external, errors } = await trackOfflineAndErrors(page);
   await openHome(page);
 
-  // 3-choice setting and reduced motion.
+  // Reduced motion and default 5 choices.
   await page.click('#btn-settings');
-  await page.selectOption('#setting-choice-count', '3');
   await page.check('#setting-reduced-motion');
   await page.click('#btn-settings-close');
-  await startSeededTour(page, 'three-reduced');
-  expect(await page.locator('.choice-button').count()).toBe(3);
+  await startSeededTour(page, 'five-reduced');
+  expect(await page.locator('.choice-button').count()).toBe(5);
   expect(await page.evaluate(() => document.documentElement.dataset.reducedMotion)).toBe('true');
   const yawA = await page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.cameraYaw);
   await page.waitForTimeout(700);
@@ -401,7 +432,7 @@ test('recovers from corrupt localStorage and migrates legacy v1 journal safely',
   }));
   expect(migrated.journal.version).toBe(2);
   expect(migrated.journal.postcardsUnlocked).toBeGreaterThanOrEqual(1);
-  expect(migrated.settings.choiceCount).toBe(4);
+  expect(migrated.settings.choiceCount).toBe(5);
 });
 
 test('City Explorer labels, picking, toggles and repeated city switches stay leak- and error-free', async ({
@@ -432,11 +463,9 @@ test('City Explorer labels, picking, toggles and repeated city switches stay lea
     .not.toEqual(namesEnglish);
   await page.click('#btn-toggle-local-names');
 
-  // Minimap toggle updates aria-pressed, and minimap click/drag moves the real camera position.
-  await expect(page.locator('#btn-toggle-minimap')).toHaveAttribute('aria-pressed', 'true');
-  await page.click('#btn-toggle-minimap');
-  await expect(page.locator('#btn-toggle-minimap')).toHaveAttribute('aria-pressed', 'false');
-  await page.click('#btn-toggle-minimap');
+  // Labels/minimap toggles are removed from Explorer UI; only local names switch remains.
+  await expect(page.locator('#btn-toggle-labels, #btn-toggle-minimap')).toHaveCount(0);
+  await expect(page.locator('#btn-toggle-local-names')).toBeVisible();
 
   const mapInfo = await page.evaluate(() => {
     const width = window.innerWidth;
@@ -647,8 +676,11 @@ test('touch mobile layout, resize and keyboard focus targets work at mobile embe
     }
     await page.tap('#btn-fact-close');
     await page.tap('#btn-alt-up');
-    await page.tap('#btn-toggle-labels');
-    expect(await page.evaluate(() => window.__atlasSession!.view!.labelsVisible)).toBe(false);
+    await page.tap('#btn-toggle-local-names');
+    expect(await page.evaluate(() => window.__atlasSession!.view!.labelsVisible)).toBe(true);
+    expect(await page.evaluate(() => window.__atlasSession!.snapshot().settings.localNamesEnabled)).toBe(
+      true,
+    );
 
     // Resize to a different embed aspect ratio without errors.
     await page.setViewportSize({ width: 700, height: 500 });

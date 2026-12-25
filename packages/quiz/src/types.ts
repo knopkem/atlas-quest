@@ -60,7 +60,7 @@ export interface RoundResult {
 }
 
 export interface HintResult {
-  kind: 'category' | 'zoom-out' | 'eliminate';
+  kind: 'description' | 'feature' | 'eliminate';
   text: string;
   eliminatedChoiceIds?: string[];
 }

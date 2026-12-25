@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it, vi } from 'vitest';
 import { SeededRandom, hash32 } from '@atlas/core';
 import {
@@ -463,13 +464,18 @@ describe('RoundController hints', () => {
     return { landmarkId: landmark.id, cityId: landmark.cityId, questionType };
   }
 
-  it('returns category/country, zoom-out, then elimination hints and then null', () => {
+  it('derives two non-repeating description hints then eliminates choices, then returns null', () => {
     const pool = makeMultiCityPool(5, 3);
-    const target = pool.find((l) => l.id === 'prague-0')!; // category church
-    const gate = { ...target, category: 'city-gate' };
-    const landmarks = [gate, ...pool.filter((l) => l.id !== gate.id)];
+    const target = {
+      ...pool.find((l) => l.id === 'prague-0')!,
+      category: 'city-gate',
+      summary:
+        'The gate features six massive Doric columns on each side and five passageways framed in warm sandstone. A bronze quadriga drawn by four horses stands above the entablature.',
+      fact: 'Fourteen metres above the passage floor, a chariot drawn by four sculpted horses carries a goddess holding a staff crowned with an eagle.',
+    };
+    const landmarks = [target, ...pool.filter((l) => l.id !== target.id)];
 
-    const controller = new RoundController(landmarks, plannedFor(gate), 3, new SeededRandom(3));
+    const controller = new RoundController(landmarks, plannedFor(target), 3, new SeededRandom(3));
     expect(controller.phase).toBe('answering');
     expect(controller.attempts).toBe(0);
     expect(controller.hintsUsed).toBe(0);
@@ -477,13 +483,17 @@ describe('RoundController hints', () => {
     expect(controller.eliminatedChoiceIds).toEqual([]);
     expect(controller.result).toBeNull();
 
-    const h1 = controller.useHint();
-    expect(h1).toEqual({ kind: 'category', text: 'Category: City gate' });
+    const h1 = controller.useHint()!;
+    expect(h1.kind).toBe('description');
+    expect(h1.text.length).toBeGreaterThan(20);
+    expect(h1.text.toLowerCase()).not.toContain(target.name.toLowerCase());
     expect(controller.hintsUsed).toBe(1);
     expect(controller.hintStage).toBe(1);
 
-    const h2 = controller.useHint();
-    expect(h2).toEqual({ kind: 'zoom-out', text: 'Wider city view revealed.' });
+    const h2 = controller.useHint()!;
+    expect(h2.kind).toBe('feature');
+    expect(h2.text.length).toBeGreaterThan(20);
+    expect(h2.text).not.toBe(h1.text);
     expect(controller.hintsUsed).toBe(2);
     expect(controller.hintStage).toBe(2);
 
@@ -502,10 +512,44 @@ describe('RoundController hints', () => {
     expect(controller.useHint()).toBeNull();
     expect(controller.hintsUsed).toBe(3);
 
-    // City question reveals country instead of category.
-    const cityController = new RoundController(landmarks, plannedFor(gate, 'city'), 5, new SeededRandom(4));
-    const cityHint = cityController.useHint();
-    expect(cityHint).toEqual({ kind: 'category', text: `Country: ${countryName(gate.countryCode)}` });
+    // City question also uses description clues rather than directly naming country.
+    const cityController = new RoundController(landmarks, plannedFor(target, 'city'), 5, new SeededRandom(4));
+    const cityHint = cityController.useHint()!;
+    expect(cityHint.kind).toBe('description');
+    expect(cityHint.text.toLowerCase()).not.toContain('czech');
+  });
+
+  it('never leaks landmark name, aliases, city or country in hints for all 54 bundled landmarks', () => {
+    const index = JSON.parse(readFileSync('public/content/index.json', 'utf8')) as {
+      cities: Array<{ id: string; name: string }>;
+      landmarks: QuizLandmark[];
+    };
+    const cityNames = new Map(index.cities.map((c) => [c.id, c.name]));
+    const pool: QuizLandmark[] = index.landmarks
+      .filter((l) => l.status === 'quiz-ready')
+      .map((l) => ({ ...l, cityName: cityNames.get(l.cityId) ?? l.cityName }));
+    expect(pool.length).toBe(54);
+    for (const lm of pool) {
+      for (const questionType of ['landmark', 'city'] as const) {
+        const c = new RoundController(pool, plannedFor(lm, questionType), 5, new SeededRandom(7));
+        const h1 = c.useHint()!.text;
+        const h2 = c.useHint()!.text;
+        expect(h1.length).toBeGreaterThan(20);
+        expect(h2.length).toBeGreaterThan(20);
+        expect(h1).not.toBe(h2);
+        expect(h1).toMatch(/“|Distinctive features/);
+        expect(h2).toMatch(/“|Distinctive features/);
+        const hay = `${h1} ${h2}`.toLowerCase();
+        for (const term of [lm.name, lm.localName, ...lm.aliases, lm.cityName]) {
+          if (term && term.length >= 4) {
+            expect(hay, `${lm.id} hint leaked '${term}'`).not.toContain(term.toLowerCase());
+          }
+        }
+        expect(hay, `${lm.id} leaked country ${countryName(lm.countryCode)}`).not.toContain(
+          countryName(lm.countryCode).toLowerCase(),
+        );
+      }
+    }
   });
 
   it('only eliminates incorrect choices and respects prior eliminations with 5 choices', () => {

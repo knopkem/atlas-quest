@@ -103,7 +103,7 @@ function defaultLandmarkProgress(): LandmarkProgress {
 
 export function createDefaultSettings(reducedMotion = false): GameSettings {
   return {
-    choiceCount: 4,
+    choiceCount: 5,
     reducedMotion,
     soundEnabled: true,
     textScale: 'normal',
@@ -133,8 +133,7 @@ function sanitizeSettings(raw: unknown, reducedMotionFallback: boolean): GameSet
   const defaults = createDefaultSettings(reducedMotionFallback);
   if (!isRecord(raw)) return defaults;
 
-  const choiceCount: ChoiceCountSetting =
-    raw.choiceCount === 3 || raw.choiceCount === 4 || raw.choiceCount === 5 ? raw.choiceCount : 4;
+  const choiceCount: ChoiceCountSetting = 5;
   const textScale: TextScale =
     raw.textScale === 'normal' || raw.textScale === 'large' || raw.textScale === 'extra-large'
       ? raw.textScale
@@ -147,9 +146,9 @@ function sanitizeSettings(raw: unknown, reducedMotionFallback: boolean): GameSet
     reducedMotion: bool(raw.reducedMotion, defaults.reducedMotion),
     soundEnabled: bool(raw.soundEnabled, defaults.soundEnabled),
     textScale,
-    labelsEnabled: bool(raw.labelsEnabled, defaults.labelsEnabled),
+    labelsEnabled: true,
     localNamesEnabled: bool(raw.localNamesEnabled, defaults.localNamesEnabled),
-    minimapEnabled: bool(raw.minimapEnabled, defaults.minimapEnabled),
+    minimapEnabled: true,
     photoBlendEnabled: bool(raw.photoBlendEnabled, defaults.photoBlendEnabled),
   };
 }

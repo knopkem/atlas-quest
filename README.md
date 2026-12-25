@@ -8,9 +8,9 @@ Product scope and detailed design are documented in [PLAN.md](PLAN.md), and runt
 
 ## Game modes
 
-- **Grand Tour:** a seeded 10-round journey of landmark and city recognition questions. You can orbit, pan within limits, zoom, and take up to three score-affecting hints. As you rotate around a landmark, a pre-downloaded reference photograph crossfades in, holds clearly resolved for 3 seconds and fades back to the diorama (toggleable via **Photo blend** in the top bar or Settings). A wrong first answer gives one retry; a second miss reveals the answer and adds the landmark to your review list. Every answered question opens a fact card (with the reference photograph included).
+- **Grand Tour:** a seeded 10-round journey of landmark and city recognition questions. You can orbit, pan within limits, zoom, and take up to three score-affecting hints derived from the landmark's real description (an architectural detail, then a specific clue, then eliminating two choices). As you rotate around a landmark, a pre-downloaded reference photograph crossfades in, holds clearly resolved for 3 seconds and fades back to the diorama (toggleable via **Photo blend** in the top bar or Settings). A wrong first answer gives one retry; a second miss reveals the answer and adds the landmark to your review list. Every answered question opens a fact card (with the reference photograph included).
 - **City Explorer:** free exploration of a city with clickable landmark labels, a minimap (click or drag on it to move the camera quickly), fact cards docked on the right side so landmarks stay visible while you keep exploring, and a reset-view control. Keyboard, mouse, and touch controls are supported.
-- **Journal & Settings:** postcards, missed-landmark review, tour history, daily seeded tours, and accessibility settings (choice count, reduced motion, text size, sound) are stored locally in your browser. No account, login, or analytics is used.
+- **Journal & Settings:** postcards, missed-landmark review, tour history, daily seeded tours, and settings (reduced motion, text size, sound, photo blend; 5 answer choices by default) are stored locally in your browser. No account, login, or analytics is used.
 
 ## Quick start
 

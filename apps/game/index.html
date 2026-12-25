@@ -46,9 +46,7 @@
             />
             <button id="btn-seed-tour" type="button" class="btn">Start seeded tour</button>
           </div>
-          <p class="help-text">
-            The same seed, choice count and content version always produce the same 10 rounds.
-          </p>
+          <p class="help-text">The same seed and content version always produce the same 10 rounds.</p>
         </details>
         <p id="home-stats" class="muted"></p>
       </div>
@@ -114,7 +112,7 @@
         <div id="quiz-choices" class="choices" role="group" aria-label="Answer choices"></div>
         <p id="quiz-feedback" class="feedback" role="status"></p>
         <div class="row-buttons spread">
-          <button id="btn-hint" type="button" class="btn">Hint (0/3)</button>
+          <button id="btn-hint" type="button" class="btn">Hint (0/3): architectural detail</button>
           <button id="btn-quiz-continue" type="button" class="btn primary" hidden>Continue →</button>
         </div>
         <p class="help-text">
@@ -133,14 +131,8 @@
         <label class="field-label" for="explorer-city-select">City</label>
         <select id="explorer-city-select"></select>
         <div class="toggle-grid">
-          <button id="btn-toggle-labels" type="button" class="btn small" aria-pressed="true">
-            Labels: on
-          </button>
           <button id="btn-toggle-local-names" type="button" class="btn small" aria-pressed="false">
             Local names: off
-          </button>
-          <button id="btn-toggle-minimap" type="button" class="btn small" aria-pressed="true">
-            Minimap: on
           </button>
           <button id="btn-reset-view" type="button" class="btn small">Reset view</button>
           <button id="btn-alt-up" type="button" class="btn small">Altitude +</button>
@@ -256,12 +248,6 @@
           ×
         </button>
       </div>
-      <label class="field-label" for="setting-choice-count">Answer choices per question</label>
-      <select id="setting-choice-count">
-        <option value="3">3 choices</option>
-        <option value="4">4 choices (default)</option>
-        <option value="5">5 choices</option>
-      </select>
       <label class="check-label"
         ><input id="setting-reduced-motion" type="checkbox" /> Reduced motion (no automatic orbit or camera
         animation)</label
@@ -276,15 +262,6 @@
         <option value="large">Large</option>
         <option value="extra-large">Extra large</option>
       </select>
-      <label class="check-label"
-        ><input id="setting-labels" type="checkbox" /> Show labels in City Explorer</label
-      >
-      <label class="check-label"
-        ><input id="setting-local-names" type="checkbox" /> Show local-language names in labels</label
-      >
-      <label class="check-label"
-        ><input id="setting-minimap" type="checkbox" /> Show minimap in City Explorer</label
-      >
       <button id="btn-fullscreen" type="button" class="btn">Toggle fullscreen</button>
       <hr />
       <button id="btn-reset-progress" type="button" class="btn danger">Reset local progress</button>
@@ -323,8 +300,9 @@
           orbit pauses while you drag and is disabled for reduced motion.
         </li>
         <li>
-          Choose from 3, 4 or 5 options (number keys 1–5 work too). A correct first answer without hints earns
-          100 points, with a hint 60 points, and on your one retry 40 points.
+          Choose from 5 options (number keys 1–5 work too). A correct first answer without hints earns 100
+          points, with a hint 60 points, and on your one retry 40 points. Hints start with a subtle
+          architectural detail from the description, then a specific clue, then eliminate two choices.
         </li>
         <li>
           A first miss rules out that choice and gives one retry. A second miss reveals the correct answer,

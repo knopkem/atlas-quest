@@ -286,28 +286,6 @@ export class CityView {
     this.selectedLandmarkId = id;
   }
 
-  zoomOutForHint(landmark: LandmarkContent): void {
-    const q = landmark.quizCamera;
-    if (!q) return;
-    const wideZoom = Math.max(0, q.zoomIndex - 1.25);
-    const wideTarget: [number, number, number] = [
-      landmark.position.x,
-      q.target[1] * 0.85 + landmark.position.y * 0.15,
-      landmark.position.z,
-    ];
-    this.camera.setPreset(
-      {
-        target: wideTarget,
-        yaw: this.camera.getRenderState().cameraYaw,
-        zoomIndex: wideZoom,
-      },
-      {
-        minZoomIndex: Math.min(q.minZoomIndex, wideZoom),
-        maxZoomIndex: q.maxZoomIndex,
-      },
-    );
-  }
-
   resetExplorerView(): void {
     this.camera.resetView();
   }
@@ -849,9 +827,10 @@ export class CityView {
     if (isPan) {
       this.camera.panByScreen(dx, dy, window.innerHeight, this.renderer.getViewHeight());
     } else if (this.cameraMode === 'explorer') {
-      this.camera.orbitBy(dx * 0.006, dy * 0.003);
+      // Natural turntable direction: dragging content right turns the landmark's visible face rightward.
+      this.camera.orbitBy(-dx * 0.006, dy * 0.003);
     } else {
-      this.camera.orbitBy(dx * 0.006, 0);
+      this.camera.orbitBy(-dx * 0.006, 0);
     }
   };
 
