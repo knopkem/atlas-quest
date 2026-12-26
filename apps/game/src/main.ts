@@ -433,6 +433,7 @@ export class AtlasQuestApp {
 
   private closeAllModals(): void {
     for (const mid of MODAL_IDS) if (mid) el(mid).hidden = true;
+    el('screen-explorer').classList.remove('fact-card-open');
     this.activeModal = null;
     this.reopenJournalAfterFact = false;
     if (this.factObjectUrl) {
@@ -451,6 +452,7 @@ export class AtlasQuestApp {
       this.factObjectUrl = null;
     }
     el('fact-card').hidden = true;
+    el('screen-explorer').classList.remove('fact-card-open');
     if (this.activeModal === 'fact-card') this.activeModal = null;
     if (this.reopenJournalAfterFact) {
       this.reopenJournalAfterFact = false;
@@ -1260,6 +1262,7 @@ export class AtlasQuestApp {
     el('btn-fact-explore').hidden = options.context === 'explorer';
     const card = el('fact-card');
     const dockRight = options.context === 'explorer';
+    el('screen-explorer').classList.toggle('fact-card-open', dockRight);
     card.classList.toggle('docked-right', dockRight);
     card.setAttribute('aria-modal', dockRight ? 'false' : 'true');
     this.openModal('fact-card', '#btn-fact-close');
@@ -1408,14 +1411,25 @@ export class AtlasQuestApp {
     const [px, py] = this.view.renderer.project([wx, wy, wz]);
     const cardRect = el('fact-card').getBoundingClientRect();
     const panel = el('screen-explorer').querySelector<HTMLElement>('.explorer-panel');
-    const panelRight = panel ? panel.getBoundingClientRect().right : 0;
+    const panelRect = panel?.getBoundingClientRect();
+    const panelRight = panel && panelRect && getComputedStyle(panel).display !== 'none' ? panelRect.right : 0;
     const behindCard = px > cardRect.left - 24 && py < cardRect.bottom + 20;
     const behindPanel = px < panelRight + 20;
     if (!forceCenterFreeArea && !behindCard && !behindPanel) return;
-    const freeLeft = Math.min(panelRight + 24, window.innerWidth * 0.35);
-    const freeRight = Math.max(freeLeft + 120, cardRect.left - 24);
-    const targetX = Math.min(freeRight - 20, (freeLeft + freeRight) / 2);
-    const targetY = Math.max(120, window.innerHeight * 0.42);
+
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+    const bottomSheet = cardRect.width > width * 0.65 && cardRect.top > height * 0.2;
+    if (bottomSheet) {
+      const freeBottom = Math.max(96, cardRect.top - 16);
+      this.view.centerWorldPointAtScreen([wx, wy, wz], width * 0.5, Math.max(56, freeBottom * 0.48));
+      return;
+    }
+
+    const freeLeft = Math.min(Math.max(0, panelRight + 24), width * 0.4);
+    const freeRight = Math.max(freeLeft + 80, Math.min(width, cardRect.left - 24));
+    const targetX = Math.min(freeRight - 16, (freeLeft + freeRight) / 2);
+    const targetY = Math.max(80, height * 0.42);
     this.view.centerWorldPointAtScreen([wx, wy, wz], targetX, targetY);
   }
 
@@ -1708,12 +1722,6 @@ export class AtlasQuestApp {
       this.view?.resetExplorerView();
       this.view?.setSelectedLandmark(null);
       this.announce('Explorer view reset to city overview.');
-    });
-    el('btn-alt-up').addEventListener('click', () => {
-      this.view?.nudgeAltitude(10);
-    });
-    el('btn-alt-down').addEventListener('click', () => {
-      this.view?.nudgeAltitude(-10);
     });
 
     el('btn-summary-review').addEventListener('click', () => this.startReviewFromQueue());

@@ -9,7 +9,7 @@ Product scope and detailed design are documented in [PLAN.md](PLAN.md), and runt
 ## Game modes
 
 - **Grand Tour:** a seeded 10-round journey of landmark and city recognition questions, scoped by the selected tour pack (**Europe** or **Germany**). You can orbit, pan within limits, zoom, and take up to three score-affecting hints derived from the landmark's real description (an architectural detail, then a specific clue, then eliminating two choices). As you rotate around a landmark, a pre-downloaded reference photograph crossfades in, holds clearly resolved for 3 seconds and fades back to the diorama (toggleable via **Photo blend** in the top bar or Settings). A wrong first answer gives one retry; a second miss reveals the answer and adds the landmark to your review list. Every answered question opens a fact card (with the reference photograph included).
-- **City Explorer:** free exploration of a city with clickable landmark labels, a minimap (click or drag on it to move the camera quickly), fact cards docked on the right side so landmarks stay visible while you keep exploring, and a reset-view control. Keyboard, mouse, and touch controls are supported.
+- **City Explorer:** free exploration of a city with clickable landmark labels, a minimap (click or drag on it to move the camera quickly), docked fact cards (right side on large screens, bottom sheet on phones) so landmarks stay visible while you keep exploring, and a reset-view control. Keyboard, mouse, and touch controls are supported, with layouts adapting to phones, landscape screens, tablets, and desktop.
 - **Journal & Settings:** postcards, missed-landmark review, tour history, daily seeded tours, and settings (reduced motion, text size, sound, photo blend; 5 answer choices by default) are stored locally in your browser. No account, login, or analytics is used.
 
 ## Quick start
@@ -94,19 +94,19 @@ node tools/static-server.mjs --root dist --mount /nested/atlas/ --port 4173
 
 ## Controls
 
-| Context    | Input                              | Action                                   |
-| ---------- | ---------------------------------- | ---------------------------------------- |
-| Grand Tour | Left drag / Q, E                   | Orbit camera                             |
-| Grand Tour | Right drag or Shift + drag         | Pan within allowed area                  |
-| Grand Tour | Mouse wheel / +, -                 | Zoom within preset limits                |
-| Quiz       | 1–5 / Enter / click                | Select a choice                          |
-| Quiz       | H                                  | Use next hint                            |
-| Explorer   | W A S D / Arrow keys               | Move horizontally                        |
-| Explorer   | Mouse drag / one-finger drag       | Orbit view                               |
-| Explorer   | Mouse wheel / two-finger pinch     | Zoom                                     |
-| Explorer   | Space / Ctrl (or altitude buttons) | Raise / lower camera                     |
-| Explorer   | Click or drag on minimap           | Move camera target to that map position  |
-| Anywhere   | Escape                             | Close fact card, pause panel, or go Home |
+| Context    | Input                          | Action                                   |
+| ---------- | ------------------------------ | ---------------------------------------- |
+| Grand Tour | Left drag / Q, E               | Orbit camera                             |
+| Grand Tour | Right drag or Shift + drag     | Pan within allowed area                  |
+| Grand Tour | Mouse wheel / +, -             | Zoom within preset limits                |
+| Quiz       | 1–5 / Enter / click            | Select a choice                          |
+| Quiz       | H                              | Use next hint                            |
+| Explorer   | W A S D / Arrow keys           | Move horizontally                        |
+| Explorer   | Mouse drag / one-finger drag   | Orbit view                               |
+| Explorer   | Mouse wheel / two-finger pinch | Zoom                                     |
+| Explorer   | Space / Ctrl                   | Raise / lower camera                     |
+| Explorer   | Click or drag on minimap       | Move camera target to that map position  |
+| Anywhere   | Escape                         | Close fact card, pause panel, or go Home |
 
 ## Quality gates
 

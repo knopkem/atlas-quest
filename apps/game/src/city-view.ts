@@ -415,14 +415,12 @@ export class CityView {
     };
   }
 
-  nudgeAltitude(delta: number): void {
-    this.camera.nudgeAltitude(delta);
-  }
-
   /** Smoothly pans the camera target so a world point projects at the given CSS pixel position. */
   centerWorldPointAtScreen(point: Vec3, targetScreenX: number, targetScreenY: number): void {
+    // Sync projection with the latest camera target and any UI-driven framing offset before measuring.
+    this.stepAndRender(0);
     const st = this.camera.getRenderState();
-    const mpp = this.renderer.getViewHeight() / Math.max(1, window.innerHeight);
+    const mpp = this.renderer.getViewHeight() / Math.max(1, this.viewportSize().height);
     const [px, py] = this.renderer.project(point);
     const dx = targetScreenX - px;
     const dy = targetScreenY - py;
@@ -488,11 +486,14 @@ export class CityView {
     if (this.disposed) return;
     this.elapsed += dt;
     const cam = this.camera.update(dt, this.buildInputFrame(dt));
+    const focus = this.framingFocus();
     const frame: RenderFrame = {
       cameraTarget: cam.cameraTarget,
       cameraYaw: cam.cameraYaw,
       cameraPitch: (cam.cameraPitch * 180) / Math.PI,
       zoomIndex: cam.zoomIndex,
+      focusScreenX: focus.x,
+      focusScreenY: focus.y,
       time: this.elapsed,
       weather: { rain: 0, snow: 0, wet: 0, night: 0 },
     };
@@ -510,10 +511,65 @@ export class CityView {
     this.renderer.gl.finish();
   }
 
+  /** Places the camera target in the unobstructed area on small portrait and landscape viewports. */
+  private framingFocus(): { x: number; y: number } {
+    const width = this.renderer.canvas.clientWidth || window.innerWidth;
+    const height = this.renderer.canvas.clientHeight || window.innerHeight;
+    if (this.cameraMode === 'preview' || (width > 760 && height > 560)) return { x: 0.5, y: 0.5 };
+
+    if (this.cameraMode === 'quiz') {
+      const topBar = document.querySelector<HTMLElement>('.top-bar');
+      const panel = document.querySelector<HTMLElement>('.quiz-panel');
+      const top = Math.max(12, (topBar?.getBoundingClientRect().bottom ?? 56) + 10);
+      const bottom = Math.min(height, (panel?.getBoundingClientRect().top ?? height) - 10);
+      if (bottom - top >= 80) {
+        return { x: 0.5, y: Math.min(0.85, Math.max(0.12, ((top + bottom) * 0.5) / height)) };
+      }
+    }
+
+    if (this.cameraMode === 'explorer') {
+      const card = document.getElementById('fact-card');
+      if (card && !card.hidden) {
+        const rect = card.getBoundingClientRect();
+        const bottomSheet = rect.width > width * 0.65 && rect.top > height * 0.2;
+        if (bottomSheet) {
+          return { x: 0.5, y: Math.min(0.8, Math.max(0.12, (rect.top * 0.45) / height)) };
+        }
+      }
+    }
+
+    return { x: 0.5, y: 0.5 };
+  }
+
+  private viewportSize(): { width: number; height: number } {
+    return {
+      width: this.renderer.canvas.clientWidth || window.innerWidth,
+      height: this.renderer.canvas.clientHeight || window.innerHeight,
+    };
+  }
+
+  private minimapLayout(): MinimapLayout {
+    const { width, height } = this.viewportSize();
+    return computeMinimapLayout(width, height, this.city.worldBounds);
+  }
+
+  private minimapInteractable(): boolean {
+    if (!this.options.minimapEnabled || this.cameraMode !== 'explorer') return false;
+    const card = document.getElementById('fact-card');
+    if (!card || card.hidden) return true;
+    const cardRect = card.getBoundingClientRect();
+    const layout = this.minimapLayout();
+    return (
+      cardRect.right < layout.x ||
+      cardRect.left > layout.x + layout.size ||
+      cardRect.bottom < layout.y ||
+      cardRect.top > layout.y + layout.size
+    );
+  }
+
   private drawOverlay(cameraTarget: Vec3): void {
     const ratio = Math.min(window.devicePixelRatio || 1, 2);
-    const width = window.innerWidth;
-    const height = window.innerHeight;
+    const { width, height } = this.viewportSize();
     const targetW = Math.round(width * ratio);
     const targetH = Math.round(height * ratio);
     if (this.overlay.width !== targetW || this.overlay.height !== targetH) {
@@ -580,7 +636,7 @@ export class CityView {
         }
       }
 
-      if (this.options.minimapEnabled) this.drawMinimap(ctx, width, height, cameraTarget);
+      if (this.minimapInteractable()) this.drawMinimap(ctx, width, height, cameraTarget);
     }
   }
 
@@ -666,7 +722,10 @@ export class CityView {
 
     // Discoverability caption above the minimap.
     ctx.font = '600 11px system-ui, -apple-system, Segoe UI, sans-serif';
-    const hint = 'Click or drag to move';
+    const hint =
+      window.matchMedia?.('(pointer: coarse)').matches === true
+        ? 'Tap or drag to move'
+        : 'Click or drag to move';
     const hintW = ctx.measureText(hint).width + 12;
     ctx.fillStyle = 'rgba(13, 12, 18, 0.88)';
     ctx.fillRect(mx + size - hintW, my - 22, hintW, 19);
@@ -710,7 +769,8 @@ export class CityView {
   private onMinimapPointerDown = (event: PointerEvent): void => {
     if (event.button !== 0 && event.pointerType === 'mouse') return;
     if (this.cameraMode !== 'explorer' || !this.options.minimapEnabled) return;
-    const layout = computeMinimapLayout(window.innerWidth, window.innerHeight, this.city.worldBounds);
+    if (!this.minimapInteractable()) return;
+    const layout = this.minimapLayout();
     if (!isPointInMinimap(layout, event.clientX, event.clientY)) return;
     event.preventDefault();
     event.stopPropagation();
@@ -726,14 +786,15 @@ export class CityView {
   private onMinimapPointerMove = (event: PointerEvent): void => {
     if (this.minimapDragging && event.pointerId === this.minimapPointerId) {
       event.preventDefault();
-      const layout = computeMinimapLayout(window.innerWidth, window.innerHeight, this.city.worldBounds);
+      if (!this.minimapInteractable()) return;
+      const layout = this.minimapLayout();
       this.jumpToMinimapPoint(event.clientX, event.clientY, layout);
       return;
     }
     if (!this.minimapDragging && event.target === this.renderer.canvas) {
       if (this.cameraMode === 'explorer' && this.options.minimapEnabled) {
-        const layout = computeMinimapLayout(window.innerWidth, window.innerHeight, this.city.worldBounds);
-        const over = isPointInMinimap(layout, event.clientX, event.clientY);
+        const layout = this.minimapLayout();
+        const over = this.minimapInteractable() && isPointInMinimap(layout, event.clientX, event.clientY);
         this.renderer.canvas.style.cursor = over ? 'grab' : '';
       } else if (this.renderer.canvas.style.cursor) {
         this.renderer.canvas.style.cursor = '';
@@ -815,18 +876,19 @@ export class CityView {
     prev.x = event.clientX;
     prev.y = event.clientY;
 
+    const viewportHeight = this.viewportSize().height;
     if (this.pointers.size >= 2) {
       const dist = this.pinchDistance();
       if (this.lastPinchDistance !== null && dist !== null)
         this.camera.zoomBy((dist - this.lastPinchDistance) * 0.012);
       this.lastPinchDistance = dist;
-      this.camera.panByScreen(dx * 0.5, dy * 0.5, window.innerHeight, this.renderer.getViewHeight());
+      this.camera.panByScreen(dx * 0.5, dy * 0.5, viewportHeight, this.renderer.getViewHeight());
       return;
     }
 
     const isPan = prev.button === 2 || prev.button === 1 || event.shiftKey;
     if (isPan) {
-      this.camera.panByScreen(dx, dy, window.innerHeight, this.renderer.getViewHeight());
+      this.camera.panByScreen(dx, dy, viewportHeight, this.renderer.getViewHeight());
     } else if (this.cameraMode === 'explorer') {
       // Natural turntable direction: dragging content right turns the landmark's visible face rightward.
       this.camera.orbitBy(-dx * 0.006, dy * 0.003);

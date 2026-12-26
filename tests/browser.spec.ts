@@ -524,10 +524,13 @@ test('City Explorer labels, picking, toggles and repeated city switches stay lea
   expect(await page.evaluate(() => window.__atlasSession!.snapshot().factCardOpen)).toBe(false);
   await page.click('#btn-reset-view');
 
-  // Altitude buttons raise and lower target height.
+  // On-screen altitude buttons are intentionally removed; keyboard altitude remains available.
+  await expect(page.locator('#btn-alt-up, #btn-alt-down')).toHaveCount(0);
   const altBefore = await page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.cameraTarget[1]);
-  await page.click('#btn-alt-up');
-  await page.waitForTimeout(400);
+  await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur());
+  await page.keyboard.down('Space');
+  await page.waitForTimeout(350);
+  await page.keyboard.up('Space');
   const altAfter = await page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.cameraTarget[1]);
   expect(altAfter).toBeGreaterThan(altBefore);
 
@@ -712,9 +715,10 @@ test('Europe and Germany tour packs and every new city bundle work in the produc
   expect(errors).toEqual([]);
 });
 
-test('touch mobile layout, resize and keyboard focus targets work at mobile embed size', async ({
+test('touch mobile layouts, resize, Explorer and touch-only quiz work without clipped controls', async ({
   browser: browserInstance,
 }) => {
+  test.setTimeout(240_000);
   const context = await browserInstance.newContext({
     viewport: { width: 390, height: 844 },
     hasTouch: true,
@@ -722,28 +726,108 @@ test('touch mobile layout, resize and keyboard focus targets work at mobile embe
   });
   try {
     const page = await context.newPage();
+    const { external, errors } = await trackOfflineAndErrors(page);
+
+    const expectInsideViewport = async (selector: string) => {
+      const box = await page.locator(selector).boundingBox();
+      expect(box, `${selector} should have a bounding box`).not.toBeNull();
+      const viewport = page.viewportSize()!;
+      expect(box!.x, `${selector} left edge`).toBeGreaterThanOrEqual(0);
+      expect(box!.y, `${selector} top edge`).toBeGreaterThanOrEqual(0);
+      expect(box!.x + box!.width, `${selector} right edge`).toBeLessThanOrEqual(viewport.width + 1);
+      expect(box!.y + box!.height, `${selector} bottom edge`).toBeLessThanOrEqual(viewport.height + 1);
+    };
+
     await openHome(page);
+    await expect(page.locator('#btn-alt-up, #btn-alt-down')).toHaveCount(0);
     await page.tap('#btn-explorer');
     await expect(page.locator('#screen-explorer')).toBeVisible({ timeout: 90_000 });
+
+    for (const selector of [
+      '#btn-explorer-home',
+      '#explorer-city-select',
+      '#btn-toggle-local-names',
+      '#btn-reset-view',
+    ]) {
+      await expectInsideViewport(selector);
+    }
+
+    // Touch minimap navigation remains available on phones.
+    const beforeMapTap = await page.evaluate(() => window.__atlasSession!.view!.snapshotInfo.cameraTarget);
+    const mapPoint = await page.evaluate(() => {
+      const size = Math.round(
+        Math.max(110, Math.min(180, Math.min(window.innerWidth, window.innerHeight) * 0.2)),
+      );
+      return {
+        x: window.innerWidth - size - 16 + size * 0.25,
+        y: window.innerHeight - size - 16 + size * 0.3,
+      };
+    });
+    await page.touchscreen.tap(mapPoint.x, mapPoint.y);
+    await expect
+      .poll(() =>
+        page.evaluate((before) => {
+          const current = window.__atlasSession!.view!.snapshotInfo.cameraTarget;
+          return Math.hypot(current[0] - before[0], current[2] - before[2]);
+        }, beforeMapTap),
+      )
+      .toBeGreaterThan(10);
+
     const item = page.locator('#explorer-landmark-list .explorer-landmark-item').first();
     await item.tap();
     await expect(page.locator('#fact-card')).toBeVisible();
+    await expectInsideViewport('#fact-card');
     for (const selector of ['#btn-fact-continue', '#btn-fact-close']) {
+      await page.locator(selector).evaluate((node) => node.scrollIntoView({ block: 'nearest' }));
+      await expectInsideViewport(selector);
       const box = await page.locator(selector).boundingBox();
       expect(box?.height ?? 0).toBeGreaterThanOrEqual(44);
     }
     await page.tap('#btn-fact-close');
-    await page.tap('#btn-alt-up');
+    await expect(page.locator('#fact-card')).toBeHidden();
     await page.tap('#btn-toggle-local-names');
-    expect(await page.evaluate(() => window.__atlasSession!.view!.labelsVisible)).toBe(true);
     expect(await page.evaluate(() => window.__atlasSession!.snapshot().settings.localNamesEnabled)).toBe(
       true,
     );
 
-    // Resize to a different embed aspect ratio without errors.
-    await page.setViewportSize({ width: 700, height: 500 });
-    await page.waitForTimeout(300);
-    await expect(page.locator('#screen-explorer')).toBeVisible();
+    // Phone landscape and narrow-phone resizes keep essential controls inside the viewport.
+    for (const viewport of [
+      { width: 844, height: 390 },
+      { width: 320, height: 568 },
+    ]) {
+      await page.setViewportSize(viewport);
+      await page.waitForTimeout(300);
+      await expect(page.locator('#screen-explorer')).toBeVisible();
+      for (const selector of [
+        '#btn-explorer-home',
+        '#explorer-city-select',
+        '#btn-toggle-local-names',
+        '#btn-reset-view',
+      ]) {
+        await expectInsideViewport(selector);
+      }
+    }
+
+    // Return to portrait and complete a real touch-only quiz answer and fact-card transition.
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.tap('#btn-explorer-home');
+    await expect(page.locator('#screen-home')).toBeVisible();
+    await page.tap('#btn-new-tour');
+    await expect(page.locator('#screen-quiz')).toBeVisible({ timeout: 90_000 });
+    for (const selector of ['#quiz-round', '#quiz-score', '#btn-quiz-photo-toggle', '#btn-pause-quiz']) {
+      await expectInsideViewport(selector);
+    }
+    await page.tap('#btn-quiz-photo-toggle');
+    await page.tap('#btn-hint');
+    await expect(page.locator('#hint-feedback')).toBeVisible();
+    const answer = await page.evaluate(() => window.__atlasSession!.activeTour!.round!.correctChoiceId);
+    await page.locator(`.choice-button[data-choice-id="${answer}"]`).tap();
+    await expect(page.locator('#fact-card')).toBeVisible();
+    await page.locator('#btn-fact-continue').tap();
+    await expect(page.locator('#quiz-round')).toContainText('Round 2 / 10', { timeout: 90_000 });
+
+    expect(external).toEqual([]);
+    expect(errors).toEqual([]);
   } finally {
     await context.close();
   }

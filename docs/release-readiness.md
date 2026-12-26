@@ -52,7 +52,7 @@ Run in the repository root:
 - `pnpm content:validate` — passes release profile: **23 cities, 106 metadata records**, every city and country tour pack meeting its configured thresholds.
 - `pnpm verify` — passes Prettier, ESLint, TypeScript, **110 Vitest tests** (including 100-model bundle integration and 100-landmark hint-leak checks), and production build.
 - `cargo test --workspace`, `cargo fmt --all -- --check`, `cargo clippy --workspace --all-targets -- -D warnings` — pass.
-- `pnpm test:browser` / `pnpm verify:all` — **8 Playwright tests** against the extracted production ZIP under a deep nested path: offline/relative URLs, 10-round tour with hints/retry/reveal/review, photo blend, reduced motion and saved-tour resume, legacy journal migration, Explorer and GPU disposal, Europe/Germany pack pools and **all 14 new city bundles**, and mobile touch layout.
+- `pnpm test:browser` / `pnpm verify:all` — **8 Playwright tests** against the extracted production ZIP under a deep nested path: offline/relative URLs, 10-round tour with hints/retry/reveal/review, photo blend, reduced motion and saved-tour resume, legacy journal migration, Explorer and GPU disposal, Europe/Germany pack pools and **all 14 new city bundles**, and responsive mobile touch layouts, orientation changes and touch-only quiz and Explorer paths.
 
 ## Attribution and runtime invariants
 

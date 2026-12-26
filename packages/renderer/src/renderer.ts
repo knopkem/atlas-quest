@@ -189,6 +189,9 @@ export interface RenderFrame {
   /** Optional camera elevation in degrees (default 42°, matching the classic diorama view). */
   cameraPitch?: number;
   zoomIndex: number;
+  /** Normalized screen position (0..1) for the camera target; defaults to the viewport centre. */
+  focusScreenX?: number;
+  focusScreenY?: number;
   time: number;
   weather: {
     rain: number;
@@ -332,6 +335,8 @@ export class AtlasRenderer {
   private sceneTarget: RenderTarget | undefined;
   private paletteTarget: RenderTarget | undefined;
   private viewProj: Mat4 = identity4();
+  private focusScreenX = 0.5;
+  private focusScreenY = 0.5;
   private renderViewProj: Mat4 = identity4();
   private renderFocus: Vec3 = [0, 0, 0];
   private pixelFactor = 1;
@@ -1047,10 +1052,16 @@ export class AtlasRenderer {
     this.cameraUp = cross3(scale3(this.cameraForward, -1), this.cameraRight);
     const halfHeight = this.viewHeight * 0.5;
     const halfWidth = halfHeight * this.aspect;
+    this.focusScreenX = clamp(frame.focusScreenX ?? 0.5, 0.05, 0.95);
+    this.focusScreenY = clamp(frame.focusScreenY ?? 0.5, 0.05, 0.95);
+    const focusOffsetX = this.focusScreenX * 2 - 1;
+    const focusOffsetY = 1 - this.focusScreenY * 2;
     this.viewProj = multiply4(
       ortho4(-halfWidth, halfWidth, -halfHeight, halfHeight, DEPTH_NEAR, DEPTH_FAR),
       lookAt4(eye, this.focus),
     );
+    this.viewProj[12] = this.viewProj[12]! + focusOffsetX;
+    this.viewProj[13] = this.viewProj[13]! + focusOffsetY;
     const worldPixel = Math.SQRT2 / this.zoomIndex;
     const pixelX = dot3(this.focus, this.cameraRight) / worldPixel;
     const pixelY = dot3(this.focus, this.cameraUp) / worldPixel;
@@ -1077,6 +1088,8 @@ export class AtlasRenderer {
       ortho4(-halfWidth, halfWidth, -halfHeight, halfHeight, DEPTH_NEAR, DEPTH_FAR),
       lookAt4(renderEye, this.renderFocus),
     );
+    this.renderViewProj[12] = this.renderViewProj[12]! + focusOffsetX;
+    this.renderViewProj[13] = this.renderViewProj[13]! + focusOffsetY;
     this.pixelShift = [
       (scene.width * this.pixelFactor - this.canvas.width) * 0.5 + (pixelX - roundedX) * this.pixelFactor,
       (scene.height * this.pixelFactor - this.canvas.height) * 0.5 + (pixelY - roundedY) * this.pixelFactor,
@@ -1265,9 +1278,10 @@ export class AtlasRenderer {
   }
 
   rayFromScreen(x: number, y: number): { origin: Vec3; direction: Vec3 } {
-    const u =
-      (x - this.canvas.clientWidth * 0.5) * ((this.viewHeight * this.aspect) / this.canvas.clientWidth);
-    const v = (this.canvas.clientHeight * 0.5 - y) * (this.viewHeight / this.canvas.clientHeight);
+    const focusX = this.canvas.clientWidth * this.focusScreenX;
+    const focusY = this.canvas.clientHeight * this.focusScreenY;
+    const u = (x - focusX) * ((this.viewHeight * this.aspect) / this.canvas.clientWidth);
+    const v = (focusY - y) * (this.viewHeight / this.canvas.clientHeight);
     return {
       origin: [
         this.focus[0] +

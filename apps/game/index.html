@@ -106,9 +106,12 @@
       <div class="quiz-panel card">
         <p id="quiz-kicker" class="eyebrow">Look at the architecture, streets and water</p>
         <h2 id="quiz-prompt">Which landmark is this?</h2>
-        <p class="help-text">
-          Drag to orbit · Right-drag or Shift-drag to pan · Wheel to zoom · Q/E rotate · Number keys 1–5
-          answer
+        <p class="help-text quiz-instructions">
+          <span class="desktop-only">
+            Drag to orbit · Right-drag or Shift-drag to pan · Wheel to zoom · Q/E rotate · Number keys 1–5
+            answer
+          </span>
+          <span class="touch-only">Drag to orbit · Two-finger drag to pan · Pinch to zoom</span>
         </p>
         <p id="hint-feedback" class="hint-box" aria-live="polite" hidden></p>
         <div id="quiz-choices" class="choices" role="group" aria-label="Answer choices"></div>
@@ -137,12 +140,15 @@
             Local names: off
           </button>
           <button id="btn-reset-view" type="button" class="btn small">Reset view</button>
-          <button id="btn-alt-up" type="button" class="btn small">Altitude +</button>
-          <button id="btn-alt-down" type="button" class="btn small">Altitude −</button>
         </div>
-        <p class="help-text">
-          WASD / arrows move · Drag orbits · Space / Ctrl altitude · Click or drag the minimap to move · Tap a
-          label or landmark to open its fact card.
+        <p class="help-text explorer-instructions">
+          <span class="desktop-only">
+            WASD / arrows move · Drag orbits · Space / Ctrl altitude · Click or drag the minimap to move · Tap
+            a label or landmark to open its fact card.
+          </span>
+          <span class="touch-only">
+            Drag to orbit · Two-finger drag to pan · Pinch to zoom · Use the minimap to move quickly.
+          </span>
         </p>
         <h3 class="list-heading">Landmarks in this city</h3>
         <div id="explorer-landmark-list" class="explorer-landmark-list" role="list"></div>
@@ -318,10 +324,10 @@
       <h3 class="list-heading">Keyboard &amp; touch</h3>
       <p class="help-text">
         Tab / Shift+Tab move focus, Enter or Space activates buttons, 1–5 select choices, H uses a hint,
-        Escape closes panels or pauses. Explorer: WASD/arrows move, Space/Ctrl change altitude, touch drag
-        orbits and pinch zooms (plus on-screen altitude buttons). Click or drag on the Explorer minimap to
-        move quickly to that part of the city. Fact cards open on the right so you can keep looking at the
-        landmark and exploring without closing them.
+        Escape closes panels or pauses. Explorer: WASD/arrows move and Space/Ctrl change altitude. On touch
+        screens, drag to orbit, use two fingers to pan or pinch to zoom, and tap landmarks or labels to open
+        fact cards. Click or drag on the Explorer minimap to move quickly to that part of the city. Fact cards
+        stay docked beside the view on large screens and become a bottom sheet on phones.
       </p>
       <h3 class="list-heading">Attribution &amp; licences</h3>
       <p id="about-attribution" class="help-text">
