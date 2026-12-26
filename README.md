@@ -92,6 +92,17 @@ node tools/static-server.mjs --root dist --mount /nested/atlas/ --port 4173
 # open http://127.0.0.1:4173/nested/atlas/
 ```
 
+### Store page assets (itch.io cover, screenshots, trailer and copy)
+
+With `release/atlas-quest.zip` built, generate ready-to-upload itch store assets from the exact archive contents into `store/`:
+
+```bash
+node tools/store-assets.mjs    # 7 gameplay screenshots, clean hero renders, 630x500 + 1260x1000 covers, 1920x480 banner
+node tools/store-trailer.mjs   # deterministic 8.8s MP4 (H.264) + looping GIF (needs ffmpeg on PATH)
+```
+
+Pass `--reuse-zip` to either script to skip rebuilding the ZIP when it is already current. `store/store-page.md` contains the field-by-field itch settings and `store/description-preview.html` provides one-click selection of the rich-text description for pasting into itch's Description editor.
+
 ## Controls
 
 | Context    | Input                          | Action                                   |

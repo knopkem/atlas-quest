@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Atlas Quest: Europe — itch.io Description (Copy Region Below)</title>
+    <style>
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
+        background: #f4f3ef;
+        color: #1b1a1e;
+        margin: 0;
+        padding: 32px 20px;
+        line-height: 1.55;
+      }
+      .notice {
+        max-width: 760px;
+        margin: 0 auto 24px;
+        background: #fff4d1;
+        border: 2px solid #d4a910;
+        border-radius: 10px;
+        padding: 16px 20px;
+      }
+      .notice h2 {
+        margin-top: 0;
+      }
+      .notice code {
+        background: rgba(0, 0, 0, 0.07);
+        padding: 2px 5px;
+        border-radius: 4px;
+      }
+      .actions {
+        max-width: 760px;
+        margin: 0 auto 14px;
+        text-align: right;
+      }
+      button {
+        font-size: 16px;
+        padding: 10px 18px;
+        border-radius: 8px;
+        border: 1px solid #8b6d00;
+        background: #ffd35a;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .copy-region {
+        max-width: 760px;
+        margin: 0 auto;
+        background: #fff;
+        border: 2px dashed #8b8778;
+        border-radius: 10px;
+        padding: 28px 36px;
+      }
+      .copy-region a {
+        color: #2b57a6;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="notice">
+      <h2>How to use this page</h2>
+      <ol>
+        <li>
+          Click <strong>Select description text</strong> below, then copy (<code>Ctrl+C</code> /
+          <code>⌘C</code>).
+        </li>
+        <li>
+          Paste directly into itch.io's <strong>Description</strong> editor. Headings, bullets and links carry
+          over as rich text.
+        </li>
+        <li>
+          (Optional) Place the cursor after the first paragraph and use itch's
+          <strong>Insert image</strong> button to upload <code>atlas-quest-trailer.gif</code>.
+        </li>
+      </ol>
+    </div>
+    <div class="actions">
+      <button id="select-btn" type="button">Select description text</button>
+    </div>
+    <div class="copy-region" id="copy-region">
+      <p>
+        Atlas Quest is a landmark quiz set in small 3D maps of real European cities. Each round puts you above
+        a neighbourhood with a multiple-choice question. You drag the camera around, zoom in on the buildings,
+        and look at the streets, squares and rivers to work out what you're looking at.
+      </p>
+
+      <h2>Game modes</h2>
+      <ul>
+        <li>
+          <strong>Grand Tour</strong> gives you a ten-round tour through a selected pack, such as Europe,
+          Germany or the daily tour. You can also type a custom seed and send it to someone else so you both
+          get the same route. One wrong answer rules out that choice and gives you one retry. There are three
+          hints per question (a detail from the building's description, a more specific clue, then removing
+          two wrong answers). Two misses reveal the answer and add the landmark to your review list instead of
+          ending the game.
+        </li>
+        <li>
+          <strong>City Explorer</strong> has no scoring. You pick a city and move or orbit around it freely.
+          Labels can be switched to local names, and clicking a label or landmark opens its info while you
+          keep looking around. The minimap can be clicked or dragged to jump to another part of the city.
+        </li>
+      </ul>
+
+      <p>
+        During quiz rounds, rotating the camera for a moment brings up a photograph of the real place over the
+        3D view for a few seconds. It helps compare the model with the actual building. You can switch this
+        off with the Photo blend button at the top.
+      </p>
+
+      <h2>Fact cards and journal</h2>
+      <p>
+        Every answered question opens a fact card with a reference photo, a short summary and a detail about
+        the landmark. Sources are linked and shown with their licences (exact Wikipedia revision, Wikidata and
+        OpenStreetMap). Correct answers unlock postcards in the Travel Journal. Landmarks you miss go on a
+        review list, and you can either read their fact cards directly or start a short review quiz with just
+        those.
+      </p>
+
+      <h2>Controls</h2>
+      <ul>
+        <li>
+          <strong>Quiz:</strong> click an answer or press keys 1–5, H for a hint. Drag or Q/E to rotate,
+          right-drag (or Shift-drag) to pan, mouse wheel or +/- to zoom.
+        </li>
+        <li>
+          <strong>Explorer:</strong> WASD or arrow keys to move, drag to orbit, wheel to zoom, Space/Ctrl for
+          height, click or drag the minimap to move the view.
+        </li>
+        <li>
+          <strong>Touch and other keys:</strong> touch drag, two-finger pan and pinch to zoom are supported.
+          Escape closes cards or pauses the tour. Fullscreen is in Settings.
+        </li>
+      </ul>
+
+      <p>
+        Runs in the browser with WebGL2. There are no accounts, ads or analytics, and the game doesn't contact
+        map or encyclopedia APIs while you play. Your journal and settings are saved in your browser's
+        localStorage; clearing site data resets them.
+      </p>
+
+      <h2>Data and licences</h2>
+      <p>
+        Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (<a
+          href="https://opendatacommons.org/licenses/odbl/"
+          >ODbL 1.0</a
+        >). The Leipzig map also uses adapted building, elevation, tree and aerial data © GeoSN Sachsen (<a
+          href="https://www.govdata.de/dl-de/by-2-0"
+          >dl-de/by-2-0</a
+        >). Text summaries adapted from Wikipedia (<a href="https://creativecommons.org/licenses/by-sa/4.0/"
+          >CC BY-SA 4.0</a
+        >), Wikidata CC0 1.0. Reference photos come from Wikimedia Commons under their respective licences,
+        with author and licence listed on each photo. Authored 3D landmark models are CC0 1.0. Code is MIT.
+      </p>
+    </div>
+    <script>
+      document.getElementById('select-btn').addEventListener('click', () => {
+        const range = document.createRange();
+        range.selectNodeContents(document.getElementById('copy-region'));
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        document.getElementById('select-btn').textContent = 'Selected — now press Ctrl+C / ⌘C';
+      });
+    </script>
+  </body>
+</html>

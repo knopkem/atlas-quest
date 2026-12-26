@@ -1,0 +1,30 @@
+[
+  {
+    "file": "screenshots/01-grand-tour-quiz.png",
+    "caption": "Grand Tour quiz in Athens (Parthenon)"
+  },
+  {
+    "file": "screenshots/02-photo-blend.png",
+    "caption": "Reference photograph crossfading into the 3D city diorama (Colosseum, Rome)"
+  },
+  {
+    "file": "screenshots/03-fact-card-postcard.png",
+    "caption": "Landmark fact card with verified sources and unlocked postcard after a correct answer (Trevi Fountain)"
+  },
+  {
+    "file": "screenshots/04-city-explorer.png",
+    "caption": "City Explorer in London with Big Ben and Westminster labels and clickable minimap"
+  },
+  {
+    "file": "screenshots/05-explorer-fact-card.png",
+    "caption": "Docked landmark fact card while exploring Berlin freely"
+  },
+  {
+    "file": "screenshots/06-travel-journal.png",
+    "caption": "Travel Journal with postcards, review list and completed tour history"
+  },
+  {
+    "file": "screenshots/07-grand-tour-summary.png",
+    "caption": "Grand Tour summary after 10 rounds across Europe"
+  }
+]
