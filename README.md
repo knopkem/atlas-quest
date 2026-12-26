@@ -1,6 +1,6 @@
 # Atlas Quest
 
-Atlas Quest is an offline-capable, static HTML5 game for learning European cities and landmarks. It turns OpenStreetMap and curated architectural models into low-resolution, palette-rendered 3D city dioramas in which you inspect skylines, answer questions, read verified facts, collect postcards, and explore freely.
+[Atlas Quest](https://drpool123.itch.io/atlas-quest-europe) is an offline-capable, static HTML5 game for learning European cities and landmarks. It turns OpenStreetMap and curated architectural models into low-resolution, palette-rendered 3D city dioramas in which you inspect skylines, answer questions, read verified facts, collect postcards, and explore freely.
 
 The release content build ships **23 bundled city maps** with **100 explicitly modelled, reviewed quiz-ready landmarks** and 6 additional `exploration-only` landmark records. The default **Europe** tour pack draws from **94 landmarks**; the **Germany** tour pack draws from **22 landmarks** across Berlin, Leipzig and eight new German city maps. Leipzig is included in Germany tours and City Explorer but excluded from Europe standard/daily tours. Every fact card cites verified sources, licences and exact Wikipedia revisions.
 
